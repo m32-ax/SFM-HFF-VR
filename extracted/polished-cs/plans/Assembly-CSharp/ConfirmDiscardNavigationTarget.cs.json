@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfirmDiscardNavigationTarget",
+      "name": "ConfirmDiscardNavigationTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Destination menu used by ConfirmDiscardVideoMenu to route confirm and back transitions when unapplied video settings are discarded."
+    },
+    {
+      "target": "field",
+      "type": "ConfirmDiscardNavigationTarget",
+      "name": "Options",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Returning to OptionsMenu clears both VideoMenu.hasUnappliedChanges and AdvancedVideoMenu.hasUnappliedChanges on confirm."
+    },
+    {
+      "target": "field",
+      "type": "ConfirmDiscardNavigationTarget",
+      "name": "Video",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Going to VideoMenu clears AdvancedVideoMenu.hasUnappliedChanges on confirm and also marks VideoMenu as the back destination."
+    },
+    {
+      "target": "field",
+      "type": "ConfirmDiscardNavigationTarget",
+      "name": "AdvancedVideo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Going to AdvancedVideoMenu clears VideoMenu.hasUnappliedChanges on confirm and also marks AdvancedVideoMenu as the back destination."
+    }
+  ]
+}

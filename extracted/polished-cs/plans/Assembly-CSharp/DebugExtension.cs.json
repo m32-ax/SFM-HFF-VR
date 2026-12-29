@@ -1,0 +1,874 @@
+{
+  "renames": [
+    {
+      "type": "DebugExtension",
+      "method": "DebugCircle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "upScaled",
+      "line": 75
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugCircle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "right",
+      "line": 77
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugWireSphere",
+      "parameterTypes": [
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "degreesPerStep",
+      "line": 119
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugWireSphere",
+      "parameterTypes": [
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "yzPoint",
+      "line": 125
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugWireSphere",
+      "parameterTypes": [
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "xzPoint",
+      "line": 126
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugCylinder",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "axis",
+      "line": 138
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugCone",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "axis",
+      "line": 154
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugCone",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "forward",
+      "line": 155
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "axis",
+      "line": 193
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hemisphereOffset",
+      "line": 197
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DebugCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "center",
+      "line": 198
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawPoint",
+      "parameterTypes": [
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 215
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "topFrontRight",
+      "line": 234
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "topBackRight",
+      "line": 235
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "topFrontLeft",
+      "line": 236
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "topBackLeft",
+      "line": 237
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "bottomFrontRight",
+      "line": 238
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "bottomFrontLeft",
+      "line": 240
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector7",
+      "new": "bottomBackLeft",
+      "line": 241
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawBounds",
+      "parameterTypes": [
+        "Bounds",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 242
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 266
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "bottomBackLeft",
+      "line": 268
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "bottomBackRight",
+      "line": 269
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "bottomFrontRight",
+      "line": 270
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "bottomFrontLeft",
+      "line": 271
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "topBackLeft",
+      "line": 272
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "topBackRight",
+      "line": 273
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector7",
+      "new": "topFrontRight",
+      "line": 274
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Transform",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector8",
+      "new": "topFrontLeft",
+      "line": 275
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 298
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "bottomBackLeft",
+      "line": 300
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "bottomBackRight",
+      "line": 301
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "bottomFrontRight",
+      "line": 302
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "bottomFrontLeft",
+      "line": 303
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "topBackLeft",
+      "line": 304
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "topBackRight",
+      "line": 305
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector7",
+      "new": "topFrontRight",
+      "line": 306
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawLocalCube",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Vector3",
+        "Color",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector8",
+      "new": "topFrontLeft",
+      "line": 307
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCircle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "right",
+      "line": 332
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCircle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "previousPoint",
+      "line": 345
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCircle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "currentPoint",
+      "line": 346
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCircle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 347
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCylinder",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "axis",
+      "line": 378
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCylinder",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "forward",
+      "line": 379
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCylinder",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "right",
+      "line": 380
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCylinder",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 384
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCone",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "axis",
+      "line": 405
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCone",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "forward",
+      "line": 406
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCone",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "right",
+      "line": 407
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCone",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 413
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawArrow",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 441
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "axis",
+      "line": 455
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "forward",
+      "line": 456
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "right",
+      "line": 457
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "previousColor",
+      "line": 458
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hemisphereOffset",
+      "line": 461
+    },
+    {
+      "type": "DebugExtension",
+      "method": "DrawCapsule",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "center",
+      "line": 462
+    },
+    {
+      "type": "DebugExtension",
+      "method": "MethodsOfObject",
+      "parameterTypes": [
+        "object",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "target",
+      "line": 490
+    },
+    {
+      "type": "DebugExtension",
+      "method": "MethodsOfObject",
+      "parameterTypes": [
+        "object",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "methodList",
+      "line": 492
+    },
+    {
+      "type": "DebugExtension",
+      "method": "MethodsOfType",
+      "parameterTypes": [
+        "Type",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "methodList",
+      "line": 503
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DebugExtension",
+      "name": "DebugExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static Unity helper providing Debug and Gizmos overloads for visualizing points, bounds, circles, cylinders, cones, arrows, and capsules."
+    },
+    {
+      "target": "method",
+      "type": "DebugExtension",
+      "name": null,
+      "method": "DebugWireSphere",
+      "parameterTypes": [
+        "Vector3",
+        "Color",
+        "float",
+        "float",
+        "bool"
+      ],
+      "summary": "Traces three orthogonal great circles in 10-degree increments (36 segments each) to approximate a wireframe sphere."
+    },
+    {
+      "target": "method",
+      "type": "DebugExtension",
+      "name": null,
+      "method": "MethodsOfObject",
+      "parameterTypes": [
+        "object",
+        "bool"
+      ],
+      "summary": "Lists public methods of the object\u0027s runtime type as newline-separated names, or full MethodInfo strings when includeInfo is true."
+    }
+  ]
+}

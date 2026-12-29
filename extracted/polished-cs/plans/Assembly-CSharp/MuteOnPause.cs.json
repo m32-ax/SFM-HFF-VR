@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MuteOnPause",
+      "name": "MuteOnPause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribes to Game.onPaused and Game.onUnpaused to silence and restore its attached AudioSource when the pause menu opens or the game resumes."
+    },
+    {
+      "target": "field",
+      "type": "MuteOnPause",
+      "name": "audioSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sibling AudioSource cached in Awake and toggled via enabled by the pause callbacks rather than adjusting volume."
+    }
+  ]
+}

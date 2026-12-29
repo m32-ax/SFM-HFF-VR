@@ -1,0 +1,360 @@
+using System.Buffers.Binary;
+using System.Globalization;
+using System.Reflection.PortableExecutable;
+using JetBrains.Annotations;
+
+namespace Sfm.Tools.Services.Il2Cpp;
+
+[UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
+public sealed record CatchFuncletInfo(ulong Address, List<ulong> Continuations, bool IsCatchAll = false);
+
+[UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
+public sealed record PeInspectReport(
+    ulong ImageBase,
+    ulong ImageEnd,
+    Dictionary<string, List<CatchFuncletInfo>> Funclets);
+
+public sealed class GameAssemblyPeInspector
+{
+    private const byte UnwFlagEHandler = 0x01;
+    private const byte UnwFlagUHandler = 0x02;
+    private const byte UnwFlagChainInfo = 0x04;
+    private static readonly int[] Fh4CompressedLength = [1, 2, 1, 3, 1, 2, 1, 4, 1, 2, 1, 3, 1, 2, 1, 5];
+    private static readonly int[] Fh4CompressedShift = [25, 18, 25, 11, 25, 18, 25, 4, 25, 18, 25, 11, 25, 18, 25, 0];
+
+    public PeInspectReport Inspect(
+        string gameAssemblyPath,
+        IReadOnlyList<string> funcletAddresses)
+    {
+        var fullPath = Path.GetFullPath(gameAssemblyPath);
+        if (!File.Exists(fullPath))
+            throw new FileNotFoundException($"GameAssembly PE file not found: '{fullPath}'.", fullPath);
+
+        using var stream = File.OpenRead(fullPath);
+        using var pe = new PEReader(stream, PEStreamOptions.LeaveOpen);
+        var peHeader = pe.PEHeaders.PEHeader
+                       ?? throw new InvalidDataException($"File is missing a PE optional header: '{fullPath}'.");
+
+        var imageBase = peHeader.ImageBase;
+        var imageEnd = imageBase + (ulong)peHeader.SizeOfImage;
+        var headers = pe.PEHeaders;
+
+        var funclets = new Dictionary<string, List<CatchFuncletInfo>>(StringComparer.Ordinal);
+        if (funcletAddresses.Count > 0)
+        {
+            var pdata = ReadExceptionTable(stream, headers, peHeader);
+            foreach (var rawAddress in funcletAddresses)
+            {
+                var va = ParseHexAddress(rawAddress, imageBase, imageEnd);
+                var key = FormatHex(va);
+                if (!funclets.ContainsKey(key))
+                    funclets[key] = FindCatchFunclets(stream, headers, pdata, imageBase, imageEnd, va);
+            }
+        }
+
+        return new PeInspectReport(imageBase, imageEnd, funclets);
+    }
+
+    internal static int ReadRvaInto(
+        FileStream stream,
+        PEHeaders headers,
+        uint rva,
+        Span<byte> destination)
+    {
+        if (destination.IsEmpty || rva > int.MaxValue)
+            return 0;
+
+        var sectionIndex = headers.GetContainingSectionIndex((int)rva);
+        if (sectionIndex < 0)
+            return 0;
+
+        var section = headers.SectionHeaders[sectionIndex];
+        var offset = rva - (uint)section.VirtualAddress;
+        if (offset >= (uint)section.VirtualSize || offset >= (uint)section.SizeOfRawData)
+            return 0;
+
+        var available = (int)Math.Min(section.VirtualSize - offset, section.SizeOfRawData - offset);
+        var toRead = Math.Min(destination.Length, available);
+        if (toRead <= 0)
+            return 0;
+
+        stream.Position = section.PointerToRawData + offset;
+        return stream.ReadAtLeast(destination[..toRead], toRead, throwOnEndOfStream: false);
+    }
+
+    private static ulong ParseHexAddress(string input, ulong imageBase, ulong imageEnd)
+    {
+        var trimmed = input.Trim();
+        var hex = trimmed.StartsWith("0x", StringComparison.OrdinalIgnoreCase) ? trimmed[2..] : trimmed;
+        if (string.IsNullOrEmpty(hex) || !ulong.TryParse(hex, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out var value))
+            throw new InvalidDataException($"Invalid hex address: '{input}'.");
+
+        var address = value < imageBase ? imageBase + value : value;
+        if (address < imageBase || address >= imageEnd)
+            throw new InvalidDataException($"Address outside GameAssembly.dll: '{input}'.");
+        return address;
+    }
+
+    private static string FormatHex(ulong address) => $"0x{address:x}";
+
+    private static byte[] ReadExceptionTable(FileStream stream, PEHeaders headers, PEHeader peHeader)
+    {
+        var dir = peHeader.ExceptionTableDirectory;
+        if (dir.RelativeVirtualAddress <= 0 || dir.Size < 12)
+            return [];
+
+        return ReadRvaBytes(stream, headers, (uint)dir.RelativeVirtualAddress, dir.Size) ?? [];
+    }
+
+    private static byte[]? ReadRvaBytes(FileStream stream, PEHeaders headers, uint rva, int maxBytes)
+    {
+        if (maxBytes <= 0) return null;
+        var buffer = new byte[maxBytes];
+        var bytesRead = ReadRvaInto(stream, headers, rva, buffer);
+        if (bytesRead == 0) return null;
+        return bytesRead == maxBytes ? buffer : buffer[..bytesRead];
+    }
+
+    private readonly record struct RuntimeFunction(uint Begin, uint End, uint Unwind);
+
+    private static RuntimeFunction? FindRuntimeFunction(ReadOnlySpan<byte> pdata, uint rva)
+    {
+        var count = pdata.Length / 12;
+        if (count == 0) return null;
+        var lo = 0;
+        var hi = count - 1;
+        while (lo <= hi)
+        {
+            var mid = (lo + hi) >>> 1;
+            var off = mid * 12;
+            var begin = BinaryPrimitives.ReadUInt32LittleEndian(pdata[off..]);
+            var fnEnd = BinaryPrimitives.ReadUInt32LittleEndian(pdata[(off + 4)..]);
+            if (rva < begin)
+            {
+                hi = mid - 1;
+            }
+            else if (rva >= fnEnd)
+            {
+                lo = mid + 1;
+            }
+            else
+            {
+                var unwind = BinaryPrimitives.ReadUInt32LittleEndian(pdata[(off + 8)..]);
+                return new RuntimeFunction(begin, fnEnd, unwind);
+            }
+        }
+
+        return null;
+    }
+
+    private static List<CatchFuncletInfo> FindCatchFunclets(
+        FileStream stream,
+        PEHeaders headers,
+        byte[] pdata,
+        ulong imageBase,
+        ulong imageEnd,
+        ulong address)
+    {
+        if (pdata.Length < 12 || address <= imageBase || address >= imageEnd) return [];
+        var rva = (uint)(address - imageBase);
+        var rfNullable = FindRuntimeFunction(pdata, rva);
+        if (rfNullable is null) return [];
+        var rf = rfNullable.Value;
+
+        var unwindBytes = ReadRvaBytes(stream, headers, rf.Unwind, 528);
+        if (unwindBytes is null || unwindBytes.Length < 4) return [];
+
+        for (var chain = 0; chain < 8; chain++)
+        {
+            var chainFlags = (byte)(unwindBytes[0] >>> 3);
+            if ((chainFlags & UnwFlagChainInfo) == 0) break;
+            var codes = unwindBytes[2];
+            var parentOff = 4 + ((codes + 1) & ~1) * 2;
+            if (parentOff + 12 > unwindBytes.Length) return [];
+            var parentUnwindRva = BinaryPrimitives.ReadUInt32LittleEndian(unwindBytes.AsSpan(parentOff + 8));
+            unwindBytes = ReadRvaBytes(stream, headers, parentUnwindRva, 528);
+            if (unwindBytes is null || unwindBytes.Length < 4) return [];
+        }
+
+        var flags = (byte)(unwindBytes[0] >>> 3);
+        if ((flags & (UnwFlagEHandler | UnwFlagUHandler)) == 0) return [];
+
+        var codeCount = unwindBytes[2];
+        var handlerDataOff = 4 + ((codeCount + 1) & ~1) * 2 + 4;
+        if (handlerDataOff + 4 > unwindBytes.Length) return [];
+        var funcInfoRva = BinaryPrimitives.ReadUInt32LittleEndian(unwindBytes.AsSpan(handlerDataOff));
+        if (funcInfoRva == 0) return [];
+
+        var fiBytes = ReadRvaBytes(stream, headers, funcInfoRva, 64);
+        if (fiBytes is null || fiBytes.Length < 4) return [];
+
+        var funclets = new Dictionary<ulong, (SortedSet<ulong> Continuations, bool IsCatchAll)>();
+        void AddFuncletRva(uint funcletRva, bool isCatchAll, IReadOnlyList<ulong>? contVas = null)
+        {
+            if (funcletRva == 0 || funcletRva == rf.Begin) return;
+            var va = imageBase + funcletRva;
+            if (va <= imageBase || va >= imageEnd) return;
+            var targetRf = FindRuntimeFunction(pdata, funcletRva);
+            if (targetRf is null || targetRf.Value.Begin != funcletRva) return;
+
+            if (!funclets.TryGetValue(va, out var entry))
+            {
+                entry = ([], isCatchAll);
+                funclets[va] = entry;
+            }
+            else if (isCatchAll && !entry.IsCatchAll)
+            {
+                funclets[va] = (entry.Continuations, true);
+            }
+
+            if (contVas is not null)
+            {
+                var fnStart = imageBase + rf.Begin;
+                var fnEnd = imageBase + rf.End;
+                foreach (var c in contVas)
+                {
+                    if (c >= fnStart && c < fnEnd)
+                        entry.Continuations.Add(c);
+                }
+            }
+        }
+
+        try
+        {
+            var magic = BinaryPrimitives.ReadUInt32LittleEndian(fiBytes);
+            if ((magic & 0xFFFF_FFF0u) == 0x1993_0520u)
+            {
+                if (fiBytes.Length < 20) return [];
+                var nTryBlocks = BinaryPrimitives.ReadUInt32LittleEndian(fiBytes.AsSpan(12));
+                var dispTryBlockMap = BinaryPrimitives.ReadUInt32LittleEndian(fiBytes.AsSpan(16));
+                if (nTryBlocks == 0 || nTryBlocks > 256 || dispTryBlockMap == 0) return [];
+                var tbBytes = ReadRvaBytes(stream, headers, dispTryBlockMap, (int)(nTryBlocks * 20));
+                if (tbBytes is null || tbBytes.Length < nTryBlocks * 20) return [];
+
+                for (var i = 0; i < nTryBlocks; i++)
+                {
+                    var tbOff = i * 20;
+                    var nCatches = BinaryPrimitives.ReadInt32LittleEndian(tbBytes.AsSpan(tbOff + 12));
+                    var dispHandlers = BinaryPrimitives.ReadUInt32LittleEndian(tbBytes.AsSpan(tbOff + 16));
+                    if (nCatches <= 0 || nCatches > 64 || dispHandlers == 0) continue;
+                    var hBytes = ReadRvaBytes(stream, headers, dispHandlers, nCatches * 20);
+                    if (hBytes is null || hBytes.Length < nCatches * 20) continue;
+                    for (var j = 0; j < nCatches; j++)
+                    {
+                        var dispType = BinaryPrimitives.ReadUInt32LittleEndian(hBytes.AsSpan(j * 20 + 4));
+                        var dispOfHandler = BinaryPrimitives.ReadUInt32LittleEndian(hBytes.AsSpan(j * 20 + 12));
+                        AddFuncletRva(dispOfHandler, isCatchAll: dispType == 0);
+                    }
+                }
+            }
+            else
+            {
+                var header = fiBytes[0];
+                if ((header & 0b110) != 0 || (header & 0x10) == 0) return [];
+                var pos = 1;
+                if ((header & 0x08) != 0) pos += 4;
+                if (pos + 4 > fiBytes.Length) return [];
+                var dispTryBlockMap = BinaryPrimitives.ReadUInt32LittleEndian(fiBytes.AsSpan(pos));
+                if (dispTryBlockMap == 0) return [];
+
+                var tbBytes = ReadRvaBytes(stream, headers, dispTryBlockMap, 8192);
+                if (tbBytes is null) return [];
+                var tbPos = 0;
+                var tryCount = ReadFh4Compressed(tbBytes, ref tbPos);
+                if (tryCount == 0 || tryCount > 256) return [];
+
+                for (var i = 0; i < tryCount; i++)
+                {
+                    _ = ReadFh4Compressed(tbBytes, ref tbPos);
+                    _ = ReadFh4Compressed(tbBytes, ref tbPos);
+                    _ = ReadFh4Compressed(tbBytes, ref tbPos);
+                    if (tbPos + 4 > tbBytes.Length) break;
+                    var handlerMapRva = BinaryPrimitives.ReadUInt32LittleEndian(tbBytes.AsSpan(tbPos));
+                    tbPos += 4;
+                    if (handlerMapRva == 0) continue;
+
+                    var hBytes = ReadRvaBytes(stream, headers, handlerMapRva, 4096);
+                    if (hBytes is null) continue;
+                    var hPos = 0;
+                    var hCount = ReadFh4Compressed(hBytes, ref hPos);
+                    if (hCount == 0 || hCount > 64) continue;
+
+                    for (var j = 0; j < hCount; j++)
+                    {
+                        if (hPos >= hBytes.Length) break;
+                        var hFlags = hBytes[hPos++];
+                        if ((hFlags & 0x01) != 0) _ = ReadFh4Compressed(hBytes, ref hPos);
+                        uint dispType = 0;
+                        if ((hFlags & 0x02) != 0)
+                        {
+                            if (hPos + 4 > hBytes.Length) break;
+                            dispType = BinaryPrimitives.ReadUInt32LittleEndian(hBytes.AsSpan(hPos));
+                            hPos += 4;
+                        }
+
+                        if ((hFlags & 0x04) != 0) _ = ReadFh4Compressed(hBytes, ref hPos);
+                        if (hPos + 4 > hBytes.Length) break;
+                        var funcletRva = BinaryPrimitives.ReadUInt32LittleEndian(hBytes.AsSpan(hPos));
+                        hPos += 4;
+
+                        var contCount = (hFlags >>> 4) & 3;
+                        var contVas = new List<ulong>(contCount);
+                        for (var k = 0; k < contCount; k++)
+                        {
+                            if ((hFlags & 0x08) != 0)
+                            {
+                                if (hPos + 4 > hBytes.Length) break;
+                                contVas.Add(imageBase + BinaryPrimitives.ReadUInt32LittleEndian(hBytes.AsSpan(hPos)));
+                                hPos += 4;
+                            }
+                            else
+                            {
+                                contVas.Add(imageBase + rf.Begin + ReadFh4Compressed(hBytes, ref hPos));
+                            }
+                        }
+
+                        AddFuncletRva(funcletRva, isCatchAll: dispType == 0, contVas);
+                    }
+                }
+            }
+        }
+        catch (IndexOutOfRangeException)
+        {
+            return [];
+        }
+        catch (ArgumentOutOfRangeException)
+        {
+            return [];
+        }
+
+        return funclets
+            .OrderBy(kv => kv.Key)
+            .Select(kv => new CatchFuncletInfo(kv.Key, [.. kv.Value.Continuations], kv.Value.IsCatchAll))
+            .ToList();
+    }
+
+    private static uint ReadFh4Compressed(byte[] bytes, ref int pos)
+    {
+        if (pos >= bytes.Length) throw new IndexOutOfRangeException("FH4 EOF");
+        var low = bytes[pos] & 0xF;
+        var len = Fh4CompressedLength[low];
+        if (pos + len > bytes.Length) throw new IndexOutOfRangeException("FH4 truncated");
+
+        // Pad short 1-3 byte values when pos + len < 4 (same bit-shift layout as MSVC FH4).
+        uint raw;
+        if (pos + len >= 4)
+        {
+            raw = BinaryPrimitives.ReadUInt32LittleEndian(bytes.AsSpan(pos + len - 4));
+        }
+        else
+        {
+            Span<byte> tmp = stackalloc byte[4];
+            bytes.AsSpan(0, pos + len).CopyTo(tmp[(4 - (pos + len))..]);
+            raw = BinaryPrimitives.ReadUInt32LittleEndian(tmp);
+        }
+
+        pos += len;
+        return raw >>> Fh4CompressedShift[low];
+    }
+
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterDisplacement",
+      "name": "WaterDisplacement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smoothly raises and lowers the water body\u0027s vertical scale as colliders carrying a VolumeFinder enter or exit its trigger, keeping the waterLevel transform at the water surface."
+    },
+    {
+      "target": "field",
+      "type": "WaterDisplacement",
+      "name": "scaleTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target vertical scale approached by the Lerp in Update; seeded from the initial localScale.y in Start."
+    },
+    {
+      "target": "field",
+      "type": "WaterDisplacement",
+      "name": "waterLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Surface transform pinned each frame to transform.position.y plus the current localScale.y."
+    },
+    {
+      "target": "field",
+      "type": "WaterDisplacement",
+      "name": "displacementMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tuning factor applied to incoming VolumeFinder volumes before they are converted into a height change."
+    },
+    {
+      "target": "method",
+      "type": "WaterDisplacement",
+      "name": null,
+      "method": "AddVolume",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Converts a signed VolumeFinder volume into a height delta by dividing by the water footprint (localScale.x * localScale.z), multiplying by displacementMultiplier, and adding to scaleTarget."
+    }
+  ]
+}

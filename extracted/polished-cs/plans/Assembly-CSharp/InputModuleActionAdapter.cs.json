@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InputModuleActionAdapter",
+      "name": "InputModuleActionAdapter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges InControl player actions to the sibling InControlInputModule that drives Unity EventSystem menu navigation."
+    },
+    {
+      "target": "field",
+      "type": "InputModuleActionAdapter",
+      "name": "actions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static menu action set also read by MenuSystem.BindCursor to detect controller or keyboard navigation input."
+    },
+    {
+      "target": "method",
+      "type": "InputModuleActionAdapter",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Rebuilds the action set and assigns its Submit, Cancel, and Move actions to the sibling InControlInputModule."
+    },
+    {
+      "target": "method",
+      "type": "InputModuleActionAdapter",
+      "name": null,
+      "method": "CreateActions",
+      "parameterTypes": [],
+      "summary": "Swaps Submit/Cancel between Action1 and Action2 according to ButtonGlyphHelper.isEnterButtonSwapped and binds Space, Return, PadEnter, Escape, left stick, D-pad, and WASD/arrow keys."
+    }
+  ]
+}

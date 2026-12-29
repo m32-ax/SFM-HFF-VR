@@ -1,0 +1,26 @@
+# flat-scripts-manifest v1 | flat=public-26159008 | vr=experimental_branch-16568189
+# route<TAB>fullTypeName<TAB>targetAssembly
+# moved<TAB>fromAssembly<TAB>toAssembly<TAB>namespace<TAB>className
+route	HumanAPI.FloatAwayTrigger	HumanAPI.dll
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TMP_FontAsset
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TMP_InputField
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TMP_Settings
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TMP_SpriteAsset
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TMP_StyleSheet
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TMP_SubMesh
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TMP_SubMeshUI
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TextContainer
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TextMeshPro
+moved	Assembly-CSharp.dll	Unity.TextMeshPro.dll	TMPro	TextMeshProUGUI
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	AmbientOcclusion
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	AutoExposure
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	Bloom
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	ChromaticAberration
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	ColorGrading
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	DepthOfField
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	Grain
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	PostProcessLayer
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	PostProcessProfile
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	PostProcessResources
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	PostProcessVolume
+moved	Assembly-CSharp.dll	Unity.Postprocessing.Runtime.dll	UnityEngine.Rendering.PostProcessing	Vignette

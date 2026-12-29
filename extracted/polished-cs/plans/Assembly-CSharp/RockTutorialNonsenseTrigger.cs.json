@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RockTutorialNonsenseTrigger",
+      "name": "RockTutorialNonsenseTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards player entry and exit of this trigger volume to mainTutorial.ReportNonsense and UnreportNonsense so the rock tutorial block treats time spent here as nonsense activity while its own playerInside flag is false."
+    }
+  ]
+}

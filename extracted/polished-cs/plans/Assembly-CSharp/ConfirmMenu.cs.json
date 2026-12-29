@@ -1,0 +1,68 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfirmMenu",
+      "name": "ConfirmMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplayer confirmation dialog configured by MultiplayerExitGame or MultiplayerLeaveLobby and pushed from MultiplayerPauseMenu, MultiplayerCreditsMenu, or MultiplayerLobbyMenu."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmMenu",
+      "name": null,
+      "method": "SetUp",
+      "parameterTypes": [
+        "string",
+        "string",
+        "string",
+        "string",
+        "Action",
+        "Action"
+      ],
+      "summary": "Uses title and description verbatim unless they contain \u0027/\u0027, in which case they are looked up in ScriptLocalization; confirm and cancel are always localization terms."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmMenu",
+      "name": null,
+      "method": "MultiplayerExitGame",
+      "parameterTypes": [],
+      "summary": "Offers host exit-to-lobby or client exit-multiplayer, with cancel returning to MultiplayerCreditsMenu when on the final credits level and to MultiplayerPauseMenu otherwise."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmMenu",
+      "name": null,
+      "method": "MultiplayerLeaveLobby",
+      "parameterTypes": [],
+      "summary": "Offers host StopServer or client LeaveLobby after a fade, with cancel returning to MultiplayerLobbyMenu."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmMenu",
+      "name": null,
+      "method": "DelayedLeaveMidGame",
+      "parameterTypes": [],
+      "summary": "Holds the scene-switch fade for 0.4 seconds before PauseLeave so the mid-game disconnect happens behind a black screen."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmMenu",
+      "name": null,
+      "method": "DelayedStopServer",
+      "parameterTypes": [],
+      "summary": "Holds the scene-switch fade for 0.4 seconds before stopping the hosted lobby."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmMenu",
+      "name": null,
+      "method": "DelayedLeaveServer",
+      "parameterTypes": [],
+      "summary": "Holds the scene-switch fade for 0.4 seconds before leaving the client\u0027s lobby."
+    }
+  ]
+}

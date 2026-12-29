@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamProgressOverlay",
+      "name": "SteamProgressOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton modal driven by CustomizationSavedMenu and LevelSelectMenu2 to show a Steam Workshop upload spinner or a dismissible error panel."
+    },
+    {
+      "target": "field",
+      "type": "SteamProgressOverlay",
+      "name": "steamProgress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active while a WorkshopUpload.Upload call is in flight."
+    },
+    {
+      "target": "field",
+      "type": "SteamProgressOverlay",
+      "name": "steamError",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Activated when ShowSteamProgress receives a non-null error argument; upload-failure callers pass an empty string."
+    },
+    {
+      "target": "field",
+      "type": "SteamProgressOverlay",
+      "name": "steamErrorCode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Receives the error text passed to ShowSteamProgress, which current WorkshopUpload callers leave empty."
+    },
+    {
+      "target": "field",
+      "type": "SteamProgressOverlay",
+      "name": "onDismiss",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot callback supplied by the calling menu and invoked by Dismiss to acknowledge a Steam error."
+    },
+    {
+      "target": "method",
+      "type": "SteamProgressOverlay",
+      "name": null,
+      "method": "Dismiss",
+      "parameterTypes": [],
+      "summary": "Invokes and clears the stored onDismiss callback so the caller\u0027s error-recovery handler runs at most once."
+    }
+  ]
+}

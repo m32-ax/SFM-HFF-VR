@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "NavalWaterWheelElevator",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "pivotHeightAboveBottom",
+      "line": 35
+    },
+    {
+      "type": "NavalWaterWheelElevator",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "pivotTravelRange",
+      "line": 36
+    },
+    {
+      "type": "NavalWaterWheelElevator",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "springDistanceRange",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalWaterWheelElevator",
+      "name": "NavalWaterWheelElevator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps the water wheel pivot\u0027s vertical position onto a SpringJoint maxDistance and nudges the Rigidbody when the spring stalls."
+    },
+    {
+      "target": "field",
+      "type": "NavalWaterWheelElevator",
+      "name": "idleSpringNudge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Impulse force applied to the Rigidbody to free the elevator when the spring force stops changing."
+    },
+    {
+      "target": "field",
+      "type": "NavalWaterWheelElevator",
+      "name": "maxFramesIdle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Consecutive frames of unchanged spring force magnitude tolerated before applying idleSpringNudge."
+    },
+    {
+      "target": "field",
+      "type": "NavalWaterWheelElevator",
+      "name": "previousSpringAppliedForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prior frame\u0027s spring.currentForce.sqrMagnitude, used to detect a stalled elevator."
+    }
+  ]
+}

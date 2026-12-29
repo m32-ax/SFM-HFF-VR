@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VignetteMenu",
+      "name": "VignetteMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Comfort submenu opened from ComfortMenu that syncs four vignette selectors between persisted Options PlayerPrefs and the live HFF.VR.VRSettingsData asset."
+    },
+    {
+      "target": "field",
+      "type": "VignetteMenu",
+      "name": "_settingsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR settings ScriptableObject whose vignette properties raise onSettingChanged when a selector callback updates them."
+    },
+    {
+      "target": "method",
+      "type": "VignetteMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the human model and restores each selector index from the persisted Options vignette values."
+    },
+    {
+      "target": "method",
+      "type": "VignetteMenu",
+      "name": null,
+      "method": "VignetteFadeChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Persists the raw selector index in Options and translates index 1 into the VRSettingsData.VignetteFade boolean."
+    }
+  ]
+}

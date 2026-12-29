@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConstantVelocity",
+      "name": "ConstantVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives an attached Rigidbody forward each frame and stops it when the component is disabled."
+    },
+    {
+      "target": "field",
+      "type": "ConstantVelocity",
+      "name": "velocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forward speed multiplier applied as velocity * transform.forward * Time.deltaTime, so the effective speed scales with frame duration."
+    }
+  ]
+}

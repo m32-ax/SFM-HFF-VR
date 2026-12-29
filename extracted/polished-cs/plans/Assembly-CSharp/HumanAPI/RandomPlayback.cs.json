@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RandomPlayback",
+      "name": "RandomPlayback",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replays the sibling Sound2 at random intervals after its previous clip finishes, staggering the initial playback within 0..maxDelay seconds."
+    },
+    {
+      "target": "field",
+      "type": "RandomPlayback",
+      "name": "minDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound of the random wait between replays; the initial start delay ignores this value."
+    },
+    {
+      "target": "field",
+      "type": "RandomPlayback",
+      "name": "maxDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound for both the initial start stagger and the random wait between subsequent replays."
+    }
+  ]
+}

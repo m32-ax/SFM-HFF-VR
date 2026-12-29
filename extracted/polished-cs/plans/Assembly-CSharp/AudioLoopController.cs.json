@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioLoopController",
+      "name": "AudioLoopController",
+      "summary": "Coordinates intro, looping, and outro AudioSources so the loop layer starts exactly when the intro clip finishes and an outro sting plays on Pause or Stop."
+    },
+    {
+      "target": "field",
+      "type": "AudioLoopController.LoopControl",
+      "name": "OnStop_StopLoop",
+      "summary": "Selects stopping the looping AudioSource when playback ends."
+    },
+    {
+      "target": "field",
+      "type": "AudioLoopController.LoopControl",
+      "name": "OnStop_PauseLoop",
+      "summary": "Selects pausing the looping AudioSource when playback ends."
+    },
+    {
+      "target": "field",
+      "type": "AudioLoopController",
+      "name": "startDelay",
+      "summary": "Seconds before the intro clip begins; the loop is scheduled at startDelay plus start.clip.length."
+    },
+    {
+      "target": "field",
+      "type": "AudioLoopController",
+      "name": "end",
+      "summary": "Outro sting played by Pause and Stop, but suppressed by StopImmediately."
+    },
+    {
+      "target": "method",
+      "type": "AudioLoopController",
+      "method": "Play",
+      "parameterTypes": [],
+      "summary": "Schedules the intro after startDelay and queues the loop to begin when the intro clip ends."
+    },
+    {
+      "target": "method",
+      "type": "AudioLoopController",
+      "method": "Pause",
+      "parameterTypes": [],
+      "summary": "Pauses the looping layer and plays the outro sting."
+    },
+    {
+      "target": "method",
+      "type": "AudioLoopController",
+      "method": "Stop",
+      "parameterTypes": [],
+      "summary": "Stops the looping layer and plays the outro sting."
+    },
+    {
+      "target": "method",
+      "type": "AudioLoopController",
+      "method": "StopImmediately",
+      "parameterTypes": [],
+      "summary": "Halts intro, loop, and outro AudioSources outright without letting the outro sting play."
+    }
+  ]
+}

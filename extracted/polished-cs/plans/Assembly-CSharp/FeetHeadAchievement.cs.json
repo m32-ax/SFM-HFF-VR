@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FeetHeadAchievement",
+      "name": "FeetHeadAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that awards Achievement.ACH_LVL_RIVER_FEET through StatsAndAchievements.UnlockAchievement when a collider tagged \u0022Player\u0022 enters it."
+    }
+  ]
+}

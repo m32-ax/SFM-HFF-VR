@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NarrativeForceTrigger",
+      "name": "NarrativeForceTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that plays its assigned NarrativeBlock immediately when the Player enters, bypassing NarrativeBlock\u0027s triggerDelay dwell timer."
+    },
+    {
+      "target": "field",
+      "type": "NarrativeForceTrigger",
+      "name": "narrative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NarrativeBlock whose subtitle and voiceover are played on player entry via Play()."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightProbeVolume",
+      "name": "LightProbeVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-only gizmo that visualizes a light probe sample position derived from a stored raycast hit point plus an offset."
+    },
+    {
+      "target": "field",
+      "type": "LightProbeVolume",
+      "name": "offset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vector from hitInfo.point to the probe position marked by the yellow line and 0.1-radius sphere when selected."
+    }
+  ]
+}

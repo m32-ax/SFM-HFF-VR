@@ -1,0 +1,242 @@
+{
+  "renames": [
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ringCount",
+      "line": 35
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "triangles",
+      "line": 37
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "triangleIndex",
+      "line": 38
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "ringStart",
+      "line": 44
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "nextRingStart",
+      "line": 45
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "nextSide",
+      "line": 46
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "ringVertex",
+      "line": 47
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num7",
+      "new": "nextSideVertex",
+      "line": 48
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num8",
+      "new": "nextRingVertex",
+      "line": 49
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num9",
+      "new": "nextRingSideVertex",
+      "line": 50
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num10",
+      "new": "startCapCenter",
+      "line": 59
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num11",
+      "new": "endCapCenter",
+      "line": 66
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "endCapSide",
+      "line": 67
+    },
+    {
+      "type": "RopeRender",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "m",
+      "new": "radialSide",
+      "line": 79
+    },
+    {
+      "type": "RopeRender",
+      "method": "GetLod",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nearestPlayerSqrDist",
+      "line": 89
+    },
+    {
+      "type": "RopeRender",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "lodSegments",
+      "line": 132
+    },
+    {
+      "type": "RopeRender",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "lodRingCount",
+      "line": 133
+    },
+    {
+      "type": "RopeRender",
+      "method": "UpdateRing",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "radialOffset",
+      "line": 159
+    },
+    {
+      "type": "RopeRender",
+      "method": "UpdateRing",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "ringVertex",
+      "line": 160
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RopeRender",
+      "name": "RopeRender",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds and refreshes a tubular rope mesh from GetPoint samples with player-distance LOD; Rope and CatapultRope override GetPoint, CheckDirty, and ReadData to supply the rope\u0027s geometry and state."
+    },
+    {
+      "target": "field",
+      "type": "RopeRender",
+      "name": "rotatedRadius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Precomputed radial offsets for the segmentsAround sides of the tube, evenly rotated around the cross-section in OnEnable."
+    },
+    {
+      "target": "field",
+      "type": "RopeRender",
+      "name": "meshVerts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertex buffer of (meshSegments \u002B 3) * segmentsAround positions holding the body rings plus the two cap rings."
+    },
+    {
+      "target": "field",
+      "type": "RopeRender",
+      "name": "lodDistanceThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LOD divisor threshold (1 when the nearest local player is within 10 units) that ShouldRefresh uses to trigger a forced full mesh refresh."
+    },
+    {
+      "target": "method",
+      "type": "RopeRender",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Allocates the mesh vertex buffer, tube and end-cap triangle indices, and radial offsets once when the component is enabled."
+    },
+    {
+      "target": "method",
+      "type": "RopeRender",
+      "name": null,
+      "method": "GetLod",
+      "parameterTypes": [],
+      "summary": "Returns a LOD divisor from 1 to 5 mapped from the nearest local player\u0027s squared distance to the rope midpoint over the range 100..1000."
+    },
+    {
+      "target": "method",
+      "type": "RopeRender",
+      "name": null,
+      "method": "UpdateRing",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "summary": "Writes the segmentsAround vertices of the cross-section at normalized rope distance t into meshVerts starting at idx."
+    }
+  ]
+}

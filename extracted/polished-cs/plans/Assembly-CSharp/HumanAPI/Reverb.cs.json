@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "Reverb",
+      "method": "GetPath",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "sceneName",
+      "line": 54
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Reverb",
+      "name": "Reverb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persists ReverbZone audio parameters per scene in Audio/\u003CsceneName\u003EReverb.txt and applies stored overrides from SoundManager.storedState.reverb on Start."
+    },
+    {
+      "target": "method",
+      "type": "Reverb",
+      "name": null,
+      "method": "GetPath",
+      "parameterTypes": [],
+      "summary": "Builds the scene-specific reverb preset path Audio/\u003CactiveSceneName\u003EReverb.txt shared by Load and Save."
+    },
+    {
+      "target": "method",
+      "type": "Reverb",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Reads the scene reverb preset and silently ignores file or parse failures."
+    }
+  ]
+}

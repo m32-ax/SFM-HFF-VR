@@ -1,0 +1,98 @@
+{
+  "renames": [
+    {
+      "type": "CandyCane",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "tipWorldPosition",
+      "line": 88
+    },
+    {
+      "type": "CandyCane",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelStep",
+      "line": 89
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CandyCane",
+      "name": "CandyCane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Server-authoritative breakable cane hinge that accumulates angular pull travel and broadcasts a networked pull event when the joint detaches."
+    },
+    {
+      "target": "field",
+      "type": "CandyCane",
+      "name": "holdDamper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Angular drive damping while held; scaled down by (1 - totalTravel) as the cane nears breaking."
+    },
+    {
+      "target": "field",
+      "type": "CandyCane",
+      "name": "breakAngleTravel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pull travel in degrees that corresponds to totalTravel reaching 1f and breaking the joint."
+    },
+    {
+      "target": "field",
+      "type": "CandyCane",
+      "name": "groundedIgnoreCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collider hierarchy whose collisions with this cane are ignored via IgnoreCollision until the joint breaks."
+    },
+    {
+      "target": "field",
+      "type": "CandyCane",
+      "name": "anchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last world-space axis tip position from which incremental pull travel is measured."
+    },
+    {
+      "target": "field",
+      "type": "CandyCane",
+      "name": "totalTravel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized accumulated tip travel, where exceeding 1f triggers the break and release of the joint."
+    },
+    {
+      "target": "field",
+      "type": "CandyCane",
+      "name": "evtPull",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event id registered for OnPull and broadcast through the parent NetScope when the cane breaks."
+    },
+    {
+      "target": "method",
+      "type": "CandyCane",
+      "name": null,
+      "method": "OnPull",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Network event handler that plays the break sound on every client via Sound2.PlayOneShot."
+    },
+    {
+      "target": "method",
+      "type": "CandyCane",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "On the server only, measures axis tip displacement past the 0.1f slack, accumulates normalized travel, and detaches the joint once the break threshold is crossed."
+    }
+  ]
+}

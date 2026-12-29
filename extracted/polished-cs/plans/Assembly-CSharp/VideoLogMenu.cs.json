@@ -1,0 +1,148 @@
+{
+  "renames": [
+    {
+      "type": "VideoLogMenu",
+      "method": "get_audiosourceTime",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "playbackTime",
+      "line": 38
+    },
+    {
+      "type": "VideoLogMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "availableItems",
+      "line": 56
+    },
+    {
+      "type": "VideoLogMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "transform2",
+      "new": "backButtonTransform",
+      "line": 81
+    },
+    {
+      "type": "VideoLogMenu",
+      "method": "SelectItem",
+      "parameterTypes": [
+        "VideoLogButton"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "button",
+      "line": 163
+    },
+    {
+      "type": "VideoLogMenu",
+      "method": "PlayVideo",
+      "parameterTypes": [
+        "VideoLogButton"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "button",
+      "line": 175
+    },
+    {
+      "type": "VideoLogMenu",
+      "method": "OnBack",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "selectedButton",
+      "line": 212
+    },
+    {
+      "type": "VideoLogMenu",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasSubtitleText",
+      "line": 225
+    },
+    {
+      "type": "VideoLogMenu",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "selectedButton",
+      "line": 250
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VideoLogMenu",
+      "name": "VideoLogMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extras submenu that binds unlocked VideoRepositoryItem entries to VideoLogButtons and plays their videos with localized SRT subtitles."
+    },
+    {
+      "target": "field",
+      "type": "VideoLogMenu",
+      "name": "audiosourceStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unscaled time when audio playback began, used by audiosourceTime as a fallback while AudioSource.time reports zero."
+    },
+    {
+      "target": "field",
+      "type": "VideoLogMenu",
+      "name": "videoStarted",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set once PrepareCompleted starts playback and cleared by StopVideo or completion, gating subtitle updates and end-of-video cleanup."
+    },
+    {
+      "target": "method",
+      "type": "VideoLogMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Binds VideoRepository.ListAvailableItems to the button row and links navigation between the last button and the BackButton."
+    },
+    {
+      "target": "method",
+      "type": "VideoLogMenu",
+      "name": null,
+      "method": "PlayClick",
+      "parameterTypes": [],
+      "summary": "Loads the selected item\u0027s SRT asset from HFFResources, builds its SrtSubtitles, and prepares the StreamingAssets video file."
+    },
+    {
+      "target": "method",
+      "type": "VideoLogMenu",
+      "name": null,
+      "method": "SelectItem",
+      "parameterTypes": [
+        "VideoLogButton"
+      ],
+      "summary": "Stops any active video and swaps the preview image to the selected item\u0027s thumbnail from HFFResources."
+    },
+    {
+      "target": "method",
+      "type": "VideoLogMenu",
+      "name": null,
+      "method": "StopVideo",
+      "parameterTypes": [],
+      "summary": "Stops video and audio, resumes MusicManager, and restores the thumbnail texture for the selected item."
+    },
+    {
+      "target": "method",
+      "type": "VideoLogMenu",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Toggles the subtitle background and advances localized SRT lines using audiosourceTime, then reselects the item when playback finishes."
+    }
+  ]
+}

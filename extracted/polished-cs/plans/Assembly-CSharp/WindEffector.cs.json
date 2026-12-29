@@ -1,0 +1,141 @@
+{
+  "renames": [
+    {
+      "type": "WindEffector",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceAlongWind",
+      "line": 78
+    },
+    {
+      "type": "WindEffector",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "falloffFactor",
+      "line": 79
+    },
+    {
+      "type": "WindEffector",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "radialOffset",
+      "line": 83
+    },
+    {
+      "type": "WindEffector",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "velocityAlongWind",
+      "line": 87
+    },
+    {
+      "type": "WindEffector",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "relativeWindSpeed",
+      "line": 88
+    },
+    {
+      "type": "WindEffector",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "dragForce",
+      "line": 89
+    },
+    {
+      "type": "WindEffector",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "dampingForce",
+      "line": 90
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WindEffector",
+      "name": "WindEffector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that pushes non-kinematic rigidbodies inside its trigger along the input-scaled wind vector, combining distance falloff, quadratic drag, velocity damping, and optional Human lift."
+    },
+    {
+      "target": "field",
+      "type": "WindEffector",
+      "name": "maxDist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Downstream reach along the wind direction over which the force fades to zero."
+    },
+    {
+      "target": "field",
+      "type": "WindEffector",
+      "name": "distPower",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent on the clamped distance falloff; lower values keep wind force stronger toward maxDist."
+    },
+    {
+      "target": "field",
+      "type": "WindEffector",
+      "name": "centerBend",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When positive, bends the wind direction toward the trigger axis by the body\u0027s perpendicular offset divided by this length."
+    },
+    {
+      "target": "field",
+      "type": "WindEffector",
+      "name": "respectArea",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the wind force by the trigger collider\u0027s bounds size squared and applies it via SafeAddForce instead of Rigidbody.AddForce."
+    },
+    {
+      "target": "field",
+      "type": "WindEffector",
+      "name": "humanFlyForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Additional force along Human.controls.walkDirection applied to rigidbodies with a Human component."
+    },
+    {
+      "target": "method",
+      "type": "WindEffector",
+      "name": null,
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Applies the falloff-scaled wind drag and damping force to a colliding rigidbody, skipping kinematic bodies and ignoreFan."
+    }
+  ]
+}

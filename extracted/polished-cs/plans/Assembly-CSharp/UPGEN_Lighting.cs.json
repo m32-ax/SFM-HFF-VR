@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UPGEN_Lighting",
+      "name": "UPGEN_Lighting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Post-process settings registered as \u0022Custom/UPGEN Lighting\u0022 before transparency and rendered by UPGEN_Lighting_Renderer using the Hidden/Shader/UPGEN_Lighting shader."
+    },
+    {
+      "target": "field",
+      "type": "UPGEN_Lighting",
+      "name": "intensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global effect intensity in [0, 5], forwarded as \u0022_Intensity\u0022 to the shader; zero disables the effect in IsEnabledAndSupported."
+    }
+  ]
+}

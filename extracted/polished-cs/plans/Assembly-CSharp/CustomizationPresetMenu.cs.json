@@ -1,0 +1,134 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "selectedIndex",
+      "line": 98
+    },
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "canShowSubscriptions",
+      "line": 117
+    },
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "showingSubscribed",
+      "line": 124
+    },
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "workshopOnline",
+      "line": 137
+    },
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "focusIndex",
+      "line": 199
+    },
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "ListViewItem",
+        "int",
+        "InputButton"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "clickedItem",
+      "line": 233
+    },
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnSubmit",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "submittedItem",
+      "line": 241
+    },
+    {
+      "type": "CustomizationPresetMenu",
+      "method": "OnSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listItem",
+      "line": 246
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationPresetMenu",
+      "name": "CustomizationPresetMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lists local or subscribed ragdoll presets from WorkshopRepository and delegates load, save, and delete actions to CustomizationController."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenu",
+      "name": "mode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set to Load or Save by CustomizationRootMenu before entering; selects the preset source and which actions are available."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenu",
+      "name": "deleteSelectedOnLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by CustomizationConfirmDeleteMenu.ConfirmClick so OnGotFocus deletes the currently selected preset."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenu",
+      "name": "dontReload",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by returning submenus so OnGotFocus preserves the existing item list and selection instead of reloading from the repository."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenu",
+      "name": "kMaxPresetSlots",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum number of local save slots (5), with a trailing null entry representing an empty new-preset slot."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenu",
+      "name": "selectedItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Currently highlighted RagdollPresetMetadata, or null for an empty new-preset slot; consumed by Load, Save, and Delete actions."
+    }
+  ]
+}

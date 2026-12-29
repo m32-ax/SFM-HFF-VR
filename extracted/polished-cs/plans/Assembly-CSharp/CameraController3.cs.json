@@ -1,0 +1,908 @@
+{
+  "renames": [
+    {
+      "type": "CameraController3",
+      "method": "SmoothCamera",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "substepCount",
+      "line": 186
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothCamera",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "substepTime",
+      "line": 197
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothCamera",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "maxSmoothOffset",
+      "line": 198
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothCamera",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "targetVelocity",
+      "line": 199
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothCamera",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "clampedTarget",
+      "line": 203
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothCamera",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "catchupFactor",
+      "line": 204
+    },
+    {
+      "type": "CameraController3",
+      "method": "MoveTowardsExp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "remainingDistance",
+      "line": 218
+    },
+    {
+      "type": "CameraController3",
+      "method": "StabilizeJump",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "bool",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "groundOffset",
+      "line": 230
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothTargetFollow",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "velocity",
+      "line": 247
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothTargetFollow",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "followOffset",
+      "line": 257
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothTargetFollow",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "catchupRate",
+      "line": 260
+    },
+    {
+      "type": "CameraController3",
+      "method": "SmoothTargetFollow",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "velocityOffset",
+      "line": 262
+    },
+    {
+      "type": "CameraController3",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nearClipDistance",
+      "line": 284
+    },
+    {
+      "type": "CameraController3",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "cameraForward",
+      "line": 288
+    },
+    {
+      "type": "CameraController3",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "headHeight",
+      "line": 289
+    },
+    {
+      "type": "CameraController3",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "v",
+      "new": "bodyVelocity",
+      "line": 293
+    },
+    {
+      "type": "CameraController3",
+      "method": "SpringArm",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "substepCount",
+      "line": 355
+    },
+    {
+      "type": "CameraController3",
+      "method": "SetSmoothing",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "smoothingValue",
+      "line": 384
+    },
+    {
+      "type": "CameraController3",
+      "method": "SetFov",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "normalizedFov",
+      "line": 389
+    },
+    {
+      "type": "CameraController3",
+      "method": "CalculateFarCam",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "targetStandPhase",
+      "line": 422
+    },
+    {
+      "type": "CameraController3",
+      "method": "CalculateFarCam",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "minPitch",
+      "line": 433
+    },
+    {
+      "type": "CameraController3",
+      "method": "CalculateFarCam",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "maxPitch",
+      "line": 434
+    },
+    {
+      "type": "CameraController3",
+      "method": "CalculateFarCam",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "effectiveFarRange",
+      "line": 440
+    },
+    {
+      "type": "CameraController3",
+      "method": "HitIsGrabbable",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "hitObject",
+      "line": 457
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "lookForward",
+      "line": 473
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "lookRight",
+      "line": 474
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "lookLeft",
+      "line": 475
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "lookDown",
+      "line": 476
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "wallDistance",
+      "line": 477
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "anchorPos",
+      "line": 481
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "desiredCamPos",
+      "line": 482
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector7",
+      "new": "centerHitPos",
+      "line": 483
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "centerHitWall",
+      "line": 484
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "centerHorizontalDist",
+      "line": 485
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "rightHorizontalDist",
+      "line": 487
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector8",
+      "new": "rightSideHitPos",
+      "line": 488
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector9",
+      "new": "rightSideStart",
+      "line": 489
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "rightHitWall",
+      "line": 491
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector10",
+      "new": "rightProjectedHit",
+      "line": 496
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector11",
+      "new": "leftSideStart",
+      "line": 504
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "leftHorizontalDist",
+      "line": 505
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector12",
+      "new": "leftSideHitPos",
+      "line": 506
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "leftHitWall",
+      "line": 508
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector13",
+      "new": "leftProjectedHit",
+      "line": 513
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector14",
+      "new": "downSideStart",
+      "line": 522
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "downHorizontalDist",
+      "line": 523
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag4",
+      "new": "downHitWall",
+      "line": 526
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector15",
+      "new": "downProjectedHit",
+      "line": 527
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "bestHorizontalDist",
+      "line": 540
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector16",
+      "new": "bestHitPos",
+      "line": 541
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector17",
+      "new": "bestStartPos",
+      "line": 542
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector18",
+      "new": "limitedTargetPos",
+      "line": 569
+    },
+    {
+      "type": "CameraController3",
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector19",
+      "new": "limitedPhysicalPos",
+      "line": 570
+    },
+    {
+      "type": "CameraController3",
+      "method": "ProjectPointOntoRay",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "projectionDistance",
+      "line": 584
+    },
+    {
+      "type": "CameraController3",
+      "method": "PhysicalHeadsetMovement",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "adjustedPosition",
+      "line": 603
+    },
+    {
+      "type": "CameraController3",
+      "method": "PhysicalHeadsetMovement",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "collisionPoint",
+      "line": 608
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraController3",
+      "name": "CameraController3",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-player camera rig that smooths the weighted ball/hips target, avoids walls with a spring arm, and updates both grab rays each LateUpdate."
+    },
+    {
+      "target": "field",
+      "type": "CameraController3",
+      "name": "narrowSpaceCounter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts active Ceiling and Walls NarrowSpaceTrigger volumes; NarrowSpaceTrigger.OnTriggerEnter/Exit maintains these counts."
+    },
+    {
+      "target": "field",
+      "type": "CameraController3",
+      "name": "narrowSpaceLastUpdate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.unscaledTime of the last Ceiling or Walls trigger transition, used to time the 0.5 s ceiling-height lerp."
+    },
+    {
+      "target": "field",
+      "type": "CameraController3",
+      "name": "farRangeAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera distance from Options.cameraDistance, reduced to 0.5 while the player is inside a Walls narrow space."
+    },
+    {
+      "target": "method",
+      "type": "CameraController3",
+      "name": null,
+      "method": "SetSmoothing",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Sets global smoothingAmount from Options.cameraSmoothing / 20; zero makes the camera snap directly to its target."
+    },
+    {
+      "target": "method",
+      "type": "CameraController3",
+      "name": null,
+      "method": "SetFov",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Maps the Options.cameraFov slider (0..20, default 5) to fovAdjust as (slider - 5) * 2 degrees."
+    },
+    {
+      "target": "method",
+      "type": "CameraController3",
+      "name": null,
+      "method": "StabilizeJump",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "bool",
+        "float"
+      ],
+      "summary": "Clamps the camera target\u0027s height above the smoothed ground reference between fallTrackingLimit and jumpTrackingLimit."
+    },
+    {
+      "target": "method",
+      "type": "CameraController3",
+      "name": null,
+      "method": "CompensateForWallsNearPlane",
+      "parameterTypes": [
+        "bool",
+        "Vector3",
+        "Quaternion",
+        "float",
+        "float",
+        "Vector3"
+      ],
+      "summary": "Casts center, lateral, and downward wallLayer rays to shorten the spring-arm distance and clear physical headset collisions."
+    },
+    {
+      "target": "method",
+      "type": "CameraController3",
+      "name": null,
+      "method": "PhysicalHeadsetMovement",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "Vector3"
+      ],
+      "summary": "Applies XR headset displacement from InitialHeadsetPosition and, when Options.cameraCollisionEnabled is 1, raycasts to keep the physical camera out of walls."
+    }
+  ]
+}

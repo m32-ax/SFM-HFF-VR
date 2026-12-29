@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_FastLight",
+      "name": "UL_FastLight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Point-light component for the UPGEN custom lighting pipeline: registers itself in all while enabled and feeds UL_Renderer via GenerateRenderData."
+    },
+    {
+      "target": "field",
+      "type": "UL_FastLight",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active fast-light registry iterated by UL_Renderer.SetupForCamera and checked by UL_Renderer.HasLightsToRender."
+    },
+    {
+      "target": "method",
+      "type": "UL_FastLight",
+      "name": null,
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "summary": "Called by UL_Renderer.SetupForCamera to submit the light at transform.position with squared intensity multiplied by linear color."
+    }
+  ]
+}

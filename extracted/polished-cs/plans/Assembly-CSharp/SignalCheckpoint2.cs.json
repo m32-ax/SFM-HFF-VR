@@ -1,0 +1,45 @@
+{
+  "renames": [
+    {
+      "type": "SignalCheckpoint2",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "debugMessage",
+      "line": 43
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCheckpoint2",
+      "name": "SignalCheckpoint2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that publishes the active checkpoint index and per-sub-objective flags through its NodeOutput sockets and restores them via IReset.ResetState."
+    },
+    {
+      "target": "field",
+      "type": "SignalCheckpoint2",
+      "name": "lastCheckpointSubObjectivesInternal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bitmask in which bit i maps to subObjectiveOutputs[i] and is emitted as a 0/1 value on every Update."
+    },
+    {
+      "target": "method",
+      "type": "SignalCheckpoint2",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Replaces the checkpoint index and sub-objective bitmask and, when debugLog is enabled, assembles a diagnostic summary string."
+    }
+  ]
+}

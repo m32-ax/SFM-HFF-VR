@@ -1,0 +1,164 @@
+{
+  "renames": [
+    {
+      "type": "DLCMenu",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "builtinLevels",
+      "line": 96
+    },
+    {
+      "type": "DLCMenu",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list2",
+      "new": "dlcLevels",
+      "line": 97
+    },
+    {
+      "type": "DLCMenu",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "firstLockedIndex",
+      "line": 101
+    },
+    {
+      "type": "DLCMenu",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "dlcLevelCount",
+      "line": 102
+    },
+    {
+      "type": "DLCMenu",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "bundleActive",
+      "line": 103
+    },
+    {
+      "type": "DLCMenu",
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "ListViewItem",
+        "int",
+        "InputButton"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "clickedItem",
+      "line": 168
+    },
+    {
+      "type": "DLCMenu",
+      "method": "OnSubmit",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "submittedItem",
+      "line": 176
+    },
+    {
+      "type": "DLCMenu",
+      "method": "BindLevelIfNeeded",
+      "parameterTypes": [
+        "WorkshopMenuItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "menuItem",
+      "line": 184
+    },
+    {
+      "type": "DLCMenu",
+      "method": "OnSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "selectedItem",
+      "line": 196
+    },
+    {
+      "type": "DLCMenu",
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "uvWidth",
+      "line": 255
+    },
+    {
+      "type": "DLCMenu",
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "uvHeight",
+      "line": 256
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DLCMenu",
+      "name": "DLCMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lists built-in levels belonging to DLC bundles, tracks bundle availability with acquisition dots, and opens the store page for locked bundles."
+    },
+    {
+      "target": "field",
+      "type": "DLCMenu",
+      "name": "levelBundleID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bundle owning the selected level; FindMore passes it to DLC.OpenStorePage."
+    },
+    {
+      "target": "method",
+      "type": "DLCMenu",
+      "name": null,
+      "method": "SetupAcquiredDots",
+      "parameterTypes": [
+        "bool[]",
+        "int"
+      ],
+      "summary": "Toggles each DLC button\u0027s FindDot indicator according to whether its bundle is active."
+    },
+    {
+      "target": "method",
+      "type": "DLCMenu",
+      "name": null,
+      "method": "Rebind",
+      "parameterTypes": [],
+      "summary": "Rebuilds the carousel from built-in DLC levels and focuses the first locked bundle, or the first entry when all are unlocked."
+    },
+    {
+      "target": "method",
+      "type": "DLCMenu",
+      "name": null,
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "summary": "Center-crops thumbnail UVs so the texture covers the levelThumbnail rect without distorting its aspect ratio."
+    }
+  ]
+}

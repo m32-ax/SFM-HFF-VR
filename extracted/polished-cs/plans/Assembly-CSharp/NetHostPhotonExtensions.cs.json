@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetHostPhotonExtensions",
+      "name": "NetHostPhotonExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides NetHost voice-chat extensions that resolve Lab42SpeakerMan and PhotonVoiceView through LobbyingPhotonGameObject\u0027s cached nickname maps and derive mute/speaking state."
+    },
+    {
+      "target": "method",
+      "type": "NetHostPhotonExtensions",
+      "name": null,
+      "method": "IsMuted",
+      "parameterTypes": [
+        "NetHost"
+      ],
+      "summary": "Fails safe to muted when the host is null or LobbyingPhotonGameObject has no Lab42SpeakerMan for it."
+    },
+    {
+      "target": "method",
+      "type": "NetHostPhotonExtensions",
+      "name": null,
+      "method": "IsSpeaking",
+      "parameterTypes": [
+        "NetHost"
+      ],
+      "summary": "Reports speaking when the host\u0027s PhotonVoiceView is recording or its Lab42SpeakerMan is speaking, and returns false if either the host or speaker is missing."
+    }
+  ]
+}

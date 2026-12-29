@@ -1,0 +1,135 @@
+{
+  "renames": [
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ShowClosestFixedPipe",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "closestDistance",
+      "line": 48
+    },
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ShowClosestFixedPipe",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "closestIndex",
+      "line": 49
+    },
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ShowClosestFixedPipe",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "colliderIndex",
+      "line": 50
+    },
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ShowClosestFixedPipe",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "checkedColliders",
+      "line": 51
+    },
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ShowClosestFixedPipe",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "obj",
+      "new": "colliderObject",
+      "line": 52
+    },
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ShowClosestFixedPipe",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "distance",
+      "line": 55
+    },
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "fixedPipes",
+      "line": 82
+    },
+    {
+      "type": "SignalUnityEventWithOutput",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "lightGroup",
+      "line": 97
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalUnityEventWithOutput",
+      "name": "SignalUnityEventWithOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that fires triggerEvent on a rising input edge, reveals the nearest fixed pipe presentation, and restores it on IReset checkpoints."
+    },
+    {
+      "target": "field",
+      "type": "SignalUnityEventWithOutput",
+      "name": "onlyTriggerOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Limits the rising-edge trigger to firing once until ResetState clears hasTriggered."
+    },
+    {
+      "target": "field",
+      "type": "SignalUnityEventWithOutput",
+      "name": "collidersToCheck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance-reference GameObjects whose closest index selects the matching entries in fixedToShow and lightsToShowWhenConnected."
+    },
+    {
+      "target": "method",
+      "type": "SignalUnityEventWithOutput",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "On input crossing 0.5 upward, invokes triggerEvent, reveals the closest fixed pipe, and sets output to 1."
+    },
+    {
+      "target": "method",
+      "type": "SignalUnityEventWithOutput",
+      "name": null,
+      "method": "ShowClosestFixedPipe",
+      "parameterTypes": [],
+      "summary": "Enables renderers, colliders, audio, light, and the child NodeGraph input at the index of the collider nearest this node."
+    },
+    {
+      "target": "method",
+      "type": "SignalUnityEventWithOutput",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Hides all fixed pipe geometry and connected lights, stops audio, clears trigger latches, and invokes resetEvent."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuMusic",
+      "name": "MenuMusic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized menu-audio configuration holder mirroring MusicManager\u0027s drone and shuffle timing settings, with two Music triggers and a ProceduralDroneMix; its Update() has no runtime logic."
+    },
+    {
+      "target": "field",
+      "type": "MenuMusic",
+      "name": "droneMinTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum seconds of intro-drone playback (IntroDrones.dronesTime) before MusicManager begins rotating menu tracks, matching MusicManager.droneMinTime."
+    },
+    {
+      "target": "field",
+      "type": "MenuMusic",
+      "name": "menuSongList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Candidate track names for MusicManager.PlayRandom on the main menu and credits, where one recent song is allowed."
+    },
+    {
+      "target": "field",
+      "type": "MenuMusic",
+      "name": "songList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Candidate track names for shuffled in-level playback, where up to five recent songs are avoided."
+    },
+    {
+      "target": "field",
+      "type": "MenuMusic",
+      "name": "minPause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound in seconds of the random wait before the next menu track in MusicManager."
+    },
+    {
+      "target": "field",
+      "type": "MenuMusic",
+      "name": "maxPause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound in seconds of the random wait before the next menu track in MusicManager."
+    },
+    {
+      "target": "field",
+      "type": "MenuMusic",
+      "name": "drones",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mirrors MusicManager.menuDrones, the ProceduralDroneMix faded in during main menu/credits and ducked while a track plays."
+    }
+  ]
+}

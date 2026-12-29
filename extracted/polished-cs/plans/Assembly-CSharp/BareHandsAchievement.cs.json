@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BareHandsAchievement",
+      "name": "BareHandsAchievement",
+      "summary": "Tracks the bare-hands wall-breaking achievement: unlocks ACH_BREAK_BARE_HANDS once every wall in walls shatters, unless a forbidden-object collision cancels it."
+    },
+    {
+      "target": "field",
+      "type": "BareHandsAchievement",
+      "name": "walls",
+      "summary": "VoronoiShatter walls that must all be shattered; BareHandsForbiddenObject also matches collisions against this array to disqualify the run."
+    },
+    {
+      "target": "field",
+      "type": "BareHandsAchievement",
+      "name": "isCancelled",
+      "summary": "Latches disqualification or a completed unlock so Update stops evaluating; ResetState clears it on checkpoint reset."
+    },
+    {
+      "target": "method",
+      "type": "BareHandsAchievement",
+      "method": "CancelAchievement",
+      "parameterTypes": [],
+      "summary": "Called by BareHandsForbiddenObject when a forbidden object collides with a tracked wall, disqualifying the bare-hands attempt until ResetState."
+    },
+    {
+      "target": "method",
+      "type": "BareHandsAchievement",
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Runs only on the host (skips NetGame.isClient) and unlocks ACH_BREAK_BARE_HANDS via StatsAndAchievements once every tracked wall is shattered."
+    },
+    {
+      "target": "method",
+      "type": "BareHandsAchievement",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears isCancelled on checkpoint reset so the bare-hands achievement can be attempted again."
+    }
+  ]
+}

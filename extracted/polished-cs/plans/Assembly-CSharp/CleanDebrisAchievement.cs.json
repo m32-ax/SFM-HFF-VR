@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CleanDebrisAchievement",
+      "name": "CleanDebrisAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts debris colliders inside a trigger volume and unlocks Achievement.ACH_PUSH_CLEAN_DEBRIS through StatsAndAchievements.UnlockAchievement once piecesToUnlock are simultaneously contained."
+    },
+    {
+      "target": "field",
+      "type": "CleanDebrisAchievement",
+      "name": "piecesToUnlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of debris colliders that must be present in the trigger at the same time to award the achievement."
+    },
+    {
+      "target": "field",
+      "type": "CleanDebrisAchievement",
+      "name": "debsCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Live count of colliders whose name contains \u0022Debris\u0022 currently overlapping the trigger, decremented on exit to allow re-entry."
+    },
+    {
+      "target": "method",
+      "type": "CleanDebrisAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Unlocks Achievement.ACH_PUSH_CLEAN_DEBRIS on the exact pre-increment transition to piecesToUnlock, so it fires once per threshold crossing."
+    },
+    {
+      "target": "method",
+      "type": "CleanDebrisAchievement",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Decrements the debris overlap count when a debris collider leaves, permitting the achievement to be re-earned after clearing the area."
+    }
+  ]
+}

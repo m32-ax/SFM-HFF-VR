@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SpeakersAchievement",
+      "name": "SpeakersAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks \u0027Speaker\u0027-named colliders inside its trigger volume and unlocks Achievement.ACH_CLIMB_SPEAKERS when the last one exits."
+    },
+    {
+      "target": "field",
+      "type": "SpeakersAchievement",
+      "name": "speakersInside",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speaker colliders currently overlapping the trigger volume, used to detect when none remain."
+    },
+    {
+      "target": "method",
+      "type": "SpeakersAchievement",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Unlocks ACH_CLIMB_SPEAKERS once the last speaker exits, ignoring exits caused by a NetBody reset or its following frame."
+    }
+  ]
+}

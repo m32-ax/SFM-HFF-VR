@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XmasStatus",
+      "name": "XmasStatus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "JSON response DTO deserialized by GiftService from get-status.php and dispatched via statusUpdated to drive GiftProgress\u0027s gift counter, progress bar, and doll skin unlocks."
+    },
+    {
+      "target": "field",
+      "type": "XmasStatus",
+      "name": "last_goal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous gift milestone threshold used as the lower bound when GiftProgress computes progress as InverseLerp(last_goal, goal, total)."
+    },
+    {
+      "target": "field",
+      "type": "XmasStatus",
+      "name": "goal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current gift milestone threshold; reaching it (total \u003E= goal) unlocks the doll skin named by prize and enables the \u0027Guns\u0027 prize when applicable."
+    },
+    {
+      "target": "field",
+      "type": "XmasStatus",
+      "name": "prize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Doll skin identifier applied by GiftProgress via SkinnedDoll.ApplySkin, also controlling the lobby \u0027Guns\u0027 unlock and networked Prize string."
+    }
+  ]
+}

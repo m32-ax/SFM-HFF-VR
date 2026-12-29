@@ -1,0 +1,121 @@
+{
+  "renames": [
+    {
+      "type": "CloudBox",
+      "method": "GetAlpha",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "alphaMultiplier",
+      "line": 45
+    },
+    {
+      "type": "CloudBox",
+      "method": "GetAlpha",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "relativePos",
+      "line": 46
+    },
+    {
+      "type": "CloudBox",
+      "method": "GetAlpha",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "xFalloff",
+      "line": 47
+    },
+    {
+      "type": "CloudBox",
+      "method": "GetAlpha",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "yFalloff",
+      "line": 50
+    },
+    {
+      "type": "CloudBox",
+      "method": "GetAlpha",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "zFalloff",
+      "line": 53
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CloudBox",
+      "name": "CloudBox",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clears clouds inside a configurable box: CloudRender.BuildMesh multiplies GetAlpha into particle alpha, and CloudSystem.LateUpdate keeps all registered boxes\u0027 cached positions current."
+    },
+    {
+      "target": "field",
+      "type": "CloudBox",
+      "name": "transformPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached box centre refreshed by CloudSystem.LateUpdate via ReadPos so mesh worker threads never read Transform directly."
+    },
+    {
+      "target": "field",
+      "type": "CloudBox",
+      "name": "fade",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fade-in progress from 0 (full clearing inside innerSize) to 1 (no effect on clouds), advanced by Update after FadeIn."
+    },
+    {
+      "target": "field",
+      "type": "CloudBox",
+      "name": "innerSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Full dimensions of the completely cleared inner volume; GetAlpha compares twice the offset from the centre against these extents."
+    },
+    {
+      "target": "field",
+      "type": "CloudBox",
+      "name": "outerSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Full dimensions of the outer falloff boundary where cloud visibility returns to normal."
+    },
+    {
+      "target": "method",
+      "type": "CloudBox",
+      "name": null,
+      "method": "GetAlpha",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns a particle alpha multiplier that is 0 inside innerSize, ramps to 1 at outerSize, and is lifted toward 1 as fade increases."
+    },
+    {
+      "target": "method",
+      "type": "CloudBox",
+      "name": null,
+      "method": "FadeIn",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Starts a duration-second fade that restores cloud visibility inside the cleared box."
+    }
+  ]
+}

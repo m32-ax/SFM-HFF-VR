@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "LanguageMenuButtonDebug",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "showLanguageIdentifier",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LanguageMenuButtonDebug",
+      "name": "LanguageMenuButtonDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Attached by LanguageMenuAutoLayout when cheats are enabled; swaps the button\u0027s label between its localized title and internal language identifier while Shift\u002BControl is held."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuButtonDebug",
+      "name": "m_valid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Init only when a child TMP_Text exists and both the language identifier and title are non-empty."
+    }
+  ]
+}

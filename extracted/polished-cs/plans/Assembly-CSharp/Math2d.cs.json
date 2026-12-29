@@ -1,0 +1,549 @@
+{
+  "renames": [
+    {
+      "type": "Math2d",
+      "method": "SignedAngle",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "angle",
+      "line": 8
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateDistToBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bisectorCross",
+      "line": 57
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateDistToBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "bisectorFraction",
+      "line": 60
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateTimeToBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bisectorCross",
+      "line": 80
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateUnitBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "edgeA",
+      "line": 88
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateUnitBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "edgeB",
+      "line": 88
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateUnitBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "bisectorSum",
+      "line": 90
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateUnitBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizationDenominator",
+      "line": 91
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateOffsetBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "edgeA",
+      "line": 99
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateOffsetBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "edgeB",
+      "line": 99
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateOffsetBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "edgeCross",
+      "line": 101
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateOffsetBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "edgeDifference",
+      "line": 104
+    },
+    {
+      "type": "Math2d",
+      "method": "CalculateOffsetBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "offsetNumerator",
+      "line": 105
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "negVec1X",
+      "line": 119
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "line1Constant",
+      "line": 120
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "y2",
+      "new": "vec2Y",
+      "line": 121
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "negVec2X",
+      "line": 122
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "line2Constant",
+      "line": 123
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "directionCross",
+      "line": 124
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "float",
+        "Vector2",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "n1",
+      "new": "normal1",
+      "line": 134
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "float",
+        "Vector2",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "C1",
+      "new": "constant1",
+      "line": 134
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "float",
+        "Vector2",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "n2",
+      "new": "normal2",
+      "line": 134
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "float",
+        "Vector2",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "C2",
+      "new": "constant2",
+      "line": 134
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "pointDelta",
+      "line": 157
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "directionCross",
+      "line": 158
+    },
+    {
+      "type": "Math2d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "parallelParam",
+      "line": 162
+    },
+    {
+      "type": "Math2d",
+      "method": "ProjectPointOnLine",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "projectionParam",
+      "line": 195
+    },
+    {
+      "type": "Math2d",
+      "method": "ProjectPointOnLineSegment",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "projectedPoint",
+      "line": 201
+    },
+    {
+      "type": "Math2d",
+      "method": "ProjectPointOnLineSegment",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "segmentDelta",
+      "line": 213
+    },
+    {
+      "type": "Math2d",
+      "method": "LerpAngle",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "deltaAngle",
+      "line": 234
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Math2d",
+      "name": "Math2d",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static 2D geometry helpers for signed angles, angle bisectors, line intersections and point projections, used by conveyor belts, boat aiming and catapult ropes."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "CalculateDistToBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Returns the signed distance along normal to the bisector intersection, or -10000f when the two bisectors are parallel."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "CalculateTimeToBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Returns the fraction along edgeVector where it meets the bisector, or -10000f when the bisectors are parallel or both degenerate."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "CalculateUnitBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Scales the sum of the two edge vectors by its dot product with the second edge, falling back to a clockwise perpendicular of the first edge when that denominator is zero."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "CalculateOffsetBisector",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Shifts the first edge along its clockwise perpendicular by the angle-bisector offset, returning that perpendicular when the edges are parallel."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "summary": "Intersects two point-and-direction lines, returning false when |cross(lineVec1, lineVec2)| is below parallel_cross_epsilon."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "float",
+        "Vector2",
+        "float"
+      ],
+      "summary": "Intersects the normal-form lines normal1\u00B7p = constant1 and normal2\u00B7p = constant2, rejecting near-parallel normals within 1e-6."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Solves p1 \u002B t1*v1 = p2 \u002B t2*v2; for parallel directions it sets t1 = t2 to the relative speed ratio and returns false."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "PointOnWhichSideOfLineSegment",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Classifies the point as 0 when it lies on the segment, 1 when behind linePoint1, and 2 when beyond linePoint2."
+    },
+    {
+      "target": "method",
+      "type": "Math2d",
+      "name": null,
+      "method": "LerpAngle",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Interpolates along the shortest signed radian delta from from to to and normalizes the result back to (-pi, pi]."
+    }
+  ]
+}

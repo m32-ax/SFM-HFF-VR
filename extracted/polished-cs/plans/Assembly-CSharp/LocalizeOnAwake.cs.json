@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocalizeOnAwake",
+      "name": "LocalizeOnAwake",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves an I2 Loc term into the active language and broadcasts it through onLocalize; invoked on Awake and re-triggered for every instance by LanguageMenu.SetLanguage and SetLanguageOnStartup."
+    },
+    {
+      "target": "field",
+      "type": "LocalizeOnAwake",
+      "name": "term",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "I2 Loc localization key passed to ScriptLocalization.Get to obtain the translated string."
+    },
+    {
+      "target": "method",
+      "type": "LocalizeOnAwake",
+      "name": null,
+      "method": "Localize",
+      "parameterTypes": [],
+      "summary": "Re-resolves term for the current LocalizationManager language and pushes the result to onLocalize, allowing LanguageMenu to refresh UI text without rebuilding it."
+    }
+  ]
+}

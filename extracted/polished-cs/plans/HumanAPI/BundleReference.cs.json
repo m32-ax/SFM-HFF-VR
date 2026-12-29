@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BundleReference",
+      "name": "BundleReference",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour attached by BundleRepository.Instantiate to record an instance\u0027s source asset bundle and prefab so scene materials can be rebound or stripped later."
+    },
+    {
+      "target": "field",
+      "type": "BundleReference",
+      "name": "bundle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset bundle name passed to BundleRepository.LoadBundle when reloading the prefab\u0027s materials."
+    },
+    {
+      "target": "field",
+      "type": "BundleReference",
+      "name": "prefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prefab asset name passed to AssetBundle.LoadAsset by BundleRepository.RebindPrefab."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "ReverbZone",
+      "method": "GetWeight",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "localOffset",
+      "line": 59
+    },
+    {
+      "type": "ReverbZone",
+      "method": "GetWeight",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "weightX",
+      "line": 60
+    },
+    {
+      "type": "ReverbZone",
+      "method": "GetWeight",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "weightY",
+      "line": 61
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReverbZone",
+      "name": "ReverbZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "BoxCollider-backed reverb volume that registers with ReverbManager on player trigger overlap and supplies weighted audio parameters also serialized by Reverb."
+    },
+    {
+      "target": "field",
+      "type": "ReverbZone",
+      "name": "weight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier applied to the zone\u0027s spatial falloff when ReverbManager accumulates blended reverb parameters."
+    },
+    {
+      "target": "field",
+      "type": "ReverbZone",
+      "name": "innerZoneOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inward feather distance from each collider face over which GetWeight ramps from zero to full strength, also drawn as the inner red gizmo cube."
+    },
+    {
+      "target": "method",
+      "type": "ReverbZone",
+      "name": null,
+      "method": "GetWeight",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns the blend weight at a world-space ear position, using the minimum per-axis inverse-lerp falloff scaled by weight."
+    },
+    {
+      "target": "method",
+      "type": "ReverbZone",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Adds this zone to ReverbManager.instance.zones when the player enters, enabling its parameters in the weighted reverb blend."
+    }
+  ]
+}

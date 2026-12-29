@@ -1,0 +1,11 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ActiveInDevBuild",
+      "name": "ActiveInDevBuild",
+      "summary": "Deactivates its GameObject on Awake so tagged objects are disabled at runtime, with activeInDevBuild marking them as development-build-only content."
+    }
+  ]
+}

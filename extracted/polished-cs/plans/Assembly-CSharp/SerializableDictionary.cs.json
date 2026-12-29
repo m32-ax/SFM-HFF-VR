@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SerializableDictionary.Storage",
+      "name": "SerializableDictionary.Storage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity-serializable wrapper that lets three-parameter SerializableDictionary variants store element types Unity cannot serialize directly in a SerializeField array, such as Color[]."
+    },
+    {
+      "target": "field",
+      "type": "SerializableDictionary.Storage",
+      "name": "data",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Payload read by GetValue during OnAfterDeserialize and written by SetValue during OnBeforeSerialize in SerializableDictionaryBase."
+    },
+    {
+      "target": "method",
+      "type": "SerializableDictionary",
+      "name": null,
+      "method": "SetValue",
+      "parameterTypes": [
+        "TValue[]",
+        "int",
+        "TValue"
+      ],
+      "summary": "Writes directly into the TValue[] backing array used when TValue is already Unity-serializable, as in StringStringDictionary."
+    },
+    {
+      "target": "method",
+      "type": "SerializableDictionary",
+      "name": null,
+      "method": "GetValue",
+      "parameterTypes": [
+        "TValueStorage[]",
+        "int"
+      ],
+      "summary": "Unwraps Storage\u003CT\u003E.data when SerializableDictionaryBase.OnAfterDeserialize rebuilds the dictionary entries."
+    },
+    {
+      "target": "method",
+      "type": "SerializableDictionary",
+      "name": null,
+      "method": "SetValue",
+      "parameterTypes": [
+        "TValueStorage[]",
+        "int",
+        "TValue"
+      ],
+      "summary": "Allocates a fresh TValueStorage wrapper at index i before assigning its data, since OnBeforeSerialize supplies an uninitialized storage array."
+    }
+  ]
+}

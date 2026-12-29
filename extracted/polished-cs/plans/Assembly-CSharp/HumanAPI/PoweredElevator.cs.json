@@ -1,0 +1,85 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PoweredElevator",
+      "name": "PoweredElevator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody-driven vertical elevator Node whose input above 0.5 advances toward destination, below 0.5 returns to startPos, and whose output/invertedOutput report travel state."
+    },
+    {
+      "target": "field",
+      "type": "PoweredElevator",
+      "name": "speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Travel speed in world units per second applied to Rigidbody.MovePosition with Time.deltaTime."
+    },
+    {
+      "target": "field",
+      "type": "PoweredElevator",
+      "name": "unitsToMove",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical travel distance from startPos to endPos established in Start."
+    },
+    {
+      "target": "field",
+      "type": "PoweredElevator",
+      "name": "holdTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds spent paused at an endpoint in SwitchDirection before travel reverses."
+    },
+    {
+      "target": "field",
+      "type": "PoweredElevator",
+      "name": "oldDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last committed travel direction used by SwitchDirection to determine the reversed direction."
+    },
+    {
+      "target": "field",
+      "type": "PoweredElevator",
+      "name": "destination",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Endpoint pursued while input.value exceeds 0.5, alternating between startPos and endPos."
+    },
+    {
+      "target": "field",
+      "type": "PoweredElevator",
+      "name": "isAtEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prevents SwitchDirection from being launched more than once upon reaching destination."
+    },
+    {
+      "target": "method",
+      "type": "PoweredElevator",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "SignalManager dirty-node callback that resets travel upward and publishes output=1, invertedOutput=0."
+    },
+    {
+      "target": "method",
+      "type": "PoweredElevator",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Drives the elevator toward destination above 0.5 input or back toward startPos below 0.5, treating squared distance under 0.01 as arrival."
+    },
+    {
+      "target": "method",
+      "type": "PoweredElevator",
+      "name": null,
+      "method": "SwitchDirection",
+      "parameterTypes": [],
+      "summary": "Pauses for holdTime at the reached endpoint, flips direction and destination, then restores output=1 and invertedOutput=0."
+    }
+  ]
+}

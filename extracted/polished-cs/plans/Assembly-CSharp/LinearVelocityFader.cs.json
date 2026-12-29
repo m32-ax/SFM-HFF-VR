@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LinearVelocityFader",
+      "name": "LinearVelocityFader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a looping AudioSource\u0027s volume from the Rigidbody\u0027s speed and plays an optional tail clip when motion stops, after an initial enable delay."
+    },
+    {
+      "target": "field",
+      "type": "LinearVelocityFader",
+      "name": "volumeMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales Rigidbody speed into loop volume before clamping to [0, 1]."
+    },
+    {
+      "target": "field",
+      "type": "LinearVelocityFader",
+      "name": "magnitudeThresholdForTail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum speed on the previous frame required for a stop to trigger the tail sound."
+    },
+    {
+      "target": "field",
+      "type": "LinearVelocityFader",
+      "name": "enableDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds after Start before velocity-driven audio is enabled."
+    },
+    {
+      "target": "field",
+      "type": "LinearVelocityFader",
+      "name": "previousVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speed sampled on the preceding Update, used to detect the transition to rest."
+    },
+    {
+      "target": "method",
+      "type": "LinearVelocityFader",
+      "name": null,
+      "method": "EnableVelocityBasedSound",
+      "parameterTypes": [],
+      "summary": "Waits enableDelay seconds and then turns on velocity-driven audio updates."
+    }
+  ]
+}

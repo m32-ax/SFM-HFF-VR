@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Sfm.Mods.LanTransport.VR</AssemblyName>
+    <RootNamespace>Sfm.Mods.LanTransport</RootNamespace>
+    <TargetFramework>$(BepInExTargetFramework)</TargetFramework>
+    <IsBepInExTarget>true</IsBepInExTarget>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <DefineConstants>$(DefineConstants);HFF_VR</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../Shared/**/*.cs" Link="Shared/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LiteNetLib" Version="0.8.3.1" />
+  </ItemGroup>
+
+  <!-- LiteNetLib's netstandard2.0 NuGet target pulls legacy System.* shim facades that Unity 2022 already provides. -->
+  <Target Name="StripSystemFacadePublishFiles"
+          BeforeTargets="NestBepInExPublishFiles"
+          AfterTargets="ComputeFilesToPublish"
+          Condition="'$(DesignTimeBuild)' != 'true'">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+                             Condition="$([System.String]::Copy('%(Filename)').StartsWith('System.'))" />
+    </ItemGroup>
+  </Target>
+
+</Project>

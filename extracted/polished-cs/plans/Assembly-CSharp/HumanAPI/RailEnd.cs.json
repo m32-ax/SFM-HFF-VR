@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RailEnd",
+      "name": "RailEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks either endpoint of a Rail and links to the adjacent endpoint that Rail.Next traverses when leaving the rail."
+    },
+    {
+      "target": "field",
+      "type": "RailEnd",
+      "name": "rail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The Rail segment this endpoint belongs to; Rail.Next uses it to continue onto the connected rail."
+    },
+    {
+      "target": "field",
+      "type": "RailEnd",
+      "name": "connectedTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Paired endpoint across a rail link; RailJunction.SyncFork rewires both sides reciprocally to select a fork."
+    }
+  ]
+}

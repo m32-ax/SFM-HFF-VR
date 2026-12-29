@@ -1,0 +1,78 @@
+{
+  "renames": [
+    {
+      "type": "IconSwapManager",
+      "method": "GetSpriteString",
+      "parameterTypes": [
+        "InputActionReference"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "symbol",
+      "line": 37
+    },
+    {
+      "type": "IconSwapManager",
+      "method": "GetUpdatedText",
+      "parameterTypes": [
+        "string",
+        "List\u003CInputActionReference\u003E"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "format",
+      "line": 53
+    },
+    {
+      "type": "IconSwapManager",
+      "method": "GetUpdatedText",
+      "parameterTypes": [
+        "string",
+        "List\u003CInputActionReference\u003E"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "symbols",
+      "line": 55
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IconSwapManager",
+      "name": "IconSwapManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton that resolves input binding paths to controller glyph strings for tutorial text and rebind UI display."
+    },
+    {
+      "target": "field",
+      "type": "IconSwapManager",
+      "name": "psvr",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized PSVR icon mapping that GetSpriteString does not currently consult."
+    },
+    {
+      "target": "method",
+      "type": "IconSwapManager",
+      "name": null,
+      "method": "GetSpriteString",
+      "parameterTypes": [
+        "InputActionReference"
+      ],
+      "summary": "Looks up the first non-composite binding\u0027s symbol via the Quest mapping when an Oculus touch controller is connected, otherwise SteamVR."
+    },
+    {
+      "target": "method",
+      "type": "IconSwapManager",
+      "name": null,
+      "method": "GetUpdatedText",
+      "parameterTypes": [
+        "string",
+        "List\u003CInputActionReference\u003E"
+      ],
+      "summary": "Formats a localized template by substituting each action\u0027s controller symbol in the order of the supplied action list."
+    }
+  ]
+}

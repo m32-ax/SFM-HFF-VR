@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HighlightTitleDisplay",
+      "name": "HighlightTitleDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shows descObject only while Unity\u0027s EventSystem reports this GameObject as the current selection, revealing the description for the highlighted menu title."
+    }
+  ]
+}

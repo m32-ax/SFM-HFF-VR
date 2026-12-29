@@ -1,0 +1,139 @@
+{
+  "renames": [
+    {
+      "type": "LightConsume",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "f",
+      "new": "filter",
+      "line": 72
+    },
+    {
+      "type": "LightConsume",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "orderedFilters",
+      "line": 73
+    },
+    {
+      "type": "LightConsume",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "i",
+      "line": 74
+    },
+    {
+      "type": "LightConsume",
+      "method": "Recalculate",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "orderedFilters",
+      "line": 148
+    },
+    {
+      "type": "LightConsume",
+      "method": "CheckOutput",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "averageIntensity",
+      "line": 158
+    },
+    {
+      "type": "LightConsume",
+      "method": "CheckIfUnderSun",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "sampleOffsets",
+      "line": 180
+    },
+    {
+      "type": "LightConsume",
+      "method": "CheckIfUnderSun",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "unoccludedSamples",
+      "line": 187
+    },
+    {
+      "type": "LightConsume",
+      "method": "CheckIfUnderSun",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "testedOffsets",
+      "line": 188
+    },
+    {
+      "type": "LightConsume",
+      "method": "RecalculateAll",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "source",
+      "line": 224
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightConsume",
+      "name": "LightConsume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks overlapping LightBase sources, applies child LightFilter modifiers to each hit, and publishes aggregate lit intensity through Intensity for light-driven nodes such as MeltingObject."
+    },
+    {
+      "target": "field",
+      "type": "LightConsume",
+      "name": "checkIfUnderSun",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When enabled, FixedUpdate raycasts four collider-offset sample points toward the sun and folds the resulting sun coverage into lightHits."
+    },
+    {
+      "target": "field",
+      "type": "LightConsume",
+      "name": "ignoreLights",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Light sources excluded by AddLightSource, allowing level setup or filters to suppress specific emitters."
+    },
+    {
+      "target": "field",
+      "type": "LightConsume",
+      "name": "lastPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached transform position compared in FixedUpdate to trigger RecalculateAll when the consumer moves or rotates."
+    },
+    {
+      "target": "method",
+      "type": "LightConsume",
+      "name": null,
+      "method": "Recalculate",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "summary": "Updates the hit\u0027s contact point from the source collider and applies child LightFilter instances in descending priority order."
+    },
+    {
+      "target": "method",
+      "type": "LightConsume",
+      "name": null,
+      "method": "CheckIfUnderSun",
+      "parameterTypes": [],
+      "summary": "Rays four offsets at 60% of the collider\u0027s X/Z extents toward -Sun.Direction, remaps three unoccluded samples to two, and stores the resulting fractional intensity in lightHits."
+    }
+  ]
+}

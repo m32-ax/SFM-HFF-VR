@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightPointFloatDictionary",
+      "name": "LightPointFloatDictionary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable LightPoint-to-float map used by LightPoint to store neighbour distances and shortest-path distances to all bounce-light nodes."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ImpactSensor",
+      "name": "ImpactSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Monitors collision impulse during OnCollisionStay (persistent contacts, not just entry) and dispatches onThresholdExceeded whenever it exceeds threshold."
+    },
+    {
+      "target": "field",
+      "type": "ImpactSensor",
+      "name": "threshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collision impulse magnitude that must be exceeded to trigger onThresholdExceeded; compare against Collision.impulse.magnitude."
+    }
+  ]
+}

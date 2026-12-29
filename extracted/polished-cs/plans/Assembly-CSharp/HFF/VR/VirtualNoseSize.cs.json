@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VirtualNoseSize",
+      "name": "VirtualNoseSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persisted as VRSettingsData.NoseSize (mirroring Options.noseSize) and consumed by VRVirtualNose.UpdateSize to hide or scale the camera-attached virtual nose; selected in NoseMenu and set by comfort presets in PresetSelectionMenu."
+    },
+    {
+      "target": "field",
+      "type": "VirtualNoseSize",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Disables the virtual nose visual entirely instead of scaling it."
+    },
+    {
+      "target": "field",
+      "type": "VirtualNoseSize",
+      "name": "Small",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the virtual nose at local scale 0.15 in VRVirtualNose.UpdateSize."
+    },
+    {
+      "target": "field",
+      "type": "VirtualNoseSize",
+      "name": "Medium",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the virtual nose at local scale 0.17 in VRVirtualNose.UpdateSize; used by the Comfortable preset."
+    },
+    {
+      "target": "field",
+      "type": "VirtualNoseSize",
+      "name": "Big",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the virtual nose at local scale 0.19 in VRVirtualNose.UpdateSize."
+    }
+  ]
+}

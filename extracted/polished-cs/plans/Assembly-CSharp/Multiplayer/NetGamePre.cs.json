@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetGamePre",
+      "name": "NetGamePre",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards Unity\u0027s FixedUpdate, Update, and LateUpdate ticks to NetGame.instance\u0027s PreFixedUpdate, PreUpdate, and PreLateUpdate hooks that drive network transport and state replication."
+    }
+  ]
+}

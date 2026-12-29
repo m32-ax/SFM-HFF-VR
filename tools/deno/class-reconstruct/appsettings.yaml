@@ -1,0 +1,18 @@
+classReconstruct:
+  model: opencode-go/deepseek-v4.1-flash#high
+  assembly: Assembly-CSharp
+  concurrency: 8
+  steps: null
+  stepBudget:
+    base: 18
+    perKb: 0.8
+    min: 20
+    max: 60
+  maxStalledChecks: 6
+  timeoutMinutes: 45
+  output: tools/deno/class-reconstruct/runs
+  agentDir: null
+  all: false
+  types: []
+  includePrefixes: []
+  excludePrefixes: []

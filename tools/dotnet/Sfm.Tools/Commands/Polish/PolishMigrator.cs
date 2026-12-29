@@ -1,0 +1,308 @@
+using JetBrains.Annotations;
+using Microsoft.Extensions.Logging;
+using Sfm.Common.Services;
+using Sfm.Common.Services.Config;
+using Sfm.Tools.Services.Polish;
+using Sfm.Tools.Services.Polish.Analysis;
+using Sfm.Tools.Services.Polish.Verification;
+using Sfm.Tools.Services.Roslyn;
+
+namespace Sfm.Tools.Commands.Polish;
+
+[UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
+internal sealed record PolishPlanMigrationEntry(
+    string RelativePath,
+    string Status,
+    string? Reason = null);
+
+[UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
+internal sealed record PolishAssemblyMigrationReport(
+    string Assembly,
+    int TotalPlans,
+    int KeptValid,
+    int DeletedUpstream,
+    int StashedStale,
+    List<PolishPlanMigrationEntry> Entries);
+
+[UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
+internal sealed record PolishMigrateSummary(
+    string ReconstructedRoot,
+    string DatasetDir,
+    bool DryRun,
+    List<PolishAssemblyMigrationReport> Assemblies);
+
+internal sealed class PolishMigrator(
+    RepoConfigService configService,
+    ProjectLoader projectLoader,
+    CompilationReferenceIndexBuilder indexBuilder,
+    PolishBatchVerifier batchVerifier,
+    ILogger<PolishMigrator> logger)
+{
+    private readonly RepoConfigService _configService = configService;
+    private readonly ProjectLoader _projectLoader = projectLoader;
+    private readonly CompilationReferenceIndexBuilder _indexBuilder = indexBuilder;
+    private readonly PolishBatchVerifier _batchVerifier = batchVerifier;
+    private readonly ILogger<PolishMigrator> _logger = logger;
+
+    public PolishMigrateSummary Migrate(
+        string repoRoot,
+        string? datasetDir,
+        string? reconstructedRoot,
+        string assembly,
+        bool allAssemblies,
+        bool renameObfuscatedPrivateMembers,
+        bool dryRun)
+    {
+        var resolvedDataset = !string.IsNullOrWhiteSpace(datasetDir)
+            ? Path.GetFullPath(datasetDir)
+            : Path.Combine(repoRoot, "extracted", "polished-cs");
+        var resolvedReconstructed = ResolveReconstructedRoot(repoRoot, reconstructedRoot);
+        if (!Directory.Exists(resolvedReconstructed))
+        {
+            throw new DirectoryNotFoundException(
+                $"Reconstructed root not found: '{resolvedReconstructed}'. Run ./extracted/reconstructed-cs/extract.sh first.");
+        }
+
+        var plansRoot = Path.Combine(resolvedDataset, "plans");
+        var targetAssemblies = ResolveTargetAssemblies(plansRoot, assembly, allAssemblies);
+        var reports = new List<PolishAssemblyMigrationReport>(targetAssemblies.Count);
+
+        foreach (var asm in targetAssemblies)
+        {
+            reports.Add(MigrateAssembly(
+                asm,
+                resolvedReconstructed,
+                resolvedDataset,
+                renameObfuscatedPrivateMembers,
+                dryRun));
+        }
+
+        return new PolishMigrateSummary(
+            ReconstructedRoot: resolvedReconstructed,
+            DatasetDir: resolvedDataset,
+            DryRun: dryRun,
+            Assemblies: reports);
+    }
+
+    private string ResolveReconstructedRoot(string repoRoot, string? reconstructedRoot)
+    {
+        if (!string.IsNullOrWhiteSpace(reconstructedRoot))
+            return Path.GetFullPath(reconstructedRoot);
+
+        var config = _configService.Load(repoRoot);
+        if (!config.TryBind<string>("datasets.reconstructedRoot", out var rel) || string.IsNullOrWhiteSpace(rel))
+            throw new ConfigUsageException("Missing 'datasets.reconstructedRoot' in game.yaml (or --reconstructed-root).");
+
+        return config.ResolvePath(rel);
+    }
+
+    private static List<string> ResolveTargetAssemblies(string plansRoot, string assembly, bool allAssemblies)
+    {
+        if (!allAssemblies)
+            return [assembly.Trim()];
+
+        if (!Directory.Exists(plansRoot))
+            return [];
+
+        return Directory.EnumerateDirectories(plansRoot)
+            .Select(Path.GetFileName)
+            .Where(static n => !string.IsNullOrWhiteSpace(n))
+            .Select(static n => n!)
+            .OrderBy(static n => n, StringComparer.Ordinal)
+            .ToList();
+    }
+
+    private PolishAssemblyMigrationReport MigrateAssembly(
+        string assembly,
+        string reconstructedRoot,
+        string datasetDir,
+        bool renameObfuscatedPrivateMembers,
+        bool dryRun)
+    {
+        var plansDir = Path.Combine(datasetDir, "plans", assembly);
+        if (!Directory.Exists(plansDir))
+            return new PolishAssemblyMigrationReport(assembly, 0, 0, 0, 0, []);
+
+        var planFiles = PolishBatchVerifier.EnumeratePlanFiles(plansDir);
+        if (planFiles.Count == 0)
+            return new PolishAssemblyMigrationReport(assembly, 0, 0, 0, 0, []);
+
+        var csprojPath = Path.Combine(reconstructedRoot, assembly, $"{assembly}.csproj");
+        var entries = new Dictionary<string, PolishPlanMigrationEntry>(StringComparer.Ordinal);
+
+        if (!File.Exists(csprojPath))
+        {
+            foreach (var (relPath, _) in planFiles)
+                entries[relPath] = new PolishPlanMigrationEntry(relPath, "deletedUpstream", "Assembly removed in new baseline");
+        }
+        else
+        {
+            var project = _projectLoader.Load(csprojPath);
+            var referenceIndex = _indexBuilder.Build(
+                project.Compilation,
+                includeNamedArguments: true,
+                includeStringLiterals: renameObfuscatedPrivateMembers);
+
+            var validCandidates = new List<AppliedPolishPlanEntry>();
+
+            foreach (var (relPlanPath, fullPlanPath) in planFiles)
+            {
+                if (!relPlanPath.EndsWith(".cs.json", StringComparison.Ordinal))
+                {
+                    entries[relPlanPath] = new PolishPlanMigrationEntry(relPlanPath, "stashedStale", "Plan file must end with '.cs.json'");
+                    continue;
+                }
+
+                var relCsPath = relPlanPath[..^".json".Length];
+                var targetPath = Path.GetFullPath(Path.Combine(project.ProjectDir, relCsPath));
+                if (!project.TreesByFullPath.TryGetValue(targetPath, out var origTree))
+                {
+                    entries[relPlanPath] = new PolishPlanMigrationEntry(relPlanPath, "deletedUpstream", "Target C# file removed in new baseline");
+                    continue;
+                }
+
+                PolishPlan plan;
+                try
+                {
+                    plan = _batchVerifier.DeserializePlan(File.ReadAllText(fullPlanPath), fullPlanPath);
+                }
+                catch (Exception ex)
+                {
+                    entries[relPlanPath] = new PolishPlanMigrationEntry(relPlanPath, "stashedStale", $"Invalid plan JSON: {ex.Message}");
+                    continue;
+                }
+
+                var applied = _batchVerifier.ApplyPlan(
+                    project,
+                    targetPath,
+                    plan,
+                    referenceIndex,
+                    renameObfuscatedPrivateMembers);
+
+                if (!applied.Success)
+                {
+                    var reason = applied.ValidationErrors.FirstOrDefault() ?? "Plan validation failed";
+                    entries[relPlanPath] = new PolishPlanMigrationEntry(relPlanPath, "stashedStale", reason);
+                    continue;
+                }
+
+                if (applied.AppliedRenames.Count == 0 && applied.AppliedComments == 0)
+                {
+                    entries[relPlanPath] = new PolishPlanMigrationEntry(relPlanPath, "keptValid");
+                    continue;
+                }
+
+                validCandidates.Add(new AppliedPolishPlanEntry(relPlanPath, relCsPath, origTree, applied));
+            }
+
+            VerifyCandidatesIl(project, validCandidates, entries);
+        }
+
+        var ordered = entries.Values.OrderBy(static e => e.RelativePath, StringComparer.Ordinal).ToList();
+        if (!dryRun)
+            ApplyMigrationMoves(datasetDir, assembly, plansDir, ordered);
+
+        var kept = ordered.Count(static e => e.Status == "keptValid");
+        var deleted = ordered.Count(static e => e.Status == "deletedUpstream");
+        var stashed = ordered.Count(static e => e.Status == "stashedStale");
+
+        _logger.LogInformation(
+            "Migrated polish plans for {Assembly}: total={Total}, kept={Kept}, deleted={Deleted}, stashed={Stashed}",
+            assembly, ordered.Count, kept, deleted, stashed);
+
+        return new PolishAssemblyMigrationReport(assembly, ordered.Count, kept, deleted, stashed, ordered);
+    }
+
+    private void VerifyCandidatesIl(
+        LoadedProject project,
+        List<AppliedPolishPlanEntry> candidates,
+        Dictionary<string, PolishPlanMigrationEntry> entries)
+    {
+        if (candidates.Count == 0)
+            return;
+
+        if (_batchVerifier.VerifyGroup(project, candidates).Passed)
+        {
+            foreach (var c in candidates)
+                entries[c.RelativePlanPath] = new PolishPlanMigrationEntry(c.RelativePlanPath, "keptValid");
+            return;
+        }
+
+        var individuallyPassing = new List<AppliedPolishPlanEntry>(candidates.Count);
+        foreach (var c in candidates)
+        {
+            var single = _batchVerifier.VerifyGroup(project, [c]);
+            if (single.Passed)
+            {
+                individuallyPassing.Add(c);
+            }
+            else
+            {
+                entries[c.RelativePlanPath] = new PolishPlanMigrationEntry(
+                    c.RelativePlanPath,
+                    "stashedStale",
+                    DescribeFailure(single));
+            }
+        }
+
+        if (individuallyPassing.Count == 0)
+            return;
+
+        if (individuallyPassing.Count == 1 || _batchVerifier.VerifyGroup(project, individuallyPassing).Passed)
+        {
+            foreach (var c in individuallyPassing)
+                entries[c.RelativePlanPath] = new PolishPlanMigrationEntry(c.RelativePlanPath, "keptValid");
+            return;
+        }
+
+        // Combined verification failed despite individual passes (cross-plan conflict): accept greedily in deterministic order.
+        var accepted = new List<AppliedPolishPlanEntry>(individuallyPassing.Count);
+        foreach (var c in individuallyPassing)
+        {
+            accepted.Add(c);
+            var combined = _batchVerifier.VerifyGroup(project, accepted);
+            if (combined.Passed)
+            {
+                entries[c.RelativePlanPath] = new PolishPlanMigrationEntry(c.RelativePlanPath, "keptValid");
+            }
+            else
+            {
+                accepted.RemoveAt(accepted.Count - 1);
+                entries[c.RelativePlanPath] = new PolishPlanMigrationEntry(
+                    c.RelativePlanPath,
+                    "stashedStale",
+                    $"Cross-plan conflict: {DescribeFailure(combined)}");
+            }
+        }
+    }
+
+    private static string DescribeFailure(IlVerificationResult result) =>
+        result.CompileErrors.FirstOrDefault()
+        ?? (result.Diffs.Count > 0
+            ? $"IL diff in {result.Diffs[0].TypeName}.{result.Diffs[0].MemberName} ({result.Diffs[0].Category})"
+            : "IL equivalence verification failed");
+
+    private static void ApplyMigrationMoves(
+        string datasetDir,
+        string assembly,
+        string plansDir,
+        IReadOnlyList<PolishPlanMigrationEntry> entries)
+    {
+        var staleDir = Path.Combine(datasetDir, "stale", assembly);
+        foreach (var entry in entries)
+        {
+            if (entry.Status is not ("deletedUpstream" or "stashedStale"))
+                continue;
+
+            var relOs = entry.RelativePath.Replace('/', Path.DirectorySeparatorChar);
+            var srcPath = Path.Combine(plansDir, relOs);
+            var dstPath = Path.Combine(staleDir, relOs);
+            Directory.CreateDirectory(Path.GetDirectoryName(dstPath)!);
+            File.Move(srcPath, dstPath, overwrite: true);
+        }
+
+        var plansRoot = Path.Combine(datasetDir, "plans");
+        if (Directory.Exists(plansRoot))
+            FileOps.PruneEmptyDirectories(plansRoot);
+    }
+}

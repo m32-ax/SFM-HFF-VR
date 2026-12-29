@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalUnityEvent",
+      "name": "SignalUnityEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges a HumanAPI signal to UnityEvent callbacks, invoking triggerEvent on a rising 0.5 crossing of input and resetEvent on IReset checkpoint resets."
+    },
+    {
+      "target": "field",
+      "type": "SignalUnityEvent",
+      "name": "onlyTriggerOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, triggerEvent can fire at most once until ResetState clears the latch."
+    },
+    {
+      "target": "method",
+      "type": "SignalUnityEvent",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Invoked by SignalManager when the input socket changes; fires triggerEvent only when input.value rises from below 0.5 to at least 0.5."
+    },
+    {
+      "target": "method",
+      "type": "SignalUnityEvent",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears the rising-edge history and one-shot latch, then invokes resetEvent for checkpoint restoration."
+    }
+  ]
+}

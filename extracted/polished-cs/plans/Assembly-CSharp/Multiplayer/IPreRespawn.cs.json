@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPreRespawn",
+      "name": "IPreRespawn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Called by NetBody.Respawn() on the same GameObject before it is relocated so attachments such as SnowBoard bindings can be released first."
+    }
+  ]
+}

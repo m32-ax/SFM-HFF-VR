@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlatformLocaliser",
+      "name": "PlatformLocaliser",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PC-specific Localiser instantiated by LocalizationSystem.Manager that prefers \u0027_pc\u0027-suffixed string-table keys before falling back to the unsuffixed keys checked by Localiser.FindString."
+    },
+    {
+      "target": "method",
+      "type": "PlatformLocaliser",
+      "name": null,
+      "method": "GetSystemLanguage",
+      "parameterTypes": [],
+      "summary": "Maps UnityEngine.Application.systemLanguage to eLanguage via Languages.GetUnityEngineLanguage() for Localiser.Initialise() outside the editor."
+    }
+  ]
+}

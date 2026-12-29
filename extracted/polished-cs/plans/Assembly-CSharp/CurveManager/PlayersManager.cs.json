@@ -1,0 +1,97 @@
+{
+  "renames": [
+    {
+      "type": "PlayersManager",
+      "method": "DebugPlayersStatus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "statusText",
+      "line": 94
+    },
+    {
+      "type": "PlayersManager",
+      "method": "DebugPlayersStatus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text2",
+      "new": "userName",
+      "line": 97
+    },
+    {
+      "type": "PlayersManager",
+      "method": "GetActivePlayersNumber",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "activePlayerCount",
+      "line": 134
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayersManager",
+      "name": "PlayersManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the four fixed Player slots, mapping Curve.Users.User instances to player colors and per-player controller input queries."
+    },
+    {
+      "target": "field",
+      "type": "PlayersManager",
+      "name": "canAddAdditionalPlayers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates Update-driven player joining and restricts AddPlayer for slots 1 through 3, which are reserved for additional users."
+    },
+    {
+      "target": "method",
+      "type": "PlayersManager",
+      "name": "DebugPlayersStatus",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Writes the active player count and each slot\u0027s index, assigned user, and primary flag into debugText.text."
+    },
+    {
+      "target": "method",
+      "type": "PlayersManager",
+      "name": "AddAdditionalPlayerAttempt",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Joins only the first inactive slot with index greater than 0, leaving slot 0 for the primary user."
+    },
+    {
+      "target": "method",
+      "type": "PlayersManager",
+      "name": "AddPlayer",
+      "method": null,
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Binds the primary user to slot 0, or calls UserManager.AddAdditionalPlayer(14) for slots 1-3, then assigns slot color and index."
+    },
+    {
+      "target": "method",
+      "type": "PlayersManager",
+      "name": "GetButtonDownFromPlayer",
+      "method": null,
+      "parameterTypes": [
+        "int",
+        "InputAction"
+      ],
+      "summary": "Filters requests to InputAction names containing \u0022Button_\u0022 before forwarding GetButtonDown to the player\u0027s controller."
+    },
+    {
+      "target": "method",
+      "type": "PlayersManager",
+      "name": "GetAxisFromPlayer",
+      "method": null,
+      "parameterTypes": [
+        "int",
+        "InputAction"
+      ],
+      "summary": "Filters requests to InputAction names containing \u0022Axis_\u0022 before forwarding GetAxis to the player\u0027s controller."
+    }
+  ]
+}

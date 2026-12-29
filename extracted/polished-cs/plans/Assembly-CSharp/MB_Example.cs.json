@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_Example",
+      "name": "MB_Example",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Example MonoBehaviour demonstrating MB3_MeshBaker dynamic batching by combining source renderers once and refreshing their vertices, normals, and tangents every frame."
+    },
+    {
+      "target": "field",
+      "type": "MB_Example",
+      "name": "objsToCombine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source GameObjects passed to the baker on Start and re-read each LateUpdate for per-frame vertex updates."
+    },
+    {
+      "target": "method",
+      "type": "MB_Example",
+      "name": null,
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "summary": "Applies only vertex, normal, and tangent changes to the combined mesh while skipping triangles, UVs, and colors."
+    }
+  ]
+}

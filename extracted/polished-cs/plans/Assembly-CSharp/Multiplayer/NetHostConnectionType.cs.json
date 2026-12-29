@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetHostConnectionType",
+      "name": "NetHostConnectionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Indicates whether a NetHost is reached through a relay server or a direct peer connection, as recorded in NetHost.connectionType."
+    }
+  ]
+}

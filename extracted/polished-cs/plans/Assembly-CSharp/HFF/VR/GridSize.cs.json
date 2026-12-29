@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GridSize",
+      "name": "GridSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the VR ground grid scale; stored in VRSettingsData.GroundGridSize by GridMenu and PresetSelectionMenu and consumed by VRGroundGrid.SetGridSize to set mesh scale, _GraduationScale, and visibility."
+    }
+  ]
+}

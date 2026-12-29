@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "Projectile",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "nearbyColliders",
+      "line": 27
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Projectile",
+      "name": "Projectile",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On collision with an \u0022Explodable\u0022 surface, applies a radial impulse to Explodable rigidbodies within a 3-unit radius and exposes IReset to clear the explosion state."
+    },
+    {
+      "target": "field",
+      "type": "Projectile",
+      "name": "explodeForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnitude of the ForceMode.Impulse explosion force applied within the hardcoded 3-unit radius."
+    },
+    {
+      "target": "method",
+      "type": "Projectile",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears both the pending and already-triggered explosion flags on checkpoint reset."
+    }
+  ]
+}

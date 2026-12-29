@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProportionalLinearServo",
+      "name": "ProportionalLinearServo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Linear actuator that translates a kinematic Rigidbody directly or drives a ConfigurableJoint\u0027s xDrive target from the ProportionalServoMotor targetValue."
+    },
+    {
+      "target": "field",
+      "type": "ProportionalLinearServo",
+      "name": "direction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local axis along which a kinematic body is displaced; initialized from joint.axis for dynamic bodies."
+    },
+    {
+      "target": "field",
+      "type": "ProportionalLinearServo",
+      "name": "maxForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline joint xDrive maximumForce captured on enable and multiplied by the normalized power percent in PowerChanged."
+    },
+    {
+      "target": "field",
+      "type": "ProportionalLinearServo",
+      "name": "startPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial local position of a kinematic body, used as the origin for targetValue * direction offsets."
+    },
+    {
+      "target": "method",
+      "type": "ProportionalLinearServo",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Selects kinematic positioning or joint-driven simulation and caches the corresponding position or joint drive settings."
+    },
+    {
+      "target": "method",
+      "type": "ProportionalLinearServo",
+      "name": null,
+      "method": "TargetValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Moves a kinematic body in world space to startPos \u002B targetValue * direction, or sets joint.targetPosition to (targetValue, 0, 0) and wakes a dynamic body."
+    },
+    {
+      "target": "method",
+      "type": "ProportionalLinearServo",
+      "name": null,
+      "method": "PowerChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Rescales the joint xDrive maximumForce by powerPercent and wakes the body so reduced voltage weakens the drive."
+    }
+  ]
+}

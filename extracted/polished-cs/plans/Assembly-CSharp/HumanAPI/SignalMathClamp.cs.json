@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathClamp",
+      "name": "SignalMathClamp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI signal-graph node invoked by SignalManager when dirty to clamp the connected input signal to [min, max] and publish the result through output.SetValue."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathClamp",
+      "name": "max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper clamp bound for Process, defaulting to 1f for normalized signal ranges."
+    }
+  ]
+}

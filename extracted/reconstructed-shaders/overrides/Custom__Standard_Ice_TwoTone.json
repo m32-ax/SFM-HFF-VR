@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/Standard Ice TwoTone",
+  "slug": "Custom__Standard_Ice_TwoTone",
+  "guid": "7193d0648a1080cae743fb178e331f29",
+  "assetPath": "Assets/Shader/Custom_Standard Ice TwoTone.shader",
+  "sourceSha256": "ec3cc2369bdddb32907be4be7d8113f2da6a1ce57326ceea0d1ec88d9ef13587",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:43:43.175Z"
+}

@@ -1,0 +1,109 @@
+{
+  "renames": [
+    {
+      "type": "HumanMotion2",
+      "method": "AlignToVector",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "angularLeadFactor",
+      "line": 57
+    },
+    {
+      "type": "HumanMotion2",
+      "method": "AlignToVector",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "rotationAxisCross",
+      "line": 58
+    },
+    {
+      "type": "HumanMotion2",
+      "method": "AlignToVector",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "rotationError",
+      "line": 59
+    },
+    {
+      "type": "HumanMotion2",
+      "method": "AlignToVector",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "springTorque",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanMotion2",
+      "name": "HumanMotion2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the torso, leg, and hand muscle controllers for a Human\u0027s ragdoll and supplies the shared torque-alignment helpers they call."
+    },
+    {
+      "target": "method",
+      "type": "HumanMotion2",
+      "name": null,
+      "method": "OnFixedUpdate",
+      "parameterTypes": [],
+      "summary": "Steps hands, torso, then legs each physics tick, passing torso.feedbackForce to the legs as balance feedback."
+    },
+    {
+      "target": "method",
+      "type": "HumanMotion2",
+      "name": null,
+      "method": "AlignLook",
+      "parameterTypes": [
+        "HumanSegment",
+        "Quaternion",
+        "float",
+        "float"
+      ],
+      "summary": "Applies a spring-damper torque to turn a segment toward targetRotation after wrapping the angle error into [-180, 180] degrees."
+    },
+    {
+      "target": "method",
+      "type": "HumanMotion2",
+      "name": null,
+      "method": "AlignToVector",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "summary": "Leads the alignment axis by 0.1 degrees per rad/s of angular speed and applies a spring torque clamped to maxTorque, as used for carryable aiming."
+    }
+  ]
+}

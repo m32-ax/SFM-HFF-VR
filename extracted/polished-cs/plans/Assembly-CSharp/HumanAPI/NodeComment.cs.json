@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeComment",
+      "name": "NodeComment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Annotation node in the HumanAPI graph that stores a free-text editor note and has no sockets or signal-processing behavior."
+    }
+  ]
+}

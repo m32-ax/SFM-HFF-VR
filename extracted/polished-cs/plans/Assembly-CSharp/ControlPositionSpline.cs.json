@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "ControlPositionSpline",
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "splineT",
+      "line": 14
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControlPositionSpline",
+      "name": "ControlPositionSpline",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IControllable bridge that drives an attached Rigidbody along a SplineComponent by the incoming normalized control value."
+    },
+    {
+      "target": "method",
+      "type": "ControlPositionSpline",
+      "name": null,
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Treats the control value as a 0-1 spline parameter and moves the Rigidbody to spline.GetPoint(splineT)."
+    }
+  ]
+}

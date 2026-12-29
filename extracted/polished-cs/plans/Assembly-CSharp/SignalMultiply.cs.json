@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "SignalMultiply",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "product",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMultiply",
+      "name": "SignalMultiply",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes the product of all subscribed SignalBase source values as this signal\u0027s value whenever any source changes."
+    },
+    {
+      "target": "method",
+      "type": "SignalMultiply",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Ignores the changed source\u0027s pushed value and recomputes the product from every entry in sources before calling SetValue."
+    }
+  ]
+}

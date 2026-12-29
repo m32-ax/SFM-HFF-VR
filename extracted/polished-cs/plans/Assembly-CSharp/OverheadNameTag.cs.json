@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "OverheadNameTag",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceToCamera",
+      "line": 166
+    },
+    {
+      "type": "OverheadNameTag",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "tanHalfFov",
+      "line": 168
+    },
+    {
+      "type": "OverheadNameTag",
+      "method": "AdjustTagWidth",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "backgroundSize",
+      "line": 218
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OverheadNameTag",
+      "name": "OverheadNameTag",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Floating gamer-tag and voice-state badge owned by NetPlayer.overHeadNameTag and driven by ChatManager via UpdateNameTag."
+    },
+    {
+      "target": "field",
+      "type": "OverheadNameTag",
+      "name": "maxScaleDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera-distance divisor for the height offset and scale interpolation; distances beyond it extrapolate past the configured extremes."
+    },
+    {
+      "target": "field",
+      "type": "OverheadNameTag",
+      "name": "MinimumBgWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Calibrated in OnEnable from the placeholder \u0022WW\u0022 width so short gamer tags keep a consistent background width."
+    },
+    {
+      "target": "field",
+      "type": "OverheadNameTag",
+      "name": "waitTimeOnForceShow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds a tag remains forced visible after the VR view-player-names option or a stop-talking transition triggers forceShow."
+    },
+    {
+      "target": "method",
+      "type": "OverheadNameTag",
+      "name": null,
+      "method": "UpdateNameTag",
+      "parameterTypes": [
+        "ChatUser"
+      ],
+      "summary": "Called by ChatManager when a ChatUser\u0027s status changes to sync the gamer tag, speaker icon, and post-talking visibility timer."
+    },
+    {
+      "target": "method",
+      "type": "OverheadNameTag",
+      "name": null,
+      "method": "AdjustTagWidth",
+      "parameterTypes": [],
+      "summary": "Truncates gamer tags longer than 16 characters with an ellipsis and resizes the background to at least MinimumBgWidth."
+    }
+  ]
+}

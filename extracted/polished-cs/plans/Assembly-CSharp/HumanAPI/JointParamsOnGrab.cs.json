@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JointParamsOnGrab",
+      "name": "JointParamsOnGrab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IGrabbable adapter that temporarily overrides a JointBase\u0027s damper and spring while held, then restores the parameters captured on enable."
+    },
+    {
+      "target": "method",
+      "type": "JointParamsOnGrab",
+      "name": null,
+      "method": "OnGrab",
+      "parameterTypes": [],
+      "summary": "Applies the grab-time damper and spring to the joint and disables spring-driven servo action."
+    },
+    {
+      "target": "method",
+      "type": "JointParamsOnGrab",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [],
+      "summary": "Restores the cached damper and spring, re-enables spring-driven servo action, and retargets the joint to its current value."
+    }
+  ]
+}

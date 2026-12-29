@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "EasterGrab",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isEasterGrabActive",
+      "line": 51
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterGrab",
+      "name": "EasterGrab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fires a networked easter-egg audio event when a player keeps a qualifying hand grab for \u0060time\u0060 seconds, then waits a 240-second cooldown."
+    },
+    {
+      "target": "field",
+      "type": "EasterGrab",
+      "name": "time",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds a qualifying grab must be held continuously before the easter-egg audio event fires."
+    },
+    {
+      "target": "field",
+      "type": "EasterGrab",
+      "name": "dist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum hand-to-object distance for a qualifying grab; zero disables the distance check."
+    },
+    {
+      "target": "field",
+      "type": "EasterGrab",
+      "name": "timeToCool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining cooldown seconds after firing, reset to 240 seconds on each trigger."
+    },
+    {
+      "target": "field",
+      "type": "EasterGrab",
+      "name": "evtCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event ID bound to OnPlayEasterEggAudio and broadcast when the easter egg is triggered."
+    },
+    {
+      "target": "method",
+      "type": "EasterGrab",
+      "name": null,
+      "method": "OnPlayEasterEggAudio",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "NetIdentity event callback that plays the local AudioSource when the server broadcasts the easter-egg trigger."
+    }
+  ]
+}

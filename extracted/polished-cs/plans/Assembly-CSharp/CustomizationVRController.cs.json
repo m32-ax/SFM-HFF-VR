@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationVRController",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "rightXRController",
+      "line": 20
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationVRController",
+      "name": "CustomizationVRController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR controller used while customizing a character: it registers both hand controllers with MenuSystem.curvedUIInputModule and supplies the camera arm/holder transforms to CustomizationCameraController."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationVRController",
+      "name": null,
+      "method": "ResetRays",
+      "parameterTypes": [],
+      "summary": "Hides both controller rays and reticles at end of frame to clear pointer visuals left over from menu initialization."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationVRController",
+      "name": null,
+      "method": "AdjustMenuXROrigin",
+      "parameterTypes": [],
+      "summary": "Pins the MenuSystem\u0027s parent 1 unit ahead of the XR origin at 0.0005 scale, aligned with the menu rotation and headset height offset."
+    }
+  ]
+}

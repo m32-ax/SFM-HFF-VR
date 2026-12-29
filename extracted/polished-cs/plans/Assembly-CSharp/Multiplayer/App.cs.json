@@ -1,0 +1,127 @@
+{
+  "renames": [
+    {
+      "type": "App",
+      "method": "BeginStartup",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "obj",
+      "new": "launchInvitation",
+      "line": 163
+    },
+    {
+      "type": "App",
+      "method": "LaunchGame",
+      "parameterTypes": [
+        "string",
+        "ulong",
+        "WorkshopItemSource",
+        "int",
+        "int",
+        "Action"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "fadeOutMenu",
+      "line": 905
+    },
+    {
+      "type": "App",
+      "method": "StopPlaytimeForItem",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "workshopItemId",
+      "line": 972
+    },
+    {
+      "type": "App",
+      "method": "StartPlaytimeForItem",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "workshopItemId",
+      "line": 983
+    },
+    {
+      "type": "App",
+      "method": "PauseLeave",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "showRatingMenu",
+      "line": 1100
+    },
+    {
+      "type": "App",
+      "method": "PauseLeave",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isWorkshopLevel",
+      "line": 1101
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "App",
+      "name": "App",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central multiplayer state machine that coordinates startup, menu, lobby and level transitions under stateLock, deferring requests with queueAfterLevelLoad while a scene is loading."
+    },
+    {
+      "target": "type",
+      "type": "App.OnLostConnectionExtra",
+      "name": "OnLostConnectionExtra",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which disconnection dialog OnLostConnection displays after returning to the main menu."
+    },
+    {
+      "target": "field",
+      "type": "App",
+      "name": "loadingLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop ID of the level currently being loaded; the sentinel 57005 (0xDEAD) means no level."
+    },
+    {
+      "target": "field",
+      "type": "App",
+      "name": "queueAfterLevelLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Action deferred until the active lobby or level load finishes, used by AcceptInvite and OnLostConnection."
+    },
+    {
+      "target": "method",
+      "type": "App",
+      "name": null,
+      "method": "StartPlaytimeForItem",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "summary": "Starts Steam playtime tracking for a workshop level or player skin ID, ignoring ID 0."
+    },
+    {
+      "target": "method",
+      "type": "App",
+      "name": null,
+      "method": "PauseLeave",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Tears down the active level and routes to ratings, lobby or main menu according to the current AppSate."
+    }
+  ]
+}

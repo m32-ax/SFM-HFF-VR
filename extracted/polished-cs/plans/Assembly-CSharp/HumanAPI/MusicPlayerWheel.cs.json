@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MusicPlayerWheel",
+      "name": "MusicPlayerWheel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Physics-driven music trigger that plays a song when its wheel spins fast enough, forwarding to mainPlayer in multiplayer and clearing music state on checkpoint reset."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayerWheel",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Triggers playback once rigidbody angular speed exceeds 1 rad/s, then disables the component until a reset re-enables it."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayerWheel",
+      "name": null,
+      "method": "IReset.ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Re-enables the wheel and clears both Music.currentMusic and MusicManager.currentSong so the trigger can fire again."
+    }
+  ]
+}

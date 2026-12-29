@@ -1,0 +1,79 @@
+{
+  "renames": [
+    {
+      "type": "CollisionAudioSensor",
+      "method": "ReportCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "mat2",
+      "new": "otherMaterial",
+      "line": 77
+    },
+    {
+      "type": "CollisionAudioSensor",
+      "method": "OnReceiveCollisionAudio",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "localOffset",
+      "line": 144
+    },
+    {
+      "type": "CollisionAudioSensor",
+      "method": "OnReceiveCollisionAudio",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hitPitch",
+      "line": 147
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionAudioSensor",
+      "name": "CollisionAudioSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Monitors collision events on a body part, reports qualifying hits to CollisionAudioEngine, and replicates the resulting hit audio through the parent NetIdentity event."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioSensor",
+      "name": "id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collision priority used to arbitrate between two sensors: a hit is ignored when the other sensor has a higher id, and HumanAudio assigns negative sequential ids to child sensors."
+    },
+    {
+      "target": "method",
+      "type": "CollisionAudioSensor",
+      "name": null,
+      "method": "BroadcastCollisionAudio",
+      "parameterTypes": [
+        "CollisionAudioHitConfig",
+        "AudioChannel",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "summary": "Writes config.netId, channel flags, position relative to transform.position, dB\u002B32 RMS, and pitch in cents to evtCollisionAudio when the emitter exceeds -96 dB and a NetIdentity is present."
+    },
+    {
+      "target": "method",
+      "type": "CollisionAudioSensor",
+      "name": null,
+      "method": "OnReceiveCollisionAudio",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "NetIdentity event handler that dequantizes the broadcast payload and plays the hit through the config resolved by libId at transform.position plus the received local offset."
+    }
+  ]
+}

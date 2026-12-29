@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReleaseGrabTrigger",
+      "name": "ReleaseGrabTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that forces any CollisionSensor entering it to drop its grab and blocks re-grabbing until the sensor exits."
+    },
+    {
+      "target": "method",
+      "type": "ReleaseGrabTrigger",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Passes this trigger to CollisionSensor.BlockGrab, releasing the sensor\u0027s grab joint and suppressing new grabs while it is inside."
+    },
+    {
+      "target": "method",
+      "type": "ReleaseGrabTrigger",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Calls CollisionSensor.UnblockBlockGrab to clear the trigger-based grab suppression when the sensor leaves."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VideoLogButton",
+      "name": "VideoLogButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selectable entry in VideoLogMenu that binds a VideoRepositoryItem to its label and forwards focus, pointer-click, and submit events to the owning menu."
+    },
+    {
+      "target": "field",
+      "type": "VideoLogButton",
+      "name": "justGotFocus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards against the focusing input immediately starting playback, cleared on the next pointer click or submit."
+    },
+    {
+      "target": "method",
+      "type": "VideoLogButton",
+      "name": null,
+      "method": "OnPointerClick",
+      "parameterTypes": [],
+      "summary": "Plays the video only when this button was already selected before the click, so a focus-gaining click does not trigger playback."
+    },
+    {
+      "target": "method",
+      "type": "VideoLogButton",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "VideoRepositoryItem"
+      ],
+      "summary": "Associates the button with a repository item and displays that item\u0027s localized title on its label."
+    }
+  ]
+}

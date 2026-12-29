@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundLibrarySample",
+      "name": "SoundLibrarySample",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prefab-stored built-in sound sample that converts embedded AudioClips into a SoundLibrary.SerializedSample when SoundManager falls back to SoundManagerPrefab."
+    },
+    {
+      "target": "field",
+      "type": "SoundLibrarySample",
+      "name": "vB",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base volume multiplier scaled by a random decibel factor from vR when vR is nonzero."
+    },
+    {
+      "target": "field",
+      "type": "SoundLibrarySample",
+      "name": "vR",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Half-range in decibels of random volume variation around vB; zero disables variation."
+    },
+    {
+      "target": "field",
+      "type": "SoundLibrarySample",
+      "name": "pB",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base pitch multiplier scaled by a random cents ratio from pR when pR is nonzero."
+    },
+    {
+      "target": "field",
+      "type": "SoundLibrarySample",
+      "name": "pR",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Half-range in cents of random pitch variation around pB; zero disables variation."
+    },
+    {
+      "target": "field",
+      "type": "SoundLibrarySample",
+      "name": "crossFade",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fade duration in seconds that Sound2 applies when starting, stopping, or switching this sample."
+    },
+    {
+      "target": "field",
+      "type": "SoundLibrarySample",
+      "name": "serialized",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached SerializedSample so repeated GetSerialized calls share one instance and its clip-loading state."
+    },
+    {
+      "target": "method",
+      "type": "SoundLibrarySample",
+      "name": null,
+      "method": "GetSerialized",
+      "parameterTypes": [],
+      "summary": "Lazily builds a built-in SerializedSample with embedded AudioClips, marked loaded only when SoundSourcePool.instance exists."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AchievementNoCraneVolume",
+      "name": "AchievementNoCraneVolume",
+      "summary": "HumanAPI node that unlocks ACH_STEAM_WALK_THE_PLANK when the player reaches this volume without using a crane or starting at the Walk the Plank checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "AchievementNoCraneVolume",
+      "name": "kSteamWalkThePlankCheckpoint",
+      "summary": "Checkpoint index 11, where the Steam level starts directly at Walk the Plank and therefore disqualifies the no-crane achievement."
+    },
+    {
+      "target": "method",
+      "type": "AchievementNoCraneVolume",
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Unlocks ACH_STEAM_WALK_THE_PLANK once input reaches 0.5 while AchievementNoCrane.usedCrane is false and App.startedCheckpoint is not 11."
+    }
+  ]
+}

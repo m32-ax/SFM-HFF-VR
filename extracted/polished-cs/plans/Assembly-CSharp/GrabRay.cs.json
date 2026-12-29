@@ -1,0 +1,237 @@
+{
+  "renames": [
+    {
+      "type": "GrabRay",
+      "method": "OnRelease",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "releasedObject",
+      "line": 35
+    },
+    {
+      "type": "GrabRay",
+      "method": "OnGrab",
+      "parameterTypes": [
+        "GameObject",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "grabbedGameObject",
+      "line": 40
+    },
+    {
+      "type": "GrabRay",
+      "method": "DrawCurvedLine",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "handWorldPosition",
+      "line": 82
+    },
+    {
+      "type": "GrabRay",
+      "method": "DrawCurvedLine",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "p",
+      "new": "forwardControlPoint",
+      "line": 86
+    },
+    {
+      "type": "GrabRay",
+      "method": "DrawCurvedLine",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "p2",
+      "new": "handwardControlPoint",
+      "line": 87
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "p0",
+      "new": "startPoint",
+      "line": 102
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "p1",
+      "new": "firstControlPoint",
+      "line": 102
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "p2",
+      "new": "secondControlPoint",
+      "line": 102
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "p3",
+      "new": "endPoint",
+      "line": 102
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "oneMinusT",
+      "line": 104
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "tSquared",
+      "line": 105
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "oneMinusTSquared",
+      "line": 106
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "oneMinusTCubed",
+      "line": 107
+    },
+    {
+      "type": "GrabRay",
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "tCubed",
+      "line": 108
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrabRay",
+      "name": "GrabRay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Draws a VR hand grab ray from handTransform to the matching ragdoll hand, turning opaque while that hand holds an object."
+    },
+    {
+      "target": "field",
+      "type": "GrabRay",
+      "name": "IsLeftHand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects whether Start/OnDestroy subscribe to the left or right ragdoll hand\u0027s CollisionSensor grab events."
+    },
+    {
+      "target": "field",
+      "type": "GrabRay",
+      "name": "grabbedObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the object held by the subscribed CollisionSensor; null sets the ray\u0027s alpha to 0.2f, non-null to 1f."
+    },
+    {
+      "target": "method",
+      "type": "GrabRay",
+      "name": null,
+      "method": "DrawCurvedLine",
+      "parameterTypes": [],
+      "summary": "Called each frame by CameraController3.LateUpdate; disables the ray during menus, loading, wall clipping, and falling/sliding/spawning states."
+    },
+    {
+      "target": "method",
+      "type": "GrabRay",
+      "name": null,
+      "method": "CalculateQuadraticBezierPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Despite the method name, evaluates a cubic Bezier curve over four control points at parameter t."
+    }
+  ]
+}

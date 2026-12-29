@@ -1,0 +1,67 @@
+{
+  "renames": [
+    {
+      "type": "BoatAim",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "boatAlignDirection",
+      "line": 24
+    },
+    {
+      "type": "BoatAim",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "targetYawForward",
+      "line": 25
+    },
+    {
+      "type": "BoatAim",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "yawErrorDegrees",
+      "line": 26
+    },
+    {
+      "type": "BoatAim",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "paddleSpinTotal",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BoatAim",
+      "name": "BoatAim",
+      "summary": "Steers a boat's yaw toward a human player's target look yaw when that player is holding both paddles, scaling torque by paddle spin."
+    },
+    {
+      "target": "field",
+      "type": "BoatAim",
+      "name": "alignAxis",
+      "summary": "Local-space direction on the boat whose world-space heading is compared against the player's target look direction."
+    },
+    {
+      "target": "field",
+      "type": "BoatAim",
+      "name": "maxTorque",
+      "summary": "Upper limit on the yaw torque magnitude applied to the boat's rigidbody each physics step."
+    },
+    {
+      "target": "method",
+      "type": "BoatAim",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "For each human gripping both paddles, computes the signed yaw error to their HumanControls.targetYawAngle and clamps a spin-scaled torque on the boat."
+    }
+  ]
+}

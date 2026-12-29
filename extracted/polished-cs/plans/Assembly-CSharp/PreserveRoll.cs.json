@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PreserveRoll",
+      "name": "PreserveRoll",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raises the attached Rigidbody\u0027s maxAngularVelocity to 20 on enable so rolling objects keep spinning beyond Unity\u0027s default 7 rad/s cap."
+    }
+  ]
+}

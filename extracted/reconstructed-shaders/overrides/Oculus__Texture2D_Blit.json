@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/Texture2D Blit",
+  "slug": "Oculus__Texture2D_Blit",
+  "guid": "c0c58d9fc60d0e00806ef6dcf8bf0ceb",
+  "assetPath": "Assets/Resources/texture2d blit.shader",
+  "sourceSha256": "b2b085bace5161ce34adf7dce8a7ef13a7457374d7b9b1f43296c4e5430c1a01",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:53:21.691Z"
+}

@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPostEndReset",
+      "name": "IPostEndReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by level child components that Level.PostEndReset notifies after a checkpoint reset sequence finishes, including inactive children."
+    },
+    {
+      "target": "method",
+      "type": "IPostEndReset",
+      "name": null,
+      "method": "PostEndResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Receives the checkpoint index that the level was reset to so components can finalize post-reset state."
+    }
+  ]
+}

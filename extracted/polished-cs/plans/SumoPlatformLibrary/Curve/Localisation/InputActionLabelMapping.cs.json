@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InputActionLabelMapping",
+      "name": "InputActionLabelMapping",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores one substitution recipe in Localiser.m_ActionMappings that Localiser.UpdateActionMappings resolves to an input action label via InputManager."
+    },
+    {
+      "target": "field",
+      "type": "InputActionLabelMapping",
+      "name": "_axisdirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Direction filter passed to InputManager.GetActionLabel for Action and ActionString mappings, defaulting to eAxisDirection.Both."
+    },
+    {
+      "target": "field",
+      "type": "InputActionLabelMapping",
+      "name": "_stickDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stick direction passed to InputManager.GetStickActionLabel for Stick and StickString mappings, selecting which of the two axis actions is labelled."
+    },
+    {
+      "target": "field",
+      "type": "InputActionLabelMapping.eType",
+      "name": "Action",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves _action through InputManager.GetActionLabel using the numeric action ID."
+    },
+    {
+      "target": "field",
+      "type": "InputActionLabelMapping.eType",
+      "name": "ActionString",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves _actionString through InputManager.GetActionLabel using an action name string."
+    },
+    {
+      "target": "field",
+      "type": "InputActionLabelMapping.eType",
+      "name": "Stick",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves _horizAxisAction and _vertAxisAction through InputManager.GetStickActionLabel using numeric action IDs."
+    },
+    {
+      "target": "field",
+      "type": "InputActionLabelMapping.eType",
+      "name": "StickString",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves _horizAxisActionString and _vertAxisActionString through InputManager.GetStickActionLabel using action name strings."
+    }
+  ]
+}

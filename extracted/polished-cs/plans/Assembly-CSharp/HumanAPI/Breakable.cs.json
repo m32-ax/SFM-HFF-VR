@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "Breakable",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hardnessMultiplier",
+      "line": 155
+    },
+    {
+      "type": "Breakable",
+      "method": "FixedUpdateOnPull",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "totalForceRelief",
+      "line": 250
+    },
+    {
+      "type": "Breakable",
+      "method": "GetForceRelief",
+      "parameterTypes": [
+        "Human",
+        "HumanSegment"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "pullAlignment",
+      "line": 268
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Breakable",
+      "name": "Breakable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shatters a connected joint on impact, grab-pull, or breakSignal and syncs the shattered bit over the network via NetBoolEncoder."
+    },
+    {
+      "target": "method",
+      "type": "Breakable",
+      "name": null,
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision",
+        "bool"
+      ],
+      "summary": "Weights the collision impulse by humanHardness or ShatterHardness.hardness along the collider\u0027s parent chain, ignoring objects named \u0027Lock\u0027."
+    },
+    {
+      "target": "method",
+      "type": "Breakable",
+      "name": null,
+      "method": "FixedUpdateOnPull",
+      "parameterTypes": [],
+      "summary": "Accumulates pull relief from every player\u0027s grabbing hands and lowers the joint\u0027s breakForce by usedForceRelief * pullRelief."
+    },
+    {
+      "target": "method",
+      "type": "Breakable",
+      "name": null,
+      "method": "GetForceRelief",
+      "parameterTypes": [
+        "Human",
+        "HumanSegment"
+      ],
+      "summary": "Returns the grabber\u0027s alignment between the world-space breakNormal and walkDirection, ramping from 0 at dot 0.5 to 1 at dot 0.9."
+    },
+    {
+      "target": "field",
+      "type": "Breakable",
+      "name": "usedForceRelief",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smoothed force-relief total subtracted from grabbedBreakForce so pulling along breakNormal breaks the joint more easily."
+    }
+  ]
+}

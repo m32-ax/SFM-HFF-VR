@@ -1,0 +1,252 @@
+{
+  "renames": [
+    {
+      "type": "CloudRender",
+      "method": "KillThreads",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "workerIndex",
+      "line": 192
+    },
+    {
+      "type": "CloudRender",
+      "method": "ShellSort",
+      "parameterTypes": [
+        "ParticleSort[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "gap",
+      "line": 224
+    },
+    {
+      "type": "CloudRender",
+      "method": "ShellSort",
+      "parameterTypes": [
+        "ParticleSort[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "insertIndex",
+      "line": 228
+    },
+    {
+      "type": "CloudRender",
+      "method": "OnPreRender",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "allWorkersCompleted",
+      "line": 273
+    },
+    {
+      "type": "CloudRender",
+      "method": "CullClouds",
+      "parameterTypes": [
+        "Camera"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "wrappedSetOffset",
+      "line": 317
+    },
+    {
+      "type": "CloudRender",
+      "method": "CullClouds",
+      "parameterTypes": [
+        "Camera"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "cloudWorldPos",
+      "line": 327
+    },
+    {
+      "type": "CloudRender",
+      "method": "SortParticles",
+      "parameterTypes": [
+        "Camera"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "particleWorldPos",
+      "line": 349
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "cloudBoxes",
+      "line": 371
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sortedParticleOffset",
+      "line": 379
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sinCosSumScale",
+      "line": 396
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "cosMinusSinScale",
+      "line": 397
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "cornerOffsetA",
+      "line": 398
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "cornerOffsetB",
+      "line": 399
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "alpha",
+      "line": 400
+    },
+    {
+      "type": "CloudRender",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "boxIndex",
+      "line": 402
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CloudRender",
+      "name": "CloudRender",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-camera cloud billboard renderer driven by CloudSystem.LateUpdate, culling and depth-sorting cloud particles before dispatching quad construction to worker threads."
+    },
+    {
+      "target": "field",
+      "type": "CloudRender",
+      "name": "maxMeshParticles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum quads uploaded per mesh, initialized from CloudSystem.maxParticles / 4; each quad occupies four vertices and colors."
+    },
+    {
+      "target": "method",
+      "type": "CloudRender",
+      "name": null,
+      "method": "ShellSort",
+      "parameterTypes": [
+        "ParticleSort[]",
+        "int"
+      ],
+      "summary": "Orders ParticleSort entries by ascending negative camera distance so the farthest quads come first and nearer ones are drawn last."
+    },
+    {
+      "target": "method",
+      "type": "CloudRender",
+      "name": null,
+      "method": "CullClouds",
+      "parameterTypes": [
+        "Camera"
+      ],
+      "summary": "Wraps cloud positions into the repeating CloudSystem.cloudSetSize volume around the camera before frustum and far-clip culling."
+    },
+    {
+      "target": "method",
+      "type": "CloudRender",
+      "name": null,
+      "method": "SortParticles",
+      "parameterTypes": [
+        "Camera"
+      ],
+      "summary": "Collects visible particles from culled clouds, discards those outside the near/far clip band, and stores negative camera distance for back-to-front sorting."
+    },
+    {
+      "target": "method",
+      "type": "CloudRender",
+      "name": null,
+      "method": "OnPreRender",
+      "parameterTypes": [],
+      "summary": "Uploads the built vertex and color buffers to CloudSystem.mesh only if every active worker thread signals completion within one second."
+    },
+    {
+      "target": "method",
+      "type": "CloudRender",
+      "name": null,
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int",
+        "ThreadParams"
+      ],
+      "summary": "Worker-thread routine that fills an assigned slice of quad vertices and colors from the nearest visible particles, attenuated by CloudSystem.DistanceClipAlpha and CloudBox.GetAlpha."
+    }
+  ]
+}

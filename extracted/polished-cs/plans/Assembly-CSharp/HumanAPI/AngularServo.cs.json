@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "AngularServo",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "angularRange",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AngularServo",
+      "name": "AngularServo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a ConfigurableJoint\u0027s angular X motion within [minValue, maxValue] relative to initialValue for ServoBase, reading back the actual joint angle in GetActualPosition."
+    },
+    {
+      "target": "field",
+      "type": "AngularServo",
+      "name": "invInitialLocalRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inverse of the joint transform\u0027s initial local rotation, used by GetXAngle and ApplyXAngle to express angles relative to the rest pose."
+    },
+    {
+      "target": "method",
+      "type": "AngularServo",
+      "name": null,
+      "method": "SetJoint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Sets the target angle and joint drive spring/damper; snaps the transform directly while SignalManager.skipTransitions is active (during reset), otherwise wakes the rigidbody so the joint drives it."
+    }
+  ]
+}

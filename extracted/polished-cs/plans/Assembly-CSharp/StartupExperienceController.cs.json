@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StartupExperienceController",
+      "name": "StartupExperienceController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the startup splash sequence (logo cues, human drop, door release) and hands off to App.StartupFinished or App.AcceptInvite."
+    },
+    {
+      "target": "field",
+      "type": "StartupExperienceController",
+      "name": "humanState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Human drop phase: HoldBeforeFall holds the human above the door, Fall drops them, and ReleaseLatch triggers the menu handoff."
+    },
+    {
+      "target": "field",
+      "type": "StartupExperienceController",
+      "name": "offsetTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Offset added to IntroDrones.dronesTime thresholds when scheduling the splash logo animations."
+    },
+    {
+      "target": "field",
+      "type": "StartupExperienceController",
+      "name": "syncCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while the camera tracks the falling human; cleared once the XR origin passes z \u003C= -390f to finish the startup experience."
+    },
+    {
+      "target": "method",
+      "type": "StartupExperienceController",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Waits three frames before initializing App, which then calls PlayStartupExperience or SkipStartupExperience depending on a pending launch invitation."
+    },
+    {
+      "target": "method",
+      "type": "StartupExperienceController",
+      "name": null,
+      "method": "SkipStartupExperience",
+      "parameterTypes": [
+        "object"
+      ],
+      "summary": "Tears down startup UI and geometry, shows the main menu, and forwards the multiplayer launch invitation to App.AcceptInvite."
+    },
+    {
+      "target": "method",
+      "type": "StartupExperienceController",
+      "name": null,
+      "method": "WaitForGameCam",
+      "parameterTypes": [],
+      "summary": "Polls every 0.1 seconds until HumanVRController.instance.GameCamera exists before the warning text is shown."
+    },
+    {
+      "target": "method",
+      "type": "StartupExperienceController",
+      "name": null,
+      "method": "ReleaseLatch",
+      "parameterTypes": [],
+      "summary": "Sets MenuSystemState.FallingToMenu, opens StartupExperienceGeometry\u0027s door, and starts camera tracking of the human."
+    }
+  ]
+}

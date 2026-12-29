@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationPaintMenu",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "cursorSizeScale",
+      "line": 141
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationPaintMenu",
+      "name": "CustomizationPaintMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Coordinates the PaintTool brush, color picker and palette, undo/redo, and per-channel mask toggles for the active ragdoll customization."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPaintMenu",
+      "name": "dontReload",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by the webcam and discard-confirm menus before transitioning back so OnGotFocus skips reinitializing the paint tool and cursor."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPaintMenu",
+      "name": "sJustTransitioned",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by CustomizationEditMenu.PaintClick so the first MaskClick activates all generated channel buttons once."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPaintMenu",
+      "name": "cursorSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Total brush radius, clamped to [0.01, 0.2] while the mouse wheel scales it by 1.1^-scrollY."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPaintMenu",
+      "name": "cursorHardness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Blends the cursor kernel and falloff: higher hardness grows the solid kernel and shrinks the soft falloff."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPaintMenu",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Adjusts brush size or hardness from the mouse wheel with Ctrl held, then dispatches painting, palette, color picker, or blocked mode."
+    }
+  ]
+}

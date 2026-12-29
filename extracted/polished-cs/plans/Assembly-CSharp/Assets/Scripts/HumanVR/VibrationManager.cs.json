@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "VibrationManager",
+      "method": "CalculateActiveVibration",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "vibrationEntry",
+      "line": 64
+    },
+    {
+      "type": "VibrationManager",
+      "method": "RemoveExpiredVibrations",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "vibrationEntry",
+      "line": 73
+    },
+    {
+      "type": "VibrationManager",
+      "method": "RemoveExpiredVibrations",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item2",
+      "new": "cachedEntry",
+      "line": 77
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VibrationManager",
+      "name": "VibrationManager",
+      "summary": "Sums active per-VibrationType haptic strengths into left/right XR controller impulses of 0.1 seconds each frame, scaled by the user's vibration strength setting."
+    },
+    {
+      "target": "field",
+      "type": "VibrationManager",
+      "name": "vibrationStrengthModifier",
+      "summary": "User haptic intensity from Options.vibrationStrength (ControllerMenu vibrationSlider), also updated directly by Options.vibrationStrength's setter."
+    },
+    {
+      "target": "field",
+      "type": "VibrationManager",
+      "name": "vibrationCache",
+      "summary": "Reusable snapshot of vibrationDict entries so expired vibrations can be removed without modifying the dictionary during enumeration."
+    },
+    {
+      "target": "method",
+      "type": "VibrationManager",
+      "method": "AddVibration",
+      "parameterTypes": [
+        "VibrationType",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Replaces any existing vibration of the same VibrationType with one expiring at Time.unscaledTime + duration."
+    },
+    {
+      "target": "method",
+      "type": "VibrationManager",
+      "method": "RemoveExpiredVibrations",
+      "parameterTypes": [],
+      "summary": "Drops entries whose endTime is earlier than Time.unscaledTime using vibrationCache to avoid invalidating dictionary iteration."
+    }
+  ]
+}

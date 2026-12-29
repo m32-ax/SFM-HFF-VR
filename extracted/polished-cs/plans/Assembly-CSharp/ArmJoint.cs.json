@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "ArmJoint",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "limitAngle",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArmJoint",
+      "name": "ArmJoint",
+      "summary": "Constrains the angular X axis to a narrow window around a phase-selected angle in the joint's servo range and wakes the attached body."
+    },
+    {
+      "target": "field",
+      "type": "ArmJoint",
+      "name": "phase",
+      "summary": "Interpolation factor between minValue and maxValue selecting the arm's constrained angle."
+    },
+    {
+      "target": "method",
+      "type": "ArmJoint",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "summary": "Sets low and high angular X limits 0.01 degrees apart around the phase-blended angle and wakes the body's Rigidbody."
+    }
+  ]
+}

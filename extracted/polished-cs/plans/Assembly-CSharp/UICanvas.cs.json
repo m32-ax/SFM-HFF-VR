@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UICanvas",
+      "name": "UICanvas",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the active UI Canvas\u0027s RectTransform and worldCamera on enable so paint widgets such as PaintCursor, ColorWheel, and PaintPicker can convert mouse screen coordinates into UI-local space."
+    },
+    {
+      "target": "method",
+      "type": "UICanvas",
+      "name": null,
+      "method": "ScreenPointToLocal",
+      "parameterTypes": [
+        "RectTransform",
+        "Vector2"
+      ],
+      "summary": "Converts a screen point into the local coordinate space of the given rect using the cached worldCamera, allowing overlays to be positioned relative to a specific parent UI rect."
+    }
+  ]
+}

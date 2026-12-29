@@ -1,0 +1,75 @@
+{
+  "renames": [
+    {
+      "type": "RigVolume",
+      "method": "PaintWeights",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "float[]",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "targetBoneIndex",
+      "line": 53
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RigVolume",
+      "name": "RigVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs inner and outer convex hulls around a ragdoll bone to paint blended skinning weights for RagdollTemplate.Map."
+    },
+    {
+      "target": "field",
+      "type": "RigVolume",
+      "name": "boneIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index into RagdollTemplate.weights resolved from boneName by Build, or -1 if no bone matches."
+    },
+    {
+      "target": "field",
+      "type": "RigVolume",
+      "name": "inner",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shell built with flipped normals (-1f); its outside distance marks the full-weight boundary."
+    },
+    {
+      "target": "field",
+      "type": "RigVolume",
+      "name": "outer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shell built with \u002B1f normals; its inside distance marks the zero-weight boundary."
+    },
+    {
+      "target": "method",
+      "type": "RigVolume",
+      "name": null,
+      "method": "PaintWeights",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "float[]",
+        "bool"
+      ],
+      "summary": "Mirrors pos across X when mirror is set, then lerps the selected bone\u0027s weight toward 1f by weight * opacity and returns weight for falloff chaining."
+    },
+    {
+      "target": "method",
+      "type": "RigVolume",
+      "name": null,
+      "method": "GetWeight",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns 0f outside outer, 1f inside inner, and distInside / (distOutside \u002B distInside) in the transition band between the two shells."
+    }
+  ]
+}

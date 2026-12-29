@@ -1,0 +1,61 @@
+{
+  "renames": [
+    {
+      "type": "RockSpawnHandler",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "spawnedRock",
+      "line": 176
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RockSpawnHandler",
+      "name": "RockSpawnHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pools Rock objects and spawns the next one under rockSpawnParent after cutsRequired qualifying collisions, broadcasting weak-hit events over NetIdentity and returning spawned rocks to the pool on reset."
+    },
+    {
+      "target": "field",
+      "type": "RockSpawnHandler",
+      "name": "posEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes networked hit positions to 18 bits across a 500-unit range."
+    },
+    {
+      "target": "field",
+      "type": "RockSpawnHandler",
+      "name": "cutCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts qualifying collisions since the last spawn; reaching cutsRequired triggers InstantiateRock and resets to zero."
+    },
+    {
+      "target": "method",
+      "type": "RockSpawnHandler",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset implementation that returns every spawned rock under rockSpawnParent to the pool and clears cutCount and output."
+    },
+    {
+      "target": "method",
+      "type": "RockSpawnHandler",
+      "name": null,
+      "method": "InstantiateRock",
+      "parameterTypes": [],
+      "summary": "Takes the first pooled rock, enables its renderer and collider, and parses rockIndex from the fifth character of its name."
+    }
+  ]
+}

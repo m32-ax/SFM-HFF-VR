@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SwitchBrightness",
+      "name": "SwitchBrightness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hosts the brightness shader material and converts the 0..20 Options.videoBrightness setting into a shared shader power coefficient."
+    },
+    {
+      "target": "field",
+      "type": "SwitchBrightness",
+      "name": "brightnessPower",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared brightness coefficient in 0.25..1.75 derived from Options.videoBrightness, with 1f as the neutral default."
+    },
+    {
+      "target": "method",
+      "type": "SwitchBrightness",
+      "name": null,
+      "method": "SetSwitchBrightness",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Maps a 0..20 level to brightnessPower with Mathf.Lerp(0.25f, 1.75f, level / 20f), falling back to 1f when the level is 10 or outside the range."
+    },
+    {
+      "target": "method",
+      "type": "SwitchBrightness",
+      "name": null,
+      "method": "CheckResources",
+      "parameterTypes": [],
+      "summary": "Lazily constructs the brightness Material from shaderBrightness with HideFlags.DontSave so it is not persisted with the scene."
+    }
+  ]
+}

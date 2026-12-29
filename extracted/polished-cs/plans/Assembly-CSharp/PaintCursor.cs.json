@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "PaintCursor",
+      "method": "Process",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "brushDiameterPixels",
+      "line": 39
+    },
+    {
+      "type": "PaintCursor",
+      "method": "Process",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "offsetLocalPoint",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PaintCursor",
+      "name": "PaintCursor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders the brush-preview RawImage for CustomizationPaintMenu, following Input.mousePosition and matching the kernel/falloff radius sent to PaintTool."
+    },
+    {
+      "target": "field",
+      "type": "PaintCursor",
+      "name": "cursorKernel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hard inner brush radius as a fraction of screen height, shared with PaintTool\u0027s _PointSize by CustomizationPaintMenu."
+    },
+    {
+      "target": "field",
+      "type": "PaintCursor",
+      "name": "cursorFalloff",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Soft outer brush radius as a fraction of screen height, shared with PaintTool\u0027s _FalloffSize by CustomizationPaintMenu."
+    },
+    {
+      "target": "method",
+      "type": "PaintCursor",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Shows or hides the cursor and, when shown, derives its rect size by converting the brush\u0027s screen-pixel diameter into the parent RectTransform\u0027s local space."
+    }
+  ]
+}

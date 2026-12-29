@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CaveAmbientSource",
+      "name": "CaveAmbientSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines a spherical cave ambient-light zone with color, intensity, and inner/outer radii; CaveLighting collects child CaveAmbientSource components via GetComponentsInChildren."
+    },
+    {
+      "target": "method",
+      "type": "CaveAmbientSource",
+      "name": null,
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "summary": "Draws yellow wire spheres at minRadius and radius when selected in the editor to visualize the zone bounds."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "renames": [
+    {
+      "type": "LevelPhysicsInfo",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "savedBodies",
+      "line": 36
+    },
+    {
+      "type": "LevelPhysicsInfo",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "recordLines",
+      "line": 37
+    },
+    {
+      "type": "LevelPhysicsInfo",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "vectorText",
+      "line": 40
+    },
+    {
+      "type": "LevelPhysicsInfo",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "components",
+      "line": 42
+    },
+    {
+      "type": "LevelPhysicsInfo",
+      "method": "SetSavedRigidBodies",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "savedBodies",
+      "line": 60
+    },
+    {
+      "type": "LevelPhysicsInfo",
+      "method": "SetSavedRigidBodies",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "savedBody",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelPhysicsInfo",
+      "name": "LevelPhysicsInfo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loads recorded rigidbody transforms from level TextAssets and applies them to RestartableRigid components via SetSavedRigidBodies."
+    },
+    {
+      "target": "field",
+      "type": "LevelPhysicsInfo",
+      "name": "levelInfos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static cache of parsed rigidbody snapshots keyed by TextAsset name, populated in Start and consumed by SetSavedRigidBodies."
+    },
+    {
+      "target": "method",
+      "type": "LevelPhysicsInfo",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Parses each level TextAsset in four-line records: restartable rigid name, rigidbody hierarchy path, position vector, and rotation quaternion."
+    }
+  ]
+}

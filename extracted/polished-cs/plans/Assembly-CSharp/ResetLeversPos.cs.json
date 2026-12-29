@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetLeversPos",
+      "name": "ResetLeversPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs each of the three control levers with its initial local position so ResetStartPos can restore all of them in one call."
+    }
+  ]
+}

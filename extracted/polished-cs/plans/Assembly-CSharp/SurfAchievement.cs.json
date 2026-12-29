@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "SurfAchievement",
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isNearMattress",
+      "line": 15
+    },
+    {
+      "type": "SurfAchievement",
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "offsetFromMattress",
+      "line": 18
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SurfAchievement",
+      "name": "SurfAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PathAchievementBase path that unlocks ACH_WATER_SURF when the player rides the Water level mattress through the entry, zone, and pass colliders."
+    },
+    {
+      "target": "field",
+      "type": "SurfAchievement",
+      "name": "matressParts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transforms of the mattress pieces used as the reference positions for validating the player\u0027s surfing path."
+    },
+    {
+      "target": "method",
+      "type": "SurfAchievement",
+      "name": null,
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Returns true while the tracked player is within 5 units of or more than 1 unit below any mattress part; PathAchievementBase.PlayerStay clears tracking when it returns false."
+    }
+  ]
+}

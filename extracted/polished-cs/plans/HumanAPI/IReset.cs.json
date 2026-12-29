@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IReset",
+      "name": "IReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by level components whose state is restored during Level.Reset, between IPreReset and IPostReset notifications, when a checkpoint respawn occurs."
+    },
+    {
+      "target": "method",
+      "type": "IReset",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Restores component state for the specified checkpoint index and sub-objective context passed by Level.Reset."
+    }
+  ]
+}

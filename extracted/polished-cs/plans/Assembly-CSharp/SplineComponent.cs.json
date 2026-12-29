@@ -1,0 +1,266 @@
+{
+  "renames": [
+    {
+      "type": "SplineComponent",
+      "method": "Hermite",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "segmentCount",
+      "line": 72
+    },
+    {
+      "type": "SplineComponent",
+      "method": "Hermite",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "segmentIndex",
+      "line": 73
+    },
+    {
+      "type": "SplineComponent",
+      "method": "Hermite",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "u",
+      "new": "segmentT",
+      "line": 74
+    },
+    {
+      "type": "SplineComponent",
+      "method": "GetRight",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "tangent",
+      "line": 100
+    },
+    {
+      "type": "SplineComponent",
+      "method": "GetLength",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "totalLength",
+      "line": 138
+    },
+    {
+      "type": "SplineComponent",
+      "method": "GetLength",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "previousPoint",
+      "line": 139
+    },
+    {
+      "type": "SplineComponent",
+      "method": "GetLength",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "t",
+      "line": 140
+    },
+    {
+      "type": "SplineComponent",
+      "method": "FindClosest",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bestSqrDistance",
+      "line": 160
+    },
+    {
+      "type": "SplineComponent",
+      "method": "FindClosest",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sampleStep",
+      "line": 161
+    },
+    {
+      "type": "SplineComponent",
+      "method": "Interpolate",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "previousPoint",
+      "line": 195
+    },
+    {
+      "type": "SplineComponent",
+      "method": "Interpolate",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "startPoint",
+      "line": 195
+    },
+    {
+      "type": "SplineComponent",
+      "method": "Interpolate",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "endPoint",
+      "line": 195
+    },
+    {
+      "type": "SplineComponent",
+      "method": "Interpolate",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "d",
+      "new": "nextPoint",
+      "line": 195
+    },
+    {
+      "type": "SplineComponent",
+      "method": "Interpolate",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "u",
+      "new": "segmentT",
+      "line": 195
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SplineComponent",
+      "name": "SplineComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour implementation of ISpline that evaluates Catmull-Rom control points in local space, transforms samples to world space, and lazily builds a SplineIndex for arc-length-uniform queries."
+    },
+    {
+      "target": "field",
+      "type": "SplineComponent",
+      "name": "closed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the spline wraps from the last control point back to the first; otherwise the three trailing control points are excluded from Hermite segments."
+    },
+    {
+      "target": "field",
+      "type": "SplineComponent",
+      "name": "length",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached world-space total length from GetLength, used by GetDistance to convert a distance into a normalized spline parameter and cleared by ResetIndex."
+    },
+    {
+      "target": "field",
+      "type": "SplineComponent",
+      "name": "uniformIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazily constructed SplineIndex backing GetPoint and GetDistance, invalidated by ResetIndex whenever control points change."
+    },
+    {
+      "target": "method",
+      "type": "SplineComponent",
+      "name": null,
+      "method": "GetNonUniformPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Evaluates raw parameter t without arc-length reparameterization, switching from Vector3.zero or linear interpolation for few control points to Catmull-Rom Hermite interpolation otherwise."
+    },
+    {
+      "target": "method",
+      "type": "SplineComponent",
+      "name": null,
+      "method": "Hermite",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Maps raw t to a Catmull-Rom segment over segmentCount spans and interpolates four control points fetched with wraparound by GetPointByIndex."
+    },
+    {
+      "target": "method",
+      "type": "SplineComponent",
+      "name": null,
+      "method": "GetLength",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Numerically integrates world-space polyline length over t in [0, 1) using stepSize as the t increment."
+    },
+    {
+      "target": "method",
+      "type": "SplineComponent",
+      "name": null,
+      "method": "FindClosest",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Samples GetPoint at 1025 evenly spaced parameters and returns the sampled world-space point with the smallest squared distance to worldPoint."
+    },
+    {
+      "target": "method",
+      "type": "SplineComponent",
+      "name": null,
+      "method": "Interpolate",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "summary": "Cubic Catmull-Rom interpolation between startPoint and endPoint at local parameter segmentT, shaped by previousPoint and nextPoint; shared with SplineIndex.GetPoint."
+    }
+  ]
+}

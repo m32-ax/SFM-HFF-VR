@@ -1,0 +1,51 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MusicPlayer",
+      "name": "MusicPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collision-triggered HumanAPI.Music cue that broadcasts its trigger to clients through a NetIdentity event and resets on level restart."
+    },
+    {
+      "target": "field",
+      "type": "MusicPlayer",
+      "name": "evtCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event ID registered for OnTriggerMusic and emitted by the host when a player enters the trigger."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayer",
+      "name": null,
+      "method": "OnTriggerMusic",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Network event handler that triggers mainPlayer when assigned, otherwise triggers this Music instance on the receiving client."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayer",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Triggers the music cue for a Player collider outside replay playback and client sessions, then broadcasts the event if a NetIdentity is present."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayer",
+      "name": null,
+      "method": "HumanAPI.IPostEndReset.PostEndResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "On checkpoint 0 re-enables the trigger, clears lastPlayTime, and clears Music.currentMusic and MusicManager.currentSong so scripted music can play again."
+    }
+  ]
+}

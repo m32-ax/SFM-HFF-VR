@@ -1,0 +1,53 @@
+{
+  "renames": [
+    {
+      "type": "LightHitInfo",
+      "method": ".ctor",
+      "parameterTypes": [
+        "LightBase"
+      ],
+      "kind": "parameter",
+      "old": "s",
+      "new": "lightSource",
+      "line": 20
+    },
+    {
+      "type": "LightHitInfo",
+      "method": ".ctor",
+      "parameterTypes": [
+        "LightBase",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "s",
+      "new": "lightSource",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightHitInfo",
+      "name": "LightHitInfo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-source hit record stored by LightConsume and passed through LightFilter.ApplyFilter, carrying the originating LightBase, contact point, and any derived output lights."
+    },
+    {
+      "target": "field",
+      "type": "LightHitInfo",
+      "name": "intensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When greater than -1, overrides source color in LightConsume.LitColor (used by Sun shadow sampling); -1 means derive lit color from source.color."
+    },
+    {
+      "target": "field",
+      "type": "LightHitInfo",
+      "name": "outputs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Derived lights spawned by filters such as MirrorReflection, disabled by LightConsume.RemoveLightSource when this source leaves."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfirmQuitMenu",
+      "name": "ConfirmQuitMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quit-confirmation menu opened by MainMenu.ExitClick whose ConfirmClick calls Application.Quit and whose BackClick/OnBack transitions back to MainMenu, guarded by MenuSystem.CanInvoke."
+    }
+  ]
+}

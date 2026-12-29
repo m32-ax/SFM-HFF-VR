@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeScriptWaveOutput1",
+      "name": "NodeScriptWaveOutput1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that samples an AnimationCurve over accumulated active time and drives curveValue while gated by outputValue or alwaysOuput."
+    },
+    {
+      "target": "field",
+      "type": "NodeScriptWaveOutput1",
+      "name": "outputValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Process treats a connected value of 0.5 or higher as enabling curve output and lower values as disabling it."
+    },
+    {
+      "target": "field",
+      "type": "NodeScriptWaveOutput1",
+      "name": "alwaysOuput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bypasses the outputValue gate so the curve is evaluated every frame regardless of Process."
+    },
+    {
+      "target": "field",
+      "type": "NodeScriptWaveOutput1",
+      "name": "time",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Elapsed active time passed to animationCurve.Evaluate; pauses while output is disabled and never resets."
+    },
+    {
+      "target": "method",
+      "type": "NodeScriptWaveOutput1",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Advances elapsed time and forwards the sampled curve value through NodeOutput.SetValue while output is enabled."
+    },
+    {
+      "target": "method",
+      "type": "NodeScriptWaveOutput1",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Updates the outputting gate from outputValue using a 0.5 threshold."
+    }
+  ]
+}

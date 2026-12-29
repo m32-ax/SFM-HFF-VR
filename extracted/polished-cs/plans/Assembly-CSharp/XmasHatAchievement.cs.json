@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XmasHatAchievement",
+      "name": "XmasHatAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that calls StatsAndAchievements.UnlockAchievement for Achievement.ACH_XMAS_SNOWMAN_HAT when a collider tagged \u0022Player\u0022 enters it."
+    }
+  ]
+}

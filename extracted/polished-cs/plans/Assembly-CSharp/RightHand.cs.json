@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RightHand",
+      "name": "RightHand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker component on the right-hand collider that HugAchievementVolume checks alongside LeftHand to detect another player\u0027s hands for the hug achievement."
+    }
+  ]
+}

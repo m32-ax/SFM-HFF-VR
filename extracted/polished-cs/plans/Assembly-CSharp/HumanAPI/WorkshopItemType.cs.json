@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopItemType",
+      "name": "WorkshopItemType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Discriminator serialized as the \u0060type\u0060 string in metadata.json and used by WorkshopRepository to route items into level, preset, or model-part repositories."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopItemType",
+      "name": "Level",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in and legacy single-level tag; workshop levels use Levels, which is parsed from the legacy \u0022LevelSumo\u0022 string in WorkshopItemMetadata.Parse."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopItemType",
+      "name": "ModelFull",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Full-body model part key that RagdollPresetMetadata maps to its main preset part and WorkshopRepository maps to the main model repository."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopItemType",
+      "name": "RagdollPreset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ragdoll skin/color preset tag whose metadata is loaded as RagdollPresetMetadata and routed into PresetRepository."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopItemType",
+      "name": "Levels",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop level tag routed into LevelRepository; WorkshopItemMetadata.Load also infers it (or Lobbies) from typeTags == 2."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopItemType",
+      "name": "Lobbies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplayer lobby tag routed into LevelRepository from SubscriptionLobbies, BuiltInLobbies, or LocalWorkshop sources."
+    }
+  ]
+}

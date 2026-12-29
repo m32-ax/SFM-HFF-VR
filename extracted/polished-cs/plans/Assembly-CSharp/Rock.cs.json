@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Rock",
+      "name": "Rock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled rock instance dispensed by RockSpawnHandler and classified by RockType when RockSensor evaluates it."
+    },
+    {
+      "target": "type",
+      "type": "Rock.RockType",
+      "name": "Rock.RockType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rock category codes A-C that RockSensor maps to counter indices 0-2 via the ASCII value minus 65."
+    },
+    {
+      "target": "field",
+      "type": "Rock",
+      "name": "type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Category checked by RockSensor against its configured rockType before adding to the grates counters or despawning."
+    },
+    {
+      "target": "method",
+      "type": "Rock",
+      "name": null,
+      "method": "SetSpawner",
+      "parameterTypes": [
+        "RockSpawnHandler"
+      ],
+      "summary": "Called by RockSpawnHandler.Start for every child of rockPoolRoot so pooled rocks know which handler owns them."
+    },
+    {
+      "target": "method",
+      "type": "Rock",
+      "name": null,
+      "method": "Despawn",
+      "parameterTypes": [],
+      "summary": "Returns this rock\u0027s GameObject to the owning spawner\u0027s pool, disabling its renderer and collider via ReturnToPool."
+    }
+  ]
+}

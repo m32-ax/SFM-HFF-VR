@@ -1,0 +1,470 @@
+{
+  "renames": [
+    {
+      "type": "CreditsBlock",
+      "method": "Initialize",
+      "parameterTypes": [
+        "float",
+        "string",
+        "CreditsText"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "blockText",
+      "line": 57
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "Initialize",
+      "parameterTypes": [
+        "float",
+        "string",
+        "CreditsText"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sizeScale",
+      "line": 64
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "Initialize",
+      "parameterTypes": [
+        "float",
+        "string",
+        "CreditsText"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "rightDir",
+      "line": 65
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "Initialize",
+      "parameterTypes": [
+        "float",
+        "string",
+        "CreditsText"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "lineDownDir",
+      "line": 66
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "Initialize",
+      "parameterTypes": [
+        "float",
+        "string",
+        "CreditsText"
+      ],
+      "kind": "local",
+      "old": "c",
+      "new": "glyph",
+      "line": 70
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "Initialize",
+      "parameterTypes": [
+        "float",
+        "string",
+        "CreditsText"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "character",
+      "line": 104
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "DespawnAll",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "letterIndex",
+      "line": 143
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "Despawn",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "cutoffY",
+      "line": 153
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "Despawn",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "letterIndex",
+      "line": 155
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 227
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 227
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "wasSpawned",
+      "line": 229
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "spawnedNow",
+      "line": 230
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "wasLetterSpawned",
+      "line": 259
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag4",
+      "new": "letterSpawnedNow",
+      "line": 260
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "spawnedInState",
+      "line": 292
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "letterInState",
+      "line": 312
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 332
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 332
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "previousSpawned",
+      "line": 334
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "currentSpawned",
+      "line": 335
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "previousLetterSpawned",
+      "line": 347
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag4",
+      "new": "currentLetterSpawned",
+      "line": 348
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "state2",
+      "new": "previousLetterState",
+      "line": 352
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 382
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "previousSpawned",
+      "line": 384
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "resultSpawned",
+      "line": 385
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "previousLetterSpawned",
+      "line": 397
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag4",
+      "new": "resultLetterSpawned",
+      "line": 398
+    },
+    {
+      "type": "CreditsBlock",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "state1",
+      "new": "previousLetterState",
+      "line": 402
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsBlock",
+      "name": "CreditsBlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lays out a credits text block into letter descriptors, spawns and releases pooled CreditsLetter instances, and replicates block/letter transforms over NetStream inside a CreditsExperience.BlockBucket scope."
+    },
+    {
+      "target": "field",
+      "type": "CreditsBlock",
+      "name": "bitsRequired",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum replicated state size in bits for this block, used by CreditsExperience.BlockBucket to pack blocks into NetScope bandwidth."
+    },
+    {
+      "target": "field",
+      "type": "CreditsBlock",
+      "name": "bucket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CreditsExperience.BlockBucket owning the NetScope that replicates this block and its active letters."
+    },
+    {
+      "target": "field",
+      "type": "CreditsBlock",
+      "name": "blockHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Laid-out text extent along local -Z (world Y after CreditsExperience.ReinitDoor rotates the block -90 degrees on X), used to space consecutive blocks."
+    },
+    {
+      "target": "field",
+      "type": "CreditsBlock",
+      "name": "centerOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Negated bounds center added to each letter\u0027s local position so laid-out text is centered on the block transform."
+    },
+    {
+      "target": "field",
+      "type": "CreditsBlock",
+      "name": "posEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes per-letter position offsets relative to their Character.spawnPos with an 8000-unit range; paired with rotEncoder for letter state deltas."
+    },
+    {
+      "target": "field",
+      "type": "CreditsBlock",
+      "name": "posEncoderBlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes whole-block positions with a 500-unit range; paired with rotEncoderBlock for block state deltas."
+    },
+    {
+      "target": "method",
+      "type": "CreditsBlock",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [
+        "float",
+        "string",
+        "CreditsText"
+      ],
+      "summary": "Parses blockText into Character descriptors using [H1] through [H4] size tags, then caches centerOffset, bitsRequired, blockHeight and lineY."
+    },
+    {
+      "target": "method",
+      "type": "CreditsBlock",
+      "name": null,
+      "method": "Despawn",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Releases letters whose world Y exceeds cutoffY and deactivates the block once no letters remain active."
+    },
+    {
+      "target": "method",
+      "type": "CreditsBlock",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Reserves worst-case bits for the spawned flag, block transform, and each character\u0027s letter active flag plus position and rotation deltas."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+classPolish:
+  model: opencode-go/hy4-flash#high
+  assembly: HumanAPI
+  concurrency: 8
+  verifyConcurrency: 4
+  all: true

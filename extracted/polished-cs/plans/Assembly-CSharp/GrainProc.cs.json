@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "GrainProc",
+      "method": "OnAudioFilterRead",
+      "parameterTypes": [
+        "float[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "mixedSample",
+      "line": 66
+    },
+    {
+      "type": "GrainProc",
+      "method": "OnAudioFilterRead",
+      "parameterTypes": [
+        "float[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sampleIndex",
+      "line": 71
+    },
+    {
+      "type": "GrainProc",
+      "method": "StartGrain",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "s",
+      "new": "grainIndex",
+      "line": 91
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrainProc",
+      "name": "GrainProc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Granular synthesizer that streams windowed, pitch-tuned overlapping grains of an AudioClip into the Unity audio filter buffer."
+    },
+    {
+      "target": "method",
+      "type": "GrainProc",
+      "name": null,
+      "method": "OnAudioFilterRead",
+      "parameterTypes": [
+        "float[]",
+        "int"
+      ],
+      "summary": "Advances pos each buffer, sums the active grains into one mono sample duplicated to both channels, and respawns any grain whose phase reaches 1."
+    },
+    {
+      "target": "method",
+      "type": "GrainProc",
+      "name": null,
+      "method": "StartGrain",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Resets a grain slot with a density-scaled negative pre-delay, a start near pos, speed derived from tune/grainsize, and volume gated by play."
+    }
+  ]
+}

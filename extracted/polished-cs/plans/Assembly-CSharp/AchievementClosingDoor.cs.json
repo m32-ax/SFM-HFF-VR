@@ -1,0 +1,30 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AchievementClosingDoor",
+      "name": "AchievementClosingDoor",
+      "summary": "HumanAPI node that detects a door closing through a trigger volume input and the speed of a ServoMotorNew."
+    },
+    {
+      "target": "field",
+      "type": "AchievementClosingDoor",
+      "name": "inTriggerVolume",
+      "summary": "Trigger-volume signal input, treated as active when its value reaches 0.5 or higher."
+    },
+    {
+      "target": "field",
+      "type": "AchievementClosingDoor",
+      "name": "speedThreshold",
+      "summary": "Minimum ServoMotorNew.Speed (default 2) that qualifies door motion as closing."
+    },
+    {
+      "target": "method",
+      "type": "AchievementClosingDoor",
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Checks the trigger-volume and motor-speed condition; its body only discards reads of motor.input.value and emits no signal."
+    }
+  ]
+}

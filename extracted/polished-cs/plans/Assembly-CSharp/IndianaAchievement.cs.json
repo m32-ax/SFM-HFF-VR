@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IndianaAchievement",
+      "name": "IndianaAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path-gated Aztec level achievement that awards Achievement.ACH_AZTEC_INDIANA via StatsAndAchievements when PathAchievementBase detects the player passing from entryCollider through zoneCollider to passCollider."
+    }
+  ]
+}

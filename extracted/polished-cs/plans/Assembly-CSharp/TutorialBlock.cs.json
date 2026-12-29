@@ -1,0 +1,71 @@
+{
+  "renames": [
+    {
+      "type": "TutorialBlock",
+      "method": "Hide",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "remainingDismissTime",
+      "line": 99
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TutorialBlock",
+      "name": "TutorialBlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collider tutorial volume that pushes localized instructions through SubtitleManager and completes or fails based on overridden player-activity checks."
+    },
+    {
+      "target": "field",
+      "type": "TutorialBlock",
+      "name": "dismissTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum time from displayStart before Hide clears the instruction immediately instead of scheduling a delayed dismiss."
+    },
+    {
+      "target": "field",
+      "type": "TutorialBlock",
+      "name": "displayStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time when the current instruction appeared, or -1f when no instruction is displayed."
+    },
+    {
+      "target": "field",
+      "type": "TutorialBlock",
+      "name": "oldText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last instruction string written to SubtitleManager, used to detect localization changes in RefreshTextOnAllBlocks."
+    },
+    {
+      "target": "field",
+      "type": "TutorialBlock",
+      "name": "leaveTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time of the player\u0027s last exit, used to ignore re-entries within 0.5 seconds in OnTriggerEnter."
+    },
+    {
+      "target": "method",
+      "type": "TutorialBlock",
+      "name": null,
+      "method": "RefreshTextOnAllBlocks",
+      "parameterTypes": [],
+      "summary": "Replaces the active instruction text for displayed blocks when the localized tutorial text changes and still matches the cached string."
+    },
+    {
+      "target": "method",
+      "type": "TutorialBlock",
+      "name": null,
+      "method": "OnFail",
+      "parameterTypes": [],
+      "summary": "Shows the instruction when the block is enabled and no instruction is currently on screen."
+    }
+  ]
+}

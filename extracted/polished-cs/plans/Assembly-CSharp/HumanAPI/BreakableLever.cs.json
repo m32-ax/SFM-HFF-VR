@@ -1,0 +1,108 @@
+{
+  "renames": [
+    {
+      "type": "BreakableLever",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 80
+    },
+    {
+      "type": "BreakableLever",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 80
+    },
+    {
+      "type": "BreakableLever",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 101
+    },
+    {
+      "type": "BreakableLever",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 101
+    },
+    {
+      "type": "BreakableLever",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 106
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakableLever",
+      "name": "BreakableLever",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A Lever that permanently breaks its AngularJoint when the lever signal crosses \u002B/-0.75 in an enabled direction, syncing the jointCreated flag over the network via NetBoolEncoder."
+    },
+    {
+      "target": "method",
+      "type": "BreakableLever",
+      "name": null,
+      "method": "Break",
+      "parameterTypes": [],
+      "summary": "Destroys the main angular joint, resets CGShift on the attached body, and plays the configured break sounds."
+    },
+    {
+      "target": "method",
+      "type": "BreakableLever",
+      "name": null,
+      "method": "CheckSnap",
+      "parameterTypes": [
+        "float",
+        "bool"
+      ],
+      "summary": "Breaks the lever and emits -1 or 1 when the signal passes \u002B/-0.75 with breakNegative or breakPositive enabled; otherwise delegates snapping to Lever.CheckSnap."
+    },
+    {
+      "target": "method",
+      "type": "BreakableLever",
+      "name": null,
+      "method": "ApplyState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Recreates the angular joint via ResetState(0, 0) when restored by the network, or calls Break when it must be removed."
+    }
+  ]
+}

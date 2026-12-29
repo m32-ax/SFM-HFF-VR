@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AmbienceZoneTrigger",
+      "name": "AmbienceZoneTrigger",
+      "summary": "LevelObject that registers itself with AmbienceManager while the Player is inside its collider so the highest-priority zone's AmbienceMix plays."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceZoneTrigger",
+      "name": "priority",
+      "summary": "AmbienceManager.CalculateActiveZone picks the active zone with the greatest priority when colliders overlap."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceZoneTrigger",
+      "name": "transitionDuration",
+      "summary": "Fade duration in seconds passed to AmbienceMix.TransitionTo when this zone becomes the active mix."
+    }
+  ]
+}

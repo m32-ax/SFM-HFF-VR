@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetVector3Delta",
+      "name": "NetVector3Delta",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantized 3D position delta produced by NetVector3.Delta/NetVector3Encoder and applied by NetVector3.AddDelta, holding either signed offsets or absolute coordinates."
+    },
+    {
+      "target": "field",
+      "type": "NetVector3Delta",
+      "name": "isRelative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, x/y/z are signed offsets from the reference NetVector3; when false, they are absolute quantized coordinates that replace it."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3Delta",
+      "name": null,
+      "method": "Write",
+      "parameterTypes": [
+        "NetStream",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "summary": "Writes isRelative, then three components using NetStream\u0027s small/large variable-width encoding when relative or fixed bitfull widths when absolute."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3Delta",
+      "name": null,
+      "method": "Read",
+      "parameterTypes": [
+        "NetStream",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "summary": "Decodes the isRelative flag and the three components using the same bit widths as Write."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3Delta",
+      "name": null,
+      "method": "ToString",
+      "parameterTypes": [],
+      "summary": "Prints raw quantized integers alongside values dequantized with the default 500f range and 18-bit position quantization used by NetObject."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3Delta",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "summary": "Worst-case wire size is one isRelative flag bit plus three times the larger of bitfull and the small/large selector bit plus bitlarge."
+    }
+  ]
+}

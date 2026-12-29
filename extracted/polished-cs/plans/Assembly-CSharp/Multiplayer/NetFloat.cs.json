@@ -1,0 +1,291 @@
+{
+  "renames": [
+    {
+      "type": "NetFloat",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 36
+    },
+    {
+      "type": "NetFloat",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 36
+    },
+    {
+      "type": "NetFloat",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "previousValue",
+      "line": 38
+    },
+    {
+      "type": "NetFloat",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "targetValue",
+      "line": 39
+    },
+    {
+      "type": "NetFloat",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 43
+    },
+    {
+      "type": "NetFloat",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 43
+    },
+    {
+      "type": "NetFloat",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousValue",
+      "line": 45
+    },
+    {
+      "type": "NetFloat",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "targetValue",
+      "line": 46
+    },
+    {
+      "type": "NetFloat",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "valueDelta",
+      "line": 58
+    },
+    {
+      "type": "NetFloat",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "relativeDeltaLimit",
+      "line": 59
+    },
+    {
+      "type": "NetFloat",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 77
+    },
+    {
+      "type": "NetFloat",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousValue",
+      "line": 79
+    },
+    {
+      "type": "NetFloat",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "relativeDelta",
+      "line": 96
+    },
+    {
+      "type": "NetFloat",
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "headerBits",
+      "line": 104
+    },
+    {
+      "type": "NetFloat",
+      "method": "Quantize",
+      "parameterTypes": [
+        "float",
+        "float",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "maxMagnitude",
+      "line": 119
+    },
+    {
+      "type": "NetFloat",
+      "method": "Quantize",
+      "parameterTypes": [
+        "float",
+        "float",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "scaledValue",
+      "line": 120
+    },
+    {
+      "type": "NetFloat",
+      "method": "Dequantize",
+      "parameterTypes": [
+        "int",
+        "float",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "maxMagnitude",
+      "line": 134
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetFloat",
+      "name": "NetFloat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes floats into signed fullBits-bit integers over range and encodes changed values as compact relative or full-precision deltas in NetStream replication."
+    },
+    {
+      "target": "field",
+      "type": "NetFloat",
+      "name": "deltaSmall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit width of the small relative-delta tier; when equal to fullBits, deltas are written as full-precision values instead."
+    },
+    {
+      "target": "field",
+      "type": "NetFloat",
+      "name": "deltaLarge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit width of the wide relative-delta tier and the source of the 1 \u003C\u003C (deltaLarge - 1) threshold beyond which an absolute fullBits value is sent."
+    },
+    {
+      "target": "method",
+      "type": "NetFloat",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Writes a change flag followed by either a relative delta within the deltaLarge-derived limit or an absolute fullBits value with a fallback flag."
+    },
+    {
+      "target": "method",
+      "type": "NetFloat",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Reconstructs the quantized value from delta and previousState, defaulting the baseline to zero when previousState is null."
+    },
+    {
+      "target": "method",
+      "type": "NetFloat",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Returns the worst-case encoded delta length in bits, including the change flag and any width-selection flag."
+    },
+    {
+      "target": "method",
+      "type": "NetFloat",
+      "name": null,
+      "method": "Quantize",
+      "parameterTypes": [
+        "float",
+        "float",
+        "ushort"
+      ],
+      "summary": "Maps value over [-range, range] onto signed [-maxMagnitude, maxMagnitude) steps, clamping inputs outside that span."
+    }
+  ]
+}

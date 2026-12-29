@@ -1,0 +1,231 @@
+{
+  "renames": [
+    {
+      "type": "Game",
+      "method": "GetCurrentLevelName",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "levelName",
+      "line": 127
+    },
+    {
+      "type": "Game",
+      "method": "EnterCheckpoint",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldEnterCheckpoint",
+      "line": 331
+    },
+    {
+      "type": "Game",
+      "method": "EnterCheckpoint",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousCheckpointNumber",
+      "line": 353
+    },
+    {
+      "type": "Game",
+      "method": "EnterCheckpoint",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "previousSubObjectives",
+      "line": 354
+    },
+    {
+      "type": "Game",
+      "method": "GameIsCompleted",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "firstRemainingLevel",
+      "line": 527
+    },
+    {
+      "type": "Game",
+      "method": "GameIsCompleted",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "remainingLevelCount",
+      "line": 528
+    },
+    {
+      "type": "Game",
+      "method": "FixAssetBundleAudioMixerGroups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "audioSources",
+      "line": 651
+    },
+    {
+      "type": "Game",
+      "method": "FixAssetBundleAudioMixerGroups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "effectsGroups",
+      "line": 662
+    },
+    {
+      "type": "Game",
+      "method": "FixAssetBundleAudioMixerGroups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array3",
+      "new": "sourcesToRemap",
+      "line": 663
+    },
+    {
+      "type": "Game",
+      "method": "FixAssetBundleAudioMixerGroups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array4",
+      "new": "matchingGroups",
+      "line": 672
+    },
+    {
+      "type": "Game",
+      "method": "LoadLevel",
+      "parameterTypes": [
+        "string",
+        "ulong",
+        "int",
+        "int",
+        "Action",
+        "WorkshopItemSource"
+      ],
+      "kind": "parameter",
+      "old": "l",
+      "new": "levelMetadata",
+      "line": 708
+    },
+    {
+      "type": "Game",
+      "method": "LoadLevel",
+      "parameterTypes": [
+        "string",
+        "ulong",
+        "int",
+        "int",
+        "Action",
+        "WorkshopItemSource"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "sceneName",
+      "line": 730
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Game",
+      "name": "Game",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central session controller owning level/checkpoint state, save progression, pause flow, and level bundle loading for callers such as Multiplayer.App and PauseMenu."
+    },
+    {
+      "target": "field",
+      "type": "Game",
+      "name": "currentCheckpointSubObjectives",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bitmask of completed sub-objectives at currentCheckpointNumber; EnterCheckpoint sets bit (subObjectives - 1)."
+    },
+    {
+      "target": "field",
+      "type": "Game",
+      "name": "workshopLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Metadata for the active Workshop level, whose dataPath is passed to FileTools.LoadBundle when loading its asset bundle."
+    },
+    {
+      "target": "field",
+      "type": "Game",
+      "name": "multiplayerLobbyLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop ID of the loaded lobby bundle; lobby audio mixer remapping only runs when this ID exceeds 16."
+    },
+    {
+      "target": "field",
+      "type": "Game",
+      "name": "RESETLEVELKEY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel checkpoint value (-666) that makes EnterCheckpoint reset progress to checkpoint 0."
+    },
+    {
+      "target": "method",
+      "type": "Game",
+      "name": null,
+      "method": "EnterCheckpoint",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Persists checkpoint and sub-objective progress via GameSave on local play and forwards it to NetSceneManager when running as server."
+    },
+    {
+      "target": "method",
+      "type": "Game",
+      "name": null,
+      "method": "GameIsCompleted",
+      "parameterTypes": [],
+      "summary": "Returns true when the current level is the last campaign level or when no remaining DLC levels are available."
+    },
+    {
+      "target": "method",
+      "type": "Game",
+      "name": null,
+      "method": "FixAssetBundleAudioMixerGroups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Rebinds all non-player AudioSources to matching groups in GameAudio.mainMixer, falling back to the \u0027Effects\u0027 group."
+    },
+    {
+      "target": "method",
+      "type": "Game",
+      "name": null,
+      "method": "LoadLevel",
+      "parameterTypes": [
+        "string",
+        "ulong",
+        "int",
+        "int",
+        "Action",
+        "WorkshopItemSource"
+      ],
+      "summary": "Coroutine that loads a built-in, EditorPick, or Workshop level and checkpoint, restores the level state, and invokes onComplete."
+    }
+  ]
+}

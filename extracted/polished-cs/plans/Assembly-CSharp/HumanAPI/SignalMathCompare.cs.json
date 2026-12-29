@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "SignalMathCompare",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "comparisonResult",
+      "line": 32
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathCompare",
+      "name": "SignalMathCompare",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that evaluates the configured comparison between in1.value and in2.value and emits complementary 1/0 results on output and invertedOutput."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathCompare",
+      "name": "operation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the comparison operator; the *Approx variants use Mathf.Approximately rather than exact float equality."
+    }
+  ]
+}

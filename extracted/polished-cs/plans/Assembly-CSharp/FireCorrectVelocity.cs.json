@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FireCorrectVelocity",
+      "name": "FireCorrectVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Launches its Rigidbody along transform.forward at speed while clearing angularVelocity, used when a projectile\u0027s physics-driven spin must not affect its flight."
+    }
+  ]
+}

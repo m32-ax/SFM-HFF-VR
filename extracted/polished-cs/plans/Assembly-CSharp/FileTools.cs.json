@@ -1,0 +1,511 @@
+{
+  "renames": [
+    {
+      "type": "FileTools",
+      "method": "ChangeExtension",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "dotIndex",
+      "line": 43
+    },
+    {
+      "type": "FileTools",
+      "method": "ChangeFilename",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "separatorIndex",
+      "line": 53
+    },
+    {
+      "type": "FileTools",
+      "method": "ChangeDirectory",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "separatorIndex",
+      "line": 63
+    },
+    {
+      "type": "FileTools",
+      "method": "GetTempDirectory",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "candidatePath",
+      "line": 77
+    },
+    {
+      "type": "FileTools",
+      "method": "GetDirectory",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "separatorIndex",
+      "line": 104
+    },
+    {
+      "type": "FileTools",
+      "method": "Copy",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "sourceBytes",
+      "line": 114
+    },
+    {
+      "type": "FileTools",
+      "method": "ReadAllBytes",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 144
+    },
+    {
+      "type": "FileTools",
+      "method": "ReadAllText",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 158
+    },
+    {
+      "type": "FileTools",
+      "method": "TestExists",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 172
+    },
+    {
+      "type": "FileTools",
+      "method": "WriteAllBytes",
+      "parameterTypes": [
+        "string",
+        "byte[]",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 234
+    },
+    {
+      "type": "FileTools",
+      "method": "WriteAllText",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "contents",
+      "line": 257
+    },
+    {
+      "type": "FileTools",
+      "method": "WriteAllText",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 259
+    },
+    {
+      "type": "FileTools",
+      "method": "ReadJson",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "json",
+      "line": 284
+    },
+    {
+      "type": "FileTools",
+      "method": "DeleteFile",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 306
+    },
+    {
+      "type": "FileTools",
+      "method": "LoadBundle",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 331
+    },
+    {
+      "type": "FileTools",
+      "method": "ReadTexture",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 345
+    },
+    {
+      "type": "FileTools",
+      "method": "ListDirectories",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 383
+    },
+    {
+      "type": "FileTools",
+      "method": "ListFiles",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 397
+    },
+    {
+      "type": "FileTools",
+      "method": "ToLocalPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathParts",
+      "line": 411
+    },
+    {
+      "type": "FileTools",
+      "method": "ToWorkshopPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "separatorIndex",
+      "line": 440
+    },
+    {
+      "type": "FileTools",
+      "method": "ToWorkshopPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "publishedFileId",
+      "line": 441
+    },
+    {
+      "type": "FileTools",
+      "method": "ReadPersistentBytes",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "fileBytes",
+      "line": 473
+    },
+    {
+      "type": "FileTools",
+      "method": "ReadPersistentText",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "fileBytes",
+      "line": 486
+    },
+    {
+      "type": "FileTools",
+      "method": "WritePersistentText",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "contents",
+      "line": 509
+    },
+    {
+      "type": "FileTools",
+      "method": "WriteLocalText",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "contents",
+      "line": 582
+    },
+    {
+      "type": "FileTools",
+      "method": "Lazy_ToInt",
+      "parameterTypes": [
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "byte0",
+      "line": 628
+    },
+    {
+      "type": "FileTools",
+      "method": "Lazy_ToInt",
+      "parameterTypes": [
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "b2",
+      "new": "byte1",
+      "line": 629
+    },
+    {
+      "type": "FileTools",
+      "method": "Lazy_ToInt",
+      "parameterTypes": [
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "b3",
+      "new": "byte2",
+      "line": 630
+    },
+    {
+      "type": "FileTools",
+      "method": "Lazy_ToInt",
+      "parameterTypes": [
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "b4",
+      "new": "byte3",
+      "line": 631
+    },
+    {
+      "type": "FileTools",
+      "method": "NativeTextureDecodeHeader",
+      "parameterTypes": [
+        "NativeTextureHeader",
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "availableImageBytes",
+      "line": 646
+    },
+    {
+      "type": "FileTools",
+      "method": "NativeTextureEncode",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "imageSize",
+      "line": 674
+    },
+    {
+      "type": "FileTools",
+      "method": "NativeTextureEncode",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "headerSize",
+      "line": 675
+    },
+    {
+      "type": "FileTools",
+      "method": "NativeTextureEncode",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "encodedData",
+      "line": 676
+    },
+    {
+      "type": "FileTools",
+      "method": "NativeTextureDecode",
+      "parameterTypes": [
+        "byte[]",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "imageBytes",
+      "line": 693
+    },
+    {
+      "type": "FileTools",
+      "method": "ListPersistentDirectories",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "directories",
+      "line": 780
+    },
+    {
+      "type": "FileTools",
+      "method": "ListPersistentDirectories",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "separatorIndex",
+      "line": 788
+    },
+    {
+      "type": "FileTools",
+      "method": "ListPersistentFiles",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "files",
+      "line": 811
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileTools",
+      "name": "FileTools",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Virtual file system utility routing pr:, lvl:, mdl:, ws:, and res: prefixed paths to Steam Cloud, local workshop folders, or Unity resources, plus rawx texture encoding."
+    },
+    {
+      "target": "field",
+      "type": "FileTools",
+      "name": "rawx_magicWord",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magic word identifying the custom 32-byte rawx header that precedes raw Texture2D pixel data."
+    },
+    {
+      "target": "method",
+      "type": "FileTools",
+      "name": null,
+      "method": "ToWorkshopPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a ws:\u003CpublishedFileId\u003E[/\u003CrelativePath\u003E] virtual path via SteamUGC.GetItemInstallInfo, caching the install folder in PlayerPrefs when unavailable."
+    },
+    {
+      "target": "method",
+      "type": "FileTools",
+      "name": null,
+      "method": "ReadTexture",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "summary": "Sets isAsset=true only for res: textures served from HFFResources so consumers such as RagdollTexture avoid destroying shared assets."
+    },
+    {
+      "target": "method",
+      "type": "FileTools",
+      "name": null,
+      "method": "NativeTextureDecodeHeader",
+      "parameterTypes": [
+        "NativeTextureHeader",
+        "byte[]"
+      ],
+      "summary": "Checks the rawx magic word and verifies that the declared imageSize fits the payload after the 32-byte header."
+    },
+    {
+      "target": "method",
+      "type": "FileTools",
+      "name": null,
+      "method": "NativeTextureEncode",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "summary": "Prepends a 32-byte rawx header holding the magic word, width, height, TextureFormat, and raw pixel byte count to tex.GetRawTextureData()."
+    },
+    {
+      "target": "method",
+      "type": "FileTools",
+      "name": null,
+      "method": "ListPersistentDirectories",
+      "parameterTypes": [
+        "string",
+        "string",
+        "bool"
+      ],
+      "summary": "Derives unique immediate child folder names from Steam Remote Storage file paths under the requested prefix and returns them as pr: paths."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "renames": [
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isGrabbedByPlayer",
+      "line": 101
+    },
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isStoodOn",
+      "line": 102
+    },
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ballHeightOffset",
+      "line": 113
+    },
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 274
+    },
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 274
+    },
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 280
+    },
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 280
+    },
+    {
+      "type": "SignalScriptCrumblingFloorWS1",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 287
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": "SignalScriptCrumblingFloorWS1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Configurable-joint platform whose stand/hang health degrades under players until its joints break, firing leftJointBroken/rightJointBroken and replicating joint presence via INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": "axis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Longest axis of the BoxCollider, scaled by its length, along which the two joints are placed at -axis/3 and \u002Baxis/3."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": "moved",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latches the one-time loosening of the lower joint once either health falls below 0.5, before full destruction at zero."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": "brokenCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts OnJointBreak callbacks so the first callback breaks one joint and the next callback clears any remaining joints."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Skips simulation during replay or on clients, drains stand/hang health under occupancy, and ignores standing contact while the ragdoll ball is between -0.3 and 0.2 above the platform."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes left-joint and right-joint existence as two bools through NetBoolEncoder for INetBehavior replication."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Joint presence is a discrete bool, so NetBoolEncoder ignores previousState and mix and applies only targetState."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptCrumblingFloorWS1",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Restores full stand/hang health and spawn transform/velocity, then destroys and recreates both configurable joints."
+    }
+  ]
+}

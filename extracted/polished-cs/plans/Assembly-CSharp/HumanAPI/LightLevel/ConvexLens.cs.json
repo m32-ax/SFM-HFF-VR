@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "ConvexLens",
+      "method": "GetDirection",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "beamDirection",
+      "line": 18
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConvexLens",
+      "name": "ConvexLens",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A MirrorReflection that spawns LightBeamConvex beams along the lens axis using focalLength to shape the output cone."
+    },
+    {
+      "target": "field",
+      "type": "ConvexLens",
+      "name": "focalLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Copied onto each pooled LightBeamConvex, where it controls cone vertex convergence in UpdateCone."
+    },
+    {
+      "target": "method",
+      "type": "ConvexLens",
+      "name": null,
+      "method": "GetDirection",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "summary": "Flips the lens axis to match the incoming beam\u0027s travel direction so the convex beam always exits forward."
+    }
+  ]
+}

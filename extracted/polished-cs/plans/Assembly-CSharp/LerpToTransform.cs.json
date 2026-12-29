@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpToTransform",
+      "name": "LerpToTransform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Moves objectToLerp\u0027s position toward destinationTransform.position in FixedUpdate once BeginLerp starts the timed interpolation."
+    },
+    {
+      "target": "field",
+      "type": "LerpToTransform",
+      "name": "lerpTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds over which the position interpolation completes."
+    },
+    {
+      "target": "field",
+      "type": "LerpToTransform",
+      "name": "t",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interpolation progress; initialized above 1 so no movement occurs until BeginLerp resets it to 0."
+    }
+  ]
+}

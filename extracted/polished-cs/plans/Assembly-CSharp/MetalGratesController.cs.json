@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "MetalGratesController",
+      "method": "AddRock",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "allQuotasMet",
+      "line": 27
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MetalGratesController",
+      "name": "MetalGratesController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks per-rock-type quotas reported by RockSensor and opens all child MetalGrates once every quota is filled; IReset restores the closed state."
+    },
+    {
+      "target": "field",
+      "type": "MetalGratesController",
+      "name": "rockTypeMax",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Required rock count per type, indexed by the rock type index that RockSensor derives from the RockType enum name."
+    },
+    {
+      "target": "method",
+      "type": "MetalGratesController",
+      "name": null,
+      "method": "AddRock",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Increments the counter for the given rock type and opens the grates when all rock type counters have reached their configured maximums."
+    },
+    {
+      "target": "method",
+      "type": "MetalGratesController",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears all rock counters and resets every child MetalGrate to its closed hinge limits and mass."
+    }
+  ]
+}

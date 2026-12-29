@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "FPSWalkerEnhanced",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "diagonalSpeedScale",
+      "line": 72
+    },
+    {
+      "type": "FPSWalkerEnhanced",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "onSteepSlope",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FPSWalkerEnhanced",
+      "name": "FPSWalkerEnhanced",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CharacterController-driven first-person walker handling walking/running, jumping, slope sliding, air control, and fall-distance reporting."
+    },
+    {
+      "target": "field",
+      "type": "FPSWalkerEnhanced",
+      "name": "antiBumpFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Small downward velocity bias applied while grounded so the controller stays in contact with the floor instead of catching on slight bumps."
+    },
+    {
+      "target": "field",
+      "type": "FPSWalkerEnhanced",
+      "name": "antiBunnyHopFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum number of FixedUpdate ticks without the Jump button before another jump is allowed."
+    },
+    {
+      "target": "field",
+      "type": "FPSWalkerEnhanced",
+      "name": "fallStartLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Height at which the character left the ground, used with fallingDamageThreshold to measure fall distance on landing."
+    },
+    {
+      "target": "method",
+      "type": "FPSWalkerEnhanced",
+      "name": null,
+      "method": "FallingDamageAlert",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Reports a landing that exceeded fallingDamageThreshold by printing the fall distance; it does not subtract health."
+    }
+  ]
+}

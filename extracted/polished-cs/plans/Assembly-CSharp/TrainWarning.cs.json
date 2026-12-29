@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TrainWarning",
+      "name": "TrainWarning",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a networked warning beep when a player enters the train trigger while the train gearbox is in a forward gear, throttled by a cooldown and suppressed for clients and replay playback."
+    },
+    {
+      "target": "field",
+      "type": "TrainWarning",
+      "name": "cooldown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum seconds between warning beeps (default 3), counted down each fixed timestep in timeToCool."
+    },
+    {
+      "target": "field",
+      "type": "TrainWarning",
+      "name": "evtBeep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event ID registered for OnBeep in Awake and broadcast with BeginEvent/EndEvent to reproduce the beep on remote peers."
+    },
+    {
+      "target": "method",
+      "type": "TrainWarning",
+      "name": null,
+      "method": "OnBeep",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Plays the one-shot warning sound, invoked both by NetIdentity\u0027s event dispatcher and directly by the host on trigger."
+    },
+    {
+      "target": "method",
+      "type": "TrainWarning",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "On the non-client host outside replay, fires the replicated beep when a Player collider enters with trainGearbox.gear \u003E 0 and the cooldown expired."
+    }
+  ]
+}

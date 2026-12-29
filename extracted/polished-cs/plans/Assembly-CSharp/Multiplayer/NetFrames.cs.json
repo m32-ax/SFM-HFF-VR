@@ -1,0 +1,144 @@
+{
+  "renames": [
+    {
+      "type": "NetFrames",
+      "method": "PushState",
+      "parameterTypes": [
+        "int",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "insertIndex",
+      "line": 36
+    },
+    {
+      "type": "NetFrames",
+      "method": "LimitHistory",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "maxHistoryFrames",
+      "line": 59
+    },
+    {
+      "type": "NetFrames",
+      "method": "TestForState",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "high",
+      "line": 94
+    },
+    {
+      "type": "NetFrames",
+      "method": "TestForState",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "low",
+      "line": 113
+    },
+    {
+      "type": "NetFrames",
+      "method": "TestForState",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "midIndex",
+      "line": 116
+    },
+    {
+      "type": "NetFrames",
+      "method": "GetState",
+      "parameterTypes": [
+        "int",
+        "float",
+        "int",
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "frameIndex",
+      "line": 145
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetFrames",
+      "name": "NetFrames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores frameId-ordered state and event streams for a NetScope or ReplayRecorder, guarded by framesLock."
+    },
+    {
+      "target": "field",
+      "type": "NetFrames",
+      "name": "framesLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Acquired by NetScope and ReplayRecorder around every access to frameQueue and eventQueue."
+    },
+    {
+      "target": "field",
+      "type": "NetFrames",
+      "name": "AllowDiscontinuous",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set from NetScope.AllowSuspendCollect to let GetState snap across state gaps of at least 60 frames."
+    },
+    {
+      "target": "method",
+      "type": "NetFrames",
+      "name": null,
+      "method": "PushState",
+      "parameterTypes": [
+        "int",
+        "NetStream"
+      ],
+      "summary": "Inserts a state in ascending frameId order so TestForState can binary-search frameQueue."
+    },
+    {
+      "target": "method",
+      "type": "NetFrames",
+      "name": null,
+      "method": "LimitHistory",
+      "parameterTypes": [],
+      "summary": "Caps both queues at 1024 entries by releasing and dropping older frames."
+    },
+    {
+      "target": "method",
+      "type": "NetFrames",
+      "name": null,
+      "method": "TestForState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Binary-searches frameQueue for frameId and returns its index or -1; NetScope.OnReceiveDelta uses it to skip already-received deltas."
+    },
+    {
+      "target": "method",
+      "type": "NetFrames",
+      "name": null,
+      "method": "GetState",
+      "parameterTypes": [
+        "int",
+        "float",
+        "int",
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Allocates independent copies of the states bracketing frame \u002B fraction and returns their blend factor in mix."
+    }
+  ]
+}

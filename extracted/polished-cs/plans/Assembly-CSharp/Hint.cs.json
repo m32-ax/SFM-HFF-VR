@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Hint",
+      "name": "Hint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Host-only delayed hint controller that reveals a child HintRemote via NetBody.SetVisible/Respawn so its HintText state replicates to clients."
+    },
+    {
+      "target": "field",
+      "type": "Hint",
+      "name": "delay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown in seconds of GameState.PlayingLevel time before revealing the hint; Paused holds the timer and any other state aborts it."
+    },
+    {
+      "target": "field",
+      "type": "Hint",
+      "name": "activeHint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static reference to the currently scheduled hint so TriggerHint can cancel it before starting a new countdown."
+    },
+    {
+      "target": "field",
+      "type": "Hint",
+      "name": "wasActivated",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot guard set on trigger or stop; HintTriggerOff reads it to require prior activation before cancelling a hint."
+    },
+    {
+      "target": "method",
+      "type": "Hint",
+      "name": "StillValid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subclass hook checked after the delay to suppress the hint when its target puzzle object is already solved, shattered, or missing."
+    },
+    {
+      "target": "method",
+      "type": "Hint",
+      "name": "TriggerHint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On the host only, stops any active hint and starts this hint\u0027s countdown once."
+    }
+  ]
+}

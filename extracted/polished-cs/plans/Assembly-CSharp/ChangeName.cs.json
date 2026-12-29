@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChangeName",
+      "name": "ChangeName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renames the GameObject on Start to \u0022ActorNumber \u003COwnerActorNr\u003E\u0022 using the attached PhotonView so networked players can be identified by actor number."
+    }
+  ]
+}

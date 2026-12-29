@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "Dialogs",
+      "method": "T",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "localizedText",
+      "line": 99
+    },
+    {
+      "type": "Dialogs",
+      "method": "ErrorToString",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "localizedError",
+      "line": 109
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Dialogs",
+      "name": "Dialogs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Centralizes localized progress overlays and multiplayer error menus shown by Multiplayer.App, lobby menus, and DialogOverlay."
+    },
+    {
+      "target": "method",
+      "type": "Dialogs",
+      "name": null,
+      "method": "T",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a ScriptLocalization key and falls back to the raw key when no translation exists."
+    },
+    {
+      "target": "method",
+      "type": "Dialogs",
+      "name": null,
+      "method": "ErrorToString",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Looks up a multiplayer error code under the MULTIPLAYER/ localization prefix, falling back to the untranslated error code."
+    }
+  ]
+}

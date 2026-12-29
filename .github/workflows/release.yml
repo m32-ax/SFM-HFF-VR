@@ -1,0 +1,83 @@
+name: Package Mods
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Optional SemVer override (default: exact v* tag or 0.0.0-g<short_sha>)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_type != 'tag' }}
+
+jobs:
+  package:
+    name: Build & Package VR + Flat Mods
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+        with:
+          driver: ${{ vars.BUILDX_DRIVER }}
+          endpoint: ${{ vars.BUILDX_ENDPOINT }}
+
+      - name: Build and package all 12 mod artifacts
+        id: pack
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          version_args=()
+          if [[ -n "$INPUT_VERSION" ]]; then
+            version_args+=(--version "$INPUT_VERSION")
+          fi
+          ver="$(./mods/package-release.sh --print-version "${version_args[@]}")"
+          ./mods/package-release.sh --out-dir mods/output/release --version "$ver"
+          echo "version=$ver" >> "$GITHUB_OUTPUT"
+
+      - name: Upload all 12 mod archives + SHA256SUMS.txt
+        uses: actions/upload-artifact@v4
+        with:
+          name: hff-mods-${{ steps.pack.outputs.version }}
+          path: mods/output/release/*
+          if-no-files-found: error
+
+      - name: Create or update draft GitHub Release for tag (User-All-In-One bundles only)
+        if: github.event_name == 'push' && github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MOD_VER: ${{ steps.pack.outputs.version }}
+        run: |
+          vr_zip="mods/output/release/VR-User-All-In-One-${MOD_VER}.zip"
+          flat_zip="mods/output/release/Flat-User-All-In-One-${MOD_VER}.zip"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" --clobber "$vr_zip" "$flat_zip"
+          else
+            extra_args=()
+            if [[ "$MOD_VER" == *-* ]]; then
+              extra_args+=(--prerelease)
+            fi
+            gh release create "$GITHUB_REF_NAME" \
+              --draft \
+              --verify-tag \
+              --title "$GITHUB_REF_NAME" \
+              --generate-notes \
+              "${extra_args[@]}" \
+              "$vr_zip" \
+              "$flat_zip"
+          fi

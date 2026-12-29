@@ -1,0 +1,87 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalHitTransLimit",
+      "name": "SignalHitTransLimit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI signal node that raises limitReached when the selected local-position axis reaches targetPosition after beginChecking enables the check."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitTransLimit",
+      "name": "limitReached",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeOutput set to 1 when the position matches targetPosition and reset to 0 on checked frames where it does not."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitTransLimit",
+      "name": "beginChecking",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeInput whose value above 0.5 starts per-frame position checks in Process."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitTransLimit",
+      "name": "translationAmount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized movement-amount setting unused by the runtime check, which relies on targetPosition instead."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitTransLimit",
+      "name": "targetPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Configured offset that Start replaces with the rounded absolute local-position coordinate to compare against."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitTransLimit",
+      "name": "checkSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active-check flag set by Process and cleared in FireoffSignal when onceOnly is true."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitTransLimit",
+      "name": "onceOnly",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, checking stops after the first limit signal; otherwise limitReached is re-evaluated every frame."
+    },
+    {
+      "target": "method",
+      "type": "SignalHitTransLimit",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Converts the configured targetPosition offset into an absolute target using the initial selected local-position axis rounded to two decimals."
+    },
+    {
+      "target": "method",
+      "type": "SignalHitTransLimit",
+      "name": null,
+      "method": "Round2Decilamls",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Rounds sampled positions and the target to two decimals so exact float equality is reliable when detecting the limit."
+    },
+    {
+      "target": "method",
+      "type": "SignalHitTransLimit",
+      "name": null,
+      "method": "calcPositionSetting",
+      "parameterTypes": [],
+      "summary": "Samples transform.localPosition on the enabled x/y/z axis into currentPosition; later flags take precedence if multiple axes are selected."
+    }
+  ]
+}

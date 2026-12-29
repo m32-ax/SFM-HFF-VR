@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "NetDebugStats",
+      "method": "SetDebugString_VoiceChat",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "str",
+      "new": "debugString",
+      "line": 70
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetDebugStats",
+      "name": "NetDebugStats",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static Photon traffic, queue, and ping counters whose one-second snapshot is formatted into m_debugString, with voice-chat diagnostics kept separately in m_debugStringVoiceChat."
+    },
+    {
+      "target": "method",
+      "type": "NetDebugStats",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Every full second, snapshots the accumulated counters into m_debugString and zeroes only the per-second traffic counters, leaving ping and queued-message gauges intact."
+    }
+  ]
+}

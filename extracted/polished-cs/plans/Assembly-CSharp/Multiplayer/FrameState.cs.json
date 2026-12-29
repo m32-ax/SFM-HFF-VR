@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FrameState",
+      "name": "FrameState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs a simulation frame ID with its ref-counted NetStream payload for the ordered state and event queues in NetFrames."
+    },
+    {
+      "target": "field",
+      "type": "FrameState",
+      "name": "stream",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owned reference to a pooled NetStream that NetFrames releases when this queued entry is dropped."
+    }
+  ]
+}

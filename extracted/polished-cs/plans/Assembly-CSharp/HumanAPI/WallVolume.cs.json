@@ -1,0 +1,335 @@
+{
+  "renames": [
+    {
+      "type": "WallVolume",
+      "method": "Resize",
+      "parameterTypes": [
+        "T[]",
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "buffer",
+      "line": 32
+    },
+    {
+      "type": "WallVolume",
+      "method": "Resize",
+      "parameterTypes": [
+        "T[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "currentCapacity",
+      "line": 34
+    },
+    {
+      "type": "WallVolume",
+      "method": "Resize",
+      "parameterTypes": [
+        "T[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "capacity",
+      "line": 35
+    },
+    {
+      "type": "WallVolume",
+      "method": "FillMesh",
+      "parameterTypes": [
+        "Mesh",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "cornerOrigin",
+      "line": 66
+    },
+    {
+      "type": "WallVolume",
+      "method": "FillMesh",
+      "parameterTypes": [
+        "Mesh",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "faceNormal",
+      "line": 67
+    },
+    {
+      "type": "WallVolume",
+      "method": "FillMesh",
+      "parameterTypes": [
+        "Mesh",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "quadUpAxis",
+      "line": 68
+    },
+    {
+      "type": "WallVolume",
+      "method": "FillMesh",
+      "parameterTypes": [
+        "Mesh",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "quadRightAxis",
+      "line": 69
+    },
+    {
+      "type": "WallVolume",
+      "method": "IsOpen",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "WallVolumeOrientaion"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isOpen",
+      "line": 139
+    },
+    {
+      "type": "WallVolume",
+      "method": "IsOpen",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "WallVolumeOrientaion"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "i",
+      "line": 144
+    },
+    {
+      "type": "WallVolume",
+      "method": "IsOpen",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "WallVolumeOrientaion"
+      ],
+      "kind": "local",
+      "old": "n",
+      "new": "i",
+      "line": 155
+    },
+    {
+      "type": "WallVolume",
+      "method": "IsOpen",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "WallVolumeOrientaion"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "i",
+      "line": 177
+    },
+    {
+      "type": "WallVolume",
+      "method": "AddVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "j",
+      "line": 246
+    },
+    {
+      "type": "WallVolume",
+      "method": "AddVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "i",
+      "line": 258
+    },
+    {
+      "type": "WallVolume",
+      "method": "AddVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "n",
+      "new": "j",
+      "line": 260
+    },
+    {
+      "type": "WallVolume",
+      "method": "RemoveVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "j",
+      "line": 293
+    },
+    {
+      "type": "WallVolume",
+      "method": "RemoveVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "i",
+      "line": 305
+    },
+    {
+      "type": "WallVolume",
+      "method": "RemoveVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "n",
+      "new": "j",
+      "line": 307
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WallVolume",
+      "name": "WallVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maintains a voxel-grid wall as a list of exposed WallVolumeFace quads and rebuilds the attached Mesh from them."
+    },
+    {
+      "target": "field",
+      "type": "WallVolume",
+      "name": "gridSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space size of one voxel cell used to scale face grid coordinates into mesh vertices."
+    },
+    {
+      "target": "field",
+      "type": "WallVolume",
+      "name": "faces",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exposed voxel faces whose counts along a direction determine whether AddVoxel and RemoveVoxel emit new quads."
+    },
+    {
+      "target": "method",
+      "type": "WallVolume",
+      "name": null,
+      "method": "Resize",
+      "parameterTypes": [
+        "T[]",
+        "int",
+        "int"
+      ],
+      "summary": "Resizes a reusable static buffer by powers of two to hold desiredSize elements while keeping at least minSize capacity."
+    },
+    {
+      "target": "method",
+      "type": "WallVolume",
+      "name": null,
+      "method": "FillMesh",
+      "parameterTypes": [
+        "Mesh",
+        "bool"
+      ],
+      "summary": "Writes vertices, normals, and triangles from faces into the Mesh, using exact-sized arrays when forceExact is true and reusable buffers otherwise."
+    },
+    {
+      "target": "method",
+      "type": "WallVolume",
+      "name": null,
+      "method": "IsOpen",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "WallVolumeOrientaion"
+      ],
+      "summary": "Returns true when an odd number of faces lie further along orientation from this cell, meaning the opposing face parity already cancels out."
+    },
+    {
+      "target": "method",
+      "type": "WallVolume",
+      "name": null,
+      "method": "AddVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "summary": "Clears the brush box and adds the outer faces of its filled cells where IsOpen reports no canceling face."
+    },
+    {
+      "target": "method",
+      "type": "WallVolume",
+      "name": null,
+      "method": "RemoveVoxel",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "summary": "Clears the brush box and adds the newly exposed inward-facing quads of neighbors adjacent to the carved cells."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "renames": [
+    {
+      "type": "HFFResources",
+      "method": "GetName",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lastSeparatorIndex",
+      "line": 129
+    },
+    {
+      "type": "HFFResources",
+      "method": "FindTextureResource",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "levelImageName",
+      "line": 141
+    },
+    {
+      "type": "HFFResources",
+      "method": "FindTextureResource",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "b2",
+      "new": "lobbyImageName",
+      "line": 152
+    },
+    {
+      "type": "HFFResources",
+      "method": "FindTextureResource",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "skinTextureName",
+      "line": 163
+    },
+    {
+      "type": "HFFResources",
+      "method": "FindTextureResource",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "pixelCount",
+      "line": 168
+    },
+    {
+      "type": "HFFResources",
+      "method": "FindTextureResource",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "rgbSum",
+      "line": 172
+    },
+    {
+      "type": "HFFResources",
+      "method": "GetVideoSrt",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "srtAssetName",
+      "line": 201
+    },
+    {
+      "type": "HFFResources",
+      "method": "GetVideoThumb",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "thumbAssetName",
+      "line": 207
+    },
+    {
+      "type": "HFFResources",
+      "method": "GetMusicTrack",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "trackName",
+      "line": 213
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HFFResources",
+      "name": "HFFResources",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour that asynchronously loads built-in assets and resolves resource paths by name for consumers such as RagdollTexture, VideoLogMenu, MusicManager, and FileTools."
+    },
+    {
+      "target": "field",
+      "type": "HFFResources",
+      "name": "skinMasksProcessed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resource paths whose ARGB4444 skin mask has already been converted into an alpha-channel mask, so conversion runs only once per path."
+    },
+    {
+      "target": "method",
+      "type": "HFFResources",
+      "name": null,
+      "method": "FindTextureResource",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves level, lobby, and skin texture paths case-insensitively, and converts ARGB4444 skin masks into alpha-channel masks on first lookup."
+    },
+    {
+      "target": "method",
+      "type": "HFFResources",
+      "name": null,
+      "method": "GetName",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Extracts the asset name following the last \u0027/\u0027 in a resource path, or returns the path unchanged if none is present."
+    }
+  ]
+}

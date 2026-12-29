@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroundVehicle",
+      "name": "GroundVehicle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resets a drivable vehicle\u0027s rigidbodies, child transforms, and angular joints when its NetBody respawns; GroundManager tracks instances of this component to accumulate drive distance."
+    },
+    {
+      "target": "field",
+      "type": "GroundVehicle",
+      "name": "transformsToReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Child transforms whose initial local position and rotation are snapshotted into the hidden ResetableTransform.pos/rot fields on enable and reapplied on respawn."
+    },
+    {
+      "target": "field",
+      "type": "GroundVehicle",
+      "name": "angularJointsToReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Joints whose lastKnownAngle is zeroed on respawn so AngularJoint.GetValue restarts \u00B1180-degree angle unwrapping from the initial pose."
+    },
+    {
+      "target": "method",
+      "type": "GroundVehicle",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Subscribes to netBody.m_respawnEvent and captures the initial local pose of every transform in transformsToReset."
+    },
+    {
+      "target": "method",
+      "type": "GroundVehicle",
+      "name": null,
+      "method": "OnRespawn",
+      "parameterTypes": [],
+      "summary": "Clears linear and angular velocity, restores snapshotted local poses, and resets joint angle history in response to a NetBody respawn."
+    }
+  ]
+}

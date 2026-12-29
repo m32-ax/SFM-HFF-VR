@@ -1,0 +1,192 @@
+{
+  "renames": [
+    {
+      "type": "CurvedUIInputModule",
+      "method": "SetupUnityXrControllers",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "xrControllers",
+      "line": 427
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "item",
+      "new": "hit",
+      "line": 447
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ProcessMove",
+      "parameterTypes": [
+        "PointerEventData",
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "hoveredObject",
+      "line": 517
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ProcessMove",
+      "parameterTypes": [
+        "PointerEventData",
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "parent2",
+      "new": "hoverParent",
+      "line": 548
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ProcessButton",
+      "parameterTypes": [
+        "MouseButtonEventData",
+        "PointerEventData"
+      ],
+      "kind": "local",
+      "old": "gameObject2",
+      "new": "pointerDownTarget",
+      "line": 576
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ProcessSelector",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "navigationDirection",
+      "line": 660
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ProcessSlider",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "navigationDirection",
+      "line": 691
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ProcessNavigation",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "navigationDirection",
+      "line": 723
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ProcessNavigation",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "hoveredObject",
+      "line": 728
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "ActiveNavigationDirection",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "navigateInput",
+      "line": 777
+    },
+    {
+      "type": "CurvedUIInputModule",
+      "method": "EnableInputModule",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "needsNewModule",
+      "line": 878
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CurvedUIInputModule",
+      "name": "CurvedUIInputModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton BaseInputModule that drives Curved UI pointer and navigation events from mouse, gaze, custom ray, or Unity XR controllers and yields to HumanVRController while paused."
+    },
+    {
+      "target": "field",
+      "type": "CurvedUIInputModule",
+      "name": "disableOtherInputModulesOnStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, EnableInputModule disables all sibling BaseInputModules on the EventSystem so this module owns UI input."
+    },
+    {
+      "target": "field",
+      "type": "CurvedUIInputModule",
+      "name": "navigationCooldown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unscaled-time throttle preventing more than one selector, slider, or focus navigation step per 0.15 seconds."
+    },
+    {
+      "target": "method",
+      "type": "CurvedUIInputModule",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Skips UI input while HumanVRController is paused; otherwise filters raycasts to the UIBUTTONS layer before dispatching pointer, drag, scroll, navigation, submit, slider, and selector events."
+    },
+    {
+      "target": "method",
+      "type": "CurvedUIInputModule",
+      "name": null,
+      "method": "ProcessSelector",
+      "parameterTypes": [],
+      "summary": "Cycles the selected MenuSelector\u0027s option with PrevValue or NextValue on left/right navigation, subject to navigationCooldown."
+    },
+    {
+      "target": "method",
+      "type": "CurvedUIInputModule",
+      "name": null,
+      "method": "ProcessSlider",
+      "parameterTypes": [],
+      "summary": "Shifts the selected Slider\u0027s value by the horizontal navigation direction, clamped to its minValue and maxValue."
+    },
+    {
+      "target": "method",
+      "type": "CurvedUIInputModule",
+      "name": null,
+      "method": "ProcessNavigation",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Defers to hovered Buttons for pointer clicks, otherwise focuses GetNextSelectableObject for the active navigation direction."
+    },
+    {
+      "target": "method",
+      "type": "CurvedUIInputModule",
+      "name": null,
+      "method": "ActiveNavigationDirection",
+      "parameterTypes": [],
+      "summary": "Converts the navigate InputAction Vector2 into a cardinal direction using a 0.5f axis threshold."
+    },
+    {
+      "target": "method",
+      "type": "CurvedUIInputModule",
+      "name": null,
+      "method": "EnableInputModule",
+      "parameterTypes": [],
+      "summary": "Finds an existing EventSystem input module of type T or adds one, optionally disabling every other BaseInputModule on that EventSystem."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/Water 2",
+  "slug": "Custom__Water_2",
+  "guid": "a1ab854133b1f86c6dca90b5af529ded",
+  "assetPath": "Assets/Shader/Custom_Water 2.shader",
+  "sourceSha256": "fe2912d2cd33d2c4eba84e6e04ca1b83be5abef22052f4cf7ee099919e798415",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:46:04.902Z"
+}

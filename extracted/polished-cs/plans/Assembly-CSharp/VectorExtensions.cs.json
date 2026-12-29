@@ -1,0 +1,286 @@
+{
+  "renames": [
+    {
+      "type": "VectorExtensions",
+      "method": "To3D",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "vector2",
+      "line": 5
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "To3D",
+      "parameterTypes": [
+        "Vector2",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "vector2",
+      "line": 10
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "ZeroY",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "vector",
+      "line": 15
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "InvertZ",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "vector",
+      "line": 20
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "SetY",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "vector",
+      "line": 25
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "SetX",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "vector",
+      "line": 30
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "SetZ",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "vector",
+      "line": 35
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "To2D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v3",
+      "new": "vector",
+      "line": 40
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "XZtoXY",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v3",
+      "new": "vector",
+      "line": 45
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "XYtoXZ",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v3",
+      "new": "vector",
+      "line": 50
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "Rotate",
+      "parameterTypes": [
+        "Vector2",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "p",
+      "new": "point",
+      "line": 55
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "Rotate",
+      "parameterTypes": [
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "cosAngle",
+      "line": 57
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "Rotate",
+      "parameterTypes": [
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sinAngle",
+      "line": 58
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "Rotate",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "p",
+      "new": "point",
+      "line": 62
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "RotateYCW90",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "p",
+      "new": "point",
+      "line": 67
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "RotateY",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "p",
+      "new": "point",
+      "line": 72
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "RotateY",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "cosAngle",
+      "line": 74
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "RotateY",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sinAngle",
+      "line": 75
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "RotateZCW90",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "p",
+      "new": "point",
+      "line": 79
+    },
+    {
+      "type": "VectorExtensions",
+      "method": "RotateCW90",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "p",
+      "new": "point",
+      "line": 84
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VectorExtensions",
+      "name": "VectorExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vector helpers treating Vector2 as coordinates on the XZ ground plane (Vector2.y maps to Vector3.z), plus component overrides and plane rotations."
+    },
+    {
+      "target": "method",
+      "type": "VectorExtensions",
+      "name": null,
+      "method": "To2D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Projects a 3D vector onto the XZ ground plane as a Vector2(x, z), discarding Y."
+    },
+    {
+      "target": "method",
+      "type": "VectorExtensions",
+      "name": null,
+      "method": "XZtoXY",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Rotates (x, y, z) to (x, z, -y), moving the XZ ground plane into XY; inverse of XYtoXZ."
+    },
+    {
+      "target": "method",
+      "type": "VectorExtensions",
+      "name": null,
+      "method": "RotateYCW90",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Quarter turn about Y mapping (x, y, z) to (z, y, -x), preserving height."
+    },
+    {
+      "target": "method",
+      "type": "VectorExtensions",
+      "name": null,
+      "method": "RotateZCW90",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Quarter turn in the XY plane mapping (x, y, z) to (y, -x, z), preserving Z."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanSegment",
+      "name": "HumanSegment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bundles the transform, physics collider, rigidbody, collision sensor, and bind data for one rigid body part of a Ragdoll."
+    },
+    {
+      "target": "field",
+      "type": "HumanSegment",
+      "name": "sensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CollisionSensor attached by Ragdoll per segment type; hand sensors are cross-linked through otherSide for grabbing, and foot sensors enable groundCheck."
+    },
+    {
+      "target": "field",
+      "type": "HumanSegment",
+      "name": "bindPose",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ragdoll-root-to-segment local transform captured at bind time and used by RagdollModel.BindBone to position cosmetic bones."
+    }
+  ]
+}

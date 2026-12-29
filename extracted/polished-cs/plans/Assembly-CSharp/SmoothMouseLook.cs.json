@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "SmoothMouseLook",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "i",
+      "line": 112
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SmoothMouseLook",
+      "name": "SmoothMouseLook",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smooths mouse-look input over a rolling sample window while the \u0022Look\u0022 button is held, applying pitch to transform.localRotation and yaw to transform.parent.localRotation."
+    },
+    {
+      "target": "field",
+      "type": "SmoothMouseLook",
+      "name": "frameCounter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rolling-average window threshold: when the buffered rotation sample count reaches this value the oldest sample is dropped, retaining at most frameCounter minus one samples."
+    },
+    {
+      "target": "field",
+      "type": "SmoothMouseLook",
+      "name": "parentOriginalRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent transform\u0027s local rotation captured in Start as the base for horizontal (yaw) look offsets."
+    },
+    {
+      "target": "method",
+      "type": "SmoothMouseLook",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Accumulates Mouse X/Y axes into frame-averaged rotation offsets and writes pitch to the camera and yaw to its parent, gated on the \u0022Look\u0022 input button."
+    },
+    {
+      "target": "method",
+      "type": "SmoothMouseLook",
+      "name": null,
+      "method": "ClampAngle",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Wraps accumulated rotation with modulo 360 before clamping it to the configured minimum and maximum angles."
+    }
+  ]
+}

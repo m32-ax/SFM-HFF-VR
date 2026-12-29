@@ -1,0 +1,81 @@
+{
+  "renames": [
+    {
+      "type": "ControlFromAngle",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "measuredAngle",
+      "line": 61
+    },
+    {
+      "type": "ControlFromAngle",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "deltaAngle",
+      "line": 69
+    },
+    {
+      "type": "ControlFromAngle",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "minValue",
+      "line": 83
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControlFromAngle",
+      "name": "ControlFromAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks transform rotation around a selected axis and emits a normalized control value through a NodeOutput and an optional IControllable target."
+    },
+    {
+      "target": "field",
+      "type": "ControlFromAngle",
+      "name": "rangeRotations",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of full 360-degree turns that span the output range (0..1, or -1..1 when allowNegative is set)."
+    },
+    {
+      "target": "field",
+      "type": "ControlFromAngle",
+      "name": "clampFullRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, reaching the output limit stops the rigidbody and clamps currentValue instead of wrapping it around."
+    },
+    {
+      "target": "field",
+      "type": "ControlFromAngle",
+      "name": "CalculateAngleCorrectly",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, measures the X axis with Atan2 of forward.y/forward.z instead of local Euler angles; Y and Z throw in this mode."
+    },
+    {
+      "target": "field",
+      "type": "ControlFromAngle",
+      "name": "justReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by ResetState on checkpoint 0 restart so the next FixedUpdate zeroes the output and resynchronizes currentAngle."
+    },
+    {
+      "target": "method",
+      "type": "ControlFromAngle",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Wraps the per-step signed angle change into [-180, 180] degrees, accumulates it into currentValue, and pushes the result to the target and NodeOutput."
+    }
+  ]
+}

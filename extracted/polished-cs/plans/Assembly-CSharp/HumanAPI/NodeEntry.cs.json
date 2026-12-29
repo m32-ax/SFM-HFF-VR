@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeEntry",
+      "name": "NodeEntry",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Execution-trigger output socket: only NodeExit can connect to it, and NodeExit.Execute routes through it to invoke the owning Node.Execute(entry)."
+    }
+  ]
+}

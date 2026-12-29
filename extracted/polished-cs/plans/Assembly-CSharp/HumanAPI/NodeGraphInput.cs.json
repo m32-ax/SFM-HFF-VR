@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeGraphInput",
+      "name": "NodeGraphInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable named socket pair for a NodeGraph input: NodeGraph copies input.value into inputSocket during Process()."
+    },
+    {
+      "target": "field",
+      "type": "NodeGraphInput",
+      "name": "inputSocket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Output-side mirror that broadcasts the value received on input to the enclosing graph via NodeOutput.SetValue()."
+    }
+  ]
+}

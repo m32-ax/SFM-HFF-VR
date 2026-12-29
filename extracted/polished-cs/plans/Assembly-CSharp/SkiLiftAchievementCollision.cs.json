@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkiLiftAchievementCollision",
+      "name": "SkiLiftAchievementCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards collision enter/exit of Human bodies to the assigned SkiLiftAchievement tracker so riding the ski lift can unlock ACH_ICE_TAKING_THE_PISTE."
+    }
+  ]
+}

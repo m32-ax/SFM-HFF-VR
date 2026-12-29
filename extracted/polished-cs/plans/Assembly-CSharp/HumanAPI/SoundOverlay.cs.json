@@ -1,0 +1,192 @@
+{
+  "renames": [
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "groupName",
+      "line": 53
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "groupExpanded",
+      "line": 58
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "soloActive",
+      "line": 89
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "baseVolume",
+      "line": 103
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "basePitch",
+      "line": 109
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "maxDistance",
+      "line": 115
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "lpStart",
+      "line": 122
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "lpPower",
+      "line": 128
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "falloffStart",
+      "line": 135
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "falloffPower",
+      "line": 141
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "spreadNear",
+      "line": 148
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num9",
+      "new": "spreadFar",
+      "line": 154
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "num10",
+      "new": "spatialNear",
+      "line": 161
+    },
+    {
+      "type": "SoundOverlay",
+      "method": "ShowSounds",
+      "parameterTypes": [
+        "SoundManager"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "hasSavedMasterState",
+      "line": 179
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundOverlay",
+      "name": "SoundOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IMGUI inspector for a SoundManager\u0027s groups and sound masters, exposing volume, pitch, attenuation, solo and master-state controls; hosted by AudioOverlay for the Level, Menu and Character sound sets."
+    },
+    {
+      "target": "field",
+      "type": "SoundOverlay",
+      "name": "type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which SoundManager singleton (Level, Menu or Character) AudioOverlay displays and saves."
+    },
+    {
+      "target": "field",
+      "type": "SoundOverlay",
+      "name": "expandedGroups",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Names of sound groups currently expanded in the scroll view, with unnamed groups stored as \u0022none\u0022."
+    },
+    {
+      "target": "field",
+      "type": "SoundOverlay",
+      "name": "clipboard",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized SoundState copied with C and pasted with V (parameters only) or S (including sample) through SoundManager.Deserialize."
+    }
+  ]
+}

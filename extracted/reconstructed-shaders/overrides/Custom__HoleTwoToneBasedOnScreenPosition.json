@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/HoleTwoToneBasedOnScreenPosition",
+  "slug": "Custom__HoleTwoToneBasedOnScreenPosition",
+  "guid": "8018fa61dc0762bd5b04ed9ca107fb93",
+  "assetPath": "Assets/Shader/Custom_HoleTwoToneBasedOnScreenPosition.shader",
+  "sourceSha256": "6e96db465063a9d2b89587dbf42bc1d8042e6f5790c8604397fee12d3000ac31",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:42:15.128Z"
+}

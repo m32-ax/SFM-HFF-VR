@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OverlookAchievement",
+      "name": "OverlookAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aztec level trigger volume that unlocks Achievement.ACH_AZTEC_OVERLOOK through StatsAndAchievements.UnlockAchievement when a collider tagged \u0022Player\u0022 enters it."
+    }
+  ]
+}

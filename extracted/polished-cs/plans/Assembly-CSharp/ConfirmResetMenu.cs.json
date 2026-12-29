@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfirmResetMenu",
+      "name": "ConfirmResetMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Confirmation screen for a reset action that returns to PlayMenu on back/cancel, with the confirm path still unimplemented."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmResetMenu",
+      "name": null,
+      "method": "ConfirmClick",
+      "parameterTypes": [],
+      "summary": "Gated by MenuSystem.CanInvoke to suppress rapid repeat input; currently throws NotImplementedException because the reset operation is unfinished."
+    }
+  ]
+}

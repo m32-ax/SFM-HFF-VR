@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationWebcamDoneMenu",
+      "name": "CustomizationWebcamDoneMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Confirmation menu reached after the webcam countdown completes, deciding whether to commit, cancel, or retake the projected paint stroke before returning to the paint menu."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationWebcamDoneMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Cancels the active PaintTool stroke, tears down the webcam stream, and returns to CustomizationPaintMenu with dontReload set so its paint state is preserved."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationWebcamDoneMenu",
+      "name": null,
+      "method": "AcceptClick",
+      "parameterTypes": [],
+      "summary": "Finalizes the active PaintTool stroke, tears down the webcam stream, and returns to CustomizationPaintMenu with dontReload set so its paint state is preserved."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationWebcamDoneMenu",
+      "name": null,
+      "method": "RetakeClick",
+      "parameterTypes": [],
+      "summary": "Returns to CustomizationWebcamMenu for another photo without ending the active paint stroke or tearing down the webcam stream."
+    }
+  ]
+}

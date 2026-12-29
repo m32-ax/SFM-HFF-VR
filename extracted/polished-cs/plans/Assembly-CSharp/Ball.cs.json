@@ -1,0 +1,71 @@
+{
+  "renames": [
+    {
+      "type": "Ball",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "liftScale",
+      "line": 83
+    },
+    {
+      "type": "Ball",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "leftHandForwardOffset",
+      "line": 99
+    },
+    {
+      "type": "Ball",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "rightHandForwardOffset",
+      "line": 100
+    },
+    {
+      "type": "Ball",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "horizontalImpulse",
+      "line": 105
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Ball",
+      "name": "Ball",
+      "summary": "Attached to the human's ball (pelvis) rigidbody, it converts collisions opposing walkDirection into upward lift impulses for stepping over obstacles and records recent upward impulses for jump forgiveness."
+    },
+    {
+      "target": "field",
+      "type": "Ball",
+      "name": "timeSinceLastNonzeroImpulse",
+      "summary": "Stores Time.time of the last upward collision impulse; LegMuscles treats a value within 0.2 seconds as ground contact when allowing a jump."
+    },
+    {
+      "target": "method",
+      "type": "Ball",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Detects step-like geometry or forward-grabbing hands to scale an upward lift impulse on the ball and distributes the reaction force through GroundManager."
+    }
+  ]
+}

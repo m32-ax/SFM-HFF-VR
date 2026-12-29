@@ -1,0 +1,105 @@
+{
+  "renames": [
+    {
+      "type": "RagdollPresetMetadata",
+      "method": "FormatCRC",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "crcHex",
+      "line": 131
+    },
+    {
+      "type": "RagdollPresetMetadata",
+      "method": "SerializePart",
+      "parameterTypes": [
+        "WorkshopItemType",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "partPngBytes",
+      "line": 141
+    },
+    {
+      "type": "RagdollPresetMetadata",
+      "method": "Serialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "metadataJson",
+      "line": 193
+    },
+    {
+      "type": "RagdollPresetMetadata",
+      "method": "LoadNetSkin",
+      "parameterTypes": [
+        "uint",
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "skinBytes",
+      "line": 253
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollPresetMetadata",
+      "name": "RagdollPresetMetadata",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop item metadata for a ragdoll skin that stores per-part model paths and colors and caches its serialized payload and MD5 hash for network skin synchronization."
+    },
+    {
+      "target": "field",
+      "type": "RagdollPresetMetadata",
+      "name": "md5",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached MD5 hash of GetSerialized() returned by GetCRC() and compared against remote players\u0027 skinCRC in CheckCRC()."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPresetMetadata",
+      "name": null,
+      "method": "FormatCRC",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "summary": "Formats a CRC hash as uppercase hex pairs, returning the sentinel \u0022(null)\u0022 when no hash is available."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPresetMetadata",
+      "name": null,
+      "method": "ResizePngToFitOnNetwork",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "summary": "Bilinearly downscales part PNGs larger than 512x512 to 512x512 for network transfer, falling back to the original bytes if loading or encoding fails."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPresetMetadata",
+      "name": null,
+      "method": "Serialize",
+      "parameterTypes": [],
+      "summary": "Writes the JSON metadata followed by a presence flag and length-prefixed PNG bytes for each of the four body parts into a pooled NetStream."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPresetMetadata",
+      "name": null,
+      "method": "LoadNetSkin",
+      "parameterTypes": [
+        "uint",
+        "string"
+      ],
+      "summary": "Loads a remote player\u0027s cached skin from persistentDataPath/net/\u003Clowercase id\u003E\u003ClocalCoopIndex\u003E and deserializes it for NetPlayer.SpawnPlayer()."
+    }
+  ]
+}

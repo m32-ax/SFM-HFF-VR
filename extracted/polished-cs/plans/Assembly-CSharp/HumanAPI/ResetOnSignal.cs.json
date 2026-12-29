@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetOnSignal",
+      "name": "ResetOnSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that, when its input signal exceeds 0.5, respawns IRespawnable components in its transform hierarchy with a vertical offset and resets IReset/IPostReset children to the active checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "ResetOnSignal",
+      "name": "height",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical distance in world units applied as Vector3.up * height when respawning IRespawnable components."
+    },
+    {
+      "target": "field",
+      "type": "ResetOnSignal",
+      "name": "input",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal socket whose value above 0.5 triggers the respawn and checkpoint-reset sequence."
+    },
+    {
+      "target": "method",
+      "type": "ResetOnSignal",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "On a signal above 0.5, respawns the transform hierarchy with the height offset, then resets IReset and IPostReset children using Game.instance\u0027s current checkpoint and sub-objectives."
+    },
+    {
+      "target": "method",
+      "type": "ResetOnSignal",
+      "name": null,
+      "method": "Respawn",
+      "parameterTypes": [
+        "Transform",
+        "Vector3"
+      ],
+      "summary": "Recursively passes the vertical offset to every IRespawnable on the given transform and its descendants."
+    }
+  ]
+}

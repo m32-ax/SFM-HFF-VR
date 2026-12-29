@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "ColorWheel",
+      "method": "ColorAtScreenPos",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "localPos",
+      "line": 63
+    },
+    {
+      "type": "ColorWheel",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "arg",
+      "new": "sampledColor",
+      "line": 79
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorWheel",
+      "name": "ColorWheel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Samples the wheel\u0027s RawImage texture under the cursor to preview and pick paint colors for CustomizationPaintMenu."
+    },
+    {
+      "target": "field",
+      "type": "ColorWheel",
+      "name": "isTransparent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when the sampled wheel pixel has alpha below 0.5, so CustomizationCameraController can ignore clicks on transparent wheel areas."
+    },
+    {
+      "target": "method",
+      "type": "ColorWheel",
+      "name": null,
+      "method": "ColorAtScreenPos",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "summary": "Maps a screen position into the wheel\u0027s local coordinates and samples the texture clamped to the 0-512 range, updating isTransparent from pixel alpha."
+    }
+  ]
+}

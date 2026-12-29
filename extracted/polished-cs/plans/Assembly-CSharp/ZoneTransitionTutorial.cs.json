@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ZoneTransitionTutorial",
+      "name": "ZoneTransitionTutorial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TutorialBlock completed via ZoneTransitionTarget when the player reaches the zone\u0027s exit trigger."
+    },
+    {
+      "target": "field",
+      "type": "ZoneTransitionTutorial",
+      "name": "maxTimeToTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum allowed delay between the last CheckInstantSuccess poll and OnTargetReached for the trigger hit to count."
+    },
+    {
+      "target": "field",
+      "type": "ZoneTransitionTutorial",
+      "name": "lastSeenInZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time of the most recent CheckInstantSuccess poll, used as the reference for maxTimeToTarget."
+    },
+    {
+      "target": "field",
+      "type": "ZoneTransitionTutorial",
+      "name": "targetReached",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latched success flag read by CheckInstantSuccess so the base TutorialBlock.Update calls OnSucceed."
+    },
+    {
+      "target": "method",
+      "type": "ZoneTransitionTutorial",
+      "name": "CheckInstantSuccess",
+      "method": null,
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Refreshes the timing reference on every Update poll and reports the latched target-reached state."
+    },
+    {
+      "target": "method",
+      "type": "ZoneTransitionTutorial",
+      "name": "OnTargetReached",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Invoked by ZoneTransitionTarget when the player enters the exit trigger; marks success if within maxTimeToTarget of the last poll."
+    },
+    {
+      "target": "method",
+      "type": "ZoneTransitionTutorial",
+      "name": "IsPlayerActivityMakingSense",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Always false, so base TutorialBlock activity checks count the player\u0027s time here as nonsense rather than meaningful progress."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StandaloneController",
+      "name": "StandaloneController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IInputDevice implementation stub with empty eButton/eAxis enums where only the 0.1f default dead zone and enum ID arrays are implemented and all other device queries throw NotImplementedException."
+    },
+    {
+      "target": "method",
+      "type": "StandaloneController",
+      "name": null,
+      "method": "AxisMapping",
+      "parameterTypes": [
+        "eAxis",
+        "eAxisDirection",
+        "float"
+      ],
+      "summary": "Builds an ActionMapping for a standalone eAxis ID whose axisTol becomes ActionMapping.AxisButtonTol for Controller\u0027s axis-to-button threshold."
+    },
+    {
+      "target": "method",
+      "type": "StandaloneController",
+      "name": null,
+      "method": "GetAxisDefaultDeadZone",
+      "parameterTypes": [],
+      "summary": "Returns the 0.1f dead zone that Controller assigns to every axis ID returned by GetAxisIDs when constructing a controller."
+    }
+  ]
+}

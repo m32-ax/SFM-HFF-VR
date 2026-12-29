@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorArrayStorage",
+      "name": "ColorArrayStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable wrapper holding a Color[] payload so Unity can serialize array values in StringColorArrayDictionary through SerializableDictionary\u003Cstring, Color[], ColorArrayStorage\u003E."
+    }
+  ]
+}

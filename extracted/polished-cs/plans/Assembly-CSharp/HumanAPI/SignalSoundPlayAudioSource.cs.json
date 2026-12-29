@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundPlayAudioSource",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isSignalActive",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundPlayAudioSource",
+      "name": "SignalSoundPlayAudioSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a serialized AudioSource on a rising 0.5-threshold edge of the input signal, subject to SignalManager.skipTransitions."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundPlayAudioSource",
+      "name": "overlayPlaying",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, permits retriggering target while it is already playing instead of waiting for the clip to finish."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundPlayAudioSource",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last observed active state of input, used to detect rising edges rather than replaying every update."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundPlayAudioSource",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Starts target playback only on a low-to-high input transition when transitions are enabled and the target is available."
+    }
+  ]
+}

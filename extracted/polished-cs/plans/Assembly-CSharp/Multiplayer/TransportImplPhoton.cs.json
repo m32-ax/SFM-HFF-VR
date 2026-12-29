@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "TransportImplPhoton",
+      "method": "SendReliableBroadcast",
+      "parameterTypes": [
+        "List\u003CNetHost\u003E",
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "payloadCopy",
+      "line": 190
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransportImplPhoton",
+      "name": "TransportImplPhoton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Photon-backed TransportBase implementation that delegates host messaging and room lifecycle events to LobbyingPhotonGameObject and voice mute state to Photon speaker extensions."
+    },
+    {
+      "target": "field",
+      "type": "TransportImplPhoton",
+      "name": "communicationsRestricted",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global restriction flag that forces hosts\u0027 speakers muted in SetChatMuteState even when unmuting is requested."
+    },
+    {
+      "target": "method",
+      "type": "TransportImplPhoton",
+      "name": null,
+      "method": "SendReliableBroadcast",
+      "parameterTypes": [
+        "List\u003CNetHost\u003E",
+        "byte[]",
+        "int"
+      ],
+      "summary": "Copies the first len bytes of data into a dedicated payload before reliably sending it to every listed host, so the caller\u0027s larger buffer is not handed to Photon."
+    }
+  ]
+}

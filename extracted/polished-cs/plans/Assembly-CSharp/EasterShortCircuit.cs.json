@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterShortCircuit",
+      "name": "EasterShortCircuit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts PlugEventType.Short notifications from PowerPlug and HoseConnector and plays an AudioSource easter egg once enough occur within allowedIdle seconds."
+    },
+    {
+      "target": "field",
+      "type": "EasterShortCircuit",
+      "name": "countNeeded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Streak length required to trigger the easter egg; increased after each playback so subsequent triggers need more short circuits."
+    },
+    {
+      "target": "field",
+      "type": "EasterShortCircuit",
+      "name": "allowedIdle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum seconds since the previous short circuit before the streak resets to one."
+    },
+    {
+      "target": "method",
+      "type": "EasterShortCircuit",
+      "name": null,
+      "method": "ShorCircuit",
+      "parameterTypes": [],
+      "summary": "Invoked by PowerPlug and HoseConnector on PlugEventType.Short; updates the streak and starts Play once countNeeded is reached."
+    },
+    {
+      "target": "method",
+      "type": "EasterShortCircuit",
+      "name": null,
+      "method": "Play",
+      "parameterTypes": [],
+      "summary": "Delays 3 seconds before playing the attached AudioSource, then clears the streak and raises countNeeded for the next trigger."
+    }
+  ]
+}

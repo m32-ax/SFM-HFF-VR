@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "AutomaticDoorDual",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "previousTargetGap",
+      "line": 56
+    },
+    {
+      "type": "AutomaticDoorDual",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "tensionBias",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AutomaticDoorDual",
+      "name": "AutomaticDoorDual",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives two opposing configurable-joint doors toward the separation requested by its NodeInput, snapping directly when SignalManager.skipTransitions is set."
+    },
+    {
+      "target": "field",
+      "type": "AutomaticDoorDual",
+      "name": "tensionDist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overtravel magnitude used for xDrive spring stiffness and the signed 2x tension bias that keeps the doors preloaded at their limits."
+    },
+    {
+      "target": "method",
+      "type": "AutomaticDoorDual",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Moves targetGap toward the input-requested separation at doorSpeed and reapplies the joint drive only when the target changes."
+    }
+  ]
+}

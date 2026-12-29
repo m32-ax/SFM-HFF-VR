@@ -1,0 +1,94 @@
+{
+  "renames": [
+    {
+      "type": "AudioGrid",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "listenerNormalizedPos",
+      "line": 66
+    },
+    {
+      "type": "AudioGrid",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "overrideOpacity",
+      "line": 70
+    },
+    {
+      "type": "AudioGrid",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "gridVolumeFactor",
+      "line": 75
+    },
+    {
+      "type": "AudioGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "mapU",
+      "line": 124
+    },
+    {
+      "type": "AudioGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "mapV",
+      "line": 126
+    },
+    {
+      "type": "AudioGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "listenerNormalizedPos",
+      "line": 134
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioGrid",
+      "name": "AudioGrid",
+      "summary": "Samples a 2D RGBA map at the listener's normalized XZ position inside size to drive up to seven ambient Sound2 layers, attenuated by AudioGridOverride zones."
+    },
+    {
+      "target": "field",
+      "type": "AudioGrid",
+      "name": "currentColor",
+      "summary": "RGBA channel weights for six directional sound layers (R/G/B above or below 0.5) plus an optional seventh alpha layer; supplied externally while interactive is true."
+    },
+    {
+      "target": "field",
+      "type": "AudioGrid",
+      "name": "volumeTreshold",
+      "summary": "Volume below which a playing sound layer is stopped instead of faded out."
+    },
+    {
+      "target": "field",
+      "type": "AudioGrid",
+      "name": "OverrideCrossfade",
+      "summary": "Enabled when the map is PowerMap; passed as overrideFadout to Sound2.Stop to bypass the stop clip and use a plain fade-out."
+    },
+    {
+      "target": "method",
+      "type": "AudioGrid",
+      "method": "ApplyVolume",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "summary": "Fades the sound toward volume over fadeDuration and opens its low-pass cutoff from lowPass[idx] toward 22 kHz with sqrt(volume)."
+    }
+  ]
+}

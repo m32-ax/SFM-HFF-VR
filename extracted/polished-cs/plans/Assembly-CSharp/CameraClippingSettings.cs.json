@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraClippingSettings",
+      "name": "CameraClippingSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Comfort submenu that binds inside-wall fog, vignette, and translucency controls to Options and mirrors changes into VRSettingsData."
+    },
+    {
+      "target": "field",
+      "type": "CameraClippingSettings",
+      "name": "_settingsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject whose property setters invoke onSettingChanged so inside-wall visual effects react immediately to menu edits."
+    },
+    {
+      "target": "method",
+      "type": "CameraClippingSettings",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the human model and loads Options into the widgets, scaling fog speed and delay by 10 and fog intensity by 100 for slider display."
+    },
+    {
+      "target": "method",
+      "type": "CameraClippingSettings",
+      "name": null,
+      "method": "VignetteSizeChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Casts the selector index to VignetteSize and writes it to VRSettingsData.InsideWallVignetteIntensity."
+    },
+    {
+      "target": "method",
+      "type": "CameraClippingSettings",
+      "name": null,
+      "method": "FogIntensityChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Divides the slider value by 100 to convert the UI range back into the fog intensity scale stored in Options and VRSettingsData."
+    }
+  ]
+}

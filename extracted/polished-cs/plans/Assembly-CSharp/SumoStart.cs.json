@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "SumoStart",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "loadedAssets",
+      "line": 7
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SumoStart",
+      "name": "SumoStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Warms up the Resources cache at scene start by forcing every asset under the Resources root to load into memory."
+    },
+    {
+      "target": "method",
+      "type": "SumoStart",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Calls Resources.LoadAll(\u0022\u0022) and enumerates the returned objects without using them, so Unity deserializes and caches all assets up front."
+    }
+  ]
+}

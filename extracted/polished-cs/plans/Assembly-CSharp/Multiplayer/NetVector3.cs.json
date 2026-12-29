@@ -1,0 +1,153 @@
+{
+  "renames": [
+    {
+      "type": "NetVector3",
+      "method": "Quantize",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "vec",
+      "new": "value",
+      "line": 23
+    },
+    {
+      "type": "NetVector3",
+      "method": "Quantize",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "vec",
+      "new": "value",
+      "line": 28
+    },
+    {
+      "type": "NetVector3",
+      "method": "Dequantize",
+      "parameterTypes": [
+        "NetVector3",
+        "float",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "vec",
+      "new": "value",
+      "line": 43
+    },
+    {
+      "type": "NetVector3",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetVector3",
+        "NetVector3",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "deltaX",
+      "line": 50
+    },
+    {
+      "type": "NetVector3",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetVector3",
+        "NetVector3",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "deltaY",
+      "line": 51
+    },
+    {
+      "type": "NetVector3",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetVector3",
+        "NetVector3",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "deltaZ",
+      "line": 52
+    },
+    {
+      "type": "NetVector3",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetVector3",
+        "NetVector3",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "relativeLimit",
+      "line": 53
+    },
+    {
+      "type": "NetVector3",
+      "method": "ToString",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "dequantizedVector",
+      "line": 119
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetVector3",
+      "name": "NetVector3",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fixed-point Vector3 storing signed per-axis integers at \u0060bits\u0060 precision, quantized via NetFloat and delta-compressed by NetVector3Encoder."
+    },
+    {
+      "target": "field",
+      "type": "NetVector3",
+      "name": "bits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit width of each serialized axis, required to reconstruct values with NetFloat.Dequantize."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3",
+      "name": null,
+      "method": "Delta",
+      "parameterTypes": [
+        "NetVector3",
+        "NetVector3",
+        "ushort"
+      ],
+      "summary": "Emits signed per-axis offsets only when all three fit in [-2^(bitlarge-1), 2^(bitlarge-1)), otherwise falls back to an absolute target vector."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetVector3",
+        "NetVector3Delta"
+      ],
+      "summary": "Reconstructs the next quantized vector by adding relative offsets or replacing it with an absolute delta, preserving the previous sample\u0027s bit width."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3",
+      "name": null,
+      "method": "ToString",
+      "parameterTypes": [],
+      "summary": "Prints raw quantized integers alongside dequantized values using the 500f diagnostic range."
+    }
+  ]
+}

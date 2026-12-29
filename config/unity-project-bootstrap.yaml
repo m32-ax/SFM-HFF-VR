@@ -1,0 +1,101 @@
+# Game-specific Unity project bootstrap configuration (./tools/sfm-tools.sh unity bootstrap).
+# Built-in defaults and CLI flags are documented in tools/dotnet/Sfm.Tools/docs/unity.md.
+unityProjectBootstrap:
+  primaryAssembly: Assembly-CSharp
+  primaryAssemblyDest: Assets/Scripts/Assembly-CSharp
+  remapShaders: true
+  dummyShaderDirs:
+    - Assets/Shader
+    - Assets/Resources
+  remapComputes: true
+  dummyComputeDirs:
+    - Assets/ComputeShader
+  packages:
+    com.unity.ugui: "1.0.0"
+    com.unity.textmeshpro: "3.0.6"
+    com.unity.postprocessing: "3.4.0"
+    com.unity.inputsystem: "1.7.0"
+    com.unity.timeline: "1.7.6"
+    com.unity.mathematics: "1.2.6"
+    com.unity.ai.navigation: "1.1.5"
+    com.unity.memoryprofiler: "1.1.0"
+    com.unity.xr.management: "4.4.0"
+    com.unity.xr.legacyinputhelpers: "2.1.10"
+    com.unity.xr.core-utils: "2.3.0"
+    com.unity.xr.openxr: "1.12.1"
+    com.unity.xr.oculus: "4.2.0"
+    com.unity.xr.arfoundation: "5.1.4"
+  localAssemblies:
+    - name: HumanAPI
+      destDir: Assets/Scripts/HumanAPI
+      stubDll: Assets/Plugins/HumanAPI.dll
+      references: []
+      allowUnsafeCode: false
+      autoReferenced: true
+      allowUnresolved: true
+    - name: SumoPlatformLibrary
+      destDir: Assets/Scripts/SumoPlatformLibrary
+      stubDll: Assets/Plugins/SumoPlatformLibrary.dll
+      references: []
+      allowUnsafeCode: false
+      autoReferenced: true
+    - name: InternalDebug
+      destDir: Assets/Scripts/InternalDebug
+      stubDll: Assets/Plugins/InternalDebug.dll
+      references: []
+      allowUnsafeCode: false
+      autoReferenced: true
+  externalPlugins:
+    - source: vendor/unity-plugins/install/com.unity.xr.interaction.toolkit
+      dest: Packages/com.unity.xr.interaction.toolkit
+      preserveMeta: false
+    - source: vendor/unity-plugins/install/xri-tunneling-vignette/TunnelingVignette.shader
+      dest: Assets/Shader/VR_TunnelingVignette.shader
+      preserveMeta: true
+    - source: original/files/HumanFallFlatVR_Data/Plugins/x86_64
+      dest: Assets/Plugins/x86_64
+      preserveMeta: false
+      exclude:
+        - UnityOpenXR.dll
+        - openxr_loader.dll
+        - OVRPlugin.dll
+        - XRSimulationSubsystem.dll
+    - source: original/files/HumanFallFlatVR_Data/UnitySubsystems
+      dest: Assets/UnitySubsystems
+      preserveMeta: false
+      exclude:
+        - UnityOpenXR
+        - OculusXRPlugin
+  rebindPlugins:
+    - dll: Assets/Plugins/UnityEngine.UI.dll
+    - dll: Assets/Plugins/Unity.TextMeshPro.dll
+    - dll: Assets/Plugins/Unity.Postprocessing.Runtime.dll
+    - dll: Assets/Plugins/Unity.InputSystem.dll
+    - dll: Assets/Plugins/Unity.InputSystem.ForUI.dll
+    - dll: Assets/Plugins/Unity.Timeline.dll
+    - dll: Assets/Plugins/Unity.Mathematics.dll
+    - dll: Assets/Plugins/Unity.AI.Navigation.dll
+    - dll: Assets/Plugins/Unity.MemoryProfiler.dll
+    - dll: Assets/Plugins/Unity.XR.Management.dll
+    - dll: Assets/Plugins/UnityEngine.SpatialTracking.dll
+    - dll: Assets/Plugins/UnityEngine.XR.LegacyInputHelpers.dll
+    - dll: Assets/Plugins/Unity.XR.CoreUtils.dll
+    - dll: Assets/Plugins/Unity.XR.Interaction.Toolkit.dll
+    - dll: Assets/Plugins/Unity.XR.OpenXR.dll
+    - dll: Assets/Plugins/Unity.XR.OpenXR.Features.ConformanceAutomation.dll
+    - dll: Assets/Plugins/Unity.XR.OpenXR.Features.MetaQuestSupport.dll
+    - dll: Assets/Plugins/Unity.XR.OpenXR.Features.MockRuntime.dll
+    - dll: Assets/Plugins/Unity.XR.OpenXR.Features.OculusQuestSupport.dll
+    - dll: Assets/Plugins/Unity.XR.OpenXR.Features.RuntimeDebugger.dll
+    - dll: Assets/Plugins/Unity.XR.Oculus.dll
+    - dll: Assets/Plugins/Unity.XR.ARFoundation.dll
+    - dll: Assets/Plugins/Unity.XR.ARFoundation.InternalUtils.dll
+    - dll: Assets/Plugins/Unity.XR.ARFoundation.VisualScripting.dll
+    - dll: Assets/Plugins/Unity.XR.ARSubsystems.dll
+    - dll: Assets/Plugins/Unity.XR.Simulation.dll
+  removePlugins:
+    - Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll
+  unpackPackageResources:
+    - packagePrefix: com.unity.textmeshpro@
+      unitypackageGlob: "Package Resources/TMP Essential Resources.unitypackage"
+      includePrefix: Assets/TextMesh Pro

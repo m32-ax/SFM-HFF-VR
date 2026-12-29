@@ -1,0 +1,10 @@
+{
+  "shaderName": "FX/CloudRealistic (Alpha Blended)",
+  "slug": "FX__CloudRealistic_(Alpha_Blended)",
+  "guid": "7a003dfa818e0c6dcaf18fd754977888",
+  "assetPath": "Assets/Shader/FX_CloudRealistic (Alpha Blended).shader",
+  "sourceSha256": "751432f9cee904b864071aeb8bfda3433a61c5ee42b9a10938c61b5e1f3902d4",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:12:53.870Z"
+}

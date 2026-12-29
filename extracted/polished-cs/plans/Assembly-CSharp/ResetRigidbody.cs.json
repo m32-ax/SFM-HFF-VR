@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetRigidbody",
+      "name": "ResetRigidbody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Temporarily disables isKinematic on its Rigidbody when ResetKinematicMode.usedReset is set, then restores kinematic mode after resetPeriod."
+    },
+    {
+      "target": "field",
+      "type": "ResetRigidbody",
+      "name": "canPress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot gate that blocks further reset pulses until OnReload re-arms the component."
+    },
+    {
+      "target": "field",
+      "type": "ResetRigidbody",
+      "name": "resetPeriod",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Realtime duration in seconds that the Rigidbody stays non-kinematic before the coroutine restores it (default 0.001f)."
+    },
+    {
+      "target": "method",
+      "type": "ResetRigidbody",
+      "name": null,
+      "method": "ResetKinematic",
+      "parameterTypes": [],
+      "summary": "Waits on resetPeriodTimer and then re-enables isKinematic on the Rigidbody."
+    },
+    {
+      "target": "method",
+      "type": "ResetRigidbody",
+      "name": null,
+      "method": "OnReload",
+      "parameterTypes": [],
+      "summary": "Re-arms canPress so the next ResetKinematicMode.usedReset pulse can trigger another reset."
+    }
+  ]
+}

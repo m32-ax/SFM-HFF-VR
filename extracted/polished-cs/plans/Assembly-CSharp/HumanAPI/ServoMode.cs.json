@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ServoMode",
+      "name": "ServoMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects how ServoBase, ServoMotor, and ServoMotorNew translate their input signal into joint velocity and target position."
+    },
+    {
+      "target": "field",
+      "type": "ServoMode",
+      "name": "Position",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interpolates the target between the joint\u0027s min and max values from the input signal (0-1, or -1..1 when signedInput) and drives speed toward it."
+    },
+    {
+      "target": "field",
+      "type": "ServoMode",
+      "name": "Speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Uses the signed input signal to scale speed up to maxSpeed and latches the motor at the joint\u0027s min or max limit until the signal reverses."
+    },
+    {
+      "target": "field",
+      "type": "ServoMode",
+      "name": "SpeedIgnoreLimit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives speed from the signed input signal without clamping the kinematic position to the joint\u0027s min/max range or latching at the ends."
+    }
+  ]
+}

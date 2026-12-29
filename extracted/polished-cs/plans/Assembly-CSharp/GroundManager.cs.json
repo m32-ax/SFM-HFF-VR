@@ -1,0 +1,157 @@
+{
+  "renames": [
+    {
+      "type": "GroundManager",
+      "method": "PostFixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "previousRemoved",
+      "line": 74
+    },
+    {
+      "type": "GroundManager",
+      "method": "CheckDriveEnd",
+      "parameterTypes": [
+        "GameObject",
+        "Dictionary\u003CT, Vector3\u003E"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isUnoccupied",
+      "line": 150
+    },
+    {
+      "type": "GroundManager",
+      "method": "IsStandingAny",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "targetObject",
+      "line": 182
+    },
+    {
+      "type": "GroundManager",
+      "method": "IsStanding",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "targetObject",
+      "line": 194
+    },
+    {
+      "type": "GroundManager",
+      "method": "IsStanding",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "i",
+      "line": 196
+    },
+    {
+      "type": "GroundManager",
+      "method": "ResetOnSceneUnload",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "groundManager",
+      "line": 228
+    },
+    {
+      "type": "GroundManager",
+      "method": "Reset",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "groundObjectsSnapshot",
+      "line": 239
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroundManager",
+      "name": "GroundManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the ground colliders characters stand on, distributes forces to their rigidbodies, and reports ship and vehicle distance to StatsAndAchievements."
+    },
+    {
+      "target": "field",
+      "type": "GroundManager",
+      "name": "groundRigids",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent rigidbodies of groundObjects cached on ObjectEnter and used by groudSpeed and DistributeForce."
+    },
+    {
+      "target": "field",
+      "type": "GroundManager",
+      "name": "vehicleStartPositions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Entry positions of each GroundVehicle used to accumulate driving distance via StatsAndAchievements.AddDrive."
+    },
+    {
+      "target": "field",
+      "type": "GroundManager",
+      "name": "shipStartPositions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Entry positions of each FloatingMesh used to accumulate sailing distance via StatsAndAchievements.AddShip."
+    },
+    {
+      "target": "field",
+      "type": "GroundManager",
+      "name": "surfaceAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Steepest ground contact angle reported by CollisionSensor this step, decayed back toward 90 degrees by DecaySurfaceAngle."
+    },
+    {
+      "target": "method",
+      "type": "GroundManager",
+      "name": null,
+      "method": "PostFixedUpdate",
+      "parameterTypes": [],
+      "summary": "Settles drive distance for contacts lost on the previous physics step before rotating removedObjects and groundObjects."
+    },
+    {
+      "target": "method",
+      "type": "GroundManager",
+      "name": null,
+      "method": "CheckDriveUpdate",
+      "parameterTypes": [
+        "Dictionary\u003CT, Vector3\u003E"
+      ],
+      "summary": "Credits 2D travel to StatsAndAchievements every 5 metres a grounded ship or vehicle moves from its recorded position."
+    },
+    {
+      "target": "method",
+      "type": "GroundManager",
+      "name": null,
+      "method": "DistributeForce",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Splits force across groundRigids, clamping each share to 10 times the rigidbody mass over fixedDeltaTime before SafeAddForceAtPosition."
+    },
+    {
+      "target": "method",
+      "type": "GroundManager",
+      "name": null,
+      "method": "IsStandingAny",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Checks across all active GroundManagers whether any current ground contact is targetObject or a descendant of it."
+    }
+  ]
+}

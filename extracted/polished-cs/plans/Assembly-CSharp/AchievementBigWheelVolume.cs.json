@@ -1,0 +1,17 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AchievementBigWheelVolume",
+      "name": "AchievementBigWheelVolume",
+      "summary": "Trigger volume that forwards entering Human characters to AchievementBigWheel.TriggerVolumeEntered, which counts spins toward ACH_STEAM_GET_DIZZY for humans grabbing the wheel."
+    },
+    {
+      "target": "field",
+      "type": "AchievementBigWheelVolume",
+      "name": "achievementComponent",
+      "summary": "The wheel whose spin counter is advanced when a Human passes through this volume."
+    }
+  ]
+}

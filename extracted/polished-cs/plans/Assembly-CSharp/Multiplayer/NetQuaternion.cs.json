@@ -1,0 +1,308 @@
+{
+  "renames": [
+    {
+      "type": "NetQuaternion",
+      "method": ".ctor",
+      "parameterTypes": [
+        "byte",
+        "int",
+        "int",
+        "int",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "qx",
+      "line": 20
+    },
+    {
+      "type": "NetQuaternion",
+      "method": ".ctor",
+      "parameterTypes": [
+        "byte",
+        "int",
+        "int",
+        "int",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "qy",
+      "line": 20
+    },
+    {
+      "type": "NetQuaternion",
+      "method": ".ctor",
+      "parameterTypes": [
+        "byte",
+        "int",
+        "int",
+        "int",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "qz",
+      "line": 20
+    },
+    {
+      "type": "NetQuaternion",
+      "method": ".ctor",
+      "parameterTypes": [
+        "byte",
+        "float",
+        "float",
+        "float",
+        "float",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "qx",
+      "line": 29
+    },
+    {
+      "type": "NetQuaternion",
+      "method": ".ctor",
+      "parameterTypes": [
+        "byte",
+        "float",
+        "float",
+        "float",
+        "float",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "qy",
+      "line": 29
+    },
+    {
+      "type": "NetQuaternion",
+      "method": ".ctor",
+      "parameterTypes": [
+        "byte",
+        "float",
+        "float",
+        "float",
+        "float",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "qz",
+      "line": 29
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Quantize",
+      "parameterTypes": [
+        "Quaternion",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "q",
+      "new": "rotation",
+      "line": 44
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Quantize",
+      "parameterTypes": [
+        "Quaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "absX",
+      "line": 46
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Quantize",
+      "parameterTypes": [
+        "Quaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "absY",
+      "line": 47
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Quantize",
+      "parameterTypes": [
+        "Quaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "absZ",
+      "line": 48
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Quantize",
+      "parameterTypes": [
+        "Quaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "absW",
+      "line": 49
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Dequantize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "qx",
+      "line": 62
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Dequantize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "qy",
+      "line": 63
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Dequantize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "qz",
+      "line": 64
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetQuaternion",
+        "NetQuaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "dx",
+      "line": 78
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetQuaternion",
+        "NetQuaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "dy",
+      "line": 79
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetQuaternion",
+        "NetQuaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "dz",
+      "line": 80
+    },
+    {
+      "type": "NetQuaternion",
+      "method": "Delta",
+      "parameterTypes": [
+        "NetQuaternion",
+        "NetQuaternion",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "maxRelativeDelta",
+      "line": 81
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetQuaternion",
+      "name": "NetQuaternion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Network-serializable unit quaternion storing three quantized components plus the index of the omitted largest component, used by NetQuaternionEncoder and NetBody."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternion",
+      "name": "sel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index (0-3) of the quaternion component omitted from x/y/z and reconstructed from the unit-length constraint."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternion",
+      "name": "quatrange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fixed 1/sqrt(2) range passed to NetFloat.Quantize/Dequantize for the three retained quaternion components."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternion",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [
+        "byte",
+        "float",
+        "float",
+        "float",
+        "float",
+        "ushort"
+      ],
+      "summary": "Negates the three retained components when the omitted component is negative so the reconstructed quaternion keeps a canonical sign."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternion",
+      "name": null,
+      "method": "Quantize",
+      "parameterTypes": [
+        "Quaternion",
+        "ushort"
+      ],
+      "summary": "Omits the largest-magnitude quaternion component and quantizes the remaining three into [-quatrange, quatrange] at the given bit precision."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternion",
+      "name": null,
+      "method": "Dequantize",
+      "parameterTypes": [],
+      "summary": "Reconstructs the omitted component as a non-negative square root and inserts it into the quaternion slot indicated by sel."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternion",
+      "name": null,
+      "method": "Delta",
+      "parameterTypes": [
+        "NetQuaternion",
+        "NetQuaternion",
+        "ushort"
+      ],
+      "summary": "Produces a relative delta when all three component differences stay within \u002B/-2^(bitlarge-1), otherwise falls back to an absolute delta."
+    }
+  ]
+}

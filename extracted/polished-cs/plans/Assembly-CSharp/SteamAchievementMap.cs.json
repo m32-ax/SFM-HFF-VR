@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "SteamAchievementMap",
+      "method": "ValidateMaps",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "statEntry",
+      "line": 154
+    },
+    {
+      "type": "SteamAchievementMap",
+      "method": "ValidateMaps",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item2",
+      "new": "achievementEntry",
+      "line": 158
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamAchievementMap",
+      "name": "SteamAchievementMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Translates between the game\u0027s Stat/Achievement enums and the string API IDs used by SteamUserStats in StatsAndAchievements."
+    },
+    {
+      "target": "field",
+      "type": "SteamAchievementMap",
+      "name": "statsMapInv",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reverse Stat-to-Steam-name lookup used by StatsAndAchievements.SyncStat when reading and writing stats."
+    },
+    {
+      "target": "field",
+      "type": "SteamAchievementMap",
+      "name": "achievementMapInv",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reverse Achievement-to-Steam-name lookup used when unlocking or querying achievements."
+    },
+    {
+      "target": "field",
+      "type": "SteamAchievementMap",
+      "name": "achievementList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Achievements with Steam IDs, iterated by StatsAndAchievements.OnUserStatsReceived to restore unlocked achievements."
+    },
+    {
+      "target": "method",
+      "type": "SteamAchievementMap",
+      "name": null,
+      "method": "ValidateMaps",
+      "parameterTypes": [],
+      "summary": "Builds the inverse lookup tables and collects mapped achievements into achievementList; called from StatsAndAchievements.OnEnable."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathRound",
+      "name": "SignalMathRound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal graph node that rounds the float from input according to operation and publishes it through output when SignalManager processes dirty nodes."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathRound.ROUNDDIRECTION",
+      "name": "UP",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rounds toward positive infinity using Mathf.Ceil."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathRound.ROUNDDIRECTION",
+      "name": "DOWN",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rounds toward negative infinity using Mathf.Floor."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathRound.ROUNDDIRECTION",
+      "name": "NEAREST",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rounds to the nearest integral value using Mathf.Round."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathRound",
+      "name": "operation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which Mathf rounding function Process applies to input.value."
+    },
+    {
+      "target": "method",
+      "type": "SignalMathRound",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Writes the rounded input value through output.SetValue, which notifies downstream NodeInput connections only when the value changes."
+    }
+  ]
+}

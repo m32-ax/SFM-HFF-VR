@@ -1,0 +1,415 @@
+{
+  "renames": [
+    {
+      "type": "NetScope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "insertIndex",
+      "line": 121
+    },
+    {
+      "type": "NetScope",
+      "method": "AddIdentity",
+      "parameterTypes": [
+        "NetIdentity"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "insertIndex",
+      "line": 214
+    },
+    {
+      "type": "NetScope",
+      "method": "Collect",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldBeMaster",
+      "line": 268
+    },
+    {
+      "type": "NetScope",
+      "method": "Collect",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "shouldCollectState",
+      "line": 282
+    },
+    {
+      "type": "NetScope",
+      "method": "Collect",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "oldestFrameId",
+      "line": 314
+    },
+    {
+      "type": "NetScope",
+      "method": "Collect",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "dropStatesBeforeFrame",
+      "line": 319
+    },
+    {
+      "type": "NetScope",
+      "method": "Collect",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "borrowedFromQueue",
+      "line": 366
+    },
+    {
+      "type": "NetScope",
+      "method": "Collect",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "lastFrameIndex",
+      "line": 372
+    },
+    {
+      "type": "NetScope",
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "int",
+        "int",
+        "NetStream",
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "acknowledgedFrameId",
+      "line": 411
+    },
+    {
+      "type": "NetScope",
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "int",
+        "int",
+        "NetStream",
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "writeFrameId",
+      "line": 412
+    },
+    {
+      "type": "NetScope",
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "int",
+        "int",
+        "NetStream",
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "fullStateThrottleFrames",
+      "line": 441
+    },
+    {
+      "type": "NetScope",
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "int",
+        "int",
+        "NetStream",
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldSendDelta",
+      "line": 454
+    },
+    {
+      "type": "NetScope",
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "int",
+        "int",
+        "NetStream",
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isEvenSend",
+      "line": 480
+    },
+    {
+      "type": "NetScope",
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "int",
+        "int",
+        "NetStream",
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "hasNewEvents",
+      "line": 525
+    },
+    {
+      "type": "NetScope",
+      "method": "OnReceiveDelta",
+      "parameterTypes": [
+        "NetStream",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "baseFrameId",
+      "line": 574
+    },
+    {
+      "type": "NetScope",
+      "method": "OnReceiveDelta",
+      "parameterTypes": [
+        "NetStream",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "stateFrameId",
+      "line": 575
+    },
+    {
+      "type": "NetScope",
+      "method": "OnReceiveDelta",
+      "parameterTypes": [
+        "NetStream",
+        "int"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "needsReconstruct",
+      "line": 581
+    },
+    {
+      "type": "NetScope",
+      "method": "OnReceiveEvents",
+      "parameterTypes": [
+        "NetStream",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "eventFrameId",
+      "line": 659
+    },
+    {
+      "type": "NetScope",
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "maxDeltaBits",
+      "line": 696
+    },
+    {
+      "type": "NetScope",
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "maxDeltaBits",
+      "line": 711
+    },
+    {
+      "type": "NetScope",
+      "method": "CalcMaxDeltaBitSizeForScope",
+      "parameterTypes": [
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "overheadBits",
+      "line": 721
+    },
+    {
+      "type": "NetScope",
+      "method": "OnReceiveAck",
+      "parameterTypes": [
+        "NetHost",
+        "NetStream",
+        "int"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "acknowledgedFrameId",
+      "line": 729
+    },
+    {
+      "type": "NetScope",
+      "method": "OnReceiveEventAck",
+      "parameterTypes": [
+        "NetHost",
+        "NetStream",
+        "int"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "acknowledgedEventId",
+      "line": 746
+    },
+    {
+      "type": "NetScope",
+      "method": "Apply",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "maxContainerBits",
+      "line": 780
+    },
+    {
+      "type": "NetScope",
+      "method": "Apply",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "frame0Id",
+      "line": 826
+    },
+    {
+      "type": "NetScope",
+      "method": "Apply",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "lastEventFrameId",
+      "line": 827
+    },
+    {
+      "type": "NetScope",
+      "method": "PlaybackEvents",
+      "parameterTypes": [
+        "NetFrames",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lastPlayedEventFrame",
+      "line": 895
+    },
+    {
+      "type": "NetScope",
+      "method": "PlaybackEvents",
+      "parameterTypes": [
+        "NetFrames",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "identityNetId",
+      "line": 914
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetScope",
+      "name": "NetScope",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Groups NetIdentity components into a replicated scope that captures state and events, tracks per-client acknowledgements, and dispatches deltas to connected clients."
+    },
+    {
+      "target": "type",
+      "type": "NetScope.RemoteState",
+      "name": "RemoteState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-client acknowledgement and full-state frame bookkeeping used to choose delta bases and throttle full-state resends."
+    },
+    {
+      "target": "field",
+      "type": "NetScope",
+      "name": "Scope_DeltaOverheads",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit overhead (69) charged per scope delta message for the header, net id, and frame ids."
+    },
+    {
+      "target": "field",
+      "type": "NetScope",
+      "name": "suppressThrottling",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds remaining during which full-state resend throttling is suppressed to a 1-frame interval instead of 30 frames."
+    },
+    {
+      "target": "field",
+      "type": "NetScope",
+      "name": "maxLagFrames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Client render delay in frames, starting at 2 and adapted between 2 and 30 so buffered states are available for interpolation."
+    },
+    {
+      "target": "method",
+      "type": "NetScope",
+      "name": null,
+      "method": "Collect",
+      "parameterTypes": [],
+      "summary": "Invoked from NetGame.PostSimulate each tick to capture full state and events, prune acknowledged history, and enqueue deltas for ready clients."
+    },
+    {
+      "target": "method",
+      "type": "NetScope",
+      "name": null,
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "int",
+        "int",
+        "NetStream",
+        "NetHost"
+      ],
+      "summary": "Sends a client either a delta against its acknowledged state frame or a full-state fallback, followed by events newer than its acknowledged event frame."
+    },
+    {
+      "target": "method",
+      "type": "NetScope",
+      "name": null,
+      "method": "OnReceiveDelta",
+      "parameterTypes": [
+        "NetStream",
+        "int"
+      ],
+      "summary": "Reconstructs the target state from the acknowledged base state plus the incoming delta, then sends an acknowledgement back to the server."
+    },
+    {
+      "target": "method",
+      "type": "NetScope",
+      "name": null,
+      "method": "Apply",
+      "parameterTypes": [],
+      "summary": "On clients, adapts the render delay, interpolates buffered state, replays events, and drops acknowledged history."
+    },
+    {
+      "target": "method",
+      "type": "NetScope",
+      "name": null,
+      "method": "PlaybackEvents",
+      "parameterTypes": [
+        "NetFrames",
+        "int",
+        "int"
+      ],
+      "summary": "Delivers queued events in (fromFrame, toFrame] to their NetIdentity subscribers and returns the highest delivered event frame."
+    }
+  ]
+}

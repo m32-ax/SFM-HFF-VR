@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamSource",
+      "name": "SteamSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Closed, unconnected boundary SteamPort that injects an externally supplied pressure into the steam network attached to its node."
+    },
+    {
+      "target": "field",
+      "type": "SteamSource",
+      "name": "pressure",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "External pressure source whose value becomes ownPressure and is summed into the boundary total by SteamSystem.Recalculate."
+    },
+    {
+      "target": "method",
+      "type": "SteamSource",
+      "name": null,
+      "method": "ApplySystemState",
+      "parameterTypes": [
+        "bool",
+        "float"
+      ],
+      "summary": "No-op because a source drives the network\u0027s pressure rather than receiving state from it."
+    },
+    {
+      "target": "method",
+      "type": "SteamSource",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Propagates changes to the pressure input by recalculating the steam network via SteamSystem.Recalculate."
+    }
+  ]
+}

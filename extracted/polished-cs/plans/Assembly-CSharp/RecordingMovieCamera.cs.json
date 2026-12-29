@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RecordingMovieCamera",
+      "name": "RecordingMovieCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pose/clipping marker collected by RecordingMovie to drive the orthographic main camera along a timed playback sequence, with gaps between markers interpolated by Ease.easeInOutQuad."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovieCamera",
+      "name": "startTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Playback time in seconds from playback start at which this marker\u0027s pose becomes active; RecordingMovie also uses the next marker\u0027s startTime as the upper bound of an interpolation gap."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovieCamera",
+      "name": "endTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Playback time in seconds at which this marker\u0027s pose stops being held; RecordingMovie uses the latest expired marker\u0027s endTime as the lower bound of an interpolation gap."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovieCamera",
+      "name": "dist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance along the main camera\u0027s forward axis that RecordingMovie subtracts from the marker position to pull the camera back from the scene."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovieCamera",
+      "name": "nearClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Near clip plane assigned to the main camera by RecordingMovie.PlaceCam or interpolated by RecordingMovie.InterpolateCam."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovieCamera",
+      "name": "farClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Far clip plane assigned to the main camera by RecordingMovie.PlaceCam or interpolated by RecordingMovie.InterpolateCam."
+    }
+  ]
+}

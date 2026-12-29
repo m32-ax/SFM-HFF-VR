@@ -1,0 +1,198 @@
+{
+  "renames": [
+    {
+      "type": "NetBoolEncoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 20
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 20
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 26
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 26
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousValue",
+      "line": 28
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "currentValue",
+      "line": 29
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "changed",
+      "line": 30
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 35
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "previousValue",
+      "line": 37
+    },
+    {
+      "type": "NetBoolEncoder",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "v",
+      "new": "resultValue",
+      "line": 38
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetBoolEncoder",
+      "name": "NetBoolEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-bit INetBehavior state encoder used by Network behaviours such as NetSetActive, where a single bit encodes a boolean value or its XOR change against the previous state."
+    },
+    {
+      "target": "method",
+      "type": "NetBoolEncoder",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Returns one bit because a boolean delta only needs to signal whether the value changed."
+    },
+    {
+      "target": "method",
+      "type": "NetBoolEncoder",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Consumes one bit from each snapshot and returns the newer snapshot\u0027s value because booleans cannot be interpolated."
+    },
+    {
+      "target": "method",
+      "type": "NetBoolEncoder",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "summary": "Writes and returns the XOR of the current bit with the nullable baseline bit (false when baseline is null); writeChanged is unused since the single bit always represents the change flag."
+    },
+    {
+      "target": "method",
+      "type": "NetBoolEncoder",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "summary": "Reconstructs the new boolean by XORing the delta\u0027s change bit with the nullable baseline bit (false when null); readChanged is unused."
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "renames": [
+    {
+      "type": "Rope",
+      "method": "GetHandlePositions",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "handlePositions",
+      "line": 80
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "startPosition",
+      "line": 111
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "endPosition",
+      "line": 112
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "totalLength",
+      "line": 113
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "segmentStep",
+      "line": 126
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "handleOffset",
+      "line": 209
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "handleIndex",
+      "line": 210
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector4",
+      "new": "handleDirection",
+      "line": 212
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector5",
+      "new": "handleSegment",
+      "line": 215
+    },
+    {
+      "type": "Rope",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "boneIndex",
+      "line": 290
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "segmentIndex",
+      "line": 337
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "segmentFraction",
+      "line": 338
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "startSegment",
+      "line": 339
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "endSegment",
+      "line": 340
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "fractionSquared",
+      "line": 355
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "fractionCubed",
+      "line": 356
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "startPosWeight",
+      "line": 357
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "startTangentWeight",
+      "line": 358
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num9",
+      "new": "endPosWeight",
+      "line": 359
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num10",
+      "new": "endTangentWeight",
+      "line": 360
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "startTangent",
+      "line": 361
+    },
+    {
+      "type": "Rope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "endTangent",
+      "line": 362
+    },
+    {
+      "type": "Rope",
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "segmentDelta",
+      "line": 424
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "previousPoint",
+      "line": 434
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "segmentDelta",
+      "line": 438
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "nextPoint",
+      "line": 439
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "segmentCenter",
+      "line": 440
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 456
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 456
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "previousPoint",
+      "line": 460
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "segmentDelta",
+      "line": 464
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "nextPoint",
+      "line": 465
+    },
+    {
+      "type": "Rope",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "segmentCenter",
+      "line": 466
+    },
+    {
+      "type": "Rope",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 482
+    },
+    {
+      "type": "Rope",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 482
+    },
+    {
+      "type": "Rope",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 492
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Rope",
+      "name": "Rope",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Physics-driven rope of connected rigid bodies that extends RopeRender and synchronizes bone poses over the network via INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "Rope",
+      "name": "boneLen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rest length of each rigid segment, derived from the handle path length times lengthMultiplier divided by rigidSegments; RopeExtend adjusts it dynamically."
+    },
+    {
+      "target": "field",
+      "type": "Rope",
+      "name": "originalState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized snapshot of the initial bone positions taken during Initialize and replayed by ResetState and Respawn."
+    },
+    {
+      "target": "field",
+      "type": "Rope",
+      "name": "posEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes the absolute first rope endpoint with a 500-unit range and 18 bits."
+    },
+    {
+      "target": "field",
+      "type": "Rope",
+      "name": "diffEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes each of the rigidSegments successive bone offsets relative to the dequantized previous position with a 3.90625-unit range."
+    },
+    {
+      "target": "method",
+      "type": "Rope",
+      "name": null,
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Samples a Hermite-interpolated rope position and local normal/binormal frame at normalized distance dist in [0, 1] for RopeRender mesh rings."
+    },
+    {
+      "target": "method",
+      "type": "Rope",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes the quantized start endpoint followed by rigidSegments relative segment deltas, accumulating dequantized positions so each delta stays small."
+    },
+    {
+      "target": "method",
+      "type": "Rope",
+      "name": null,
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Reconstructs bone midpoint positions and forward-aligned rotations from the stream, setting isDirty whenever a bone transform changes."
+    },
+    {
+      "target": "method",
+      "type": "Rope",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Replays originalState onto the bones, clears linear and angular velocity on non-kinematic segments, and marks the rope dirty."
+    },
+    {
+      "target": "method",
+      "type": "Rope",
+      "name": null,
+      "method": "Respawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Restores the initial rope state, shifts every bone by offset, and forces a RopeRender mesh refresh."
+    }
+  ]
+}

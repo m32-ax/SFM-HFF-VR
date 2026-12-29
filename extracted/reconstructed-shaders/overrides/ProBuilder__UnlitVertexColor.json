@@ -1,0 +1,10 @@
+{
+  "shaderName": "ProBuilder/UnlitVertexColor",
+  "slug": "ProBuilder__UnlitVertexColor",
+  "guid": "aad0d78313fa9d5a0321782f78bc5a90",
+  "assetPath": "Assets/Shader/ProBuilder_UnlitVertexColor.shader",
+  "sourceSha256": "40f0b7668f3a6da15f3ec2b3d406d129287dd4568fcb70827db18a46df99f52d",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:55:15.807Z"
+}

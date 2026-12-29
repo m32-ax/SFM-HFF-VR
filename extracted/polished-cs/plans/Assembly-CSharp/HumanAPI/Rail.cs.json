@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "Rail",
+      "method": "ProjectSegment",
+      "parameterTypes": [
+        "Vector3",
+        "int",
+        "float",
+        "Vector3",
+        "Rail",
+        "int"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "projectedPoint",
+      "line": 69
+    },
+    {
+      "type": "Rail",
+      "method": "Project",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Rail",
+        "int"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "segmentIndex",
+      "line": 161
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Rail",
+      "name": "Rail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space polyline traversed by RailSnap; RailEnd.connectedTo links consecutive rails and enabled instances are registered for fallback projection."
+    },
+    {
+      "target": "field",
+      "type": "Rail",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static registry of enabled Rail instances searched by Project when no nearby current rail is available."
+    },
+    {
+      "target": "field",
+      "type": "Rail",
+      "name": "points",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transformed from local to world space in Awake; consecutive entries form segments and the last wraps to the first when projecting."
+    },
+    {
+      "target": "method",
+      "type": "Rail",
+      "name": null,
+      "method": "Next",
+      "parameterTypes": [
+        "Rail",
+        "int",
+        "bool"
+      ],
+      "summary": "Steps one segment forward or backward, following RailEnd.connectedTo onto the adjacent rail and clearing the cursor when unconnected."
+    },
+    {
+      "target": "method",
+      "type": "Rail",
+      "name": null,
+      "method": "Project",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Rail",
+        "int"
+      ],
+      "summary": "Snaps worldPos to the closest segment within squared distance 1, searching up to five segments ahead and behind the current rail before scanning all rails."
+    }
+  ]
+}

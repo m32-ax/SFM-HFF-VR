@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanState",
+      "name": "HumanState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Locomotion and vitality state owned by Human.state, replicated for remote players via NetGame.SendHumanState and observed by StatMonitorHuman, VRVignette, and fade-to-black suppression."
+    }
+  ]
+}

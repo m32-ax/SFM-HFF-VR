@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TargetHelper",
+      "name": "TargetHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker component placed on hand targets so HandMuscles.FindTarget can detect a collider\u0027s child via GetComponentInChildren and snap the hand\u0027s grab target to this transform."
+    }
+  ]
+}

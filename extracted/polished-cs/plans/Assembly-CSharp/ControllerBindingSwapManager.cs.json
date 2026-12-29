@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "ControllerBindingSwapManager",
+      "method": "UpdateControllerBinding",
+      "parameterTypes": [
+        "InputActionReference"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "bindingsWithSameTerm",
+      "line": 83
+    },
+    {
+      "type": "ControllerBindingSwapManager",
+      "method": "UpdateControllerBinding",
+      "parameterTypes": [
+        "InputActionReference"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "bindingWithSameTerm",
+      "line": 86
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControllerBindingSwapManager",
+      "name": "ControllerBindingSwapManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displays localized labels on a controller diagram for the active controller\u0027s action bindings, refreshed via ControllerUIManager.ChangeControllerBindingUI."
+    },
+    {
+      "target": "field",
+      "type": "ControllerBindingSwapManager",
+      "name": "controllerBindings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Diagram labels keyed by bindingName, matched case-insensitively against the device-independent portion of an InputBinding string."
+    },
+    {
+      "target": "method",
+      "type": "ControllerBindingSwapManager",
+      "name": null,
+      "method": "UpdateControllerBinding",
+      "parameterTypes": [
+        "InputActionReference"
+      ],
+      "summary": "Clears all labels currently showing the target action\u0027s localization term before activating the label for actionRef\u0027s first binding."
+    },
+    {
+      "target": "method",
+      "type": "ControllerBindingSwapManager",
+      "name": null,
+      "method": "ExtractBindingPart",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Extracts the device-independent \u0027{hand}/control\u0027 segment of an InputBinding string by dropping the device prefix and usage suffix."
+    }
+  ]
+}

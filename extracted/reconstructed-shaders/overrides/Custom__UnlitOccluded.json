@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/UnlitOccluded",
+  "slug": "Custom__UnlitOccluded",
+  "guid": "ecbabfe2c3616804cd3f6f7497a508e0",
+  "assetPath": "Assets/Shader/Custom_UnlitOccluded.shader",
+  "sourceSha256": "95b99648a63dc5d94506ed767cc5584187919619ab02fe431fb1e296012d9ccf",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:43:55.575Z"
+}

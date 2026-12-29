@@ -1,0 +1,205 @@
+{
+  "renames": [
+    {
+      "type": "SkinTextureChunker",
+      "method": "ReceiveChunks",
+      "parameterTypes": [
+        "uint",
+        "byte[]",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "newChunk",
+      "line": 68
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "StitchChunks",
+      "parameterTypes": [
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "skinBytes",
+      "line": 97
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "StitchChunks",
+      "parameterTypes": [
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "orderedChunks",
+      "line": 98
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "StitchChunks",
+      "parameterTypes": [
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "chunkIndex",
+      "line": 99
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "ChunkBytes",
+      "parameterTypes": [
+        "byte[]",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "offset",
+      "line": 110
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "ChunkBytes",
+      "parameterTypes": [
+        "byte[]",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "chunk",
+      "line": 112
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "keepSending",
+      "line": 130
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "keepSending",
+      "line": 135
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "ProcessSendServerChunks",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "keyValuePair",
+      "new": "pendingTransfer",
+      "line": 147
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "ProcessSendServerChunks",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "chunkBytes",
+      "line": 155
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "ProcessSendClientChunks",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "keyValuePair",
+      "new": "pendingTransfer",
+      "line": 185
+    },
+    {
+      "type": "SkinTextureChunker",
+      "method": "ProcessSendClientChunks",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "chunkBytes",
+      "line": 193
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinTextureChunker",
+      "name": "SkinTextureChunker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton that splits serialized multiplayer skin textures into reliable network chunks for NetGame and reassembles incoming chunks into skin data."
+    },
+    {
+      "target": "field",
+      "type": "SkinTextureChunker",
+      "name": "chunksPerFrame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-frame cap on dispatched skin chunks for each of the client and server send queues in Update."
+    },
+    {
+      "target": "method",
+      "type": "SkinTextureChunker",
+      "name": null,
+      "method": "ReceiveChunks",
+      "parameterTypes": [
+        "uint",
+        "byte[]",
+        "uint",
+        "uint"
+      ],
+      "summary": "Buffers an incoming chunk for host id and returns true once all numChunks chunks have arrived."
+    },
+    {
+      "target": "method",
+      "type": "SkinTextureChunker",
+      "name": null,
+      "method": "StitchChunks",
+      "parameterTypes": [
+        "uint"
+      ],
+      "summary": "Concatenates chunks in descending Index order (senders index by remaining chunk count) and discards the completed transfer."
+    },
+    {
+      "target": "method",
+      "type": "SkinTextureChunker",
+      "name": null,
+      "method": "ChunkBytes",
+      "parameterTypes": [
+        "byte[]",
+        "uint"
+      ],
+      "summary": "Slices a serialized skin into chunks of at most chunkSize bytes (default 1000) for reliable transmission."
+    },
+    {
+      "target": "method",
+      "type": "SkinTextureChunker",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Dispatches up to chunksPerFrame client and server skin chunks per frame while NetDebugStats.m_numQueuedMessages is zero."
+    },
+    {
+      "target": "method",
+      "type": "SkinTextureChunker",
+      "name": null,
+      "method": "ProcessSendServerChunks",
+      "parameterTypes": [],
+      "summary": "Dequeues one chunk of the first pending server transfer and broadcasts it via NetMsgId.SendSkin with local coop index, host id, remaining count, and total count."
+    },
+    {
+      "target": "method",
+      "type": "SkinTextureChunker",
+      "name": null,
+      "method": "ProcessSendClientChunks",
+      "parameterTypes": [],
+      "summary": "Dequeues one chunk of the first pending client transfer and sends it reliably to the target NetHost via NetMsgId.SendSkin with local coop index, host id, remaining count, and total count."
+    }
+  ]
+}

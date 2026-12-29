@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BuiltinLevel",
+      "name": "BuiltinLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root component for built-in levels that spawns shared game/resource prefabs, resolves the active level index in Game, and triggers level-exit cleanup on completion."
+    },
+    {
+      "target": "field",
+      "type": "BuiltinLevel",
+      "name": "gamePrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instantiated after the next frame when Game.instance is still null, before multiplayer App initialization and level-index resolution."
+    },
+    {
+      "target": "field",
+      "type": "BuiltinLevel",
+      "name": "resourcePrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instantiated in Awake so shared level resources exist before the level is enabled."
+    },
+    {
+      "target": "method",
+      "type": "BuiltinLevel",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Defers gamePrefab instantiation, App.BeginLevel, and level-number lookup to the next frame when Game.instance is not ready; falls back from Game.levels to Game.editorPickLevels as WorkshopItemSource.EditorPick."
+    },
+    {
+      "target": "method",
+      "type": "BuiltinLevel",
+      "name": null,
+      "method": "OnDisable",
+      "parameterTypes": [],
+      "summary": "Calls FreeRoamCam.CleanUp to clear free-roam camera overrides when the level is disabled."
+    },
+    {
+      "target": "method",
+      "type": "BuiltinLevel",
+      "name": null,
+      "method": "CompleteLevel",
+      "parameterTypes": [],
+      "summary": "After base completion, calls DisableOnExit.ExitingLevel to deactivate child exit objects and notify NetScope."
+    }
+  ]
+}

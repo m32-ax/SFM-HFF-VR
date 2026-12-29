@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "ResetUpdatePosition",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "forcedTransform",
+      "line": 16
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetUpdatePosition",
+      "name": "ResetUpdatePosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captures the starting local position and Euler rotation of every transform in objectsToForce during Awake."
+    },
+    {
+      "target": "field",
+      "type": "ResetUpdatePosition",
+      "name": "positions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial localPosition values of objectsToForce, index-aligned with rotations."
+    },
+    {
+      "target": "field",
+      "type": "ResetUpdatePosition",
+      "name": "rotations",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial localEulerAngles values of objectsToForce, index-aligned with positions."
+    }
+  ]
+}

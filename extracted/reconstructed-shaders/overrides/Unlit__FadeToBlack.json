@@ -1,0 +1,10 @@
+{
+  "shaderName": "Unlit/FadeToBlack",
+  "slug": "Unlit__FadeToBlack",
+  "guid": "0dc0f2c024dff7eaf10db1e572d2b6e4",
+  "assetPath": "Assets/Shader/Unlit_FadeToBlack.shader",
+  "sourceSha256": "0fc1146dbb11943fd0fd02e0956905c2caf1d1c49af512936575f9a04d14ec5b",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:18:22.890Z"
+}

@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "AudioCurves",
+      "method": "GetExistingVolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "audioCurve",
+      "line": 44
+    },
+    {
+      "type": "AudioCurves",
+      "method": "SetExistingVolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "AnimationCurve"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "audioCurve",
+      "line": 57
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioCurves",
+      "name": "AudioCurves",
+      "summary": "Caches volume-falloff AnimationCurve instances keyed by near/far distances and three falloff thresholds so identical audio setups reuse one curve."
+    }
+  ]
+}

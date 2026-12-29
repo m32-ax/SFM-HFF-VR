@@ -1,0 +1,10 @@
+{
+  "shaderName": "CharacterCustomize/ProjectMasked",
+  "slug": "CharacterCustomize__ProjectMasked",
+  "guid": "f744f3f49735ff9d73628f6bf85bd2d7",
+  "assetPath": "Assets/Shader/CharacterCustomize_ProjectMasked.shader",
+  "sourceSha256": "a91d01fe57830a67d09689c188f1213c3cc1619ff8d96269447e14f60ac45033",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:38:15.923Z"
+}

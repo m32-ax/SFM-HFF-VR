@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "CreditsText",
+      "method": "GetLetter",
+      "parameterTypes": [
+        "char"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "pooledLetters",
+      "line": 58
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsText",
+      "name": "CreditsText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pools CreditsLetter instances by character for CreditsBlock spawning and release."
+    },
+    {
+      "target": "field",
+      "type": "CreditsText",
+      "name": "repository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-character pool of recycled CreditsLetter instances handed out by GetLetter and returned by ReleaseLetter."
+    },
+    {
+      "target": "field",
+      "type": "CreditsText",
+      "name": "masters",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hidden per-character CreditsLetter template used for width queries and cloning when the pool runs dry."
+    },
+    {
+      "target": "field",
+      "type": "CreditsText",
+      "name": "blockPrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hidden CreditsBlock template cloned by CreditsExperience when parsing the credits content asset."
+    },
+    {
+      "target": "method",
+      "type": "CreditsText",
+      "name": null,
+      "method": "GetLetter",
+      "parameterTypes": [
+        "char"
+      ],
+      "summary": "Returns a pooled letter for the character, mapping unknown \u0027\u00E9\u0027 to \u0027e\u0027 and cloning the master template when no pooled letter remains."
+    }
+  ]
+}

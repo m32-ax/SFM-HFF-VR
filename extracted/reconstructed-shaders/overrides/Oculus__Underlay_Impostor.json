@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/Underlay Impostor",
+  "slug": "Oculus__Underlay_Impostor",
+  "guid": "51091deff2da4869f3946a10ca63e5b8",
+  "assetPath": "Assets/Resources/underlay impostor.shader",
+  "sourceSha256": "03d9abb5ca312f2f3ba2b09411805bece40b923fb996cc27583762617d29605a",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:54:23.267Z"
+}

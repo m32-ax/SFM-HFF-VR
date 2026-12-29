@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ComfortMenu",
+      "name": "ComfortMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hub for comfort and accessibility settings that forwards to the preset, nose, grid, vignette, camera, and misc submenus."
+    },
+    {
+      "target": "method",
+      "type": "ComfortMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the human model while this menu is active and returns directly to MainMenu when entered via AfterPresetMenu.ContinueClick(), clearing AfterPresetMenu.presetSelected."
+    }
+  ]
+}

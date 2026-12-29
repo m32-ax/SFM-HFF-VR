@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavigationItemDirection",
+      "name": "NavigationItemDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Directional edge used by AutoNavigation and NavigationItem to bind Explicit UnityEngine.UI.Selectable navigation links between adjacent items or nested groups."
+    }
+  ]
+}

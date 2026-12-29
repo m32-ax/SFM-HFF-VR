@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LowPassRide",
+      "name": "LowPassRide",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sweeps the attached AudioLowPassFilter\u0027s cutoff frequency exponentially between randomly chosen targets on a repeating timer."
+    },
+    {
+      "target": "field",
+      "type": "LowPassRide",
+      "name": "min",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower cutoff frequency bound in Hz, converted to log2 space before sampling random targets."
+    },
+    {
+      "target": "field",
+      "type": "LowPassRide",
+      "name": "max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper cutoff frequency bound in Hz, converted to log2 space before sampling random targets."
+    },
+    {
+      "target": "field",
+      "type": "LowPassRide",
+      "name": "from",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starting cutoff target in log2 space; Mathf.Pow(2f, ...) converts it back to Hz on assignment."
+    },
+    {
+      "target": "field",
+      "type": "LowPassRide",
+      "name": "duration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds spent interpolating toward the current target, re-rolled between durationLow and durationHigh every cycle."
+    },
+    {
+      "target": "method",
+      "type": "LowPassRide",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Advances the timer, rolls a new log2 cutoff target on expiry, and writes the exponentially interpolated cutoff to the filter."
+    }
+  ]
+}

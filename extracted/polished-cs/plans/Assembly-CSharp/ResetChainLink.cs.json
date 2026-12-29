@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "ResetChainLink",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "ownRigidbody",
+      "line": 63
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetChainLink",
+      "name": "ResetChainLink",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches a chain link\u0027s ConfigurableJoint settings at Awake and restores the joint via IPostReset after a checkpoint reset breaks or removes it."
+    },
+    {
+      "target": "field",
+      "type": "ResetChainLink",
+      "name": "connectedBelow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The downstream GameObject whose ConfigurableJoint is relinked to this link\u0027s Rigidbody when the chain is assembled."
+    },
+    {
+      "target": "field",
+      "type": "ResetChainLink",
+      "name": "noJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks links that had no ConfigurableJoint at Awake so PostResetState leaves them without one."
+    }
+  ]
+}

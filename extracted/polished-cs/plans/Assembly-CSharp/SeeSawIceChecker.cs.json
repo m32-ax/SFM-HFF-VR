@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SeeSawIceChecker",
+      "name": "SeeSawIceChecker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Calls SeeSawAchievement.Fail when a light-melted ice object collides with this trigger, preventing the ACH_ICE_NO_ICE_BABY achievement from being unlocked."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "renames": [
+    {
+      "type": "Tire",
+      "method": "OnCollisionStay",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "verticalImpulse",
+      "line": 24
+    },
+    {
+      "type": "Tire",
+      "method": "OnCollisionStay",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "axleDirection",
+      "line": 25
+    },
+    {
+      "type": "Tire",
+      "method": "OnCollisionStay",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "axialVelocity",
+      "line": 27
+    },
+    {
+      "type": "Tire",
+      "method": "OnCollisionStay",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "axialVelocityVector",
+      "line": 30
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Tire",
+      "name": "Tire",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies an axial corrective impulse at collision contact points to resist lateral slipping of a HingeJoint wheel, scaled by the vertical collision impulse."
+    },
+    {
+      "target": "method",
+      "type": "Tire",
+      "name": null,
+      "method": "OnCollisionStay",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Cancels velocity along the world-space axle at the first contact point using an impulse proportional to the upward collision impulse, ignoring axial speeds below 0.01."
+    }
+  ]
+}

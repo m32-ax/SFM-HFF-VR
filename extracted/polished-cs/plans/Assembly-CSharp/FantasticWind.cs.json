@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "FantasticWind",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "rigidbodies",
+      "line": 34
+    },
+    {
+      "type": "FantasticWind",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "forceMagnitude",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FantasticWind",
+      "name": "FantasticWind",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Periodically pushes a configured set of Rigidbodies along a fixed direction with randomized force magnitude and per-body probability."
+    },
+    {
+      "target": "field",
+      "type": "FantasticWind",
+      "name": "percentChance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-body chance out of 100 that a Rigidbody receives force on an active physics tick."
+    },
+    {
+      "target": "field",
+      "type": "FantasticWind",
+      "name": "frameSkip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of FixedUpdate ticks between force applications; frame counts up to this value and then resets to zero."
+    },
+    {
+      "target": "field",
+      "type": "FantasticWind",
+      "name": "direction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized before scaling, so minForce and maxForce determine the exact magnitude of each AddForce impulse."
+    }
+  ]
+}

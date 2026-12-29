@@ -1,0 +1,447 @@
+{
+  "renames": [
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ropeLength",
+      "line": 31
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "ringCount",
+      "line": 32
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "meshSegmentLength",
+      "line": 33
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "rigidSegmentLength",
+      "line": 34
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "vertices",
+      "line": 35
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "boneWeights",
+      "line": 36
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array3",
+      "new": "triangles",
+      "line": 37
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "writeIndex",
+      "line": 38
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "ringCenter",
+      "line": 41
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "radialOffset",
+      "line": 45
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "vertexPosition",
+      "line": 46
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "sideIndex",
+      "line": 54
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "currentRingBase",
+      "line": 56
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num7",
+      "new": "nextRingBase",
+      "line": 57
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num8",
+      "new": "nextSideIndex",
+      "line": 58
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num9",
+      "new": "currentVertexIndex",
+      "line": 59
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num10",
+      "new": "currentNextVertexIndex",
+      "line": 60
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num11",
+      "new": "nextVertexIndex",
+      "line": 61
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num12",
+      "new": "nextNextVertexIndex",
+      "line": 62
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array4",
+      "new": "bindposes",
+      "line": 77
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array5",
+      "new": "bones",
+      "line": 78
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "m",
+      "new": "boneIndex",
+      "line": 79
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "ringFraction",
+      "line": 154
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "baseBoneIndex",
+      "line": 155
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "blendFraction",
+      "line": 156
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "tSquared",
+      "line": 157
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "tCubed",
+      "line": 158
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "hermite00",
+      "line": 159
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "hermite10",
+      "line": 160
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "hermite01",
+      "line": 161
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num9",
+      "new": "hermite11",
+      "line": 162
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num10",
+      "new": "weightMinusOne",
+      "line": 163
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num11",
+      "new": "weightBase",
+      "line": 164
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num12",
+      "new": "weightPlusOne",
+      "line": 165
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num13",
+      "new": "weightPlusTwo",
+      "line": 166
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "boneMinusOne",
+      "line": 167
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "item2",
+      "new": "boneBase",
+      "line": 168
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "item3",
+      "new": "bonePlusOne",
+      "line": 169
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "item4",
+      "new": "bonePlusTwo",
+      "line": 170
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "boneIndices",
+      "line": 174
+    },
+    {
+      "type": "SkinnedRope",
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "blendWeights",
+      "line": 175
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinnedRope",
+      "name": "SkinnedRope",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generates a procedural skinned rope mesh and drives it with a chain of ConfigurableJoint-connected rigidbody bones stretched between start and end."
+    },
+    {
+      "target": "field",
+      "type": "SkinnedRope",
+      "name": "meshSegments",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mesh ring spacing divisor; the generated mesh has meshSegments \u002B 1 rings, so its length exceeds the start-to-end distance by one mesh segment."
+    },
+    {
+      "target": "method",
+      "type": "SkinnedRope",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Builds the vertices, triangles, bone weights, bindposes, and rigid segment chain, then assigns them to the SkinnedMeshRenderer."
+    },
+    {
+      "target": "method",
+      "type": "SkinnedRope",
+      "name": null,
+      "method": "CalculateBoneWeights",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the four nearest rigid-bone indices and their weights for a mesh ring, using a linear blend between the two adjacent segment centers sorted by descending weight."
+    }
+  ]
+}

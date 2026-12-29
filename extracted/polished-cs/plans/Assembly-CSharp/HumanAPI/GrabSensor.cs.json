@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrabSensor",
+      "name": "GrabSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges GrabManager\u0027s IGrabbable grab/release callbacks into the HumanAPI signal graph by driving output to 1 while grabbed and 0 while released."
+    },
+    {
+      "target": "method",
+      "type": "GrabSensor",
+      "name": null,
+      "method": "OnGrab",
+      "parameterTypes": [],
+      "summary": "Called by GrabManager when the first hand grabs the object, pushing 1 to output."
+    },
+    {
+      "target": "method",
+      "type": "GrabSensor",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [],
+      "summary": "Called by GrabManager when the last hand releases the object, pushing 0 to output."
+    }
+  ]
+}

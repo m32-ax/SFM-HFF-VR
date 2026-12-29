@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WallBreakTutorial",
+      "name": "WallBreakTutorial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tutorial block that completes as soon as its assigned VoronoiShatter wall breaks, while treating all player activity inside it as nonsense."
+    },
+    {
+      "target": "field",
+      "type": "WallBreakTutorial",
+      "name": "wall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Destructible wall whose ShatterBase.shattered flag determines instant tutorial success."
+    },
+    {
+      "target": "method",
+      "type": "WallBreakTutorial",
+      "name": null,
+      "method": "IsPlayerActivityMakingSense",
+      "parameterTypes": [],
+      "summary": "Always returns false so the base TutorialBlock eventually calls OnFail if the player lingers without breaking the wall."
+    },
+    {
+      "target": "method",
+      "type": "WallBreakTutorial",
+      "name": null,
+      "method": "CheckInstantSuccess",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Ignores playerInside and succeeds from ShatterBase.shattered so breaking the wall completes the tutorial even from outside the trigger."
+    }
+  ]
+}

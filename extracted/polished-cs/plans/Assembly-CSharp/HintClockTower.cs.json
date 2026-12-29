@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintClockTower",
+      "name": "HintClockTower",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hint that waits for the clock tower cog to be released from kinematic control before the base Hint coroutine shows and respawns its HintRemote."
+    },
+    {
+      "target": "method",
+      "type": "HintClockTower",
+      "name": null,
+      "method": "StillValid",
+      "parameterTypes": [],
+      "summary": "Returns true only when theCog exists and is non-kinematic, gating Hint.HintCoroutine\u0027s visibility and respawn step."
+    }
+  ]
+}

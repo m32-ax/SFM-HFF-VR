@@ -1,0 +1,10 @@
+{
+  "shaderName": "Sumo/GammaFix",
+  "slug": "Sumo__GammaFix",
+  "guid": "880b1226c415c3185888ef524142d4e0",
+  "assetPath": "Assets/Shader/Sumo_GammaFix.shader",
+  "sourceSha256": "7a38daba6a21d1b154fbc96f0285f29025ca60dfdc7e4f9d799bb71289230b66",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:55:57.102Z"
+}

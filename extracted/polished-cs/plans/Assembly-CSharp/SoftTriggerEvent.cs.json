@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoftTriggerEvent",
+      "name": "SoftTriggerEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable UnityEvent\u003CVector3\u003E dispatched by SoftTrigger.onEnter and SoftTrigger.onExit with the normalized direction from the trigger to its target when the target crosses the trigger distance threshold."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "type": "LobbyingSimulated",
+      "method": "ListLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "simulatedLobbies",
+      "line": 40
+    },
+    {
+      "type": "LobbyingSimulated",
+      "method": "GenerateSimulatedLobby",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "maxPlayers",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LobbyingSimulated",
+      "name": "LobbyingSimulated",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Offline LobbyingBase implementation that fabricates ten fake lobbies and randomizes their state on refresh for UI testing."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingSimulated",
+      "name": null,
+      "method": "ListLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "summary": "Caches the listing callback and synchronously returns ten generated SimulatedLobbyEntry instances."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingSimulated",
+      "name": null,
+      "method": "GenerateSimulatedLobby",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Creates a fake lobby with a hardcoded Azure relay address, an 8-player capacity, half-full occupancy, and a \u0022P_\u003Cindex\u003E\u0022 title."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingSimulated",
+      "name": null,
+      "method": "RequestLobbyDataRefresh",
+      "parameterTypes": [
+        "ILobbyEntry",
+        "bool"
+      ],
+      "summary": "Randomizes a SimulatedLobbyEntry via SimulateLobbyUpdate and forwards its display info to the registered refresh callback."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingSimulated",
+      "name": null,
+      "method": "SimulateLobbyUpdate",
+      "parameterTypes": [
+        "SimulatedLobbyEntry"
+      ],
+      "summary": "Randomizes occupancy, started, joinable, level-lock flags, and level ID, then recomputes the entry\u0027s display flags."
+    }
+  ]
+}

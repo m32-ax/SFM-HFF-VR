@@ -1,0 +1,133 @@
+{
+  "renames": [
+    {
+      "type": "HintRemote",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 74
+    },
+    {
+      "type": "HintRemote",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 74
+    },
+    {
+      "type": "HintRemote",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 80
+    },
+    {
+      "type": "HintRemote",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 80
+    },
+    {
+      "type": "HintRemote",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 86
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintRemote",
+      "name": "HintRemote",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replicates a grabbable hint\u0027s visibility across the network by mirroring its NetBody and HintText screen, reacting to grab/release only on the host."
+    },
+    {
+      "target": "method",
+      "type": "HintRemote",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes two boolean bits in order: NetBody visibility, then HintText screen visibility."
+    },
+    {
+      "target": "method",
+      "type": "HintRemote",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Visibility is discrete, so NetBoolEncoder discards the older state and takes the newer state regardless of the lerp mix."
+    },
+    {
+      "target": "method",
+      "type": "HintRemote",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Writes a 2-bit change mask, one bit for each of the NetBody and HintText visibility flags."
+    },
+    {
+      "target": "method",
+      "type": "HintRemote",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Reconstructs the 2-bit visibility state by applying the encoded change mask to the previous state."
+    },
+    {
+      "target": "method",
+      "type": "HintRemote",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Returns 2 because each of the two replicated visibility flags requires one delta bit."
+    }
+  ]
+}

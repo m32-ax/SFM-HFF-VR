@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterPlane",
+      "name": "WaterPlane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Concrete WaterBody whose signed water depth and flow velocity come from a planar surface defined by a world-space normal and offset."
+    },
+    {
+      "target": "field",
+      "type": "WaterPlane",
+      "name": "D",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plane offset in the signed depth equation Vector3.Dot(pos, normal) - D, cached at Start or refreshed per sample when dynamicHeight is set."
+    },
+    {
+      "target": "field",
+      "type": "WaterPlane",
+      "name": "normal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space down direction computed once at Start by transforming down into world space."
+    },
+    {
+      "target": "method",
+      "type": "WaterPlane",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Bakes the world-space plane normal and offset (using PlaneHeight unless dynamicHeight overrides it) and transforms local flow into globalFlow."
+    },
+    {
+      "target": "method",
+      "type": "WaterPlane",
+      "name": null,
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Returns the signed distance from pos to the water plane and outputs globalFlow as the water velocity, refreshing the plane offset first when dynamicHeight is true."
+    }
+  ]
+}

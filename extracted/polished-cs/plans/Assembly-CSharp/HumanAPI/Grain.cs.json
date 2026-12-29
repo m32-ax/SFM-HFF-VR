@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "Grain",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedIntensity",
+      "line": 66
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Grain",
+      "name": "Grain",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sound2 subclass that emits jittered one-shot grain samples while GrainNode supplies intensity and SoundManager persists slow/fast grain tuning."
+    },
+    {
+      "target": "field",
+      "type": "Grain",
+      "name": "stops",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fixed-size set of up to 20 scheduled grain emission thresholds expressed in the same accumulated-time units as accum."
+    },
+    {
+      "target": "method",
+      "type": "Grain",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Normalizes intensity above minIntensity to gate cooldown-limited start/stop sounds and drive jittered grain emission rate, volume, pitch, and jitter."
+    }
+  ]
+}

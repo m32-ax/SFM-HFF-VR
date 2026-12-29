@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClockworkAchievement",
+      "name": "ClockworkAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aztec clockwork timed path achievement that unlocks ACH_AZTEC_CLOCWORK when the tracked player reaches the pass collider within maxTime seconds of entry."
+    },
+    {
+      "target": "field",
+      "type": "ClockworkAchievement",
+      "name": "maxTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deadline in seconds from OnEntry after which IsValid stops validating the tracked player."
+    },
+    {
+      "target": "field",
+      "type": "ClockworkAchievement",
+      "name": "startTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time snapshot taken in OnEntry that anchors the elapsed-time check in IsValid."
+    },
+    {
+      "target": "method",
+      "type": "ClockworkAchievement",
+      "name": null,
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Returns false once elapsed time since entry reaches maxTime, causing PathAchievementBase.PlayerStay to clear trackedPlayer."
+    },
+    {
+      "target": "method",
+      "type": "ClockworkAchievement",
+      "name": null,
+      "method": "OnEntry",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Starts the countdown when the player enters entryCollider via PathAchievementBase.PlayerEnter."
+    }
+  ]
+}

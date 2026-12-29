@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeExit",
+      "name": "NodeExit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Execution-flow input socket that accepts only NodeEntry outputs and forwards Execute calls to the connected node."
+    },
+    {
+      "target": "method",
+      "type": "NodeExit",
+      "name": null,
+      "method": "CanConnect",
+      "parameterTypes": [
+        "NodeOutput"
+      ],
+      "summary": "Inverts NodeInput.CanConnect so this socket permits only NodeEntry execution outputs, never value outputs."
+    },
+    {
+      "target": "method",
+      "type": "NodeExit",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Looks up the connected NodeEntry and calls Node.Execute on its owning node to continue the execution chain."
+    },
+    {
+      "target": "method",
+      "type": "NodeExit",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "No-op override preventing NodeInput.OnEnable from subscribing to the connected output\u0027s value-changed event."
+    },
+    {
+      "target": "method",
+      "type": "NodeExit",
+      "name": null,
+      "method": "OnDisable",
+      "parameterTypes": [],
+      "summary": "No-op override matching OnEnable so no value-changed subscription is ever unsubscribed for this execution socket."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "HugAchievementVolume",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component3",
+      "new": "handSensor",
+      "line": 58
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HugAchievementVolume",
+      "name": "HugAchievementVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume owned by a NetPlayer that awards Achievement.ACH_HUG_PLAYER when another player\u0027s two hands are inside it simultaneously."
+    },
+    {
+      "target": "method",
+      "type": "HugAchievementVolume",
+      "name": null,
+      "method": "IsHugged",
+      "parameterTypes": [],
+      "summary": "Returns true only when both tracked hand sensors belong to the same remote NetPlayer."
+    },
+    {
+      "target": "method",
+      "type": "HugAchievementVolume",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "On non-client instances, unlocks ACH_HUG_PLAYER for the hugging Human locally or via NotifyUnlockAchievementServer, then clears the tracked hands."
+    },
+    {
+      "target": "method",
+      "type": "HugAchievementVolume",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Tracks LeftHand/RightHand CollisionSensors that belong to a NetPlayer other than this volume\u0027s owner."
+    }
+  ]
+}

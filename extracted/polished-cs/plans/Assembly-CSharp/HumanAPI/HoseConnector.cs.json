@@ -1,0 +1,213 @@
+{
+  "renames": [
+    {
+      "type": "HoseConnector",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "anyGrabbed",
+      "line": 74
+    },
+    {
+      "type": "HoseConnector",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "nearbyColliders",
+      "line": 92
+    },
+    {
+      "type": "HoseConnector",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "tensionExcess",
+      "line": 121
+    },
+    {
+      "type": "HoseConnector",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 234
+    },
+    {
+      "type": "HoseConnector",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "nextState",
+      "line": 234
+    },
+    {
+      "type": "HoseConnector",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "socketId",
+      "line": 242
+    },
+    {
+      "type": "HoseConnector",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 257
+    },
+    {
+      "type": "HoseConnector",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "nextState",
+      "line": 257
+    },
+    {
+      "type": "HoseConnector",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousSocketId",
+      "line": 259
+    },
+    {
+      "type": "HoseConnector",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "nextSocketId",
+      "line": 260
+    },
+    {
+      "type": "HoseConnector",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 270
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HoseConnector",
+      "name": "HoseConnector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Manages a hose plug\u0027s spring attachment to a HoseSocket, break-on-tension disconnects, short-circuit feedback, and networked socket-ID state synchronization."
+    },
+    {
+      "target": "field",
+      "type": "HoseConnector",
+      "name": "breakDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grace period in seconds after connecting during which spring tension cannot break the plug loose."
+    },
+    {
+      "target": "field",
+      "type": "HoseConnector",
+      "name": "breakableIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining break-delay countdown; tension checks only run once it reaches zero."
+    },
+    {
+      "target": "field",
+      "type": "HoseConnector",
+      "name": "ignoreSocketConnect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Socket that most recently broke away, suppressed from reconnection until the plug is no longer grabbed."
+    },
+    {
+      "target": "field",
+      "type": "HoseConnector",
+      "name": "startSocket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial socket captured in Start and restored by PostResetState on checkpoint resets."
+    },
+    {
+      "target": "field",
+      "type": "HoseConnector",
+      "name": "grablist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plug and adjacent rope bones whose grab state, assigned by HosePipe.OnEnable, signals that a player is pulling the hose."
+    },
+    {
+      "target": "method",
+      "type": "HoseConnector",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Runs only outside replay and on non-clients: attaches grabbed plugs to nearby sockets or triggers a short-circuit blast, then disconnects overstretched springs."
+    },
+    {
+      "target": "method",
+      "type": "HoseConnector",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Consumes the older snapshot and applies the newer socket ID directly because plug attachment is discrete rather than interpolated."
+    },
+    {
+      "target": "method",
+      "type": "HoseConnector",
+      "name": null,
+      "method": "PlayPlug",
+      "parameterTypes": [
+        "PlugEventType"
+      ],
+      "summary": "Dispatches sparks, circuit sounds, and the EasterShortCircuit effect for plug and short-circuit events received locally or over the network."
+    }
+  ]
+}

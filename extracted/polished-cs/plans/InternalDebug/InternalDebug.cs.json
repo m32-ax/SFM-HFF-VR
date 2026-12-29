@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InternalDebug",
+      "name": "InternalDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Conditional compile-time wrapper around UnityEngine.Debug whose calls are stripped outside DEVELOPMENT_BUILD/UNITY_EDITOR (and UNITY_ASSERTIONS for assertions), with optional bool condition gating at runtime."
+    }
+  ]
+}

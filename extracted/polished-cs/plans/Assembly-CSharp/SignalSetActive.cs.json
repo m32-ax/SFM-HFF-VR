@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetActive",
+      "name": "SignalSetActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribes to triggerSignal.onValueChanged (and applies the current value on enable) to set target\u0027s active state from triggerSignal.boolValue."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetActive",
+      "name": "invert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "XORed with triggerSignal.boolValue so setting it to true activates target when the signal is false."
+    }
+  ]
+}

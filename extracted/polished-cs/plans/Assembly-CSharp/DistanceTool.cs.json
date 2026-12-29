@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DistanceTool",
+      "name": "DistanceTool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ExecuteInEditMode MonoBehaviour that visualizes the span between startPoint and endPoint with a colored gizmo line and endpoint wire spheres in the editor."
+    }
+  ]
+}

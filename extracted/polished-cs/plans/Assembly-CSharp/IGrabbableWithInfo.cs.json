@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IGrabbableWithInfo",
+      "name": "IGrabbableWithInfo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Notifies objects such as Carryable which GrabManager hand picked them up, dispatched by GrabManager via GetComponentInParent when the first hand grabs or the last hand releases an object."
+    },
+    {
+      "target": "method",
+      "type": "IGrabbableWithInfo",
+      "name": null,
+      "method": "OnGrab",
+      "parameterTypes": [
+        "GrabManager"
+      ],
+      "summary": "Called only on the first grab of an object, when no other GrabManager already holds it; Carryable stores the manager in CurrentlyCarriedBy."
+    },
+    {
+      "target": "method",
+      "type": "IGrabbableWithInfo",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [
+        "GrabManager"
+      ],
+      "summary": "Called only after the last GrabManager releases the object; Carryable clears CurrentlyCarriedBy and GrabManager records carry distance for stats."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "SurfaceTypes",
+      "method": "Resolve",
+      "parameterTypes": [
+        "PhysicMaterial"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "typeNames",
+      "line": 24
+    },
+    {
+      "type": "SurfaceTypes",
+      "method": "Resolve",
+      "parameterTypes": [
+        "PhysicMaterial"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "typeCount",
+      "line": 25
+    },
+    {
+      "type": "SurfaceTypes",
+      "method": "Resolve",
+      "parameterTypes": [
+        "PhysicMaterial"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "materialName",
+      "line": 28
+    },
+    {
+      "type": "SurfaceTypes",
+      "method": "Resolve",
+      "parameterTypes": [
+        "PhysicMaterial"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "typeValues",
+      "line": 46
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SurfaceTypes",
+      "name": "SurfaceTypes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps Unity PhysicMaterial instances to SurfaceType values by material name for collision audio selection, caching each resolution."
+    },
+    {
+      "target": "field",
+      "type": "SurfaceTypes",
+      "name": "materialMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches resolved PhysicMaterial-to-SurfaceType pairs so repeated collision reports avoid string matching."
+    },
+    {
+      "target": "method",
+      "type": "SurfaceTypes",
+      "name": null,
+      "method": "Resolve",
+      "parameterTypes": [
+        "PhysicMaterial"
+      ],
+      "summary": "Returns Stone for null materials, then matches the material name against SurfaceType names (ignoring Unity\u0027s \u0022 (Instance)\u0022 suffix), falls back to a substring search, and returns Unknown if neither matches."
+    }
+  ]
+}

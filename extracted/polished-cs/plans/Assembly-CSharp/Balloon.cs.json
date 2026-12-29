@@ -1,0 +1,95 @@
+{
+  "renames": [
+    {
+      "type": "Balloon",
+      "method": "ConsumeLight",
+      "parameterTypes": [
+        "Color"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "inputColor",
+      "line": 44
+    },
+    {
+      "type": "Balloon",
+      "method": "UpdateLight",
+      "parameterTypes": [
+        "Color"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "differenceSum",
+      "line": 59
+    },
+    {
+      "type": "Balloon",
+      "method": "UpdateLight",
+      "parameterTypes": [
+        "Color"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "balloonColorSum",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Balloon",
+      "name": "Balloon",
+      "summary": "HumanAPI node whose r/g/b inputs control emission and light intensity, exploding when incoming color exceeds myColor and later resetting its NetBody on respawn."
+    },
+    {
+      "target": "field",
+      "type": "Balloon",
+      "name": "startingEmision",
+      "summary": "Baseline _EmissionColor captured in Awake that UpdateLight lerps from black toward as the remaining color ratio grows."
+    },
+    {
+      "target": "field",
+      "type": "Balloon",
+      "name": "explodeThreshold",
+      "summary": "Per-channel tolerance by which an incoming RGB value may exceed myColor before ConsumeLight triggers Explode."
+    },
+    {
+      "target": "field",
+      "type": "Balloon",
+      "name": "respawnTime",
+      "summary": "Delay in seconds used by Explode's Invoke call before the balloon is reactivated and its NetBody is respawned."
+    },
+    {
+      "target": "method",
+      "type": "Balloon",
+      "method": "ConsumeLight",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Explodes when any channel of myColor - inputColor falls below -explodeThreshold; otherwise dims emission and light via UpdateLight."
+    },
+    {
+      "target": "method",
+      "type": "Balloon",
+      "method": "UpdateLight",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Scales _EmissionColor and light.intensity by the ratio of the remaining RGB difference sum to myColor's full RGB sum."
+    },
+    {
+      "target": "method",
+      "type": "Balloon",
+      "method": "Explode",
+      "parameterTypes": [],
+      "summary": "Deactivates the balloon GameObject and schedules Respawn after respawnTime seconds."
+    },
+    {
+      "target": "method",
+      "type": "Balloon",
+      "method": "Respawn",
+      "parameterTypes": [],
+      "summary": "Reactivates the balloon and invokes NetBody.Respawn to reset its networked transform."
+    }
+  ]
+}

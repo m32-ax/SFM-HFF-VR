@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamConsume",
+      "name": "SteamConsume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Terminal boundary port of a steam network that publishes the connected system\u0027s pressure through a NodeOutput when the system is sealed."
+    },
+    {
+      "target": "field",
+      "type": "SteamConsume",
+      "name": "output",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeOutput driven with system pressure by ApplySystemState or with the checkpoint gate value on PostEndResetState."
+    },
+    {
+      "target": "field",
+      "type": "SteamConsume",
+      "name": "EnableAfterCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint index beyond which PostEndResetState drives output to 1; -1 disables checkpoint gating."
+    },
+    {
+      "target": "method",
+      "type": "SteamConsume",
+      "name": null,
+      "method": "ApplySystemState",
+      "parameterTypes": [
+        "bool",
+        "float"
+      ],
+      "summary": "Called by SteamSystem.Recalculate to emit the summed boundary pressure only when no unconnected port is open and venting the network."
+    }
+  ]
+}

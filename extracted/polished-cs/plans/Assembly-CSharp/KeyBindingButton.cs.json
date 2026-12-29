@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeyBindingButton",
+      "name": "KeyBindingButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI row in ConfigureKeysMenu that pairs an InControl PlayerAction with the InputSystem RebindActionUI and manages the key-capture highlight."
+    },
+    {
+      "target": "field",
+      "type": "KeyBindingButton",
+      "name": "listenRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overlay image faded in while the row awaits a key press; its CanvasRenderer color is zeroed on enable so it starts invisible."
+    },
+    {
+      "target": "field",
+      "type": "KeyBindingButton",
+      "name": "rebindact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Paired RebindActionUI that performs the interactive InputSystem rebind for this row."
+    },
+    {
+      "target": "method",
+      "type": "KeyBindingButton",
+      "name": null,
+      "method": "OnClick",
+      "parameterTypes": [],
+      "summary": "Starts key capture by switching MenuSystem.keyboardState to BindKeyboardKey, fading in listenRect over 0.2 s, and tinting the button amber."
+    },
+    {
+      "target": "method",
+      "type": "KeyBindingButton",
+      "name": null,
+      "method": "OnBindingFound",
+      "parameterTypes": [],
+      "summary": "Ends key capture by fading out listenRect over 0.2 s and restoring MenuSystem.keyboardState to None."
+    }
+  ]
+}

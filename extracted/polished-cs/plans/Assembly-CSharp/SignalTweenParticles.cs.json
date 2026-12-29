@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTweenParticles",
+      "name": "SignalTweenParticles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emit particles from the local ParticleSystem at a rate and color interpolated from the tweened signal value supplied by SignalTweenBase."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenParticles",
+      "name": "rateOff",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emission rate in particles per second when the tweened signal value is 0; 0 disables emission."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenParticles",
+      "name": "rateOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emission rate in particles per second when the tweened signal value is 1."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenParticles",
+      "name": "rate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current particles-per-second emission rate, lerped between rateOff and rateOn on each OnValueChanged call."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenParticles",
+      "name": "sinceLastEmit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Elapsed time toward the next emission, measured against 1f / rate in Update."
+    },
+    {
+      "target": "method",
+      "type": "SignalTweenParticles",
+      "name": null,
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Stores the tweened signal value, refreshes the emission rate, and emits immediately if the interval has already elapsed."
+    },
+    {
+      "target": "method",
+      "type": "SignalTweenParticles",
+      "name": null,
+      "method": "Emit",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Emits one particle whose startColor is interpolated between the off and on colors using the supplied signal value."
+    }
+  ]
+}

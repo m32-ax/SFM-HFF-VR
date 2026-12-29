@@ -1,0 +1,143 @@
+{
+  "renames": [
+    {
+      "type": "SoundLibrary.SerializedSampleLibrary",
+      "method": "RemoveMissing",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "dictionary",
+      "new": "previousCategoryMap",
+      "line": 77
+    },
+    {
+      "type": "SoundLibrary.SerializedSampleLibrary",
+      "method": "RemoveMissing",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "sampleIndex",
+      "line": 80
+    },
+    {
+      "type": "SoundLibrary.SerializedSample",
+      "method": "RemoveMissingCips",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "previousClips",
+      "line": 370
+    },
+    {
+      "type": "SoundLibrary.SerializedSample",
+      "method": "ParseId",
+      "parameterTypes": [
+        "string",
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "separatorIndex",
+      "line": 383
+    },
+    {
+      "type": "SoundLibrary.SerializedSample",
+      "method": "CheckClipFileChange",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "anyClipDirty",
+      "line": 594
+    },
+    {
+      "type": "SoundLibrary",
+      "method": "LoadFilesystem",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "sampleName",
+      "line": 862
+    },
+    {
+      "type": "SoundLibrary",
+      "method": "ParseSamplePath",
+      "parameterTypes": [
+        "string",
+        "string",
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "separatorIndex",
+      "line": 901
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundLibrary",
+      "name": "SoundLibrary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour owning a main or level serialized sample library, loaded from library.txt and the wavPath filesystem and consumed by SoundManager and Sound2."
+    },
+    {
+      "target": "method",
+      "type": "SoundLibrary.SerializedSampleLibrary",
+      "name": null,
+      "method": "RemoveMissing",
+      "parameterTypes": [],
+      "summary": "Rebuilds the sample map and category lists after pruning missing clips, reusing previous SampleCategory objects with cleared sample lists."
+    },
+    {
+      "target": "method",
+      "type": "SoundLibrary.SerializedSample",
+      "name": null,
+      "method": "RemoveMissingCips",
+      "parameterTypes": [],
+      "summary": "Drops clips flagged missingFile and rebuilds the clip container tree from the surviving clips."
+    },
+    {
+      "target": "method",
+      "type": "SoundLibrary.SerializedSample",
+      "name": null,
+      "method": "ParseId",
+      "parameterTypes": [
+        "string",
+        "string",
+        "string"
+      ],
+      "summary": "Splits a hierarchical clip id at the last \u0027-\u0027 into a container id and a local child id interpreted by GetChildType."
+    },
+    {
+      "target": "method",
+      "type": "SoundLibrary.SerializedSample",
+      "name": null,
+      "method": "CheckClipFileChange",
+      "parameterTypes": [],
+      "summary": "Starts a global LoadClips coroutine when any clip\u0027s file timestamp has changed."
+    },
+    {
+      "target": "method",
+      "type": "SoundLibrary",
+      "name": null,
+      "method": "LoadFilesystem",
+      "parameterTypes": [],
+      "summary": "Marks all clips missing, scans wavPath category folders for *.wav files, then prunes missing entries and reapplies samples to both SoundManager instances."
+    },
+    {
+      "target": "method",
+      "type": "SoundLibrary",
+      "name": null,
+      "method": "ParseSamplePath",
+      "parameterTypes": [
+        "string",
+        "string",
+        "string",
+        "string"
+      ],
+      "summary": "Derives the category from the parent folder and the sample name from the filename prefix before the first \u0027-\u0027, while the full stem is the clip id."
+    }
+  ]
+}

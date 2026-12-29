@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PhotonLobbyEntry",
+      "name": "PhotonLobbyEntry",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LobbyEntryBase implementation for Photon rooms, created by LobbyingPhoton from cached RoomInfo and used as LobbyingPhotonGameObject\u0027s server and joined lobby entries."
+    },
+    {
+      "target": "field",
+      "type": "PhotonLobbyEntry",
+      "name": "m_lobbyId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index assigned by LobbyingPhoton.GenerateProtonLobby while enumerating Photon\u0027s cached room list; -1 indicates no room index."
+    },
+    {
+      "target": "method",
+      "type": "PhotonLobbyEntry",
+      "name": null,
+      "method": "isSameLobbyID",
+      "parameterTypes": [
+        "object"
+      ],
+      "summary": "Matches m_lobbyId only against a SimulatedLobbyEntry\u0027s m_lobbyId, returning false for all other lobby entry types including PhotonLobbyEntry."
+    }
+  ]
+}

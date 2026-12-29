@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StandaloneInputManager",
+      "name": "StandaloneInputManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Default InputManager instantiated by Game.Awake() when no platform-specific input manager is provided, with controller setup left unimplemented."
+    },
+    {
+      "target": "method",
+      "type": "StandaloneInputManager",
+      "name": null,
+      "method": "Initialise",
+      "parameterTypes": [],
+      "summary": "Throws NotImplementedException because this stub performs no standalone controller setup."
+    }
+  ]
+}

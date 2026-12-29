@@ -1,0 +1,281 @@
+{
+  "renames": [
+    {
+      "type": "LevelSelectMenu2",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "showDescriptionPanel",
+      "line": 265
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "reloadSubscriptions",
+      "line": 268
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "levels",
+      "line": 278
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "Rebind",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "shouldFocusSavedCheckpoint",
+      "line": 342
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "EnableShowLevelButtons",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "subscribedButtonActive",
+      "line": 382
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "EnableShowLevelButtons",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "localButtonActive",
+      "line": 383
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "EnableShowLevelButtons",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "steamWorkshopButtonActive",
+      "line": 384
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "EnableShowLevelButtons",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag4",
+      "new": "publishControlsActive",
+      "line": 385
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "EnableShowLevelButtons",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag5",
+      "new": "subscribedLobbiesButtonActive",
+      "line": 386
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "ListViewItem",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 633
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "BindLevelIfNeeded",
+      "parameterTypes": [
+        "WorkshopMenuItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "menuItem",
+      "line": 641
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "ListViewItem",
+        "int",
+        "InputButton"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 653
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "OnSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 666
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "OnSubmit",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 671
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "SelectItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 676
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "SelectItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isLevelAvailable",
+      "line": 686
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "SubmitItemPlay",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 702
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "SubmitItemRestart",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 723
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "uvWidth",
+      "line": 890
+    },
+    {
+      "type": "LevelSelectMenu2",
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "uvHeight",
+      "line": 891
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelSelectMenu2",
+      "name": "LevelSelectMenu2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Level browser entered from PlayMenu and MultiplayerLobbyMenu that lists WorkshopRepository entries by LevelSelectMenuMode, binds the selected level preview, and launches play or restart through App."
+    },
+    {
+      "target": "field",
+      "type": "LevelSelectMenu2",
+      "name": "metaStringsValues",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localization keys for MetaStrings (recommended players, level type, themes) under the WORKSHOP/ namespace."
+    },
+    {
+      "target": "method",
+      "type": "LevelSelectMenu2",
+      "name": "IsLobbyMode",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Returns true only for the BuiltInLobbies and WorkshopLobbies display modes (enum values 4 and 5)."
+    },
+    {
+      "target": "method",
+      "type": "LevelSelectMenu2",
+      "name": "Rebind",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Rebuilds the ListView from the current display mode\u0027s WorkshopItemSource and focuses the saved checkpoint level when its source matches this mode."
+    },
+    {
+      "target": "method",
+      "type": "LevelSelectMenu2",
+      "name": "SelectItem",
+      "method": null,
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "summary": "Marks the selected WorkshopMenuItem active, binds its level metadata, and uses the DLC bundle state to toggle the Find More button and DLC title."
+    },
+    {
+      "target": "method",
+      "type": "LevelSelectMenu2",
+      "name": "BindLevel",
+      "method": null,
+      "parameterTypes": [
+        "WorkshopLevelMetadata"
+      ],
+      "summary": "Releases the previous thumbnail reference before displaying the new level\u0027s thumbnail and metadata and recording its folder in selectedPath."
+    },
+    {
+      "target": "method",
+      "type": "LevelSelectMenu2",
+      "name": "BindImage",
+      "method": null,
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "summary": "Crops the thumbnail\u0027s UV rect to cover the RawImage while preserving the texture\u0027s aspect ratio."
+    },
+    {
+      "target": "method",
+      "type": "LevelSelectMenu2",
+      "name": "TriggerRefresh",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Sets a one-shot flag consumed in Update to rebind the level list after DLC polling detects changed availability."
+    }
+  ]
+}

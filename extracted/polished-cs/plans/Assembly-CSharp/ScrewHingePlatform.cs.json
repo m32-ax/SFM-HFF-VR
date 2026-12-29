@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrewHingePlatform",
+      "name": "ScrewHingePlatform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node-driven screw platform that spins around Y via relative torque and translates vertically between localMinY and localMaxY according to its spin direction."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHingePlatform",
+      "name": "localMaxY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper vertical travel limit in local space, approached when Y angular velocity is negative."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHingePlatform",
+      "name": "localMinY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower vertical travel limit in local space, approached when Y angular velocity is positive."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHingePlatform",
+      "name": "speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical travel multiplier applied alongside Time.deltaTime and the absolute Y angular velocity."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHingePlatform",
+      "name": "maxAngularVelocityY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnitude cap on Y angular velocity, also used to stop the platform at either travel limit."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHingePlatform",
+      "name": "grabState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Connected node input whose value below 1 permits the driving relative torque on rotableRigidbody."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHingePlatform",
+      "name": "isCollidingBottom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Connected node input whose value of 1 suppresses driving torque and stops positive Y rotation."
+    },
+    {
+      "target": "method",
+      "type": "ScrewHingePlatform",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Applies Y torque unless grabbed or bottom-colliding, clamps angular velocity, and moves the platform toward its top or bottom limit based on spin direction."
+    }
+  ]
+}

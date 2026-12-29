@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopRagdollModel",
+      "name": "WorkshopRagdollModel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject describing a built-in ragdoll model that WorkshopRepository.LoadBuiltinModels registers in the model part repository via meta."
+    },
+    {
+      "target": "property",
+      "type": "WorkshopRagdollModel",
+      "name": "meta",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wraps the model prefab and its title, thumbnail, DLC flag, and region restrictions in RagdollModelMetadata under a \u0027builtin:\u003Casset name\u003E\u0027 folder."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopRagdollModel",
+      "name": "allowedRegions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "REGION bitmask of store regions permitted to use this model when regionLocked is set."
+    }
+  ]
+}

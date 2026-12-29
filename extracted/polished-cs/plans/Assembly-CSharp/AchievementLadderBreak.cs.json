@@ -1,0 +1,20 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AchievementLadderBreak",
+      "name": "AchievementLadderBreak",
+      "summary": "Unity trigger attached to the Steam-level ladder that unlocks Achievement.ACH_STEAM_WHOOPS through StatsAndAchievements.UnlockAchievement when a joint breaks."
+    },
+    {
+      "target": "method",
+      "type": "AchievementLadderBreak",
+      "method": "OnJointBreak",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Ignores breakForce and unlocks the 'Whoops' achievement on any joint break, which StatsAndAchievements routes to Steam and replicates to the server in multiplayer."
+    }
+  ]
+}

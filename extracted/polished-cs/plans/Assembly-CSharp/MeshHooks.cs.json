@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "MeshHooks",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "hookPositions",
+      "line": 25
+    },
+    {
+      "type": "MeshHooks",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "worldVertexPosition",
+      "line": 32
+    },
+    {
+      "type": "MeshHooks",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nearestSqrDistance",
+      "line": 33
+    },
+    {
+      "type": "MeshHooks",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "nearestHookIndex",
+      "line": 34
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MeshHooks",
+      "name": "MeshHooks",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deforms an owned Mesh by binding each vertex to its nearest hook transform in Awake and applying per-hook transform matrices each LateUpdate."
+    },
+    {
+      "target": "field",
+      "type": "MeshHooks",
+      "name": "vertexPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rest vertex positions stored in the local space of the hook chosen in Awake, rather than in mesh space."
+    },
+    {
+      "target": "field",
+      "type": "MeshHooks",
+      "name": "vertexHook",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-vertex index into hooks selecting which hook matrix transforms that vertex in LateUpdate."
+    }
+  ]
+}

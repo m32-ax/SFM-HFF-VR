@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationEditMenu",
+      "name": "CustomizationEditMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hub entered from CustomizationRootMenu that routes to part-selection, color, and paint menus for the active player\u0027s ragdoll customization."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationEditMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Focuses the camera on the character frontally and shows a part button only when the active customization allows that part and its workshop part repository holds more than one model; paint and webcam buttons are hidden."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationEditMenu",
+      "name": null,
+      "method": "PaintClick",
+      "parameterTypes": [],
+      "summary": "Sets CustomizationPaintMenu.sJustTransitioned before transitioning so the paint menu activates its mask channel buttons when opened."
+    }
+  ]
+}

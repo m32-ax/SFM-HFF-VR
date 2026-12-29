@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "SignalBroadcastAngle",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedSignal",
+      "line": 100
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalBroadcastAngle",
+      "name": "SignalBroadcastAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts a HingeJoint\u0027s angular deflection into a normalized [-1, 1] SignalBase value for consumers such as the NavalDispenser lever, with dead zones and optional snap-to-detent spring targets."
+    },
+    {
+      "target": "field",
+      "type": "SignalBroadcastAngle",
+      "name": "respringBlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown in seconds after PostResetState during which spring snapping and zero-hold updates are suppressed so the joint can settle."
+    },
+    {
+      "target": "field",
+      "type": "SignalBroadcastAngle",
+      "name": "invInitialLocalRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inverse of the joint\u0027s initial local rotation, allowing GetJointAngle to measure deflection relative to the starting pose."
+    },
+    {
+      "target": "field",
+      "type": "SignalBroadcastAngle",
+      "name": "holdZeroSpringWhenNoSnap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spring strength that centers the joint in the dead zone when the signal is zero; zero disables the centering force."
+    },
+    {
+      "target": "method",
+      "type": "SignalBroadcastAngle",
+      "name": null,
+      "method": "GetJointAngle",
+      "parameterTypes": [],
+      "summary": "Returns the signed joint deflection from its initial local rotation, with the sign taken from the axis dot product."
+    },
+    {
+      "target": "method",
+      "type": "SignalBroadcastAngle",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Maps the joint angle through the dead-zone ranges to a normalized signal, then snaps the spring target to detents at the configured thresholds."
+    }
+  ]
+}

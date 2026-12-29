@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "CameraFadeoutController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isMenuInactive",
+      "line": 49
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraFadeoutController",
+      "name": "CameraFadeoutController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton that drives GameCamera\u0027s fade cube and loading overlay from human state, menu activity, level loading, and scene switching."
+    },
+    {
+      "target": "field",
+      "type": "CameraFadeoutController",
+      "name": "fadeToBlackSuppressionActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by HumanAPI.FadeToBlackSuppressor while the player is in a suppressor trigger; with Options.vignetteFade == 1 it keeps the screen clear instead of fading out on fall or spawn."
+    }
+  ]
+}

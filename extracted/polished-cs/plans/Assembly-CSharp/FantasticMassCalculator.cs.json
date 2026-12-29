@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FantasticMassCalculator",
+      "name": "FantasticMassCalculator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sets the attached Rigidbody\u0027s density on Start from a serialized material preset or a custom value, scaled by 0.01 into the game\u0027s physics units."
+    },
+    {
+      "target": "field",
+      "type": "FantasticMassCalculator",
+      "name": "material",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects a built-in density preset whose numeric enum value is passed to Rigidbody.SetDensity; Custom falls back to customDensity."
+    },
+    {
+      "target": "field",
+      "type": "FantasticMassCalculator",
+      "name": "customDensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Density used only when material is Custom, multiplied by 0.01 before calling Rigidbody.SetDensity."
+    },
+    {
+      "target": "method",
+      "type": "FantasticMassCalculator",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Applies the selected density to the Rigidbody and reassigns its mass to refresh the derived mass value."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "renames": [
+    {
+      "type": "LevelRepository",
+      "method": "GetLevel",
+      "parameterTypes": [
+        "ulong",
+        "WorkshopItemSource",
+        "Action\u003CWorkshopLevelMetadata\u003E"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "cachedLevel",
+      "line": 38
+    },
+    {
+      "type": "LevelRepository",
+      "method": "OnSteamUGCQueryCompleted",
+      "parameterTypes": [
+        "SteamUGCQueryCompleted_t",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "queryResult",
+      "line": 54
+    },
+    {
+      "type": "LevelRepository",
+      "method": "OnDownloadThumbnail",
+      "parameterTypes": [
+        "RemoteStorageDownloadUGCResult_t",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "downloadResult",
+      "line": 68
+    },
+    {
+      "type": "LevelRepository",
+      "method": "OnDownloadThumbnail",
+      "parameterTypes": [
+        "RemoteStorageDownloadUGCResult_t",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "thumbnailBytes",
+      "line": 76
+    },
+    {
+      "type": "LevelRepository",
+      "method": "OnDownloadLevel",
+      "parameterTypes": [
+        "DownloadItemResult_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "downloadResult",
+      "line": 110
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelRepository",
+      "name": "LevelRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves built-in, editor-pick, and Steam Workshop level metadata for WorkshopRepository, fetching UGC details and thumbnails asynchronously when not cached."
+    },
+    {
+      "target": "field",
+      "type": "LevelRepository",
+      "name": "onRead",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pending callback invoked with the resolved metadata (or null on failure); cleared once the async Steam request completes."
+    },
+    {
+      "target": "method",
+      "type": "LevelRepository",
+      "name": null,
+      "method": "GetLevel",
+      "parameterTypes": [
+        "ulong",
+        "WorkshopItemSource",
+        "Action\u003CWorkshopLevelMetadata\u003E"
+      ],
+      "summary": "Serves cached levels immediately and otherwise queries Steam UGC details, downloads the preview thumbnail, and constructs BuiltinLevelMetadata for the callback."
+    },
+    {
+      "target": "method",
+      "type": "LevelRepository",
+      "name": null,
+      "method": "LoadLevel",
+      "parameterTypes": [
+        "ulong",
+        "Action\u003CWorkshopLevelMetadata\u003E"
+      ],
+      "summary": "Triggers a high-priority SteamUGC.DownloadItem when the item is not installed or needs an update; otherwise loads cached \u0027ws:\u003Cid\u003E\u0027 metadata immediately."
+    }
+  ]
+}

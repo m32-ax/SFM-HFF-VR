@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MathUtils",
+      "name": "MathUtils",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static helpers for wrapping scalar and Vector3 coordinates into periodic ranges, used by CloudRender for tiling clouds around the camera and TorsoMuscles for looping idle animation phase."
+    },
+    {
+      "target": "method",
+      "type": "MathUtils",
+      "name": null,
+      "method": "WrapSigned",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Wraps each axis of value into [-size / 2, size / 2) componentwise to keep cloud positions centered on the camera in CloudRender.CullClouds."
+    },
+    {
+      "target": "method",
+      "type": "MathUtils",
+      "name": null,
+      "method": "WrapSigned",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Wraps value into [-size / 2, size / 2) by subtracting the nearest integer multiple of size via Mathf.Floor(value / size \u002B 0.5f)."
+    },
+    {
+      "target": "method",
+      "type": "MathUtils",
+      "name": null,
+      "method": "Wrap",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Wraps each axis of value into [0, size) componentwise via the scalar Wrap overload."
+    },
+    {
+      "target": "method",
+      "type": "MathUtils",
+      "name": null,
+      "method": "Wrap",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Wraps value into [0, size) by subtracting Mathf.Floor(value / size) * size; TorsoMuscles calls this with size 1 to loop idleAnimationPhase."
+    }
+  ]
+}

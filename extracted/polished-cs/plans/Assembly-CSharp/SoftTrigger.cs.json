@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SoftTrigger",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "insideNow",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoftTrigger",
+      "name": "SoftTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Watches target\u0027s distance from this transform and dispatches onEnter/onExit with the normalized direction to target, as consumed by NavalCaveVolumeController."
+    },
+    {
+      "target": "field",
+      "type": "SoftTrigger",
+      "name": "distance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Radius threshold separating the inside and outside states."
+    },
+    {
+      "target": "field",
+      "type": "SoftTrigger",
+      "name": "onEnter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fires with the normalized direction from this trigger toward target when target moves within distance."
+    },
+    {
+      "target": "field",
+      "type": "SoftTrigger",
+      "name": "onExit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fires with the normalized direction from this trigger toward target when target moves beyond distance."
+    }
+  ]
+}

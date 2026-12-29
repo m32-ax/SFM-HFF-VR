@@ -1,0 +1,10 @@
+publicExport:
+  targetDir: null
+  targetRepo: null
+  excludeGlobs:
+    - "original/files/**"
+    - "research/**"
+  allowDirty: false
+  deleteExtra: true
+  forbidLfsPointers: true
+  maxFileSizeMb: 50

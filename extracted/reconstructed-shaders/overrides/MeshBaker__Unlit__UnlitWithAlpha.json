@@ -1,0 +1,10 @@
+{
+  "shaderName": "MeshBaker/Unlit/UnlitWithAlpha",
+  "slug": "MeshBaker__Unlit__UnlitWithAlpha",
+  "guid": "9ec54d2807382f02a3d6a892fb6fac66",
+  "assetPath": "Assets/Resources/shaders/unlitwithalpha.shader",
+  "sourceSha256": "1666848d326fda00384df70b1a92733d70ae93bae0b726f5d11bad7835cbfead",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:15:07.629Z"
+}

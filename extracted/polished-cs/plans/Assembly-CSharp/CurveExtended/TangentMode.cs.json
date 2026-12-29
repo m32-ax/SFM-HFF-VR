@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TangentMode",
+      "name": "TangentMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tangent styles for AnimationCurve keyframes, stored in the packed Unity tangentMode bits decoded by KeyframeUtil.GetKeyTangentMode and applied by KeyframeUtil.GetNew."
+    },
+    {
+      "target": "field",
+      "type": "TangentMode",
+      "name": "Stepped",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "KeyframeUtil.GetNew assigns float.PositiveInfinity to the corresponding in/out tangent to produce a discontinuous step."
+    }
+  ]
+}

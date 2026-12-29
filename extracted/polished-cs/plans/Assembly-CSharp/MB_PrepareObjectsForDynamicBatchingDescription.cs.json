@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_PrepareObjectsForDynamicBatchingDescription",
+      "name": "MB_PrepareObjectsForDynamicBatchingDescription",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displays on-screen Mesh Baker instructions for combining materials and UV-adjusted meshes with \u0027bakeMeshAssetsInPlace\u0027, baking transforms into meshes, and keeping uniform scale for Unity dynamic batching."
+    }
+  ]
+}

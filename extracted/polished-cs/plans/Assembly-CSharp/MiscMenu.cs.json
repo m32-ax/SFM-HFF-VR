@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "MiscMenu",
+      "method": "SetHighlightClor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedX",
+      "line": 88
+    },
+    {
+      "type": "MiscMenu",
+      "method": "SetHighlightClor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalizedY",
+      "line": 89
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MiscMenu",
+      "name": "MiscMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR miscellaneous settings screen that syncs break reminders, hand highlighting, ribbons, controllers, and highlight colour between Options and VRSettingsData."
+    },
+    {
+      "target": "field",
+      "type": "MiscMenu",
+      "name": "hightlightColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RawImage displaying the SkinGradient colour-picker texture sampled while grabbing to set the hand highlight colour."
+    },
+    {
+      "target": "method",
+      "type": "MiscMenu",
+      "name": null,
+      "method": "SetHighlightClor",
+      "parameterTypes": [],
+      "summary": "While either controller grab is active, samples the SkinGradient texture at the raycast hit point and writes the colour to Options, VRSettingsData, and the indicator."
+    }
+  ]
+}

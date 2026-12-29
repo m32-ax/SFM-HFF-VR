@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "SignalCombine",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "sourceValue",
+      "line": 27
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCombine",
+      "name": "SignalCombine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Combines the boolean values of source1 and source2 with a SignalBoolOperation and publishes 1 or 0 via SignalBase.SetValue, optionally latching once on."
+    },
+    {
+      "target": "field",
+      "type": "SignalCombine",
+      "name": "staysOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the combined output latches at 1 and ignores further source updates until reset."
+    },
+    {
+      "target": "method",
+      "type": "SignalCombine",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Recomputes the output from both source boolValues for And, Or, and Xor; the incoming source value itself is unused and other operation values leave the output unchanged."
+    }
+  ]
+}

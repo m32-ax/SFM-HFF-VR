@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChatAppIdCheckerUI",
+      "name": "ChatAppIdCheckerUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runs in edit mode to show a warning in Description when PhotonServerSettings.AppSettings.AppIdChat is unset, and clears it once configured."
+    }
+  ]
+}

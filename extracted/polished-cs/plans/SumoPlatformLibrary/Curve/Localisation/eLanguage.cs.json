@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "eLanguage",
+      "name": "eLanguage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies a supported localisation, resolved from UnityEngine.SystemLanguage or lowercase language codes by Languages and stored as the active language by Localiser."
+    },
+    {
+      "target": "field",
+      "type": "eLanguage",
+      "name": "Unknown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel returned by Languages.GetLanguage and Languages.GetUnityEngineLanguage when a language code or system language has no supported match."
+    }
+  ]
+}

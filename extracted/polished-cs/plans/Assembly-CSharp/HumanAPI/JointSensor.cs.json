@@ -1,0 +1,40 @@
+{
+  "renames": [
+    {
+      "type": "JointSensor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "rawValue",
+      "line": 25
+    },
+    {
+      "type": "JointSensor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalizedValue",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JointSensor",
+      "name": "JointSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes the owning JointBase\u0027s raw reading and its range-normalised value to NodeOutput sockets on every FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "JointSensor",
+      "name": "signedOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, remaps the 0..1 normalised joint value to the symmetric -1..1 range."
+    }
+  ]
+}

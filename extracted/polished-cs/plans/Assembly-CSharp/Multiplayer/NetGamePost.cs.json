@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetGamePost",
+      "name": "NetGamePost",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs with NetGamePre to bracket Unity\u0027s frame lifecycle by forwarding FixedUpdate, Update, and LateUpdate to NetGame.instance\u0027s Post* methods after other scripts have run."
+    },
+    {
+      "target": "method",
+      "type": "NetGamePost",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Runs NetScope.PostFixedUpdate across replicated scopes and flushes the transport\u0027s fixed-update transmit buffers."
+    }
+  ]
+}

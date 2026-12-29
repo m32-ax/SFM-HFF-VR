@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ServoSound",
+      "name": "ServoSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives three-stage servo audio (start, loop, end clips) through the sibling CrossFadingSource, with an alternate clip set for a second medium."
+    },
+    {
+      "target": "field",
+      "type": "ServoSound",
+      "name": "crossfadeStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds before the end of the start clip at which the loop begins fading in, and the duration of that fade-in."
+    },
+    {
+      "target": "field",
+      "type": "ServoSound",
+      "name": "crossfadeEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fade-in duration applied when crossfading from the loop to an end clip on Stop()."
+    },
+    {
+      "target": "field",
+      "type": "ServoSound",
+      "name": "stopIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining seconds before Update() calls Stop(); non-positive values disable the auto-stop timer."
+    },
+    {
+      "target": "field",
+      "type": "ServoSound",
+      "name": "secondMedium",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the alternate start/loop/end clip arrays instead of the primary set when true."
+    },
+    {
+      "target": "method",
+      "type": "ServoSound",
+      "name": null,
+      "method": "CrossfadeLoop",
+      "parameterTypes": [],
+      "summary": "Crossfades straight to a random looping clip over 0.5 seconds without playing a start clip."
+    },
+    {
+      "target": "method",
+      "type": "ServoSound",
+      "name": null,
+      "method": "Play",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Plays a random start clip, queues the loop crossfade near its end, and optionally auto-stops after stopIn seconds."
+    },
+    {
+      "target": "method",
+      "type": "ServoSound",
+      "name": null,
+      "method": "SetPitch",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Multiplies the caller\u0027s pitch factor by the configured base pitch before applying it to the CrossFadingSource."
+    }
+  ]
+}

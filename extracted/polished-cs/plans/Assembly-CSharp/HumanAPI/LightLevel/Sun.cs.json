@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Sun",
+      "name": "Sun",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global singleton directional light source whose exposure is estimated by LightConsume.CheckIfUnderSun via raycasts against Sun.instance.Direction."
+    },
+    {
+      "target": "field",
+      "type": "Sun",
+      "name": "instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton reference assigned on Awake and used by LightConsume.CheckIfUnderSun to sample sun intensity; null until the sun exists."
+    },
+    {
+      "target": "method",
+      "type": "Sun",
+      "name": null,
+      "method": "ClosestPoint",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns the query point unchanged so LightConsume.Recalculate records the consumer\u0027s own position as the sun\u0027s contact point."
+    },
+    {
+      "target": "method",
+      "type": "Sun",
+      "name": null,
+      "method": "ReturnToPool",
+      "parameterTypes": [],
+      "summary": "No-op override so disabling the singleton sun never returns it to a light pool."
+    }
+  ]
+}

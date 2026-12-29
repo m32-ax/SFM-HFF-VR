@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkyboxRotator",
+      "name": "SkyboxRotator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives continuous skybox rotation by assigning Time.time * RotationPerSecond to RenderSettings.skybox\u0027s \u0022_Rotation\u0022 shader float each frame while enabled."
+    },
+    {
+      "target": "field",
+      "type": "SkyboxRotator",
+      "name": "RotationPerSecond",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speed multiplier applied to Time.time when setting the skybox material\u0027s \u0022_Rotation\u0022 property."
+    },
+    {
+      "target": "field",
+      "type": "SkyboxRotator",
+      "name": "_rotate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggle state controlling whether Update keeps writing the skybox rotation; flipped by ToggleSkyboxRotation."
+    }
+  ]
+}

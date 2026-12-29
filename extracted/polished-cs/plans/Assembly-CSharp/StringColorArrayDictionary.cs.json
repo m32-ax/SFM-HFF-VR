@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringColorArrayDictionary",
+      "name": "StringColorArrayDictionary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity-serializable dictionary mapping string keys to Color[] values through ColorArrayStorage wrappers, used as an Inspector-editable field in SerializableDictionaryExample."
+    }
+  ]
+}

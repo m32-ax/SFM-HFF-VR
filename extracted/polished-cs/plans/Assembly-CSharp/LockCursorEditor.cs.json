@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LockCursorEditor",
+      "name": "LockCursorEditor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "In play mode, pressing L toggles Cursor.visible and synchronizes Cursor.lockState to None when visible or Locked when hidden."
+    }
+  ]
+}

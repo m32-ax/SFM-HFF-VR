@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "VoronoiShatterLinked",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "impactImpulse",
+      "line": 45
+    },
+    {
+      "type": "VoronoiShatterLinked",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hardnessMultiplier",
+      "line": 51
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VoronoiShatterLinked",
+      "name": "VoronoiShatterLinked",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Links collisions on this object to a separate VoronoiShatter, calling ShatterLocal on toShatter when the combined two-frame impulse exceeds breakTreshold."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiShatterLinked",
+      "name": null,
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision",
+        "bool"
+      ],
+      "summary": "Accumulates the negated collision impulse scaled by the collider\u0027s Human or ShatterHardness multiplier, recording the strongest impact point."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiShatterLinked",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Tracks peak momentum and triggers toShatter.ShatterLocal when this frame\u0027s impulse plus the previous frame\u0027s impulse exceeds breakTreshold."
+    }
+  ]
+}

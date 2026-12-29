@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileLog",
+      "name": "FileLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Buffers formatted log lines and appends them to a file every batch Log calls, deleting any pre-existing file on construction."
+    },
+    {
+      "target": "field",
+      "type": "FileLog",
+      "name": "batch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of buffered Log calls required before the accumulated text is flushed to disk."
+    },
+    {
+      "target": "field",
+      "type": "FileLog",
+      "name": "cnt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Count of buffered Log calls since the last flush; reset to zero when the buffer is written."
+    },
+    {
+      "target": "method",
+      "type": "FileLog",
+      "name": null,
+      "method": "Log",
+      "parameterTypes": [
+        "string",
+        "object[]"
+      ],
+      "summary": "Appends a formatted entry to the in-memory buffer and flushes it to the file once cnt reaches batch."
+    }
+  ]
+}

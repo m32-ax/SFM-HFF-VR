@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "CandyCaneSW",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "tipWorldPosition",
+      "line": 98
+    },
+    {
+      "type": "CandyCaneSW",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "pullTravel",
+      "line": 99
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CandyCaneSW",
+      "name": "CandyCaneSW",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Host-authoritative candy cane held by an angular ConfigurableJoint that breaks free and dispatches a NetIdentity pull event once total pull travel reaches breakAngleTravel."
+    },
+    {
+      "target": "field",
+      "type": "CandyCaneSW",
+      "name": "totalTravel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulated tip displacement normalized by breakAngleTravel in radians; exceeding 1 triggers the break and networked pull event."
+    },
+    {
+      "target": "field",
+      "type": "CandyCaneSW",
+      "name": "evtPull",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event ID registered for OnPull and broadcast when the cane is pulled free so clients play the pull sound."
+    },
+    {
+      "target": "method",
+      "type": "CandyCaneSW",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Tracks tip displacement past the 0.1f slack, weakens holdDamper proportionally to accumulated travel, and on break destroys the joint, enables gravity, and restores ground collision."
+    }
+  ]
+}

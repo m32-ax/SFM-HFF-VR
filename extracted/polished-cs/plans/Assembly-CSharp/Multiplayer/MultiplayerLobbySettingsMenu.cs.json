@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "MultiplayerLobbySettingsMenu",
+      "method": "MaxPlayersChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "maxPlayerCount",
+      "line": 57
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerLobbySettingsMenu",
+      "name": "MultiplayerLobbySettingsMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Server lobby settings screen that writes Options lobby preferences into Photon room properties via NetGame.instance.transport."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerLobbySettingsMenu",
+      "name": null,
+      "method": "MaxPlayersChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Adds the 2-player selector offset to compute Options.lobbyMaxPlayers and refuses limits below the current Photon room\u0027s player count."
+    }
+  ]
+}

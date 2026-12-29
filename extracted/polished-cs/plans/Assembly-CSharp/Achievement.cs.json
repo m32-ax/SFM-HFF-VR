@@ -1,0 +1,11 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Achievement",
+      "name": "Achievement",
+      "summary": "Identifies game achievements unlocked via StatsAndAchievements, with the Steam-backed subset mapped to \"AchievementNNN\" API IDs by SteamAchievementMap."
+    }
+  ]
+}

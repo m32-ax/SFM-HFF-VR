@@ -1,0 +1,95 @@
+{
+  "renames": [
+    {
+      "type": "RopeExtend",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "targetBoneLen",
+      "line": 45
+    },
+    {
+      "type": "RopeExtend",
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "controlValue",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RopeExtend",
+      "name": "RopeExtend",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rope subclass that telescopes its bone length from an IControllable 0-1 factor, blending between the compress and extend multipliers around the initial boneLen."
+    },
+    {
+      "target": "field",
+      "type": "RopeExtend",
+      "name": "targetExtend",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized blend between minBoneLen and maxBoneLen, driven by SetControlValue and restored by ResetState."
+    },
+    {
+      "target": "field",
+      "type": "RopeExtend",
+      "name": "minBoneLen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bone-length bound computed once in OnEnable as the initial boneLen multiplied by compress."
+    },
+    {
+      "target": "field",
+      "type": "RopeExtend",
+      "name": "maxBoneLen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bone-length bound computed once in OnEnable as the initial boneLen multiplied by extend."
+    },
+    {
+      "target": "field",
+      "type": "RopeExtend",
+      "name": "originalTargetExtend",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial targetExtend captured in OnEnable so ResetState can restore the rope\u0027s default extension."
+    },
+    {
+      "target": "method",
+      "type": "RopeExtend",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Applies the lerped bone length to capsule collider heights and joint anchors/connected anchors, waking endBody when linked."
+    },
+    {
+      "target": "method",
+      "type": "RopeExtend",
+      "name": null,
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "IControllable entry point that writes the normalized extension factor consumed by FixedUpdate."
+    },
+    {
+      "target": "method",
+      "type": "RopeExtend",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Restores targetExtend to originalTargetExtend captured in OnEnable, hiding Rope.ResetState\u0027s network-state restore."
+    }
+  ]
+}

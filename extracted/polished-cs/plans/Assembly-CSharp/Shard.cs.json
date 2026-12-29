@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Shard",
+      "name": "Shard",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled fracture piece whose mesh, rigidbody, collision audio sensor, and network identity are configured by VoronoiShatter and recycled through ShardPool."
+    },
+    {
+      "target": "field",
+      "type": "Shard",
+      "name": "sensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collision audio sensor whose pitch is overridden inversely with shard mass by VoronoiShatter to keep impact sounds consistent across differently sized cells."
+    },
+    {
+      "target": "field",
+      "type": "Shard",
+      "name": "identity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity whose sceneId is assigned the originating Voronoi cell index and registered with the shatter\u0027s NetScope for networked shards."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "renames": [
+    {
+      "type": "NarrativeBlock",
+      "method": "Localize",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "localizedSubtitle",
+      "line": 81
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NarrativeBlock",
+      "name": "NarrativeBlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a one-shot subtitle and voiceover when the player lingers in its trigger or when forced by NarrativeForceSignal/NarrativeForceTrigger, optionally replicating playback over NetIdentity."
+    },
+    {
+      "target": "field",
+      "type": "NarrativeBlock",
+      "name": "checkpointId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint area owning this block; -1 disables checkpoint-gated resets, otherwise ResetState re-arms it only when this id is at least the restored checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "NarrativeBlock",
+      "name": "evtCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event id registered in Start so playback broadcasts to peers through OnNarrativePlay."
+    },
+    {
+      "target": "method",
+      "type": "NarrativeBlock",
+      "name": null,
+      "method": "Play",
+      "parameterTypes": [],
+      "summary": "Latches wasPlayed and sends the subtitle and voiceover to SubtitleManager unless TutorialScreen.lockedVOAndSubtitles suppresses narrative audio."
+    },
+    {
+      "target": "method",
+      "type": "NarrativeBlock",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Triggers playback only after triggerDelay when not replaying and not a client, then broadcasts the NetIdentity event if attached."
+    },
+    {
+      "target": "method",
+      "type": "NarrativeBlock",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears wasPlayed and inside when checkpointId is -1 or at least the restored checkpoint, allowing the narrative to play again."
+    }
+  ]
+}

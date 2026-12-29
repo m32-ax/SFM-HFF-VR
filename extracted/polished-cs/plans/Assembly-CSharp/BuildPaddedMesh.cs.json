@@ -1,0 +1,182 @@
+{
+  "renames": [
+    {
+      "type": "BuildPaddedMesh",
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "edgeIndex",
+      "line": 60
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "paddedVertices",
+      "line": 66
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "paddedUvs",
+      "line": 67
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array3",
+      "new": "paddedTriangles",
+      "line": 68
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "skirtIndex",
+      "line": 72
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "outerVertexIndex",
+      "line": 75
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "nextOuterVertexIndex",
+      "line": 76
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "AddEdge",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "v1",
+      "new": "startVertex",
+      "line": 95
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "AddEdge",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "endVertex",
+      "line": 95
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "Match",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "v1",
+      "new": "firstVertex",
+      "line": 107
+    },
+    {
+      "type": "BuildPaddedMesh",
+      "method": "Match",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "v2",
+      "new": "secondVertex",
+      "line": 107
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BuildPaddedMesh",
+      "name": "BuildPaddedMesh",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds a UV-padded copy of a mesh by stitching an extruded skirt onto boundary edges, used by RagdollPaddedModel for dilated ragdoll rendering."
+    },
+    {
+      "target": "method",
+      "type": "BuildPaddedMesh",
+      "name": null,
+      "method": "GeneratePadded",
+      "parameterTypes": [
+        "Mesh",
+        "float"
+      ],
+      "summary": "Offsets boundary-edge UVs outward by padding (in UV units, e.g. 1/256f) while keeping original vertex positions, adding two triangles per open edge."
+    },
+    {
+      "target": "field",
+      "type": "BuildPaddedMesh",
+      "name": "openEdges",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Indices into edges for half-edges whose reverse counterpart was not found, i.e. the mesh boundary loop."
+    },
+    {
+      "target": "method",
+      "type": "BuildPaddedMesh",
+      "name": null,
+      "method": "Match",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Compares both UV and position to detect split vertices; returns true on out-of-range indices so sentinel edge links match."
+    }
+  ]
+}

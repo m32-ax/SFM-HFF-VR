@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "DisableOnExit",
+      "method": "ExitingLevel",
+      "parameterTypes": [
+        "Level"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "componentsToDisable",
+      "line": 9
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DisableOnExit",
+      "name": "DisableOnExit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker on GameObjects that should be deactivated on level exit, invoked by level completion via ExitingLevel."
+    },
+    {
+      "target": "method",
+      "type": "DisableOnExit",
+      "name": null,
+      "method": "ExitingLevel",
+      "parameterTypes": [
+        "Level"
+      ],
+      "summary": "Deactivates all DisableOnExit GameObjects beneath the level, then forwards the exit to NetScope.ExitingLevel to stop network state collection."
+    }
+  ]
+}

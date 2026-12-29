@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "BreakOnImpact",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "clampedImpact",
+      "line": 56
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakOnImpact",
+      "name": "BreakOnImpact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulates clamped collision impulses over a sliding physics-frame window and destroys jointToBreak once the running total exceeds treshold."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnImpact",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cumulative impact total above which the joint is destroyed and broken is latched."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnImpact",
+      "name": "clampImpact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper limit applied to each frame\u0027s recorded impact before it is added to the running total."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnImpact",
+      "name": "windowFrames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Intended impact history length, though FixedUpdate currently prunes with a hardcoded limit of 20 frames."
+    },
+    {
+      "target": "method",
+      "type": "BreakOnImpact",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Records the clamped frame impact, checks the break threshold, and subtracts the oldest recorded impact once 20 frames have accumulated."
+    }
+  ]
+}

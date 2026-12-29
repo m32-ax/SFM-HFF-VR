@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalLogWeightModifier",
+      "name": "NavalLogWeightModifier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger-volume configuration read by NavalLog.OnTriggerEnter/OnTriggerExit to temporarily override a log\u0027s Rigidbody mass on the server."
+    },
+    {
+      "target": "field",
+      "type": "NavalLogWeightModifier",
+      "name": "weightTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mass value (default 20) assigned to the overlapping NavalLog\u0027s Rigidbody; NavalLog restores its original mass when the trigger is exited."
+    }
+  ]
+}

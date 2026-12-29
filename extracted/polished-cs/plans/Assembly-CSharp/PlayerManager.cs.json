@@ -1,0 +1,109 @@
+{
+  "renames": [
+    {
+      "type": "PlayerManager",
+      "method": "UpdateStandaloneCoop",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "controllerCount",
+      "line": 151
+    },
+    {
+      "type": "PlayerManager",
+      "method": "GetGlyph",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "buttonGlyph",
+      "line": 323
+    },
+    {
+      "type": "PlayerManager",
+      "method": "ApplyControls",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasMousePlayer",
+      "line": 369
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayerManager",
+      "name": "PlayerManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton owning standalone split-screen device pairing and the second-player join/leave state machine whose glyph and status text are displayed by SplitScreenNotification."
+    },
+    {
+      "target": "field",
+      "type": "PlayerManager",
+      "name": "maxSplitScreenDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the join or leave command must be held before the split-screen state advances."
+    },
+    {
+      "target": "field",
+      "type": "PlayerManager",
+      "name": "secondPlayerRequestedTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deadline after which a pending second-player request is abandoned if NetGame has not added a local player."
+    },
+    {
+      "target": "field",
+      "type": "PlayerManager.PlayerStatus",
+      "name": "PostLeft",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown after the second player leaves, waiting for dialogs to close before allowing another join."
+    },
+    {
+      "target": "field",
+      "type": "PlayerManager.PlayerStatus",
+      "name": "Online",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Co-op is disabled because the current multiplayer or menu state is invalid for split-screen."
+    },
+    {
+      "target": "method",
+      "type": "PlayerManager",
+      "name": null,
+      "method": "GameStateValidForCoop",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Checks App.state and the lobby select menu for split-screen eligibility, optionally allowing the level-loading states."
+    },
+    {
+      "target": "method",
+      "type": "PlayerManager",
+      "name": null,
+      "method": "UpdateStandaloneCoop",
+      "parameterTypes": [],
+      "summary": "Drives the PlayerStatus state machine and requests a second local player from NetGame when a controller joins during play."
+    },
+    {
+      "target": "method",
+      "type": "PlayerManager",
+      "name": null,
+      "method": "ApplyControls",
+      "parameterTypes": [],
+      "summary": "Binds each local NetPlayer\u0027s HumanControls to its active device, falling back to mouse or controller bindings when a device slot is null."
+    },
+    {
+      "target": "method",
+      "type": "PlayerManager",
+      "name": null,
+      "method": "OnLocalPlayerAdded",
+      "parameterTypes": [
+        "NetPlayer"
+      ],
+      "summary": "Rebinds local player controls and removes the added player if fewer than two active devices are paired."
+    }
+  ]
+}

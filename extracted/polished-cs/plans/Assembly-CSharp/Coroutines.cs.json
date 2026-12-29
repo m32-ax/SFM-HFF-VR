@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Coroutines",
+      "name": "Coroutines",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hosts scene-independent coroutines on a lazily created DontDestroyOnLoad MonoBehaviour shared by callers such as Coal, Respawnable, SoundLibrary, and NetTransportSteam."
+    },
+    {
+      "target": "method",
+      "type": "Coroutines",
+      "name": null,
+      "method": "EnsureInstance",
+      "parameterTypes": [],
+      "summary": "Lazily creates the persistent \u0022Coroutines\u0022 GameObject and attaches the host component on the first global coroutine request."
+    },
+    {
+      "target": "method",
+      "type": "Coroutines",
+      "name": null,
+      "method": "StopGlobalCoroutine",
+      "parameterTypes": [
+        "Coroutine"
+      ],
+      "summary": "Stops a global coroutine only if the persistent host exists, so shutdown paths are safe before any coroutine was started."
+    }
+  ]
+}

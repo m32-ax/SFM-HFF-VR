@@ -1,0 +1,340 @@
+{
+  "renames": [
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "Solve",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "onAxisSpeed",
+      "line": 27
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "Solve",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "offAxisVelocity",
+      "line": 28
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "Solve",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "travelTime",
+      "line": 31
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "Solve",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "acceleratingTime",
+      "line": 48
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "Solve",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "brakingTime",
+      "line": 49
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "initialSpeed",
+      "line": 66
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "acceleration",
+      "line": 66
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "discriminant",
+      "line": 80
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "discriminantRoot",
+      "line": 85
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "plusRootTime",
+      "line": 86
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "minusRootTime",
+      "line": 87
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "plusRootCheck",
+      "line": 88
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "minusRootCheck",
+      "line": 89
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "initialSpeed",
+      "line": 105
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "time",
+      "line": 105
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "rootTerm",
+      "line": 116
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "plusAcceleration",
+      "line": 117
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "minusAcceleration",
+      "line": 118
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "plusValidityCheck",
+      "line": 119
+    },
+    {
+      "type": "ConstantAccelerationControl",
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "minusValidityCheck",
+      "line": 120
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConstantAccelerationControl",
+      "name": "ConstantAccelerationControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Computes bounded constant accelerations that drive a rigidbody\u0027s position offset and relative velocity to zero; used by HandMuscles.PlaceHand to steer VR hands."
+    },
+    {
+      "target": "field",
+      "type": "ConstantAccelerationControl",
+      "name": "aOff",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static scratch holding the latest off-axis (lateral velocity cancelling) acceleration component from Solve."
+    },
+    {
+      "target": "field",
+      "type": "ConstantAccelerationControl",
+      "name": "aOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static scratch holding the latest on-axis (offset reducing) acceleration component from Solve, whose sign is flipped when braking is needed."
+    },
+    {
+      "target": "field",
+      "type": "ConstantAccelerationControl",
+      "name": "BigTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel time returned by the kinematics helpers when no admissible solution exists."
+    },
+    {
+      "target": "method",
+      "type": "ConstantAccelerationControl",
+      "name": null,
+      "method": "Solve",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "summary": "Balances a bounded on-axis acceleration that closes offset against an off-axis acceleration that cancels velocity perpendicular to offset, scaling the limit linearly across deadZone and both components down when travelTime is shorter than Time.fixedDeltaTime."
+    },
+    {
+      "target": "method",
+      "type": "ConstantAccelerationControl",
+      "name": null,
+      "method": "TimeFromAcceleration",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Returns the smallest nonnegative travel time for covering displacement x from initialSpeed under constant acceleration, or BigTime when no valid root exists."
+    },
+    {
+      "target": "method",
+      "type": "ConstantAccelerationControl",
+      "name": null,
+      "method": "AccelerationFromTime",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Returns the constant acceleration reaching displacement x from initialSpeed in time time, throwing for zero time and logging an error with BigTime for NaN."
+    }
+  ]
+}

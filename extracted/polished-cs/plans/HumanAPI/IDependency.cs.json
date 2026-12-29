@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IDependency",
+      "name": "IDependency",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker contract for MonoBehaviour services that Dependencies.Initialize\u003CT\u003E discovers and Dependencies.Get\u003CT\u003E resolves by type or implemented interface."
+    },
+    {
+      "target": "method",
+      "type": "IDependency",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [],
+      "summary": "Implementations typically call Dependencies.OnInitialized\u003CT\u003E(this) to register their concrete type and interfaces upon setup."
+    }
+  ]
+}

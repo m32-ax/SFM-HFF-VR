@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WhiteOut",
+      "name": "WhiteOut",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera post-process that blends the rendered image toward white through the _WhiteProportion shader property, held as mWhiteOut by CustomizationRootMenu for menu transitions."
+    },
+    {
+      "target": "field",
+      "type": "WhiteOut",
+      "name": "mWhiteProportion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "White overlay strength fed to _WhiteProportion, defaulting to 1f (fully white) until SetWhiteProportion overrides it."
+    },
+    {
+      "target": "method",
+      "type": "WhiteOut",
+      "name": null,
+      "method": "CheckResources",
+      "parameterTypes": [],
+      "summary": "Lazily instantiates the white-out Material from shaderWhiteOut with HideFlags.DontSave so it is not persisted with the scene."
+    }
+  ]
+}

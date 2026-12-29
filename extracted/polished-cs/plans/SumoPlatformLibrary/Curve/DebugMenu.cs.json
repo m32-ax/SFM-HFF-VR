@@ -1,0 +1,224 @@
+{
+  "renames": [
+    {
+      "type": "DebugMenu.Menu",
+      "method": "RemoveMenu",
+      "parameterTypes": [
+        "Menu"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "menuItemToRemove",
+      "line": 27
+    },
+    {
+      "type": "DebugMenu.Menu",
+      "method": "RemoveMenu",
+      "parameterTypes": [
+        "Menu"
+      ],
+      "kind": "local",
+      "old": "item2",
+      "new": "menuItem",
+      "line": 28
+    },
+    {
+      "type": "DebugMenu.Menu",
+      "method": "RemoveItem",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "itemToRemove",
+      "line": 41
+    },
+    {
+      "type": "DebugMenu.Menu",
+      "method": "RemoveItem",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "item2",
+      "new": "menuItem",
+      "line": 42
+    },
+    {
+      "type": "DebugMenu.MenuItemInt",
+      "method": "OnPressLeft",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "adjustedValue",
+      "line": 210
+    },
+    {
+      "type": "DebugMenu.MenuItemInt",
+      "method": "OnPressRight",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "adjustedValue",
+      "line": 217
+    },
+    {
+      "type": "DebugMenu.MenuItemFloat",
+      "method": "OnPressLeft",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "adjustedValue",
+      "line": 243
+    },
+    {
+      "type": "DebugMenu.MenuItemFloat",
+      "method": "OnPressRight",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "adjustedValue",
+      "line": 250
+    },
+    {
+      "type": "DebugMenu.MenuItemBool",
+      "method": "OnPressRight",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "toggledValue",
+      "line": 279
+    },
+    {
+      "type": "DebugMenu.MenuItemEnum",
+      "method": "OnPressLeft",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "numericValue",
+      "line": 306
+    },
+    {
+      "type": "DebugMenu.MenuItemEnum",
+      "method": "OnPressRight",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "numericValue",
+      "line": 317
+    },
+    {
+      "type": "DebugMenu",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "lineSpacing",
+      "line": 464
+    },
+    {
+      "type": "DebugMenu",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "labelWidth",
+      "line": 465
+    },
+    {
+      "type": "DebugMenu",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "yPosition",
+      "line": 470
+    },
+    {
+      "type": "DebugMenu",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "itemIndex",
+      "line": 478
+    },
+    {
+      "type": "DebugMenu",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "menuItem",
+      "line": 479
+    },
+    {
+      "type": "DebugMenu",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "itemText",
+      "line": 481
+    },
+    {
+      "type": "DebugMenu",
+      "method": "GetDebugMappings",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "dictionary",
+      "new": "debugMappings",
+      "line": 496
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DebugMenu",
+      "name": "DebugMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IMGUI-rendered debug menu whose navigation inputs are keyed by the kDebugKey* constants and mapped to controller buttons/axes in GetDebugMappings."
+    },
+    {
+      "target": "field",
+      "type": "DebugMenu.Menu",
+      "name": "m_PreviousIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remembers the last highlighted item index so reopening a submenu via MenuItemMenu.OnPress restores the selection."
+    },
+    {
+      "target": "type",
+      "type": "DebugMenu.MenuItemEnum",
+      "name": "MenuItemEnum",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Steps the current enum value by one integer offset, applying the setter only when Enum.IsDefined succeeds for _enumType."
+    },
+    {
+      "target": "field",
+      "type": "DebugMenu",
+      "name": "m_bBlockInputWhenDisplayed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backing flag for blockInputToGameWhenDisplayed, controlling whether game input is suppressed while the menu is visible."
+    },
+    {
+      "target": "method",
+      "type": "DebugMenu",
+      "name": null,
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "summary": "Draws the visible menu\u0027s items line by line, marking CurrentIndex with a \u0027\u003E\u003E\u003E\u003E \u0027 prefix and green text."
+    },
+    {
+      "target": "method",
+      "type": "DebugMenu",
+      "name": null,
+      "method": "GetDebugMappings",
+      "parameterTypes": [],
+      "summary": "Binds each kDebugKey* identifier to left-stick, D-pad, and face/shoulder button ActionMapping arrays for menu navigation."
+    }
+  ]
+}

@@ -1,0 +1,1271 @@
+{
+  "renames": [
+    {
+      "type": "VoronoiShatter",
+      "method": "To3D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "point2D",
+      "line": 68
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "To2D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "point3D",
+      "line": 90
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "AddIfUnique",
+      "parameterTypes": [
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "list",
+      "new": "polygonVertices",
+      "line": 106
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "AddIfUnique",
+      "parameterTypes": [
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "element1",
+      "new": "vertexA",
+      "line": 106
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "AddIfUnique",
+      "parameterTypes": [
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "parameter",
+      "old": "element2",
+      "new": "vertexB",
+      "line": 106
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "AddIfUnique",
+      "parameterTypes": [
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasVertexA",
+      "line": 109
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "AddIfUnique",
+      "parameterTypes": [
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "hasVertexB",
+      "line": 110
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "AddIfUnique",
+      "parameterTypes": [
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "Vector2"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "existingVertex",
+      "line": 113
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "impactPoint2D",
+      "line": 149
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "scaledBounds",
+      "line": 151
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "minX",
+      "line": 154
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxX",
+      "line": 155
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "minY",
+      "line": 156
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "maxY",
+      "line": 157
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "minThickness",
+      "line": 158
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "maxThickness",
+      "line": 159
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "panelArea",
+      "line": 160
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "clusterRadius",
+      "line": 165
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num9",
+      "new": "siteCount",
+      "line": 168
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num10",
+      "new": "uniformSiteCount",
+      "line": 173
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "siteX",
+      "line": 174
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "siteY",
+      "line": 175
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num11",
+      "new": "placementAttempts",
+      "line": 183
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "candidateSite",
+      "line": 184
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "voronoiEdges",
+      "line": 197
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "array3",
+      "new": "cellPolygons",
+      "line": 198
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "element2",
+      "new": "edgeVertex2",
+      "line": 205
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "edgeIndex",
+      "line": 206
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "site1Polygon",
+      "line": 213
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list3",
+      "new": "site2Polygon",
+      "line": 214
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num12",
+      "new": "bottomLeftDistSq",
+      "line": 219
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num13",
+      "new": "bottomLeftSite",
+      "line": 220
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "bottomLeftCorner",
+      "line": 221
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num14",
+      "new": "topLeftDistSq",
+      "line": 222
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num15",
+      "new": "topLeftSite",
+      "line": 223
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "topLeftCorner",
+      "line": 224
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num16",
+      "new": "bottomRightDistSq",
+      "line": 225
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num17",
+      "new": "bottomRightSite",
+      "line": 226
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "bottomRightCorner",
+      "line": 227
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num18",
+      "new": "topRightDistSq",
+      "line": 228
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num19",
+      "new": "topRightSite",
+      "line": 229
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector7",
+      "new": "topRightCorner",
+      "line": 230
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector8",
+      "new": "sitePoint",
+      "line": 231
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "siteIndex",
+      "line": 232
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list4",
+      "new": "insetDirections",
+      "line": 266
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list5",
+      "new": "sortedVertices",
+      "line": 267
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list6",
+      "new": "vertexAngles",
+      "line": 268
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector9",
+      "new": "siteCenter",
+      "line": 269
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector10",
+      "new": "cellCentroid",
+      "line": 270
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "n",
+      "new": "cellIndex",
+      "line": 271
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "list7",
+      "new": "cellVertices",
+      "line": 273
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "count2",
+      "new": "vertexCount",
+      "line": 274
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num20",
+      "new": "vertexIndex",
+      "line": 284
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num21",
+      "new": "sortIndex",
+      "line": 289
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "relativeVertex",
+      "line": 291
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num22",
+      "new": "angle",
+      "line": 292
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num23",
+      "new": "insertIndex",
+      "line": 293
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "count3",
+      "new": "angleCount",
+      "line": 294
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num24",
+      "new": "insetIndex",
+      "line": 302
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector11",
+      "new": "currentVertex",
+      "line": 304
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector12",
+      "new": "previousVertex",
+      "line": 305
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector13",
+      "new": "previousVertex2",
+      "line": 306
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num25",
+      "new": "insetVertexIndex",
+      "line": 310
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "array4",
+      "new": "meshVertices",
+      "line": 315
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "array5",
+      "new": "meshTriangles",
+      "line": 316
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num26",
+      "new": "sideTrianglesStart",
+      "line": 317
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num27",
+      "new": "backCapTrianglesStart",
+      "line": 318
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num28",
+      "new": "cornerIndex",
+      "line": 320
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector14",
+      "new": "corner2D",
+      "line": 322
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num29",
+      "new": "nextCornerIndex",
+      "line": 325
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num30",
+      "new": "otherFaceVertexIndex",
+      "line": 326
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num31",
+      "new": "currentFaceVertexIndex",
+      "line": 327
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num32",
+      "new": "nextOtherFaceVertexIndex",
+      "line": 328
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num33",
+      "new": "nextCurrentFaceVertexIndex",
+      "line": 329
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num34",
+      "new": "signedArea2D",
+      "line": 350
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num35",
+      "new": "areaVertexIndex",
+      "line": 351
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector15",
+      "new": "areaVertexA",
+      "line": 353
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector16",
+      "new": "areaVertexB",
+      "line": 354
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num36",
+      "new": "shardMass",
+      "line": 362
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "vector17",
+      "new": "siteImpactOffset",
+      "line": 367
+    },
+    {
+      "type": "VoronoiShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num37",
+      "new": "shardImpulse",
+      "line": 369
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VoronoiShatter",
+      "name": "VoronoiShatter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Partitions a box collider into Voronoi cells on impact and spawns pooled Shard rigid bodies networked under a NetScope."
+    },
+    {
+      "target": "field",
+      "type": "VoronoiShatter",
+      "name": "thicknessLocalAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the local axis used as the extrusion thickness of the 2D Voronoi plane."
+    },
+    {
+      "target": "field",
+      "type": "VoronoiShatter",
+      "name": "densityPerSqMeter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When zero, derived from totalMass divided by collider face area to determine each Shard\u0027s mass."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiShatter",
+      "name": null,
+      "method": "To3D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Maps scaled 2D Voronoi coordinates plus a thickness offset back into local 3D space using thicknessLocalAxis."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiShatter",
+      "name": null,
+      "method": "To2D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Projects a local 3D point into the scaled 2D Voronoi plane whose z component carries the thickness axis."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiShatter",
+      "name": null,
+      "method": "AddIfUnique",
+      "parameterTypes": [
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Adds each endpoint of a Voronoi edge to a cell\u0027s polygon vertices unless that endpoint is already present."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiShatter",
+      "name": null,
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "summary": "Generates Voronoi site polygons from a seeded RNG, builds extruded cell meshes, and launches mass-scaled pooled Shards registered with shardParent."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetRotation",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "angleDegrees",
+      "line": 103
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetRotation",
+      "name": "SignalSetRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotates the attached Rigidbody or ConfigurableJoint around rotationVector by the input signal scaled with multiplier, optionally emitting tickedOver after each completed 360-degree turn."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetRotation",
+      "name": "incrementlMovement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When enabled, accumulates one unit per nonzero input update until the scaled angle reaches 360 degrees, then resets and increments storedOutput on tickedOver."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetRotation",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies angleDegrees times multiplier as an axis-angle rotation to joint.targetRotation when a ConfigurableJoint is present, otherwise to the body via MoveRotation or a direct transform assignment for kinematic bodies."
+    }
+  ]
+}

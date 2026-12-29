@@ -1,0 +1,62 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavigationItem",
+      "name": "NavigationItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One entry in an AutoNavigation grid, acting as either a leaf UI Selectable or a nested AutoNavigation submenu."
+    },
+    {
+      "target": "field",
+      "type": "NavigationItem",
+      "name": "selectable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Leaf UI control for this entry; populated instead of subNavigation by AutoNavigation.CollectChildrenRecursive."
+    },
+    {
+      "target": "field",
+      "type": "NavigationItem",
+      "name": "subNavigation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Nested AutoNavigation submenu resolved by GetSelectableItem when this entry has no direct Selectable."
+    },
+    {
+      "target": "method",
+      "type": "NavigationItem",
+      "name": null,
+      "method": "GetSelectable",
+      "parameterTypes": [
+        "NavigationItemDirection"
+      ],
+      "summary": "Returns the leaf Selectable, or delegates direction-aware entry lookup to subNavigation for submenu entries."
+    },
+    {
+      "target": "method",
+      "type": "NavigationItem",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "NavigationItemDirection",
+        "Selectable"
+      ],
+      "summary": "Links this entry to next in the given direction, forwarding the binding into subNavigation when this entry is a submenu."
+    },
+    {
+      "target": "method",
+      "type": "NavigationItem",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "NavigationItemDirection",
+        "Selectable",
+        "Selectable"
+      ],
+      "summary": "Switches the source Selectable to Navigation.Mode.Explicit and assigns next to the matching directional selectOn* field."
+    }
+  ]
+}

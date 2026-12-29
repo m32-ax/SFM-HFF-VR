@@ -1,0 +1,43 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeyboardMouseMenu",
+      "name": "KeyboardMouseMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause-options submenu for mouse look settings and key rebinding, reached from ControlsMenu and transitioning forward to ConfigureKeysMenu."
+    },
+    {
+      "target": "method",
+      "type": "KeyboardMouseMenu",
+      "name": null,
+      "method": "SensitivityChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Persists slider input to Options.mouseSensitivity, whose setter applies mouse sensitivity and refreshes PlayerManager controls."
+    },
+    {
+      "target": "method",
+      "type": "KeyboardMouseMenu",
+      "name": null,
+      "method": "InvertChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Stores the selector index in Options.mouseInvert, which controls vertical inversion in Options.ApplyMouseSettings."
+    },
+    {
+      "target": "method",
+      "type": "KeyboardMouseMenu",
+      "name": null,
+      "method": "LookModeChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Stores the selector index in Options.mouseLookMode, whose setter re-applies mouse settings."
+    }
+  ]
+}

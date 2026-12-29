@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRSettingsData",
+      "name": "VRSettingsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject of serialized VR comfort settings that VRSettings.Start populates from Options before passing to the VR feature components."
+    },
+    {
+      "target": "field",
+      "type": "VRSettingsData",
+      "name": "onSettingChanged",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Invoked by every property setter so subscribed components such as VRBreakReminder, VRVignette, and Cutout re-apply the updated setting."
+    }
+  ]
+}

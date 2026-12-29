@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionByLayerSensor",
+      "name": "CollisionByLayerSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that sets its NodeOutput to 1 on enter/stay and 0 on exit for collisions with objects on LayerToCheck."
+    },
+    {
+      "target": "field",
+      "type": "CollisionByLayerSensor",
+      "name": "LayerToCheck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity physics layer index whose colliding objects trigger the output; defaults to layer 9."
+    }
+  ]
+}

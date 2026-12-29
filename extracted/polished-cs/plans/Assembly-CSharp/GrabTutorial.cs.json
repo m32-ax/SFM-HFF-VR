@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrabTutorial",
+      "name": "GrabTutorial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TutorialBlock that treats any player\u0027s grab input as meaningful activity and succeeds when its connected NodeInput signal crosses 0.5f."
+    },
+    {
+      "target": "field",
+      "type": "GrabTutorial",
+      "name": "successSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Connected NodeInput polled by CheckInstantSuccess; a value of at least 0.5f immediately completes this tutorial."
+    },
+    {
+      "target": "method",
+      "type": "GrabTutorial",
+      "name": null,
+      "method": "IsPlayerActivityMakingSense",
+      "parameterTypes": [],
+      "summary": "Returns true when any player in Human.all is holding leftGrab or rightGrab, preventing TutorialBlock from flagging repeated entries as nonsense."
+    },
+    {
+      "target": "method",
+      "type": "GrabTutorial",
+      "name": null,
+      "method": "CheckInstantSuccess",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Completes the block when successSignal.value is at least 0.5f, regardless of whether the player is inside the trigger."
+    }
+  ]
+}

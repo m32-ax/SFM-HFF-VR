@@ -1,0 +1,95 @@
+{
+  "renames": [
+    {
+      "type": "SnowBallGrowth",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "f",
+      "new": "rotationDeltaDegrees",
+      "line": 46
+    },
+    {
+      "type": "SnowBallGrowth",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "scaleDelta",
+      "line": 48
+    },
+    {
+      "type": "SnowBallGrowth",
+      "method": "AdjustHandAnchors",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "anchorWorldOffset",
+      "line": 104
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SnowBallGrowth",
+      "name": "SnowBallGrowth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rolls on snow to grow a snowball, melts via NodeInput, and repositions players\u0027 hand grab anchors as its scale changes."
+    },
+    {
+      "target": "field",
+      "type": "SnowBallGrowth",
+      "name": "growthMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the local-size gain from rolling: 360 degrees of rotation on snow adds growthMultiplier units to local scale."
+    },
+    {
+      "target": "field",
+      "type": "SnowBallGrowth",
+      "name": "meltSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local-size loss per second at full melt input (melt.value * meltSpeed * Time.fixedDeltaTime per physics step)."
+    },
+    {
+      "target": "field",
+      "type": "SnowBallGrowth",
+      "name": "minimumScale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower per-axis local-scale bound; any size change that would leave an axis at or below it is discarded."
+    },
+    {
+      "target": "field",
+      "type": "SnowBallGrowth",
+      "name": "radius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base snowball radius used to keep connected hand grab anchors on the scaled surface."
+    },
+    {
+      "target": "field",
+      "type": "SnowBallGrowth",
+      "name": "kSnowMaterialIndicator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Substring matched against a raycast hit\u0027s material names to identify snow surfaces that allow growth."
+    },
+    {
+      "target": "method",
+      "type": "SnowBallGrowth",
+      "name": null,
+      "method": "AdjustHandAnchors",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "float"
+      ],
+      "summary": "Rescales a hand\u0027s grab-joint anchor connected to this snowball so it sits at radius times the snowball\u0027s current local scale."
+    }
+  ]
+}

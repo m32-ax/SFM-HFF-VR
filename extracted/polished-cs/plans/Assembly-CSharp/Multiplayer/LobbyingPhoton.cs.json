@@ -1,0 +1,112 @@
+{
+  "renames": [
+    {
+      "type": "LobbyingPhoton",
+      "method": "OnRecievedLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "lobbyEntries",
+      "line": 44
+    },
+    {
+      "type": "LobbyingPhoton",
+      "method": "OnRecievedLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lobbyIndex",
+      "line": 45
+    },
+    {
+      "type": "LobbyingPhoton",
+      "method": "OnRecievedLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "cachedRoom",
+      "line": 46
+    },
+    {
+      "type": "LobbyingPhoton",
+      "method": "GenerateProtonLobby",
+      "parameterTypes": [
+        "RoomInfo",
+        "int"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "lockLevelValue",
+      "line": 150
+    },
+    {
+      "type": "LobbyingPhoton",
+      "method": "GenerateProtonLobby",
+      "parameterTypes": [
+        "RoomInfo",
+        "int"
+      ],
+      "kind": "local",
+      "old": "value3",
+      "new": "joinInProgressValue",
+      "line": 158
+    },
+    {
+      "type": "LobbyingPhoton",
+      "method": "GenerateProtonLobby",
+      "parameterTypes": [
+        "RoomInfo",
+        "int"
+      ],
+      "kind": "local",
+      "old": "value4",
+      "new": "levelIdValue",
+      "line": 168
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LobbyingPhoton",
+      "name": "LobbyingPhoton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Adapts LobbyingBase to Photon rooms, turning LobbyingPhotonGameObject.cachedRoomList and LobbySetting custom properties into PhotonLobbyEntry data for the lobby UI."
+    },
+    {
+      "target": "field",
+      "type": "LobbyingPhoton",
+      "name": "m_lobbyDataRefreshCallback",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lobby UI callback invoked by RequestLobbyDataRefresh with the active PhotonLobbyEntry and its display info."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhoton",
+      "name": null,
+      "method": "OnRecievedLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "summary": "Builds a PhotonLobbyEntry for each cached Photon room and forwards the list to onListLobbies, suppressing delivery while an active room join is in progress."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhoton",
+      "name": null,
+      "method": "GenerateProtonLobby",
+      "parameterTypes": [
+        "RoomInfo",
+        "int"
+      ],
+      "summary": "Converts a cached RoomInfo into a PhotonLobbyEntry using LobbySetting custom property keys, defaulting joinInProgress to true when the property is absent."
+    }
+  ]
+}

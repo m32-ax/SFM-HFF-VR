@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundsForJoinAndLeave",
+      "name": "SoundsForJoinAndLeave",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays configured one-shot clips on Photon room join/leave callbacks using the scene\u0027s AudioSource."
+    },
+    {
+      "target": "field",
+      "type": "SoundsForJoinAndLeave",
+      "name": "source",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazily resolved and cached AudioSource obtained via FindObjectOfType when the first clip is played."
+    }
+  ]
+}

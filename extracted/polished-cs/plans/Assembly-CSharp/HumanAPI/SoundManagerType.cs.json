@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundManagerType",
+      "name": "SoundManagerType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which static SoundManager singleton and \u0022Audio/\u003Cname\u003ESounds.txt\u0022 save file holds sound settings for a scene, the main library, the menu, or a character."
+    },
+    {
+      "target": "field",
+      "type": "SoundManagerType",
+      "name": "Level",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps to SoundManager.level and resolves its save path from the active scene name in SoundManager.GetPath."
+    },
+    {
+      "target": "field",
+      "type": "SoundManagerType",
+      "name": "Main",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps to SoundManager.main, whose state provides inherited sound and grain settings for other managers when useMaster is set."
+    }
+  ]
+}

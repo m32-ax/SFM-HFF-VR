@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetActive",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "activeState",
+      "line": 27
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetActive",
+      "name": "SignalSetActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that toggles the active state of target (or its own GameObject when target is null) from a signed NodeInput signal."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetActive",
+      "name": "invert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reverses the signal threshold decision so a high input deactivates the object instead of activating it."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetActive",
+      "name": "applyOnStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runs Process once during Start so the object\u0027s initial active state matches the input signal before any value change."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetActive",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Treats |input.value| \u003E= 0.5f as active, applies invert, then calls SetActive on target or this GameObject if no target is assigned."
+    }
+  ]
+}

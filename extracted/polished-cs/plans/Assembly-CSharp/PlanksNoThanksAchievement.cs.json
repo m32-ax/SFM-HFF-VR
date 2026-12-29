@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "PlanksNoThanksAchievement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "trackedPlankBodies",
+      "line": 46
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlanksNoThanksAchievement",
+      "name": "PlanksNoThanksAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Monitors the Halloween level\u0027s planks and exposes AchievementValid to StatsAndAchievements.PassLevel for awarding ACH_HALLOWEEN_PLANKS_NO_THANKS."
+    },
+    {
+      "target": "field",
+      "type": "PlanksNoThanksAchievement",
+      "name": "plankMoveThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum distance a tracked plank\u0027s Rigidbody may drift from NetBody.startPos before the achievement is invalidated."
+    },
+    {
+      "target": "field",
+      "type": "PlanksNoThanksAchievement",
+      "name": "plankAngleThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum angle in degrees a tracked plank\u0027s Rigidbody may rotate from NetBody.startRot before the achievement is invalidated."
+    },
+    {
+      "target": "field",
+      "type": "PlanksNoThanksAchievement",
+      "name": "isCancelled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when a plank exceeds a threshold or a non-zero checkpoint resets state, causing AchievementValid to return false."
+    },
+    {
+      "target": "property",
+      "type": "PlanksNoThanksAchievement",
+      "name": "AchievementValid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True only while an instance exists and has not been cancelled, as required by StatsAndAchievements when completing Halloween."
+    },
+    {
+      "target": "method",
+      "type": "PlanksNoThanksAchievement",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "On the server, cancels the achievement as soon as any tracked plank moves or rotates beyond its configured threshold."
+    },
+    {
+      "target": "method",
+      "type": "PlanksNoThanksAchievement",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Re-enables the achievement on checkpoint 0, and on the first checkpoint reset cancels it when starting from a non-zero checkpoint."
+    }
+  ]
+}

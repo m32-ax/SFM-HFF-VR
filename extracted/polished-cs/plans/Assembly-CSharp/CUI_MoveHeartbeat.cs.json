@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CUI_MoveHeartbeat",
+      "name": "CUI_MoveHeartbeat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scrolls a UI RectTransform horizontally to the left each frame and optionally wraps it back to the parent\u0027s right edge."
+    },
+    {
+      "target": "field",
+      "type": "CUI_MoveHeartbeat",
+      "name": "speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal scroll rate in anchored-position units per second subtracted from anchoredPosition.x in Update."
+    },
+    {
+      "target": "field",
+      "type": "CUI_MoveHeartbeat",
+      "name": "wrapAroundParent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When enabled, jumps anchoredPosition.x to the parent\u0027s width once the element\u0027s right edge (x \u002B rect.width) falls below zero."
+    }
+  ]
+}

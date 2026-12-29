@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathLerp",
+      "name": "SignalMathLerp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalFunction that maps the incoming node signal (clamped to 0..1 by Mathf.Lerp) onto the range between from and to for the output node."
+    }
+  ]
+}

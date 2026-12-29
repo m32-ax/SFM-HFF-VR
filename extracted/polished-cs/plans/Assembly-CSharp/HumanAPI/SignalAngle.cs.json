@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "SignalAngle",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "angleDelta",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalAngle",
+      "name": "SignalAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges a HingeJoint\u0027s X-axis angle and a NodeOutput, publishing the normalized angle each physics step and applying incoming output values back to the joint in Process."
+    },
+    {
+      "target": "field",
+      "type": "SignalAngle",
+      "name": "signedOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, maps the [fromAngle, toAngle] range to [-1, 1] for output and reverses that mapping in Process."
+    },
+    {
+      "target": "field",
+      "type": "SignalAngle",
+      "name": "invInitialLocalRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inverse of the joint\u0027s starting local rotation passed to GetXAngle and ApplyXAngle so angles are measured relative to the initial pose."
+    },
+    {
+      "target": "field",
+      "type": "SignalAngle",
+      "name": "limitJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transient HingeJoint added near a range endpoint to hold the joint at the limit, destroyed once the angle returns well inside the range."
+    },
+    {
+      "target": "method",
+      "type": "SignalAngle",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Wraps the joint\u0027s angular change since the previous step into [-180, 180], maintains the temporary limit joint within 60/90-degree margins, and publishes the clamped normalized angle."
+    },
+    {
+      "target": "method",
+      "type": "SignalAngle",
+      "name": null,
+      "method": "CreateLimitJoint",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Creates a limit HingeJoint mirroring joint\u0027s anchor and axis, with min and max as angles relative to the current orientation."
+    },
+    {
+      "target": "method",
+      "type": "SignalAngle",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Drives the joint to the angle encoded by output.value instead of reading it, closing the loop with FixedUpdate."
+    }
+  ]
+}

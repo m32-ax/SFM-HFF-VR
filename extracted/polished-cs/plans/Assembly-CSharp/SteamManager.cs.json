@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "SteamManager",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "savedLanguage",
+      "line": 81
+    },
+    {
+      "type": "SteamManager",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text2",
+      "new": "steamLanguage",
+      "line": 95
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamManager",
+      "name": "SteamManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour that initializes Steamworks for app 2777220, pumps Steam callbacks, and sets I2.Loc.LocalizationManager.CurrentLanguage on enable."
+    },
+    {
+      "target": "field",
+      "type": "SteamManager",
+      "name": "s_EverInialized",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Process-wide guard that prevents SteamAPI.Init from being called twice even after the singleton GameObject is destroyed."
+    },
+    {
+      "target": "method",
+      "type": "SteamManager",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Honors the saved \u0027Language\u0027 PlayerPrefs value when I2 supports it; otherwise maps Steam\u0027s game language to I2 (schinese -\u003E Chinese Simplified, empty -\u003E English)."
+    }
+  ]
+}

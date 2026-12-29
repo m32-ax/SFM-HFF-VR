@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathRandom",
+      "name": "SignalMathRandom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal node that samples a new random value between min and max whenever roll crosses 0.5 upward, optionally restricted to whole numbers."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathRandom",
+      "name": "prevRoll",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Roll value from the previous Process call, used to detect the rising edge that triggers a new sample."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VideoMenu",
+      "name": "VideoMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Video settings screen that applies brightness immediately but stages resolution and fullscreen changes behind the Apply button, routing back navigation through ConfirmDiscardVideoMenu while changes are pending."
+    },
+    {
+      "target": "field",
+      "type": "VideoMenu",
+      "name": "resolutions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supported screen sizes as (width, height) pairs indexed by resolutionSelector.selectedIndex when ApplyClick forces a new resolution."
+    },
+    {
+      "target": "field",
+      "type": "VideoMenu",
+      "name": "hasUnappliedChanges",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared flag read by BackClick and cleared by ConfirmDiscardVideoMenu.ConfirmClick (and AdvancedVideoMenu.ConfirmClick paths) to decide whether leaving the menu requires discard confirmation."
+    },
+    {
+      "target": "method",
+      "type": "VideoMenu",
+      "name": null,
+      "method": "BrightnessChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Persists the slider value directly to Options.videoBrightness, which applies brightness immediately without requiring Apply."
+    },
+    {
+      "target": "method",
+      "type": "VideoMenu",
+      "name": null,
+      "method": "ForceResolution",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Changes resolution and fullscreen mode, waiting two end-of-frame ticks between the two when toggling fullscreen so Unity completes the display switch before forcing canvas rebuild."
+    },
+    {
+      "target": "method",
+      "type": "VideoMenu",
+      "name": null,
+      "method": "ShowApply",
+      "parameterTypes": [],
+      "summary": "Flags pending changes, reveals the Apply button, and splices it into the vertical navigation chain between its up and down neighbors."
+    },
+    {
+      "target": "method",
+      "type": "VideoMenu",
+      "name": null,
+      "method": "HideApply",
+      "parameterTypes": [],
+      "summary": "Clears the pending-changes flag, hides Apply, reconnects its up/down neighbors, and restores defaultElement focus if Apply was selected."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelSelectMenuMode",
+      "name": "LevelSelectMenuMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the level tab displayed by LevelSelectMenu2.displayMode and the corresponding WorkshopItemSource bucket read from WorkshopRepository.levelRepo."
+    },
+    {
+      "target": "field",
+      "type": "LevelSelectMenuMode",
+      "name": "Campaign",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loads WorkshopItemSource.BuiltIn, or WorkshopItemSource.BuiltInLobbies when LevelSelectMenu2.IsLobbyMode() is true."
+    },
+    {
+      "target": "field",
+      "type": "LevelSelectMenuMode",
+      "name": "WorkshopLobbies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loads workshop subscription lobbies from WorkshopItemSource.SubscriptionLobbies via WorkshopRepository.ReloadSubscriptions(isLobby: true)."
+    }
+  ]
+}

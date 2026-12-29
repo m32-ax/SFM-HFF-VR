@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FeetPushTutorial",
+      "name": "FeetPushTutorial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TutorialBlock that completes when a player standing on the platform pushes it along while holding onto something with their hands, with FeetPushPlatformSensor reporting hand-only grabs as nonsense."
+    },
+    {
+      "target": "field",
+      "type": "FeetPushTutorial",
+      "name": "platformDistanceSuccess",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum displacement from platformStartPos, in world units, required for CheckInstantSuccess to pass."
+    },
+    {
+      "target": "field",
+      "type": "FeetPushTutorial",
+      "name": "platformStartPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline platform position captured in OnEnable and used by CheckInstantSuccess to measure how far the platform has been pushed."
+    },
+    {
+      "target": "method",
+      "type": "FeetPushTutorial",
+      "name": null,
+      "method": "IsPlayerActivityMakingSense",
+      "parameterTypes": [],
+      "summary": "Counts meaningful progress only when a player has grabbed something, is standing on the platform, and the platform is moving faster than 0.5 units per second."
+    },
+    {
+      "target": "method",
+      "type": "FeetPushTutorial",
+      "name": null,
+      "method": "CheckInstantSuccess",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Succeeds immediately if any character stands on the platform and it has moved beyond platformDistanceSuccess from its starting position."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MouseLookMode",
+      "name": "MouseLookMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mouse camera-look behavior that HumanControls reads by casting Options.mouseLookMode (PlayerPrefs key \u0022mouseLookMode\u0022, default 0) when the active input scheme changes."
+    },
+    {
+      "target": "field",
+      "type": "MouseLookMode",
+      "name": "Classic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Numeric value 0, the default of Options.mouseLookMode, selecting standard mouse camera look."
+    },
+    {
+      "target": "field",
+      "type": "MouseLookMode",
+      "name": "SpringBackNoGrab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Numeric value 1 of Options.mouseLookMode, selecting spring-back camera recentering while no grab is held."
+    }
+  ]
+}

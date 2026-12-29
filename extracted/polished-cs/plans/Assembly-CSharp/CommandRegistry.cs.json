@@ -1,0 +1,134 @@
+{
+  "renames": [
+    {
+      "type": "CommandRegistry",
+      "method": "Execute",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "stringCommand",
+      "line": 66
+    },
+    {
+      "type": "CommandRegistry",
+      "method": "Execute",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "spaceIndex",
+      "line": 71
+    },
+    {
+      "type": "CommandRegistry",
+      "method": "Translate",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "helpText",
+      "line": 79
+    },
+    {
+      "type": "CommandRegistry",
+      "method": "OnHelp",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "helpQuery",
+      "line": 88
+    },
+    {
+      "type": "CommandRegistry",
+      "method": "OnHelp",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "key2",
+      "new": "argCommandName",
+      "line": 100
+    },
+    {
+      "type": "CommandRegistry",
+      "method": "OnHelp",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "queryParts",
+      "line": 110
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CommandRegistry",
+      "name": "CommandRegistry",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dispatches shell and multiplayer chat commands for Shell.RawInvoke and NetChat\u0027s serverCommands/clientCommands, routing output through print."
+    },
+    {
+      "target": "field",
+      "type": "CommandRegistry",
+      "name": "helpExpand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, OnHelp prints localized description text instead of raw command names."
+    },
+    {
+      "target": "field",
+      "type": "CommandRegistry",
+      "name": "commandsStr",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Command handlers that receive the trimmed argument text following the command name."
+    },
+    {
+      "target": "field",
+      "type": "CommandRegistry",
+      "name": "currentCommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Retains the last executed command name so ShowCurrentHelp can explain it on the active registry."
+    },
+    {
+      "target": "method",
+      "type": "CommandRegistry",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Tries an exact parameterless command, then a string command with a null argument, then splits at the first space into command name and trimmed argument."
+    },
+    {
+      "target": "method",
+      "type": "CommandRegistry",
+      "name": null,
+      "method": "Translate",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves help text starting with \u0027#\u0027 as a ScriptLocalization key and returns other text unchanged."
+    },
+    {
+      "target": "method",
+      "type": "CommandRegistry",
+      "name": null,
+      "method": "OnHelp",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Prints every documented command when helpQuery is empty, or the description of the single named command otherwise."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpBase",
+      "name": "LerpBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract Node base for lerped effects that forwards its input float to subclass ApplyValue on each dirty-node Process pass and on checkpoint resets."
+    },
+    {
+      "target": "field",
+      "type": "LerpBase",
+      "name": "applyOnAwake",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the input value is applied immediately on Awake and on checkpoint resets, before any connected output changes."
+    },
+    {
+      "target": "method",
+      "type": "LerpBase",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Re-runs Awake rather than Process so restoring a checkpoint re-applies the initial state subject to applyOnAwake."
+    },
+    {
+      "target": "method",
+      "type": "LerpBase",
+      "name": null,
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Subclass hook that maps the current NodeInput value to the concrete lerped effect (door slide, light intensity, emission, volume, pitch, or particles)."
+    }
+  ]
+}

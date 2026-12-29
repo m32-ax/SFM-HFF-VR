@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IInputDevice",
+      "name": "IInputDevice",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hardware-agnostic device contract wrapped by Controller, which polls raw axis, button, and touch state each Update and applies dead zones, rumble, and localised label lookups."
+    },
+    {
+      "target": "method",
+      "type": "IInputDevice",
+      "name": null,
+      "method": "GetAxisDefaultDeadZone",
+      "parameterTypes": [],
+      "summary": "Default dead zone assigned to every axis by Controller, which rescales values as (abs(axis) - deadZone) / (1 - deadZone)."
+    },
+    {
+      "target": "method",
+      "type": "IInputDevice",
+      "name": null,
+      "method": "GetAxisLabel",
+      "parameterTypes": [
+        "int",
+        "eAxisDirection"
+      ],
+      "summary": "Returns a localisation key that Controller resolves through Localiser.GetString rather than ready-to-display text."
+    }
+  ]
+}

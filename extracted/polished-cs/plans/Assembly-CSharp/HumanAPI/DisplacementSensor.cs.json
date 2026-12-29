@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DisplacementSensor",
+      "name": "DisplacementSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that measures distance travelled from its Awake-time position and publishes it to the value NodeOutput every FixedUpdate, optionally in relativeTo\u0027s local space."
+    },
+    {
+      "target": "field",
+      "type": "DisplacementSensor",
+      "name": "relativeTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional transform whose local reference frame is used for both the stored start position and the live position when computing displacement."
+    },
+    {
+      "target": "field",
+      "type": "DisplacementSensor",
+      "name": "startPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference position captured in Awake in relativeTo\u0027s local coordinates when set, otherwise in world space."
+    }
+  ]
+}

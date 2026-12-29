@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "RatchetJoint",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "toothIndex",
+      "line": 47
+    },
+    {
+      "type": "RatchetJoint",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "toothMinAngle",
+      "line": 70
+    },
+    {
+      "type": "RatchetJoint",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "toothMaxAngle",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RatchetJoint",
+      "name": "RatchetJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "AngularJoint that ratchets rotation into discrete toothDegrees steps, playing sound on forward clicks and deferring to the base joint while release is set."
+    },
+    {
+      "target": "field",
+      "type": "RatchetJoint",
+      "name": "toothDegrees",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Angular spacing in degrees between adjacent ratchet teeth used to quantize GetValue()."
+    },
+    {
+      "target": "field",
+      "type": "RatchetJoint",
+      "name": "release",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-serialized override toggled by consumers such as CatapultNew to temporarily disable tooth locking."
+    },
+    {
+      "target": "method",
+      "type": "RatchetJoint",
+      "name": null,
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "summary": "Confines rotation to a two-tooth window around currentTooth unless released, rebuilding limitJoint and clicking sound when the tooth index advances."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StreamExtensions",
+      "name": "StreamExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binary-stream serialization helpers for Vector3 and Quaternion values stored as raw single-precision components; component order must stay paired with ReadVector3 and ReadQuaternion."
+    },
+    {
+      "target": "method",
+      "type": "StreamExtensions",
+      "name": null,
+      "method": "Write",
+      "parameterTypes": [
+        "BinaryWriter",
+        "Vector3"
+      ],
+      "summary": "Writes x, y, z as three consecutive singles in the order expected by ReadVector3."
+    },
+    {
+      "target": "method",
+      "type": "StreamExtensions",
+      "name": null,
+      "method": "ReadVector3",
+      "parameterTypes": [
+        "BinaryReader"
+      ],
+      "summary": "Reads three consecutive singles as x, y, z to reverse the Vector3 Write overload."
+    },
+    {
+      "target": "method",
+      "type": "StreamExtensions",
+      "name": null,
+      "method": "Write",
+      "parameterTypes": [
+        "BinaryWriter",
+        "Quaternion"
+      ],
+      "summary": "Writes x, y, z, w as four consecutive singles in the order expected by ReadQuaternion."
+    },
+    {
+      "target": "method",
+      "type": "StreamExtensions",
+      "name": null,
+      "method": "ReadQuaternion",
+      "parameterTypes": [
+        "BinaryReader"
+      ],
+      "summary": "Reads four consecutive singles as x, y, z, w to reverse the Quaternion Write overload."
+    }
+  ]
+}

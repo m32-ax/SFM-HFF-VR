@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DistanceAlong",
+      "name": "DistanceAlong",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that publishes the signed projection of its local position onto a configured direction as a float output every physics tick."
+    },
+    {
+      "target": "field",
+      "type": "DistanceAlong",
+      "name": "axis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Projection direction in the local coordinate frame; it is not normalized, so the output scales with its magnitude."
+    },
+    {
+      "target": "field",
+      "type": "DistanceAlong",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeOutput socket auto-discovered by Node\u0027s reflection-based socket collection, carrying the projected distance to connected NodeInputs."
+    },
+    {
+      "target": "method",
+      "type": "DistanceAlong",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Recomputes Vector3.Dot(transform.localPosition, axis) each physics step and pushes it via NodeOutput.SetValue, which fires onValueChanged only when the result changes."
+    }
+  ]
+}

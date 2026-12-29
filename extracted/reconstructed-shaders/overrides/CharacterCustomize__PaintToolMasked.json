@@ -1,0 +1,10 @@
+{
+  "shaderName": "CharacterCustomize/PaintToolMasked",
+  "slug": "CharacterCustomize__PaintToolMasked",
+  "guid": "5318a47ab31fe729fa61c34806d6aebc",
+  "assetPath": "Assets/Shader/CharacterCustomize_PaintToolMasked.shader",
+  "sourceSha256": "3b88ce9cebcbf9738233c984d8b5475470b06612300b699fbcd871a57405c06f",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:39:36.567Z"
+}

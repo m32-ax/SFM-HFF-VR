@@ -1,0 +1,40 @@
+{
+  "renames": [
+    {
+      "type": "AudioSourcePool",
+      "method": "FreeAll",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "activeIndex",
+      "line": 99
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioSourcePool",
+      "name": "AudioSourcePool",
+      "summary": "MonoBehaviour that recycles template AudioSources; SampleLibrary.PlayRMS acquires one through the static Allocate(AudioSourcePoolId, ...) lookup."
+    },
+    {
+      "target": "field",
+      "type": "AudioSourcePool",
+      "name": "pools",
+      "summary": "Static registry of enabled pools keyed by AudioSourcePoolId, populated in OnEnable and removed in OnDisable."
+    },
+    {
+      "target": "field",
+      "type": "AudioSourcePool",
+      "name": "maxItems",
+      "summary": "Configured upper bound on pooled sources; read in Allocate but not used to cap instantiation."
+    },
+    {
+      "target": "method",
+      "type": "AudioSourcePool",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Registers this pool under poolId and pre-instantiates minItems - 1 inactive sources into the available queue."
+    }
+  ]
+}

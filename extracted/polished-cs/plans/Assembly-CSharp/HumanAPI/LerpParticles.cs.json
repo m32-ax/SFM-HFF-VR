@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpParticles",
+      "name": "LerpParticles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LerpBase-driven particle emitter that scales its ParticleSystem emission rate with input.value, used as generator smoke by Generator and PowerScriptGenerator1."
+    },
+    {
+      "target": "field",
+      "type": "LerpParticles",
+      "name": "rateOff",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emission frequency in particles per second at input value 0; 0 suspends timed emission."
+    },
+    {
+      "target": "field",
+      "type": "LerpParticles",
+      "name": "rateOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emission frequency in particles per second at input value 1, interpolated with rateOff by ApplyValue."
+    },
+    {
+      "target": "field",
+      "type": "LerpParticles",
+      "name": "sinceLastEmit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Elapsed time since the previous emission, consumed in 1 / rate increments by Update."
+    },
+    {
+      "target": "field",
+      "type": "LerpParticles",
+      "name": "storedValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last input value passed to ApplyValue, cached so Update can tint later timed emissions with the same color."
+    },
+    {
+      "target": "method",
+      "type": "LerpParticles",
+      "name": null,
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Called by LerpBase.Process when input changes: caches the value, sets rate = Mathf.Lerp(rateOff, rateOn, value), and emits immediately if the interval has elapsed."
+    },
+    {
+      "target": "method",
+      "type": "LerpParticles",
+      "name": null,
+      "method": "Emit",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Emits one particle colored by Color.Lerp(colorOff1, colorOn2, value); Generator and PowerScriptGenerator1 also call it directly to burst failure smoke."
+    }
+  ]
+}

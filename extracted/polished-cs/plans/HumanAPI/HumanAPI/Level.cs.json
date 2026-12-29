@@ -1,0 +1,75 @@
+{
+  "renames": [
+    {
+      "type": "Level",
+      "method": "BeginLevel",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "humans",
+      "line": 120
+    },
+    {
+      "type": "Level",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "chain",
+      "line": 192
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Level",
+      "name": "Level",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root level component that registers checkpoints with IGame on load, dispatches checkpoint reset hooks, and stabilizes sleeping rigidbody hierarchies."
+    },
+    {
+      "target": "field",
+      "type": "Level",
+      "name": "IgnoreRigidBodySleep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, skips collecting parent-child rigidbody chains and their cached root transforms."
+    },
+    {
+      "target": "field",
+      "type": "Level",
+      "name": "chains",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores each child rigidbody\u0027s ancestor chain, with the root rigidbody at index 0 whose pose is cached in cachedPos and cachedRot."
+    },
+    {
+      "target": "method",
+      "type": "Level",
+      "name": null,
+      "method": "BeginLevel",
+      "parameterTypes": [],
+      "summary": "Marks the level active and invokes IBeginLevel on every component under each HumanBase in the scene."
+    },
+    {
+      "target": "method",
+      "type": "Level",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Dispatches PreResetState, ResetState, and PostResetState to inactive and active children in that order for the requested checkpoint."
+    },
+    {
+      "target": "method",
+      "type": "Level",
+      "name": null,
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "summary": "On the host only, restores a sleeping chain\u0027s cached root pose when a descendant rigidbody wakes up."
+    }
+  ]
+}

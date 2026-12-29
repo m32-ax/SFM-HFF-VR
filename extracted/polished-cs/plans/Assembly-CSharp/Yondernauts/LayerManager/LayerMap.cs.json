@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "LayerMap",
+      "method": "TransformMask",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "transformedMask",
+      "line": 25
+    },
+    {
+      "type": "LayerMap",
+      "method": "TransformMask",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "layerBit",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LayerMap",
+      "name": "LayerMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding a serialized 32-entry table that remaps Unity layer indices and 32-bit layer masks."
+    },
+    {
+      "target": "field",
+      "type": "LayerMap",
+      "name": "m_Map",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Entry per Unity layer index giving the destination layer used by TransformLayer."
+    },
+    {
+      "target": "method",
+      "type": "LayerMap",
+      "name": null,
+      "method": "TransformLayer",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Maps a layer index through m_Map, treating negative indices and indices of 32 or greater as layer 0."
+    },
+    {
+      "target": "method",
+      "type": "LayerMap",
+      "name": null,
+      "method": "TransformMask",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Rebuilds a 32-bit layer mask by moving each bit from its source layer to the layer returned by TransformLayer."
+    }
+  ]
+}

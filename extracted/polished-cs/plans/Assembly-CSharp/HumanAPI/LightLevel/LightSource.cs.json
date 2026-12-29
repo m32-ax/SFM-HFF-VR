@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightSource",
+      "name": "LightSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that owns a pooled LightBase beam aligned to its world forward direction; subclasses override CreateLight() to select the beam type."
+    },
+    {
+      "target": "field",
+      "type": "LightSource",
+      "name": "emittedLight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active pooled beam driven by this source; LaserEmitter casts it to LaserBeam to callibrate it during Process()."
+    },
+    {
+      "target": "field",
+      "type": "LightSource",
+      "name": "lightColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized beam tint whose color setter self-assigns from the getter, so this field is not changed at runtime."
+    },
+    {
+      "target": "method",
+      "type": "LightSource",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Each frame, syncs the pooled beam\u0027s position and direction to this source and calls UpdateLight() when positions differ or directions match."
+    },
+    {
+      "target": "method",
+      "type": "LightSource",
+      "name": null,
+      "method": "CreateLight",
+      "parameterTypes": [],
+      "summary": "Allocates a pooled LightBeam from LightPool using a Ray at this source\u0027s position and world direction."
+    },
+    {
+      "target": "method",
+      "type": "LightSource",
+      "name": null,
+      "method": "DisableLight",
+      "parameterTypes": [],
+      "summary": "Clears isOn and delegates beam reset and return-to-pool to emittedLight.DisableLight()."
+    }
+  ]
+}

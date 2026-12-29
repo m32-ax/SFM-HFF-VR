@@ -1,0 +1,17 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BarkHandler",
+      "name": "BarkHandler",
+      "summary": "Repositions this object relative to the steam boat when the player respawns."
+    },
+    {
+      "target": "field",
+      "type": "BarkHandler",
+      "name": "boatOffset",
+      "summary": "Local-space offset added to steamBoat.localPosition when restoring position on respawn."
+    }
+  ]
+}

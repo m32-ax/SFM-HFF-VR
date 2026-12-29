@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FixOnRelease",
+      "name": "FixOnRelease",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IGrabbable MonoBehaviour that removes its FixedJoint while held and re-creates it on release to pin the body to lockParent."
+    },
+    {
+      "target": "field",
+      "type": "FixOnRelease",
+      "name": "lockParent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody connected to this object by the FixedJoint created at Start and on release."
+    },
+    {
+      "target": "method",
+      "type": "FixOnRelease",
+      "name": null,
+      "method": "OnGrab",
+      "parameterTypes": [],
+      "summary": "Destroys the FixedJoint so the grabbed object can move freely."
+    },
+    {
+      "target": "method",
+      "type": "FixOnRelease",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [],
+      "summary": "Re-adds a FixedJoint pinned to lockParent when the IGrabbable is let go."
+    }
+  ]
+}

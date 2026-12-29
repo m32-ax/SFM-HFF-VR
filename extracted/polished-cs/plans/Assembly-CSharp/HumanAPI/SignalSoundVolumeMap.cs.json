@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundVolumeMap",
+      "name": "SignalSoundVolumeMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps the input signal value to the base volume of a Sound2 resolved by GameObject name, scaled by multiplyFactor."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundVolumeMap",
+      "name": "soundGameObjectName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the GameObject whose Sound2 component receives the scaled volume; resolved lazily by FindSound on the first Process call."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundVolumeMap",
+      "name": "multiplyFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gain applied to input.value before it is passed to Sound2.SetBaseVolume."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundVolumeMap",
+      "name": "sound2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached Sound2 component on the named GameObject; retried each Process until found."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundVolumeMap",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Schedules this node in the NodePriority.Update pass so signal-driven volume changes run during Update."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundVolumeMap",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Writes input.value * multiplyFactor to the cached Sound2\u0027s base volume, or attempts to resolve the sound when not yet cached."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundVolumeMap",
+      "name": null,
+      "method": "FindSound",
+      "parameterTypes": [],
+      "summary": "Looks up soundGameObjectName with GameObject.Find and caches its Sound2 component if present."
+    }
+  ]
+}

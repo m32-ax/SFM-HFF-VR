@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IGrabbable",
+      "name": "IGrabbable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by behaviours on grabbable objects to receive grab state notifications from GrabManager; CollisionSensor also locates this interface on collider parents to identify the grabbed GameObject."
+    },
+    {
+      "target": "method",
+      "type": "IGrabbable",
+      "name": null,
+      "method": "OnGrab",
+      "parameterTypes": [],
+      "summary": "Called by GrabManager.ObjectGrabbed only when the first hand grabs the object, not for subsequent hands."
+    },
+    {
+      "target": "method",
+      "type": "IGrabbable",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [],
+      "summary": "Called by GrabManager.CheckCarryEnd only after the last hand releases the object."
+    }
+  ]
+}

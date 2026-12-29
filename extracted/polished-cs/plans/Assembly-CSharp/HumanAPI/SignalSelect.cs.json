@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSelect",
+      "name": "SignalSelect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI multiplexer node that forwards only the selected input\u0027s value to its matching output and zeros all other outputs."
+    },
+    {
+      "target": "field",
+      "type": "SignalSelect",
+      "name": "activeInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the selected input, or -1 when none is selected; the ActiveInput setter clamps indices at or beyond inputs.Length back to 0."
+    },
+    {
+      "target": "field",
+      "type": "SignalSelect",
+      "name": "outputs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Read-only array of NodeOutput sockets kept one-to-one with inputs by CollectAllSockets."
+    },
+    {
+      "target": "method",
+      "type": "SignalSelect",
+      "name": null,
+      "method": "CollectAllSockets",
+      "parameterTypes": [
+        "List\u003CNodeSocket\u003E"
+      ],
+      "summary": "Ensures at least two inputs, pairs each input with an identically indexed output, and registers the setOutput, cycle, and reset control inputs."
+    },
+    {
+      "target": "method",
+      "type": "SignalSelect",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Chooses the active input from setOutput changes, reset rising edges, or cycle rising edges in priority order, forwards its value, and caches control values for edge detection."
+    }
+  ]
+}

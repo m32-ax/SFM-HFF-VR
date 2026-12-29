@@ -1,0 +1,152 @@
+{
+  "renames": [
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "availableLanguages",
+      "line": 78
+    },
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "languageName",
+      "line": 80
+    },
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "leftColumnCount",
+      "line": 92
+    },
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "leftStartIndex",
+      "line": 105
+    },
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "leftLastIndex",
+      "line": 106
+    },
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "rightStartIndex",
+      "line": 107
+    },
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "rightLastIndex",
+      "line": 108
+    },
+    {
+      "type": "LanguageMenuAutoLayout",
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "buttons",
+      "line": 109
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LanguageMenuAutoLayout",
+      "name": "LanguageMenuAutoLayout",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Called by LanguageMenu.Start to instantiate the supported language buttons from LanguageMenuLanguages.Languages, wire explicit vertical navigation across the left and right panels, or fall back to the legacy panel."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuAutoLayout",
+      "name": "m_maxLeft",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum number of language buttons kept in the left panel when the split threshold is not reached."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuAutoLayout",
+      "name": "m_splitCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enabled-language count at or above which buttons are divided evenly between the two panels."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuAutoLayout",
+      "name": "m_useLegacy",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forces the legacy language panel; also set automatically when required auto-layout panel references are missing."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuAutoLayout",
+      "name": "m_backToOptionsOnLanguageSelect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwarded to LanguageMenuButton.Init to control whether choosing a language returns to OptionsMenu."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuAutoLayout",
+      "name": "LanguageDefinitions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps I2 Localization language names to their native-script button titles, filtered against LanguageMenuLanguages.Languages at startup."
+    },
+    {
+      "target": "method",
+      "type": "LanguageMenuAutoLayout",
+      "name": null,
+      "method": "HandleStart",
+      "parameterTypes": [
+        "LanguageMenu"
+      ],
+      "summary": "Builds language buttons, links their explicit up/down navigation through m_backButton and the two columns, then activates the auto-layout panel and sets default focus on m_backButton."
+    }
+  ]
+}

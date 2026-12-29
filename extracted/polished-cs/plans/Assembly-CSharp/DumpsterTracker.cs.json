@@ -1,0 +1,58 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DumpsterTracker",
+      "name": "DumpsterTracker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Measures horizontal distance this dumpster is pushed by a \u0027Player\u0027-tagged collider and reports it to StatsAndAchievements.AddDumpster toward ACH_DUMPSTER_50M."
+    },
+    {
+      "target": "field",
+      "type": "DumpsterTracker",
+      "name": "startPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dumpster world position at trigger entry or the last credited chunk, used as the XZ baseline for horizontal travel."
+    },
+    {
+      "target": "field",
+      "type": "DumpsterTracker",
+      "name": "trackedHuman",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The \u0027Player\u0027-tagged Collider currently inside the trigger; cleared on exit or checkpoint reset."
+    },
+    {
+      "target": "method",
+      "type": "DumpsterTracker",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Credits the remaining XZ displacement since startPos to StatsAndAchievements.AddDumpster when the tracked player leaves."
+    },
+    {
+      "target": "method",
+      "type": "DumpsterTracker",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Credits horizontal push distance in increments greater than 2 m while tracked, updating startPos after each report."
+    },
+    {
+      "target": "method",
+      "type": "DumpsterTracker",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Drops the tracked collider on checkpoint reset (IReset) without crediting any accumulated distance."
+    }
+  ]
+}

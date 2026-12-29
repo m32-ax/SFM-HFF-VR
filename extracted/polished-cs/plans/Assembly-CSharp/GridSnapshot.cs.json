@@ -1,0 +1,91 @@
+{
+  "renames": [
+    {
+      "type": "GridSnapshot",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "listenerUv",
+      "line": 22
+    },
+    {
+      "type": "GridSnapshot",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "gridResolution",
+      "line": 39
+    },
+    {
+      "type": "GridSnapshot",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "u",
+      "line": 40
+    },
+    {
+      "type": "GridSnapshot",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "v",
+      "line": 42
+    },
+    {
+      "type": "GridSnapshot",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "listenerUv",
+      "line": 50
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GridSnapshot",
+      "name": "GridSnapshot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Samples a 2D RGB map at the Listener\u0027s normalized grid position and crossfades six AudioMixerSnapshots each Update through mixer.TransitionToSnapshots."
+    },
+    {
+      "target": "field",
+      "type": "GridSnapshot",
+      "name": "map",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Each RGB channel encodes a pair of snapshot weights: red drives snapshots 0/1, green 2/3, and blue 4/5 via 2*c-1 and 1-2*c."
+    },
+    {
+      "target": "field",
+      "type": "GridSnapshot",
+      "name": "weights",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Six clamped blend weights, two per map color channel, reused for the mixer transition every frame."
+    },
+    {
+      "target": "field",
+      "type": "GridSnapshot",
+      "name": "size",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space X/Z extents of the sampled area; the listener\u0027s inverse-transformed position is divided by these axes to obtain map UVs."
+    },
+    {
+      "target": "method",
+      "type": "GridSnapshot",
+      "name": null,
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "summary": "Draws map-colored grid cells over the size footprint and a sphere at the Listener\u0027s current sampled position when selected and enabled."
+    }
+  ]
+}

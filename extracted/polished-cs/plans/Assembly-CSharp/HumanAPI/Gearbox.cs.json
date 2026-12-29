@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "Gearbox",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isLeverGrabbed",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Gearbox",
+      "name": "Gearbox",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hinge-joint gear lever that maps the joint angle to gears -1..2, drives spring and limit targets, and publishes the matching value on output for consumers such as GearboxAudio and TrainWarning."
+    },
+    {
+      "target": "field",
+      "type": "Gearbox",
+      "name": "grabbedInGear",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gear engaged when the lever was grabbed; below first gear the lever\u0027s travel is capped at firstAngle until second gear becomes reachable."
+    },
+    {
+      "target": "method",
+      "type": "Gearbox",
+      "name": null,
+      "method": "GetJointAngle",
+      "parameterTypes": [],
+      "summary": "Returns the signed hinge angle relative to the initial local rotation, flipping the sign when the rotation axis opposes joint.axis."
+    },
+    {
+      "target": "method",
+      "type": "Gearbox",
+      "name": null,
+      "method": "GearboxReset",
+      "parameterTypes": [],
+      "summary": "Restores neutral spring target and gear 0; called by the IPostResetState and Respawn callbacks."
+    }
+  ]
+}

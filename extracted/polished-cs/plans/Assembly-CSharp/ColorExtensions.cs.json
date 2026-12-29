@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "ColorExtensions",
+      "method": "Desaturate",
+      "parameterTypes": [
+        "Color",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "grayIntensity",
+      "line": 9
+    },
+    {
+      "type": "ColorExtensions",
+      "method": "Similar",
+      "parameterTypes": [
+        "Color",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "channelDiff",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorExtensions",
+      "name": "ColorExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity Color extension helpers for desaturation, brightening, darkening, approximate RGB equality, and squared RGB magnitude."
+    },
+    {
+      "target": "field",
+      "type": "ColorExtensions",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-channel tolerance (0.004f) for approximate color equality; Similar inlines the literal instead of reading this constant."
+    },
+    {
+      "target": "method",
+      "type": "ColorExtensions",
+      "name": null,
+      "method": "Similar",
+      "parameterTypes": [
+        "Color",
+        "Color"
+      ],
+      "summary": "Returns true only when each RGB channel of color - other lies strictly within -0.004f and 0.004f."
+    }
+  ]
+}

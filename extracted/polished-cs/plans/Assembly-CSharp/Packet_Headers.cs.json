@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Packet_Headers",
+      "name": "Packet_Headers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines the leading marker bytes (11 uncompressed, 99 compressed) used to identify packet framing before decoding."
+    }
+  ]
+}

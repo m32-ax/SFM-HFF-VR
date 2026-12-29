@@ -1,0 +1,137 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "pitch",
+      "line": 149
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "yaw",
+      "line": 150
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "panX",
+      "line": 151
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "panY",
+      "line": 152
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "zoomDistance",
+      "line": 153
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "mouseRotateSpeed",
+      "line": 178
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num7",
+      "new": "mousePanSpeed",
+      "line": 193
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num8",
+      "new": "panLimitX",
+      "line": 198
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num9",
+      "new": "stickRotateSpeed",
+      "line": 206
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num10",
+      "new": "triggerZoomAxis",
+      "line": 219
+    },
+    {
+      "type": "CustomizationCameraController",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num11",
+      "new": "triggerZoomDelta",
+      "line": 222
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationCameraController",
+      "name": "CustomizationCameraController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the customization screen\u0027s pan/zoom camera, easing between Focus* presets and gating mouse and gamepad navigation against UI interaction."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationCameraController",
+      "name": "transitionPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "0..1 progress of the eased move started by FocusTransform; 1 means no transition is running."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationCameraController",
+      "name": "uiLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set while the pointer presses UI that is not a transparent ColorWheel area, blocking camera drags until mouse up."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationCameraController",
+      "name": "navigationEnabled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Disabled by CustomizationPaintMenu while painting so the scroll wheel resizes the paint cursor instead of zooming the camera."
+    }
+  ]
+}

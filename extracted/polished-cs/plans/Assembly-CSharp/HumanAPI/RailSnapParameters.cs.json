@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RailSnapParameters",
+      "name": "RailSnapParameters",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds the speed and ConfigurableJoint drive tuning values shared by RailSnap instances; RailSnap.Awake creates a default instance when none is assigned."
+    },
+    {
+      "target": "field",
+      "type": "RailSnapParameters",
+      "name": "accelerationTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds to ramp currentSpeed up by maxSpeed, or zero to set it instantly to the input target in RailSnap.FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "RailSnapParameters",
+      "name": "decelerationTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds to ramp currentSpeed down by maxSpeed, or zero to set it instantly to the input target in RailSnap.FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "RailSnapParameters",
+      "name": "posSpringX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Position spring of the ConfigurableJoint xDrive created by RailSnap.CreateJoint to hold the car on the rail."
+    },
+    {
+      "target": "field",
+      "type": "RailSnapParameters",
+      "name": "posDampX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Position damper of the ConfigurableJoint xDrive created by RailSnap.CreateJoint with unlimited maximumForce."
+    },
+    {
+      "target": "field",
+      "type": "RailSnapParameters",
+      "name": "posSpringY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Position spring of the ConfigurableJoint yDrive created by RailSnap.CreateJoint to hold the car on the rail."
+    },
+    {
+      "target": "field",
+      "type": "RailSnapParameters",
+      "name": "posDampY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Position damper of the ConfigurableJoint yDrive created by RailSnap.CreateJoint with unlimited maximumForce."
+    }
+  ]
+}

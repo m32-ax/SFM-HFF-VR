@@ -1,0 +1,62 @@
+<Project>
+  <PropertyGroup>
+    <_SfmBepInExPluginTargetsImported>true</_SfmBepInExPluginTargetsImported>
+    <_IsAnyBepInExPluginTarget Condition="'$(IsBepInExTarget)' == 'true' Or '$(IsFlatBepInExTarget)' == 'true'">true</_IsAnyBepInExPluginTarget>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(_IsAnyBepInExPluginTarget)' == 'true'">
+    <PublishDir>$(MSBuildProjectDirectory)/bin/publish/</PublishDir>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(_IsAnyBepInExPluginTarget)' == 'true'">
+    <Compile Include="$(MSBuildThisFileDirectory)Polyfills.cs"
+             Link="Polyfills.cs"
+             Condition="'$(TargetFramework)' == 'netstandard2.1' Or '$(TargetFramework)' == 'net46'" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(IsBepInExTarget)' == 'true'">
+    <PackageReference Include="$(GameRefsPackageId)"
+                      Version="$(GameRefsPackageVersion)"
+                      PrivateAssets="all"
+                      Condition="'$(GameRefsPackageId)' != '' And '$(GameRefsPackageVersion)' != ''" />
+  </ItemGroup>
+
+  <Target Name="ValidateGameRefsConfigured"
+          BeforeTargets="BeforeBuild"
+          Condition="'$(IsBepInExTarget)' == 'true' And '$(DesignTimeBuild)' != 'true' And ('$(GameRefsPackageId)' == '' Or '$(GameRefsPackageVersion)' == '')">
+    <Error Text="Game reference package is not configured (missing or incomplete Build/Game.props). Run './tools/sfm-tools.sh mods sync' first." />
+  </Target>
+
+  <Target Name="CleanBepInExPublishDirectory"
+          BeforeTargets="PrepareForPublish"
+          Condition="'$(_IsAnyBepInExPluginTarget)' == 'true' And '$(DesignTimeBuild)' != 'true'">
+    <PropertyGroup>
+      <_BepInExBuildDirectory>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', 'bin'))</_BepInExBuildDirectory>
+      <_BepInExBuildOutputDirectory>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(OutputPath)'))</_BepInExBuildOutputDirectory>
+      <_BepInExPublishDirectory>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(PublishDir)'))</_BepInExPublishDirectory>
+    </PropertyGroup>
+    <Error
+      Condition="'$(PublishDir)' == ''
+                  Or '$(_BepInExPublishDirectory)' == '$(_BepInExBuildDirectory)'
+                  Or !$([System.String]::Copy('$(_BepInExPublishDirectory)').StartsWith('$(_BepInExBuildDirectory)'))"
+      Text="BepInEx publish output must be a subdirectory of $(MSBuildProjectDirectory)/bin: it is deleted before publishing." />
+    <Error
+      Condition="$([System.String]::Copy('$(_BepInExBuildOutputDirectory)').StartsWith('$(_BepInExPublishDirectory)'))"
+      Text="BepInEx publish output must not contain the build output directory $(OutputPath)." />
+    <RemoveDir Directories="$(_BepInExPublishDirectory)" />
+  </Target>
+
+  <Target Name="NestBepInExPublishFiles"
+          AfterTargets="ComputeFilesToPublish"
+          Condition="'$(_IsAnyBepInExPluginTarget)' == 'true' And '$(DesignTimeBuild)' != 'true'">
+    <ItemGroup>
+      <!-- Strip non-runtime build metadata (.xml doc files generated for IDE0005 and .deps.json). -->
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+                             Condition="'%(Extension)' == '.xml' Or $([System.String]::Copy('%(Filename)%(Extension)').EndsWith('.deps.json', System.StringComparison.OrdinalIgnoreCase))" />
+      <ResolvedFileToPublish Update="@(ResolvedFileToPublish)">
+        <RelativePath>BepInEx/plugins/$(AssemblyName)/%(ResolvedFileToPublish.RelativePath)</RelativePath>
+      </ResolvedFileToPublish>
+    </ItemGroup>
+  </Target>
+</Project>

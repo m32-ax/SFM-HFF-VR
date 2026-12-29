@@ -1,0 +1,5 @@
+name: sfm-mods-desktop-bypass
+root: /mods/mixa3607--SfmMods/src/Mods.DesktopBypass/Sfm.Mods.DesktopBypass/bin/publish
+operations:
+  - mode: copy
+    path: /

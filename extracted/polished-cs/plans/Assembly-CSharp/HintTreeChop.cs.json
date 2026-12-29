@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintTreeChop",
+      "name": "HintTreeChop",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hint that gates the remote marker shown by Hint.HintCoroutine on the assigned tree still being uncut."
+    },
+    {
+      "target": "field",
+      "type": "HintTreeChop",
+      "name": "theTree",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TreeCutting instance whose IsCut flag determines whether the chop hint is still relevant."
+    }
+  ]
+}

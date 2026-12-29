@@ -1,0 +1,119 @@
+{
+  "renames": [
+    {
+      "type": "NavalWaterWheelController",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousWaterCount",
+      "line": 72
+    },
+    {
+      "type": "NavalWaterWheelController",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 77
+    },
+    {
+      "type": "NavalWaterWheelController",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 77
+    },
+    {
+      "type": "NavalWaterWheelController",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousWaterCount",
+      "line": 79
+    },
+    {
+      "type": "NavalWaterWheelController",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 84
+    },
+    {
+      "type": "NavalWaterWheelController",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 84
+    },
+    {
+      "type": "NavalWaterWheelController",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 89
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalWaterWheelController",
+      "name": "NavalWaterWheelController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Network-synchronized HingeJoint water wheel controller that counts overlapping WaterPlane triggers and enables the motor only when waterCount exceeds 0.5."
+    },
+    {
+      "target": "field",
+      "type": "NavalWaterWheelController",
+      "name": "waterCountEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Encodes waterCount for INetBehavior state with range 2, 9 full bits, and 3-bit small and large deltas."
+    },
+    {
+      "target": "field",
+      "type": "NavalWaterWheelController",
+      "name": "flipped",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when an applied network state changes the floored waterCount so Update refreshes particles once during replay on the client."
+    }
+  ]
+}

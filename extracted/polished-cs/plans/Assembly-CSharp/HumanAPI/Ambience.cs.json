@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "Ambience",
+      "method": "CalculateActiveZone",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "highestPriority",
+      "line": 136
+    },
+    {
+      "type": "Ambience",
+      "method": "GetPath",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "sceneName",
+      "line": 166
+    },
+    {
+      "type": "Ambience",
+      "method": "LoadJson",
+      "parameterTypes": [
+        "AmbienceState"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "matchedSourceCount",
+      "line": 216
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Ambience",
+      "name": "Ambience",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the active AmbienceZone, fades child AmbienceSource volumes and GameAudio\u0027s zone mix, and persists zone settings to Audio/\u003Cscene\u003EAmbience.txt."
+    },
+    {
+      "target": "field",
+      "type": "Ambience",
+      "name": "activeZones",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zones currently entered via AmbienceZone triggers in useTriggers mode; CalculateActiveZoneTrigger picks the one with the lowest priority value."
+    },
+    {
+      "target": "field",
+      "type": "Ambience",
+      "name": "forcedZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zone pinned through AmbienceOverlay; overrides position-based selection until ForceZone(null) clears it."
+    },
+    {
+      "target": "method",
+      "type": "Ambience",
+      "name": null,
+      "method": "CalculateActiveZone",
+      "parameterTypes": [],
+      "summary": "Uses forcedZone when set, otherwise the highest-priority child zone whose collider contains the Listener, and transitions if it changed."
+    },
+    {
+      "target": "method",
+      "type": "Ambience",
+      "name": null,
+      "method": "GetPath",
+      "parameterTypes": [],
+      "summary": "Returns the per-scene JSON path \u0027Audio/\u003CactiveSceneName\u003EAmbience.txt\u0027 shared by Load and Save."
+    },
+    {
+      "target": "method",
+      "type": "Ambience",
+      "name": null,
+      "method": "LoadJson",
+      "parameterTypes": [
+        "AmbienceState"
+      ],
+      "summary": "Applies saved zone mixer levels and resolves serialized source names against child AmbienceSource components, resizing arrays to the matched count."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConstantForceAtPoint",
+      "name": "ConstantForceAtPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies the configured world-space force at this transform\u0027s position to the nearest parent Rigidbody every FixedUpdate while that body is awake."
+    },
+    {
+      "target": "field",
+      "type": "ConstantForceAtPoint",
+      "name": "body",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent Rigidbody resolved once in Start and driven by FixedUpdate."
+    }
+  ]
+}

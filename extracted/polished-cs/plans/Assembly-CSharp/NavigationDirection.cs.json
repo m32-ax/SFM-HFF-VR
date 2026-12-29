@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavigationDirection",
+      "name": "NavigationDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the primary axis used by AutoNavigation to group child Selectables and bind directional links between them."
+    },
+    {
+      "target": "field",
+      "type": "NavigationDirection",
+      "name": "Horizontal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "AutoNavigation arranges items in rows, binding Left/Right within a row and Up/Down between rows."
+    },
+    {
+      "target": "field",
+      "type": "NavigationDirection",
+      "name": "Vertical",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "AutoNavigation arranges items in columns, binding Up/Down within a column and Left/Right between columns."
+    }
+  ]
+}

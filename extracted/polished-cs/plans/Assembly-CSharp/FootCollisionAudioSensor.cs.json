@@ -1,0 +1,52 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FootCollisionAudioSensor",
+      "name": "FootCollisionAudioSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Added to each foot collider by Ragdoll.SetupFootComponents to modulate footstep pitch by horizontal speed before forwarding collisions to CollisionAudioEngine, and also marks feet for SnowBoard binding."
+    },
+    {
+      "target": "field",
+      "type": "FootCollisionAudioSensor",
+      "name": "human",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent Human supplying walkSpeed and horizontal velocity; collision reporting is skipped while this reference is null."
+    },
+    {
+      "target": "method",
+      "type": "FootCollisionAudioSensor",
+      "name": null,
+      "method": "ReportCollision",
+      "parameterTypes": [
+        "SurfaceType",
+        "SurfaceType",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Scales footstep pitch by horizontal speed capped at walkSpeed * 2 \u002B 0.5 (with a stronger reduction on gravel) and jitters volume before delegating to the base reporter."
+    },
+    {
+      "target": "method",
+      "type": "FootCollisionAudioSensor",
+      "name": null,
+      "method": "Map",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Remaps value from [sourceFrom, sourceTo] into [targetFrom, targetTo], with values below sourceFrom treated as zero rather than targetFrom."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReplayRecorder",
+      "name": "ReplayRecorder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records each NetScope\u0027s full-state and event streams per fixed frame and replays them via NetScope.RenderState and NetScope.PlaybackEvents, with keyboard scrubbing surfaced through ReplayUI."
+    },
+    {
+      "target": "field",
+      "type": "ReplayRecorder",
+      "name": "capture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-NetScope.netId history of NetFrames state and event streams written by SubmitFrame and read back by Play."
+    },
+    {
+      "target": "field",
+      "type": "ReplayRecorder",
+      "name": "lastFrame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Highest captured frame index, used to clamp scrubbing and passed to ReplayUI.Show as the total frame count."
+    },
+    {
+      "target": "method",
+      "type": "ReplayRecorder",
+      "name": null,
+      "method": "PostSimulate",
+      "parameterTypes": [],
+      "summary": "Advances the recorder each fixed step: captures the current frame while recording, applies playback and steps currentFrame while playing, and clears the recording light when outside GameState.PlayingLevel."
+    },
+    {
+      "target": "method",
+      "type": "ReplayRecorder",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Aborts recording/playback on clients or outside GameState.PlayingLevel, drives ReplayUI visibility, and handles arrow/space scrubbing with LeftShift stepping 10 frames instead of 1."
+    },
+    {
+      "target": "method",
+      "type": "ReplayRecorder",
+      "name": null,
+      "method": "SubmitFrame",
+      "parameterTypes": [
+        "NetScope",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Called from NetScope.Collect while isRecording to store AddRef\u0027d full-state and event streams for scope.netId at currentFrame."
+    },
+    {
+      "target": "method",
+      "type": "ReplayRecorder",
+      "name": null,
+      "method": "Play",
+      "parameterTypes": [
+        "NetScope"
+      ],
+      "summary": "Called from NetScope.Apply while isPlaying to render the scope\u0027s captured state at currentFrame and, when playing forward, replay events from currentFrame-1 to currentFrame."
+    }
+  ]
+}

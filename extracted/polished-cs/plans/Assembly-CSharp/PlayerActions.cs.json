@@ -1,0 +1,76 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayerActions",
+      "name": "PlayerActions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "InControl PlayerActionSet defining the hands, movement, look, and utility actions plus look-scaling tuning values that Options creates and HumanControls consumes."
+    },
+    {
+      "target": "field",
+      "type": "PlayerActions",
+      "name": "VPow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent of the sign-preserving power curve applied to raw vertical look in LookYNormalized, mapped from the vertical sensitivity option."
+    },
+    {
+      "target": "field",
+      "type": "PlayerActions",
+      "name": "SnapRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snap-turn step in degrees, derived as 15 times the controllerSnapMode option."
+    },
+    {
+      "target": "method",
+      "type": "PlayerActions",
+      "name": null,
+      "method": "ApplyMouseSensitivity",
+      "parameterTypes": [
+        "bool",
+        "float"
+      ],
+      "summary": "Maps the mouseSensitivity option through Options.ThreePointMap to MouseBindingSource.ScaleX/ScaleY (0.05, 0.15, 0.4) and negates Y when mouseInvert is set."
+    },
+    {
+      "target": "method",
+      "type": "PlayerActions",
+      "name": null,
+      "method": "CreateWithDefaultBindings",
+      "parameterTypes": [],
+      "summary": "Builds the keyboard/mouse action set with default WASD, mouse look, Space/Y/V/E bindings and restricts binding listening to keyboard and mouse only."
+    },
+    {
+      "target": "method",
+      "type": "PlayerActions",
+      "name": null,
+      "method": "CreateWithControllerBindings",
+      "parameterTypes": [
+        "int",
+        "bool",
+        "bool",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "int",
+        "int"
+      ],
+      "summary": "Builds the gamepad action set from Options preferences, dividing percentage sensitivities by 100, turning snap mode into 15-degree steps, swapping stick roles for layout 1, and finally overriding HScale/VScale with max(0.1, sensitivity / 10)."
+    },
+    {
+      "target": "method",
+      "type": "PlayerActions",
+      "name": null,
+      "method": "HasInput",
+      "parameterTypes": [],
+      "summary": "Returns true when any move axis, look axis, or individual action currently reports a nonzero value."
+    }
+  ]
+}

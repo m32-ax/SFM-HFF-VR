@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "MacXmasOptimizer",
+      "method": "DisableLights",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "lightsToDisable",
+      "line": 16
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacXmasOptimizer",
+      "name": "MacXmasOptimizer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defers disabling the assigned problematic lights by several frames after startup."
+    },
+    {
+      "target": "field",
+      "type": "MacXmasOptimizer",
+      "name": "problematicLights",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lights turned off by DisableLights to avoid the Mac Christmas scene performance issue."
+    },
+    {
+      "target": "method",
+      "type": "MacXmasOptimizer",
+      "name": null,
+      "method": "DisableLights",
+      "parameterTypes": [],
+      "summary": "Waits six frames before disabling every light in problematicLights."
+    }
+  ]
+}

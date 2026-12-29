@@ -1,0 +1,191 @@
+{
+  "renames": [
+    {
+      "type": "ChatGui",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasChatAppId",
+      "line": 74
+    },
+    {
+      "type": "ChatGui",
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isPrivateChannel",
+      "line": 154
+    },
+    {
+      "type": "ChatGui",
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "commandParts",
+      "line": 162
+    },
+    {
+      "type": "ChatGui",
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "statusProperties",
+      "line": 170
+    },
+    {
+      "type": "ChatGui",
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "statusArgs",
+      "line": 172
+    },
+    {
+      "type": "ChatGui",
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array3",
+      "new": "privateMessageParts",
+      "line": 205
+    },
+    {
+      "type": "ChatGui",
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "target2",
+      "new": "recipientName",
+      "line": 208
+    },
+    {
+      "type": "ChatGui",
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array4",
+      "new": "joinArgs",
+      "line": 215
+    },
+    {
+      "type": "ChatGui",
+      "method": "OnConnected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "friendId",
+      "line": 260
+    },
+    {
+      "type": "ChatGui",
+      "method": "OnUnsubscribed",
+      "parameterTypes": [
+        "string[]"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "channelName",
+      "line": 326
+    },
+    {
+      "type": "ChatGui",
+      "method": "OnUnsubscribed",
+      "parameterTypes": [
+        "string[]"
+      ],
+      "kind": "local",
+      "old": "enumerator",
+      "new": "channelTogglesEnumerator",
+      "line": 334
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChatGui",
+      "name": "ChatGui",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Photon Chat UI controller implementing IChatClientListener; NamePickGui sets UserName and calls Connect, while ChannelSelector selects the displayed channel."
+    },
+    {
+      "target": "field",
+      "type": "ChatGui",
+      "name": "HelpText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Slash-command reference shown by \\help, listing subscribe, unsubscribe, join, private message, status, and clear commands."
+    },
+    {
+      "target": "field",
+      "type": "ChatGui",
+      "name": "TestLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Byte size of the payload sent to the current user by the \u0022test\u0022 command with forwardAsWebhook enabled."
+    },
+    {
+      "target": "field",
+      "type": "ChatGui",
+      "name": "channelToggles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps channel name to its Toggle button, and supplies the fallback channel when the active one is unsubscribed."
+    },
+    {
+      "target": "field",
+      "type": "ChatGui",
+      "name": "friendListItemLUT",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps friend user ID to its FriendItem row so OnStatusUpdate can forward status changes."
+    },
+    {
+      "target": "method",
+      "type": "ChatGui",
+      "name": null,
+      "method": "SendChatMessage",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Dispatches slash commands (\\help, \\state, \\subscribe, \\unsubscribe, \\clear, \\msg, \\join) or sends the line to the selected public channel or private conversation."
+    },
+    {
+      "target": "method",
+      "type": "ChatGui",
+      "name": null,
+      "method": "OnConnected",
+      "parameterTypes": [],
+      "summary": "Subscribes to ChannelsToJoinOnConnect, adds FriendsList and creates FriendItem rows, then sets online status 2 (Online)."
+    },
+    {
+      "target": "method",
+      "type": "ChatGui",
+      "name": null,
+      "method": "OnUnsubscribed",
+      "parameterTypes": [
+        "string[]"
+      ],
+      "summary": "Destroys each removed channel\u0027s Toggle and switches to a remaining channel if the active one was unsubscribed."
+    }
+  ]
+}

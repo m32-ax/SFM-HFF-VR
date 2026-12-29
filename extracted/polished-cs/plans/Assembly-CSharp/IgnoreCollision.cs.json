@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "IgnoreCollision",
+      "method": "Ignore",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "kind": "parameter",
+      "old": "t1",
+      "new": "source",
+      "line": 48
+    },
+    {
+      "type": "IgnoreCollision",
+      "method": "Ignore",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "kind": "parameter",
+      "old": "t2",
+      "new": "target",
+      "line": 48
+    },
+    {
+      "type": "IgnoreCollision",
+      "method": "Unignore",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "kind": "parameter",
+      "old": "t1",
+      "new": "source",
+      "line": 61
+    },
+    {
+      "type": "IgnoreCollision",
+      "method": "Unignore",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "kind": "parameter",
+      "old": "t2",
+      "new": "target",
+      "line": 61
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IgnoreCollision",
+      "name": "IgnoreCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggles Physics.IgnoreCollision between colliders of two transform hierarchies, used by CandyCane, CandyCaneSW and SnowBallGrowth to suppress collisions with ground planes or hats."
+    },
+    {
+      "target": "method",
+      "type": "IgnoreCollision",
+      "name": null,
+      "method": "Ignore",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "summary": "Disables collisions for every collider pair found under source and target, including children of both hierarchies."
+    },
+    {
+      "target": "method",
+      "type": "IgnoreCollision",
+      "name": null,
+      "method": "Unignore",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "summary": "Restores collisions for every collider pair under source and target, paired with Ignore when a cane breaks free or a snowball is released."
+    }
+  ]
+}

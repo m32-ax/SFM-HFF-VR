@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "QualitySettingsManager",
+      "name": "QualitySettingsManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Periodically enforces a minimum first-cascade split on QualitySettings.shadowCascade4Split.x."
+    },
+    {
+      "target": "field",
+      "type": "QualitySettingsManager",
+      "name": "_shadowThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum allowed x component of QualitySettings.shadowCascade4Split, set to 2/15."
+    },
+    {
+      "target": "field",
+      "type": "QualitySettingsManager",
+      "name": "_refreshTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interval in seconds between cascade split enforcement checks (10 seconds)."
+    },
+    {
+      "target": "method",
+      "type": "QualitySettingsManager",
+      "name": null,
+      "method": "SetCascadeShadowSplit",
+      "parameterTypes": [],
+      "summary": "Raises QualitySettings.shadowCascade4Split.x to _shadowThreshold when the current split is lower, leaving larger splits unchanged."
+    }
+  ]
+}

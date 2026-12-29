@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MagicLock",
+      "name": "MagicLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnetically draws a powered-up MagicKey into its trigger volume and disables objectToDisable when that key collides with the lock."
+    },
+    {
+      "target": "field",
+      "type": "MagicLock",
+      "name": "attractionForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnitude of the per-FixedUpdate pull toward this lock while the powered-up key is inside the trigger."
+    },
+    {
+      "target": "field",
+      "type": "MagicLock",
+      "name": "magnetActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggled by trigger enter/exit of magicKey; gates the attraction force in FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "MagicLock",
+      "name": "keyBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody of magicKey cached in Start so the attraction force can be applied without repeated lookups."
+    },
+    {
+      "target": "method",
+      "type": "MagicLock",
+      "name": null,
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Opens the lock by disabling objectToDisable only on contact with a powered-up magicKey."
+    }
+  ]
+}

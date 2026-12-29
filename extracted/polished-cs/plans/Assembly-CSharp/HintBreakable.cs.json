@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintBreakable",
+      "name": "HintBreakable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hint subclass that ties the delayed hint to a breakable VoronoiShatter, showing it only while the object remains intact."
+    },
+    {
+      "target": "method",
+      "type": "HintBreakable",
+      "name": null,
+      "method": "StillValid",
+      "parameterTypes": [],
+      "summary": "Called by Hint.HintCoroutine before revealing the remote hint; returns false once the tracked VoronoiShatter has shattered."
+    }
+  ]
+}

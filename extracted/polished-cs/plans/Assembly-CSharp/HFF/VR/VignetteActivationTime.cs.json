@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VignetteActivationTime",
+      "name": "VignetteActivationTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects when VRVignette eases in the comfort vignette, stored in VRSettingsData.VignetteActivationTime and chosen by VignetteMenu and the comfort presets."
+    },
+    {
+      "target": "field",
+      "type": "VignetteActivationTime",
+      "name": "Movement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Eases in for Walk, Jump, Slide, Fall, FreeFall, or Spawning states, or when ragdoll head velocity is at least 1 or head displacement squared is at least 0.0001."
+    },
+    {
+      "target": "field",
+      "type": "VignetteActivationTime",
+      "name": "Falling",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Eases in only while the human is in Fall, FreeFall, or Spawning state."
+    },
+    {
+      "target": "field",
+      "type": "VignetteActivationTime",
+      "name": "Always",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps the vignette eased in whenever no menu is active, independent of human movement state."
+    }
+  ]
+}

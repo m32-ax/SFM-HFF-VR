@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "HeatToSignal",
+      "method": "OnEnter",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "flammable",
+      "line": 42
+    },
+    {
+      "type": "HeatToSignal",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "heatAfterFlame",
+      "line": 64
+    },
+    {
+      "type": "HeatToSignal",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "flammable",
+      "line": 70
+    },
+    {
+      "type": "HeatToSignal",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "heatAfterFlammable",
+      "line": 73
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HeatToSignal",
+      "name": "HeatToSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aggregates heat from overlapping Flame.isHot and Flammable.output signals into a single NodeOutput and resets to zero on the parent NetBody respawn event."
+    },
+    {
+      "target": "field",
+      "type": "HeatToSignal",
+      "name": "heat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sum of heat values emitted by currently overlapping fire and burning objects."
+    },
+    {
+      "target": "method",
+      "type": "HeatToSignal",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Subtracts the exiting source\u0027s heat only when the resulting total remains non-negative."
+    }
+  ]
+}

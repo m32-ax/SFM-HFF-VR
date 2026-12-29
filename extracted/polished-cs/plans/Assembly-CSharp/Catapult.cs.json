@@ -1,0 +1,107 @@
+{
+  "renames": [
+    {
+      "type": "Catapult",
+      "method": "PullBackWindlass",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ratchetForce",
+      "line": 235
+    },
+    {
+      "type": "Catapult",
+      "method": "PullDownTrigger",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "latchForce",
+      "line": 242
+    },
+    {
+      "type": "Catapult",
+      "method": "UpdateTrigger",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "standingOnArm",
+      "line": 275
+    },
+    {
+      "type": "Catapult",
+      "method": "UpdateFire",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "armOccupied",
+      "line": 333
+    },
+    {
+      "type": "Catapult",
+      "method": "ReadWindlass",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "angleDelta",
+      "line": 364
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Catapult",
+      "name": "Catapult",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Four-state windlass/trigger/fire controller that drives the arm and windlass rigidbodies and reports its winding progress through CatapultRope.catapultWindCount."
+    },
+    {
+      "target": "field",
+      "type": "Catapult",
+      "name": "gearRatio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divides the negative windlass angle to derive the arm\u0027s firing rotation in WriteArm."
+    },
+    {
+      "target": "field",
+      "type": "Catapult",
+      "name": "topWindlassAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fully fired angle limit; reaching it releases any human grabs on the arm and ends the shot."
+    },
+    {
+      "target": "field",
+      "type": "Catapult",
+      "name": "bottomWindlassAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fully wound threshold at which the ratchet arms the catapult and plays ratchetSound."
+    },
+    {
+      "target": "method",
+      "type": "Catapult",
+      "name": null,
+      "method": "PullBackWindlass",
+      "parameterTypes": [],
+      "summary": "Applies opposing spring-ratchet forces of 2000 when armed or 30 while stepping between teeth."
+    },
+    {
+      "target": "method",
+      "type": "Catapult",
+      "name": null,
+      "method": "PullDownTrigger",
+      "parameterTypes": [],
+      "summary": "Holds the release latch down with 50 force while winding or pulling the trigger and 3000 otherwise."
+    },
+    {
+      "target": "method",
+      "type": "Catapult",
+      "name": null,
+      "method": "ReadWindlass",
+      "parameterTypes": [],
+      "summary": "Reconciles the tracked windlassAngle with the windlass\u0027s physical local Z rotation using a delta wrapped into [-180, 180]."
+    }
+  ]
+}

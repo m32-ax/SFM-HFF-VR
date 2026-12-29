@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LighthouseAchievement",
+      "name": "LighthouseAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that unlocks Achievement.ACH_WATER_LIGHTHOUSE through StatsAndAchievements and deactivates its GameObject once triggered."
+    },
+    {
+      "target": "field",
+      "type": "LighthouseAchievement",
+      "name": "delay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the input must stay continuously active (|input.value| \u003E= 0.5f) before the achievement unlocks; dropping below the threshold restarts the countdown."
+    },
+    {
+      "target": "method",
+      "type": "LighthouseAchievement",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Counts down only while the input exceeds the 0.5f threshold, calls StatsAndAchievements.UnlockAchievement when it expires, then disables the GameObject."
+    }
+  ]
+}

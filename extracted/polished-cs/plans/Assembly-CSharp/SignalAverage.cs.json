@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "SignalAverage",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "sourceValue",
+      "line": 23
+    },
+    {
+      "type": "SignalAverage",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "totalValue",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalAverage",
+      "name": "SignalAverage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes the arithmetic mean of its SignalBase sources through SetValue whenever any source emits onValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "SignalAverage",
+      "name": "sources",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input signals whose current value fields are averaged; each is subscribed to onValueChanged in OnEnable."
+    },
+    {
+      "target": "method",
+      "type": "SignalAverage",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Recomputes the mean across all sources and ignores the incoming value because the average depends on every source."
+    }
+  ]
+}

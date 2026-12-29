@@ -1,0 +1,353 @@
+{
+  "renames": [
+    {
+      "type": "LightPoint.Neighbour",
+      "method": ".ctor",
+      "parameterTypes": [
+        "LightPoint",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "d",
+      "new": "distanceToLight",
+      "line": 15
+    },
+    {
+      "type": "LightPoint",
+      "method": "SetTargetBrightness",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "neighbour",
+      "line": 126
+    },
+    {
+      "type": "LightPoint",
+      "method": "CalculateNeighbourDistances",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "neighbour",
+      "line": 135
+    },
+    {
+      "type": "LightPoint",
+      "method": "CalculateTotalDistances",
+      "parameterTypes": [
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "shortestDistance",
+      "line": 144
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "path",
+      "line": 163
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "unvisitedNodes",
+      "line": 168
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "dictionary",
+      "new": "predecessors",
+      "line": 169
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "neighbourIndex",
+      "line": 193
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "edgeDistance",
+      "line": 196
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "candidateDistance",
+      "line": 197
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "pathDistance",
+      "line": 205
+    },
+    {
+      "type": "LightPoint",
+      "method": "GetShortestPathDistance",
+      "parameterTypes": [
+        "LightPoint",
+        "BounceLightSource"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "pathIndex",
+      "line": 206
+    },
+    {
+      "type": "LightPoint",
+      "method": "CombinedInverse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "a1",
+      "new": "fromA",
+      "line": 213
+    },
+    {
+      "type": "LightPoint",
+      "method": "CombinedInverse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "b1",
+      "new": "toA",
+      "line": 213
+    },
+    {
+      "type": "LightPoint",
+      "method": "CombinedInverse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "value1",
+      "new": "valueA",
+      "line": 213
+    },
+    {
+      "type": "LightPoint",
+      "method": "CombinedInverse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "a2",
+      "new": "fromB",
+      "line": 213
+    },
+    {
+      "type": "LightPoint",
+      "method": "CombinedInverse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "b2",
+      "new": "toB",
+      "line": 213
+    },
+    {
+      "type": "LightPoint",
+      "method": "CombinedInverse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "value2",
+      "new": "valueB",
+      "line": 213
+    },
+    {
+      "type": "LightPoint",
+      "method": "SetNeighbours",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "overlappingColliders",
+      "line": 222
+    },
+    {
+      "type": "LightPoint",
+      "method": "SetNeighbours",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "candidateNeighbours",
+      "line": 235
+    },
+    {
+      "type": "LightPoint",
+      "method": "SetNeighbours",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "neighbourIndex",
+      "line": 242
+    },
+    {
+      "type": "LightPoint",
+      "method": "OnDrawGizmos",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "neighbour",
+      "line": 251
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightPoint",
+      "name": "LightPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bounce-light graph node that propagates brightness from the LightPoint nearest BounceLightSource across neighbours and drives its UL_FastLight intensity."
+    },
+    {
+      "target": "field",
+      "type": "LightPoint",
+      "name": "setThisFrame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-pass guard ensuring a light and its neighbours are only enqueued into BounceLightManager\u0027s dirty queue once per propagation."
+    },
+    {
+      "target": "field",
+      "type": "LightPoint",
+      "name": "autoNeighboursGet",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector-triggered flag consumed by OnValidate to rebuild autoNeighbours from the current radius and count."
+    },
+    {
+      "target": "field",
+      "type": "LightPoint",
+      "name": "neighbourDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space distances to the active neighbours, cached by CalculateNeighbourDistances for shortest-path searches."
+    },
+    {
+      "target": "field",
+      "type": "LightPoint",
+      "name": "allNodeDistances",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Symmetric shortest-path distances to every LightPoint in BounceLightSource.allLightPoints, used to compute distance-to-source."
+    },
+    {
+      "target": "method",
+      "type": "LightPoint",
+      "name": null,
+      "method": "SetTargetBrightness",
+      "parameterTypes": [],
+      "summary": "Called on the closest light to the source; sets brightnessT by linear falloff from BounceLightSource.MaxDistance and recurses to active neighbours."
+    },
+    {
+      "target": "method",
+      "type": "LightPoint",
+      "name": null,
+      "method": "CalculateTotalDistances",
+      "parameterTypes": [
+        "BounceLightSource"
+      ],
+      "summary": "Computes and caches shortest-path distances from this node to all other lights in the source\u0027s graph via Dijkstra."
+    },
+    {
+      "target": "method",
+      "type": "LightPoint",
+      "name": null,
+      "method": "SetNeighbours",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "summary": "Finds LightPoint colliders on the LightTest layer within radius, keeps those unobstructed by rayMask, and retains up to howMany nearest ones."
+    }
+  ]
+}

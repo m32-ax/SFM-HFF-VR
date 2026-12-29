@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NormalizedLinearVelocity",
+      "name": "NormalizedLinearVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI Node that publishes the Rigidbody\u0027s linear speed as a 0..1 signal on its \u0060value\u0060 NodeOutput, optionally gated by world collisions."
+    },
+    {
+      "target": "field",
+      "type": "NormalizedLinearVelocity",
+      "name": "maxVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speed in m/s that normalizes to 1.0; higher speeds are clamped by FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "NormalizedLinearVelocity",
+      "name": "needsCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, \u0060value\u0060 is forced to 0 unless the body is touching a collider outside layers 8 and 9 (character body layers)."
+    },
+    {
+      "target": "field",
+      "type": "NormalizedLinearVelocity",
+      "name": "isColliding",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks an active collision against a layer other than 8 or 9, updated by the three collision callbacks."
+    },
+    {
+      "target": "method",
+      "type": "NormalizedLinearVelocity",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Computes Clamp(rb.velocity.magnitude / maxVelocity, 0, 1) and only calls NodeOutput.SetValue when the result differs from the previous value by at least 0.01."
+    }
+  ]
+}

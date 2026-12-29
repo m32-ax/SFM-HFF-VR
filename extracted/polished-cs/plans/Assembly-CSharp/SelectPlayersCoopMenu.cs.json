@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SelectPlayersCoopMenu",
+      "name": "SelectPlayersCoopMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guides local two-player coop setup by prompting for player input through PlayerManager until NetGame has two local players, then unlocks PlayMenu."
+    },
+    {
+      "target": "field",
+      "type": "SelectPlayersCoopMenu",
+      "name": "coroutine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds the active ConfigureCoop routine so menu transitions can stop it and Update can restart it when a local player leaves."
+    },
+    {
+      "target": "method",
+      "type": "SelectPlayersCoopMenu",
+      "name": null,
+      "method": "GetDeviceName",
+      "parameterTypes": [
+        "InputDevice"
+      ],
+      "summary": "Returns the localized mouse-and-keyboard label for a null device, or the localized controller number from its index in InputManager.Devices."
+    },
+    {
+      "target": "method",
+      "type": "SelectPlayersCoopMenu",
+      "name": null,
+      "method": "ConfigureCoop",
+      "parameterTypes": [],
+      "summary": "Waits on PlayerManager p1Locked and p2Locked to update the prompt labels, then enables play/reconfigure only once NetGame has two local players."
+    },
+    {
+      "target": "method",
+      "type": "SelectPlayersCoopMenu",
+      "name": null,
+      "method": "ReconfigureClick",
+      "parameterTypes": [],
+      "summary": "Drops the second local player via PlayerManager.SetSingle so the pairing prompts can be repeated."
+    }
+  ]
+}

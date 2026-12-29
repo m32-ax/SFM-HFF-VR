@@ -1,0 +1,88 @@
+{
+  "renames": [
+    {
+      "type": "NetObject",
+      "method": "ReadDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasDelta",
+      "line": 72
+    },
+    {
+      "type": "NetObject",
+      "method": "ReadDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "delta2",
+      "new": "rotationDelta",
+      "line": 81
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetObject",
+      "name": "NetObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Synchronizes a transform\u0027s local position and rotation over NetStream using quantized delta or full snapshots, with Space resetting to the values captured on Awake."
+    },
+    {
+      "target": "field",
+      "type": "NetObject",
+      "name": "posRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Coordinate range (500f) passed to NetVector3.Quantize and NetVector3.Dequantize for position components."
+    },
+    {
+      "target": "field",
+      "type": "NetObject",
+      "name": "poslarge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit-large width (9) for position deltas; deviations of 256 quantized units or more fall back to absolute encoding in NetVector3.Delta."
+    },
+    {
+      "target": "field",
+      "type": "NetObject",
+      "name": "rotlarge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit-large width (8) for rotation deltas; deviations of 128 quantized units or more fall back to absolute encoding in NetQuaternion.Delta."
+    },
+    {
+      "target": "method",
+      "type": "NetObject",
+      "name": null,
+      "method": "WriteDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Writes a change bit followed by position and rotation deltas only when they differ from reference, and always writes the full quantized values to fullStream."
+    },
+    {
+      "target": "method",
+      "type": "NetObject",
+      "name": null,
+      "method": "ReadDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Mirrors WriteDelta by reading the change bit and optional deltas relative to reference, then writes the reconstructed full quantized values to fullStream."
+    }
+  ]
+}

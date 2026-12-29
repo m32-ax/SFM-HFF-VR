@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlatformSupport",
+      "name": "PlatformSupport",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Platform capability stub consulted by SelectPlayersMenu.OnlineClick to gate online multiplayer; this VR build reports initialized networking with no restrictions."
+    },
+    {
+      "target": "method",
+      "type": "PlatformSupport",
+      "name": null,
+      "method": "ResolveMultiPlayerRestrictionsWithUI",
+      "parameterTypes": [],
+      "summary": "No-op here because IsMultiplayerRestricted always returns false, so SelectPlayersMenu transitions straight to MultiplayerSelectLobbyMenu."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Blur",
+      "name": "Blur",
+      "summary": "After-stack custom post-processing settings consumed by BlurRenderer to run separable horizontal/vertical blur passes."
+    },
+    {
+      "target": "field",
+      "type": "Blur",
+      "name": "downsample",
+      "summary": "Power-of-two reduction exponent: BlurRenderer shifts screen width and height right by this amount and scales blurSize by 1 / (1 << downsample)."
+    },
+    {
+      "target": "field",
+      "type": "Blur",
+      "name": "blurIterations",
+      "summary": "Number of horizontal/vertical ping-pong pass pairs BlurRenderer allocates temporary render targets for."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeOutput",
+      "name": "NodeOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable output socket of a HumanAPI Node that publishes a float signal to connected NodeInput sockets."
+    },
+    {
+      "target": "field",
+      "type": "NodeOutput",
+      "name": "printOnOutputChange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug flag copied from Node.printOutputsOnChange by Node.OnValidate; actual output logging runs in Node.PrintOutputs."
+    },
+    {
+      "target": "field",
+      "type": "NodeOutput",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime-only current signal level, excluded from serialization and directly overwritten with initialValue by Node.ResetOutputs."
+    },
+    {
+      "target": "field",
+      "type": "NodeOutput",
+      "name": "initialValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized default signal level restored onto value by Node.ResetOutputs."
+    },
+    {
+      "target": "method",
+      "type": "NodeOutput",
+      "name": null,
+      "method": "SetValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Assigns the signal only when it differs from the current value, then notifies onValueChanged subscribers so connected NodeInput sockets mark their owning Node dirty."
+    }
+  ]
+}

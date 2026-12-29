@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "LobbyEntryBase",
+      "method": "UpdateDisplayData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isLobbyFull",
+      "line": 69
+    },
+    {
+      "type": "LobbyEntryBase",
+      "method": "UpdateDisplayData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isJoinable",
+      "line": 86
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LobbyEntryBase",
+      "name": "LobbyEntryBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base NetTransport.ILobbyEntry implementation shared by Photon and simulated lobbies that turns lobby state into a NetTransport.LobbyDisplayInfo snapshot."
+    },
+    {
+      "target": "field",
+      "type": "LobbyEntryBase",
+      "name": "SupportedAttrs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bitmask of NetTransport.LobbyInfoAttrs fields (player count, max players, level ID) this entry supports."
+    },
+    {
+      "target": "field",
+      "type": "LobbyEntryBase",
+      "name": "SupportedFlags",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bitmask of NetTransport.LobbyInfoFlags supported for a lobby entry, excluding kFull."
+    },
+    {
+      "target": "method",
+      "type": "LobbyEntryBase",
+      "name": null,
+      "method": "UpdateDisplayData",
+      "parameterTypes": [],
+      "summary": "Rebuilds m_displayInfo from the lobby state and returns its NetTransport.LobbyInfoFlags bits, setting kCanJoin only when the lobby is neither full, started without join-in-progress, nor invite-only."
+    }
+  ]
+}

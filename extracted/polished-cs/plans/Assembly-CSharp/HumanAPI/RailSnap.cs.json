@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "RailSnap",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "targetSpeed",
+      "line": 99
+    },
+    {
+      "type": "RailSnap",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "velocity",
+      "line": 128
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RailSnap",
+      "name": "RailSnap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spring-drives a rail car\u0027s parent Rigidbody along connected Rail segments and reports currentRail so RailJunction can align its fork."
+    },
+    {
+      "target": "field",
+      "type": "RailSnap",
+      "name": "current",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smoothed world-space rail position assigned to the joint\u0027s connectedAnchor."
+    },
+    {
+      "target": "field",
+      "type": "RailSnap",
+      "name": "seendebugstring1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot guard for the debug notice when Rail.Project cannot find a rail within range."
+    },
+    {
+      "target": "method",
+      "type": "RailSnap",
+      "name": null,
+      "method": "CreateJoint",
+      "parameterTypes": [],
+      "summary": "Adds the ConfigurableJoint to the parent Rigidbody with XY spring drives from parameters and initializes current at the snap transform."
+    },
+    {
+      "target": "method",
+      "type": "RailSnap",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Destroys the joint on clients and during replay; otherwise ramps currentSpeed toward parameters.maxSpeed * input.value and projects the predicted step onto a Rail."
+    }
+  ]
+}

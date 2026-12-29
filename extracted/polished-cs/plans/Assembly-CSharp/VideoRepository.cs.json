@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "VideoRepository",
+      "method": "ListAvailableItems",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "availableItems",
+      "line": 19
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VideoRepository",
+      "name": "VideoRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton collection of child VideoRepositoryItem entries consumed by VideoLogMenu, ExtrasMenu, and MainMenu to expose unlocked video logs."
+    },
+    {
+      "target": "method",
+      "type": "VideoRepository",
+      "name": null,
+      "method": "ListAvailableItems",
+      "parameterTypes": [],
+      "summary": "Returns items unlocked by GameSave progress (level and checkpoint) that also pass the active control-scheme filter in IsVisible."
+    },
+    {
+      "target": "method",
+      "type": "VideoRepository",
+      "name": null,
+      "method": "HasAvailableItems",
+      "parameterTypes": [],
+      "summary": "Checks for progress-unlocked items without applying IsVisible, so menu buttons appear whenever any video is unlocked."
+    }
+  ]
+}

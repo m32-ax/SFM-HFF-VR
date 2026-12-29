@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OptionsVideoPreset",
+      "name": "OptionsVideoPreset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds the slider and selector indices for a named advanced video quality preset, consumed by AdvancedVideoMenu.PresetChanged and written to Options.advancedVideo* settings."
+    },
+    {
+      "target": "field",
+      "type": "OptionsVideoPreset",
+      "name": "preset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preset level 1-5; AdvancedVideoMenu resets the selector to 0 (custom) whenever an individual setting is changed."
+    },
+    {
+      "target": "field",
+      "type": "OptionsVideoPreset",
+      "name": "shadows",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Used as the Unity quality level passed to QualitySettings.SetQualityLevel by Options.ApplyAdvancedVideo, not just a shadow detail toggle."
+    },
+    {
+      "target": "field",
+      "type": "OptionsVideoPreset",
+      "name": "texture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controls globalTextureMipmapLimit and anisotropic filtering in Options.ApplyAdvancedVideo (0 disables mipmaps, values above 1 enable anisotropic filtering)."
+    },
+    {
+      "target": "method",
+      "type": "OptionsVideoPreset",
+      "name": null,
+      "method": "Create",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the setting indices for preset levels 1-5, or default (all zeros) when qualityLevel is 0 or out of range."
+    }
+  ]
+}

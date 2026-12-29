@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FallCheckpoint",
+      "name": "FallCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint that calls Pass() once the tracked falling object drops below a world-space Y threshold and rearms when reset to an earlier checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "FallCheckpoint",
+      "name": "triggerYPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space Y height below which fallingObject must fall to activate the checkpoint; defaults to 5."
+    },
+    {
+      "target": "field",
+      "type": "FallCheckpoint",
+      "name": "triggered",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot latch preventing repeated Pass() calls until ResetState rearms the checkpoint."
+    },
+    {
+      "target": "method",
+      "type": "FallCheckpoint",
+      "name": null,
+      "method": "IReset.ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Rearms the one-shot trigger whenever the reset target checkpoint is at or before this checkpoint\u0027s number."
+    }
+  ]
+}

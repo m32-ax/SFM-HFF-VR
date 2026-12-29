@@ -1,0 +1,111 @@
+{
+  "renames": [
+    {
+      "type": "SkiLiftAchievement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "dataIndex",
+      "line": 36
+    },
+    {
+      "type": "SkiLiftAchievement",
+      "method": "AddHuman",
+      "parameterTypes": [
+        "Human"
+      ],
+      "kind": "parameter",
+      "old": "h",
+      "new": "human",
+      "line": 50
+    },
+    {
+      "type": "SkiLiftAchievement",
+      "method": "AddHuman",
+      "parameterTypes": [
+        "Human"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "existingIndex",
+      "line": 52
+    },
+    {
+      "type": "SkiLiftAchievement",
+      "method": "RemoveHuman",
+      "parameterTypes": [
+        "Human"
+      ],
+      "kind": "parameter",
+      "old": "h",
+      "new": "human",
+      "line": 67
+    },
+    {
+      "type": "SkiLiftAchievement",
+      "method": "RemoveHuman",
+      "parameterTypes": [
+        "Human"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "existingIndex",
+      "line": 69
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkiLiftAchievement",
+      "name": "SkiLiftAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks humans riding a FollowWaypoints ski lift via SkiLiftAchievementCollision and unlocks ACH_ICE_TAKING_THE_PISTE after a full waypoint circuit."
+    },
+    {
+      "target": "field",
+      "type": "SkiLiftAchievement",
+      "name": "curPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last observed FollowWaypoints.curPoint; Update counts a waypoint step only when this value changes."
+    },
+    {
+      "target": "field",
+      "type": "SkiLiftAchievement",
+      "name": "humanData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-human ride state, including active collision contact count and waypoint steps toward the achievement threshold."
+    },
+    {
+      "target": "method",
+      "type": "SkiLiftAchievement",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Counts one waypoint advance for every tracked human on each FollowWaypoints.curPoint change and unlocks the achievement at waypoints.waypoints.Length advances."
+    },
+    {
+      "target": "method",
+      "type": "SkiLiftAchievement",
+      "name": null,
+      "method": "AddHuman",
+      "parameterTypes": [
+        "Human"
+      ],
+      "summary": "Called by SkiLiftAchievementCollision.OnCollisionEnter to register a human or increment its collision contact count."
+    },
+    {
+      "target": "method",
+      "type": "SkiLiftAchievement",
+      "name": null,
+      "method": "RemoveHuman",
+      "parameterTypes": [
+        "Human"
+      ],
+      "summary": "Called by SkiLiftAchievementCollision.OnCollisionExit to decrement a human\u0027s contact count and drop its tracking once no contacts remain."
+    }
+  ]
+}

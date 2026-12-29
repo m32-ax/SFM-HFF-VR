@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightConsumeByColor",
+      "name": "LightConsumeByColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extends LightConsume to expose the accumulated LitColor as four separate RGBA NodeOutput sockets for downstream HumanAPI nodes."
+    },
+    {
+      "target": "method",
+      "type": "LightConsumeByColor",
+      "name": null,
+      "method": "CheckOutput",
+      "parameterTypes": [],
+      "summary": "Forwards the base intensity update, then pushes each LitColor channel only when changed so NodeOutput.onValueChanged fires on actual differences."
+    }
+  ]
+}

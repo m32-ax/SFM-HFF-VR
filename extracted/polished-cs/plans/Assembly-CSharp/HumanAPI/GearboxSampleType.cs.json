@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GearboxSampleType",
+      "name": "GearboxSampleType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the engine audio sample layout used by GearboxAudio when switching or playing gear sounds."
+    },
+    {
+      "target": "field",
+      "type": "GearboxSampleType",
+      "name": "ReverseIdleFirstSecond",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Samples are keyed from \u0027B\u0027 by gear index (\u0027B\u0027 is reverse idle), so lever grabs start/stop idle in gear 0."
+    },
+    {
+      "target": "field",
+      "type": "GearboxSampleType",
+      "name": "FirstSecond",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Uses sample \u0027A\u0027 for idle and \u0027B\u0027 for first/second gear drive, playing for non-neutral gears and stopping in gear 0."
+    }
+  ]
+}

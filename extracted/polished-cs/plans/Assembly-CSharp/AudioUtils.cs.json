@@ -1,0 +1,169 @@
+{
+  "renames": [
+    {
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "clipSamples",
+      "line": 19
+    },
+    {
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "float[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "windowedSquareSum",
+      "line": 26
+    },
+    {
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "float[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "frameCount",
+      "line": 27
+    },
+    {
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "float[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "windowSize",
+      "line": 28
+    },
+    {
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "float[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "windowIndex",
+      "line": 29
+    },
+    {
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "float[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "peakWindowSum",
+      "line": 30
+    },
+    {
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "float[]",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "sample",
+      "line": 33
+    },
+    {
+      "type": "AudioUtils",
+      "method": "ValueToDB",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "log10Amplitude",
+      "line": 55
+    },
+    {
+      "type": "AudioUtils",
+      "method": "DBToValue",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "p",
+      "new": "log10Amplitude",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioUtils",
+      "name": "AudioUtils",
+      "summary": "Shared audio math for impact/velocity volume curves, decibel and pitch-cent conversions, and windowed RMS normalization used by SampleLibrary and CollisionAudioSensor."
+    },
+    {
+      "target": "field",
+      "type": "AudioUtils",
+      "name": "window",
+      "summary": "Shared 882-sample (20 ms at 44.1 kHz) circular buffer of squared samples backing the sliding RMS window."
+    },
+    {
+      "target": "method",
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "summary": "Reads all clip samples and measures RMS of channel 0 via the windowed overload."
+    },
+    {
+      "target": "method",
+      "type": "AudioUtils",
+      "method": "CalculateRMS",
+      "parameterTypes": [
+        "float[]",
+        "int",
+        "int"
+      ],
+      "summary": "Returns the peak sliding-window RMS for long clips, or whole-clip RMS when shorter than one 882-frame window."
+    },
+    {
+      "target": "method",
+      "type": "AudioUtils",
+      "method": "ValueToDB",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Converts linear amplitude to 20*log10(value) decibels, the scale CollisionAudioSensor biases by +32 dB before network quantization."
+    },
+    {
+      "target": "method",
+      "type": "AudioUtils",
+      "method": "DBToValue",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Inverse of ValueToDB that clamps decibels at or below zeroVolumeDB (default -120 dB) to silence."
+    }
+  ]
+}

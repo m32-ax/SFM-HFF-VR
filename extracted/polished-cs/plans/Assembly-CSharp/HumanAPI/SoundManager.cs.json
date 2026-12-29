@@ -1,0 +1,163 @@
+{
+  "renames": [
+    {
+      "type": "SoundManager",
+      "method": "Save",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "soundStates",
+      "line": 527
+    },
+    {
+      "type": "SoundManager",
+      "method": "Save",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "grainStates",
+      "line": 528
+    },
+    {
+      "type": "SoundManager",
+      "method": "SoloSound",
+      "parameterTypes": [
+        "SoundMaster",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "muteCharacterIndex",
+      "line": 705
+    },
+    {
+      "type": "SoundManager",
+      "method": "SoloSound",
+      "parameterTypes": [
+        "SoundMaster",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "unmuteMainIndex",
+      "line": 713
+    },
+    {
+      "type": "SoundManager",
+      "method": "SoloSound",
+      "parameterTypes": [
+        "SoundMaster",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "n",
+      "new": "unmuteLevelIndex",
+      "line": 719
+    },
+    {
+      "type": "SoundManager",
+      "method": "SoloSound",
+      "parameterTypes": [
+        "SoundMaster",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "unmuteMenuIndex",
+      "line": 726
+    },
+    {
+      "type": "SoundManager",
+      "method": "SoloSound",
+      "parameterTypes": [
+        "SoundMaster",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "unmuteCharacterIndex",
+      "line": 733
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundManager",
+      "name": "SoundManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the Main/Level/Menu/Character sound hierarchies, serializes SoundState and GrainState overrides to Audio/*Sounds.txt, and coordinates solo muting across all scopes."
+    },
+    {
+      "target": "field",
+      "type": "SoundManager",
+      "name": "hasSolo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether SoundOverlay has soloed one SoundMaster, causing other sounds to stay muted."
+    },
+    {
+      "target": "method",
+      "type": "SoundManager",
+      "name": null,
+      "method": "LoadOverlaySounds",
+      "parameterTypes": [],
+      "summary": "Ensures main has loaded its state first, then applies main and storedState overrides to each SoundMaster in non-main scopes."
+    },
+    {
+      "target": "method",
+      "type": "SoundManager",
+      "name": null,
+      "method": "LoadOverlaySound",
+      "parameterTypes": [
+        "SoundMaster"
+      ],
+      "summary": "Resolves overrides from local state (falling back to main when useMaster is set), then storedState, otherwise re-applies the master sample."
+    },
+    {
+      "target": "method",
+      "type": "SoundManager",
+      "name": null,
+      "method": "Save",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Writes this scope\u0027s serialized sound and grain states to Audio/\u003Cscope\u003ESounds.txt, routing useMaster sounds into main.state and saving main with saveMaster false when requested."
+    },
+    {
+      "target": "method",
+      "type": "SoundManager",
+      "name": null,
+      "method": "GetPath",
+      "parameterTypes": [
+        "SoundManagerType"
+      ],
+      "summary": "Maps a SoundManagerType to its override file, using the active scene name for Level and Character scopes."
+    },
+    {
+      "target": "method",
+      "type": "SoundManager",
+      "name": null,
+      "method": "SoloSound",
+      "parameterTypes": [
+        "SoundMaster",
+        "bool"
+      ],
+      "summary": "When solo is true, mutes every sound in all manager scopes except master; when false, unmutes all scopes."
+    },
+    {
+      "target": "method",
+      "type": "SoundManager",
+      "name": null,
+      "method": "GetSample",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Falls back from SoundLibrary\u0027s level/main sample lookup to samples bundled in storedState."
+    }
+  ]
+}

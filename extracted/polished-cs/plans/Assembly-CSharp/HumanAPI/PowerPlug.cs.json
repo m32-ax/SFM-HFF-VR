@@ -1,0 +1,142 @@
+{
+  "renames": [
+    {
+      "type": "PowerPlug",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isGrabbed",
+      "line": 111
+    },
+    {
+      "type": "PowerPlug",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "nearbyColliders",
+      "line": 141
+    },
+    {
+      "type": "PowerPlug",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "displacementPastTolerance",
+      "line": 182
+    },
+    {
+      "type": "PowerPlug",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "socketId",
+      "line": 342
+    },
+    {
+      "type": "PowerPlug",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "baselineSocketId",
+      "line": 359
+    },
+    {
+      "type": "PowerPlug",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "targetSocketId",
+      "line": 360
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PowerPlug",
+      "name": "PowerPlug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cable-end connector owned by a Wire that snaps into a PowerSocket, breaks free when pulled past breakTreshold, and replicates its connected socket over the network."
+    },
+    {
+      "target": "field",
+      "type": "PowerPlug",
+      "name": "ignoreSocketConnect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Socket excluded from reconnection after a failed connect or disconnect until reattachDelay clears it."
+    },
+    {
+      "target": "field",
+      "type": "PowerPlug",
+      "name": "breakableIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown after connecting during which the plug cannot be pulled loose, preventing immediate self-disconnection."
+    },
+    {
+      "target": "field",
+      "type": "PowerPlug",
+      "name": "reattachableIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown after a break that delays clearing ignoreSocketConnect so the plug does not instantly re-snap."
+    },
+    {
+      "target": "method",
+      "type": "PowerPlug",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Runs only outside replay/client mode: scans for sockets while the plug or rope handles are grabbed, knocks back nearby rigid bodies on a failed short-circuit connection, and breaks the plug loose past breakTreshold."
+    },
+    {
+      "target": "method",
+      "type": "PowerPlug",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Replicates the connected PowerSocket\u0027s sceneId, or 0 when unplugged, for INetBehavior state sync."
+    },
+    {
+      "target": "method",
+      "type": "PowerPlug",
+      "name": null,
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Reconnects to the PowerSocket matching the streamed sceneId, disconnecting from the current socket first if it differs."
+    },
+    {
+      "target": "method",
+      "type": "PowerPlug",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Writes a one-bit change flag followed by the new socket NetId only when the connected socket differs between snapshots."
+    }
+  ]
+}

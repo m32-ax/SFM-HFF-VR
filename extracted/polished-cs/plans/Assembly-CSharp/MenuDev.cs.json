@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "MenuDev",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "menuTransitions",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuDev",
+      "name": "MenuDev",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Developer entry point that boots Multiplayer.App and fades in the initially active MenuTransition (or PresetSelectionMenu) as the main menu."
+    },
+    {
+      "target": "field",
+      "type": "MenuDev",
+      "name": "statupMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initially active MenuTransition chosen in Awake; Start falls back to PresetSelectionMenu when none is active."
+    },
+    {
+      "target": "method",
+      "type": "MenuDev",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Records the last active MenuTransition in the scene as the startup menu."
+    }
+  ]
+}

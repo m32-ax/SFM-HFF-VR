@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameState",
+      "name": "GameState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lifecycle state stored in Game.state and driven by Game and Multiplayer.App to gate gameplay checks, checkpoints, and pause handling."
+    },
+    {
+      "target": "field",
+      "type": "GameState",
+      "name": "Inactive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No level is active; set by Game.Initialize/AfterUnload and by Multiplayer.App when entering menus or lobbies."
+    },
+    {
+      "target": "field",
+      "type": "GameState",
+      "name": "Paused",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Game.ShowPause when the local pause menu opens with Time.timeScale = 0, and cleared by Game.Resume."
+    },
+    {
+      "target": "field",
+      "type": "GameState",
+      "name": "LoadingLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Game.LoadLevel while resolving the level metadata and loading its scene or asset bundle, before AfterLoad takes over."
+    },
+    {
+      "target": "field",
+      "type": "GameState",
+      "name": "PlayingLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Game.AfterLoad and Game.Resume; gates checkpoint entry, pass zones, and VR/controller pause triggers."
+    }
+  ]
+}

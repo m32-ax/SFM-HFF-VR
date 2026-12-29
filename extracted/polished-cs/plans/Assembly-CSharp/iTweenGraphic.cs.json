@@ -1,0 +1,35 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "iTweenGraphic",
+      "name": "iTweenGraphic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Animates the color of the UI Graphic on the same GameObject by driving iTween.ValueTo and applying each interpolated Color in iTweenOnUpdateColor."
+    },
+    {
+      "target": "method",
+      "type": "iTweenGraphic",
+      "name": null,
+      "method": "iTweenOnUpdateColor",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Reflection callback invoked by iTween\u0027s \u0027onupdate\u0027 to assign the interpolated Color to the cached Graphic."
+    },
+    {
+      "target": "method",
+      "type": "iTweenGraphic",
+      "name": null,
+      "method": "ColorTo",
+      "parameterTypes": [
+        "GameObject",
+        "Color",
+        "float"
+      ],
+      "summary": "Launches a linear iTween.ValueTo tween from the GameObject\u0027s current Graphic color to the target color over duration seconds."
+    }
+  ]
+}

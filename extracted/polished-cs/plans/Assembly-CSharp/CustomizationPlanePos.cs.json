@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationPlanePos",
+      "name": "CustomizationPlanePos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On Start, pins its transform to the fixed customization-plane world position (0.93, 2, -9.1)."
+    }
+  ]
+}

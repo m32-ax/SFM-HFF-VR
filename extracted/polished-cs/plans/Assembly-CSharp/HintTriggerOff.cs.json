@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintTriggerOff",
+      "name": "HintTriggerOff",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cancels or dismisses the assigned Hint when an accepted collider enters this trigger volume."
+    },
+    {
+      "target": "field",
+      "type": "HintTriggerOff",
+      "name": "requireEnter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, StopHint runs only if the hint was already activated; when false, entry also cancels a pending delayed hint."
+    },
+    {
+      "target": "field",
+      "type": "HintTriggerOff",
+      "name": "acceptedCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Restricts trigger entry to this collider; when null, any entering collider is accepted."
+    }
+  ]
+}

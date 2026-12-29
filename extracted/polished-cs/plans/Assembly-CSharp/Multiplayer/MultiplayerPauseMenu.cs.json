@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "MultiplayerPauseMenu",
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "joystickClear",
+      "line": 76
+    },
+    {
+      "type": "MultiplayerPauseMenu",
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "player",
+      "line": 77
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerPauseMenu",
+      "name": "MultiplayerPauseMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "In-game multiplayer pause menu that gates resuming on controller jump release, shows lobby level info, and routes exit through ConfirmMenu."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerPauseMenu",
+      "name": "kLobbyRefreshTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum 10-second interval between in-session lobby data refresh requests when the transport\u0027s throttle time is shorter."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerPauseMenu",
+      "name": null,
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "summary": "Waits until no local NetPlayer holds the controller jump button so the pause-menu press does not carry into resumed gameplay."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerPauseMenu",
+      "name": null,
+      "method": "OnLobbyDataUpdate",
+      "parameterTypes": [
+        "object",
+        "LobbyDisplayInfo",
+        "bool"
+      ],
+      "summary": "Populates informationBox from lobby display info, blanking it on error and stripping the kCanJoin feature bit so an in-session lobby stays visible."
+    }
+  ]
+}

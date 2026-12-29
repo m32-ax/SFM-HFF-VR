@@ -1,0 +1,155 @@
+{
+  "renames": [
+    {
+      "type": "StringUtils",
+      "method": "StartsWith",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "length2",
+      "new": "subStringLength",
+      "line": 6
+    },
+    {
+      "type": "StringUtils",
+      "method": "EndsWith",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "length2",
+      "new": "subStringLength",
+      "line": 24
+    },
+    {
+      "type": "StringUtils",
+      "method": "EndsWith",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "startIndex",
+      "line": 29
+    },
+    {
+      "type": "StringUtils",
+      "method": "Contains",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "length2",
+      "new": "subStringLength",
+      "line": 43
+    },
+    {
+      "type": "StringUtils",
+      "method": "Contains",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lastStartIndex",
+      "line": 52
+    },
+    {
+      "type": "StringUtils",
+      "method": "Contains",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "c",
+      "new": "firstSubStringChar",
+      "line": 54
+    },
+    {
+      "type": "StringUtils",
+      "method": "Contains",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "subStringIndex",
+      "line": 55
+    },
+    {
+      "type": "StringUtils",
+      "method": "ContainsAny",
+      "parameterTypes": [
+        "string",
+        "string[]"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "subString",
+      "line": 82
+    },
+    {
+      "type": "StringUtils",
+      "method": "EqualsAny",
+      "parameterTypes": [
+        "string",
+        "string[]"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "subString",
+      "line": 98
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringUtils",
+      "name": "StringUtils",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Manual, allocation-free ordinal case-sensitive string comparison extensions used instead of culture-sensitive string methods."
+    },
+    {
+      "target": "method",
+      "type": "StringUtils",
+      "name": null,
+      "method": "Contains",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Skips candidate start positions by scanning for the first character of subString; an empty subString always matches."
+    },
+    {
+      "target": "method",
+      "type": "StringUtils",
+      "name": null,
+      "method": "ContainsAny",
+      "parameterTypes": [
+        "string",
+        "string[]"
+      ],
+      "summary": "Returns true if any non-empty entry of subStrings occurs in toSearch; empty entries and empty toSearch are ignored."
+    },
+    {
+      "target": "method",
+      "type": "StringUtils",
+      "name": null,
+      "method": "EqualsAny",
+      "parameterTypes": [
+        "string",
+        "string[]"
+      ],
+      "summary": "Returns true if any non-empty entry of subStrings equals toSearch; empty entries and empty toSearch are ignored."
+    }
+  ]
+}

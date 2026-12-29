@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DebugFileLog",
+      "name": "DebugFileLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "File-logging counterpart to ScreenLog, held as the singleton Multiplayer.Log.debugFileLog and carrying the output path (m_path), StreamWriter (m_sw), and formatting buffer (m_sb)."
+    }
+  ]
+}

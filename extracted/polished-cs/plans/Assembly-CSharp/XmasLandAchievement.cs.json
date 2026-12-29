@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XmasLandAchievement",
+      "name": "XmasLandAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlocks Achievement.ACH_XMAS_SKI_LAND when a player lands on this trigger within 120 frames of jumping with a snowboard."
+    },
+    {
+      "target": "field",
+      "type": "XmasLandAchievement",
+      "name": "playersJumping",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Player root objects registered by XmasLandingAchievementHelper as jumping, each retained for 120 frames."
+    },
+    {
+      "target": "field",
+      "type": "XmasLandAchievement",
+      "name": "haveSnowBoard",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True for 120 frames after XmasLandingAchievementHelper detects a SnowBoard on the player."
+    },
+    {
+      "target": "method",
+      "type": "XmasLandAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Grants ACH_XMAS_SKI_LAND when a Player collider\u0027s parent is a recent jumper and a snowboard landing is active."
+    }
+  ]
+}

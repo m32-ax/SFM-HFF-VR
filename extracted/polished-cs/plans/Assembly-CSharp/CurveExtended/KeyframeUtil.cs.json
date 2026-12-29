@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeyframeUtil",
+      "name": "KeyframeUtil",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Constructs Unity Keyframes using CurveExtended.TangentMode values and decodes Unity\u0027s packed per-key tangent-mode bitfield."
+    },
+    {
+      "target": "method",
+      "type": "KeyframeUtil",
+      "name": null,
+      "method": "GetNew",
+      "parameterTypes": [
+        "float",
+        "float",
+        "TangentMode",
+        "TangentMode"
+      ],
+      "summary": "Encodes TangentMode.Stepped as float.PositiveInfinity on the corresponding tangent, matching Unity\u0027s stepped-key representation."
+    },
+    {
+      "target": "method",
+      "type": "KeyframeUtil",
+      "name": null,
+      "method": "GetKeyTangentMode",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Unpacks Unity\u0027s tangentMode bitfield: mask 0x6 (shift 1) for the in-tangent when leftRight is 0, else mask 0x18 (shift 3) for the out-tangent."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FixFixedJoint",
+      "name": "FixFixedJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Recreates or releases the GameObject\u0027s FixedJoint by toggling Unity\u0027s breakForce/breakTorque thresholds."
+    },
+    {
+      "target": "method",
+      "type": "FixFixedJoint",
+      "name": null,
+      "method": "ReAddJoint",
+      "parameterTypes": [],
+      "summary": "When no FixedJoint exists, adds one with infinite break thresholds and collision disabled so it stays permanently attached."
+    },
+    {
+      "target": "method",
+      "type": "FixFixedJoint",
+      "name": null,
+      "method": "MakeJointBreakable",
+      "parameterTypes": [],
+      "summary": "Zeroes both break thresholds on the existing FixedJoint so Unity breaks it on the next physics step."
+    }
+  ]
+}

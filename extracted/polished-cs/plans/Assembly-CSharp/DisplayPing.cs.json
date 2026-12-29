@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DisplayPing",
+      "name": "DisplayPing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplayer ping overlay that starts deactivated in Awake and is shown only while a multiplayer menu enables the static s_enabled flag."
+    },
+    {
+      "target": "field",
+      "type": "DisplayPing",
+      "name": "s_enabled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global visibility flag toggled by MultiplayerLobbyMenu, MultiplayerPauseMenu, and MultiplayerCreditsMenu in OnGotFocus/OnLostFocus."
+    }
+  ]
+}

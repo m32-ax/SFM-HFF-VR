@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RigClipVolume",
+      "name": "RigClipVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Convex mesh volume whose planes (built by RigVolumeMesh.Build) let RagdollModelSkinnedMesh.Clip hide triangles of customized ragdoll skins lying inside it."
+    },
+    {
+      "target": "method",
+      "type": "RigClipVolume",
+      "name": null,
+      "method": "Clip",
+      "parameterTypes": [
+        "bool[]",
+        "Vector3[]"
+      ],
+      "summary": "Rebuilds the volume planes and marks still-unflagged world-space vertices that lie outside this volume as true, meaning their triangle may be removed."
+    }
+  ]
+}

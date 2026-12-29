@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IGame",
+      "name": "IGame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Game-side dependency obtained through Dependencies.Get\u003CIGame\u003E() that receives level load, checkpoint, pass-zone, and human-fall notifications from Level and LevelObject triggers."
+    },
+    {
+      "target": "method",
+      "type": "IGame",
+      "name": null,
+      "method": "LevelLoaded",
+      "parameterTypes": [
+        "Level"
+      ],
+      "summary": "Called by Level.OnEnable when a level activates; Level stores the return value as its isClient flag, which suppresses rigidbody-chain sleep correction in LateUpdate."
+    },
+    {
+      "target": "method",
+      "type": "IGame",
+      "name": null,
+      "method": "EnterCheckpoint",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Called by Checkpoint.OnTriggerEnter and Checkpoint.Pass with the checkpoint number and subObjective, where 0 marks primary checkpoints and positive values mark sub-objectives."
+    },
+    {
+      "target": "method",
+      "type": "IGame",
+      "name": null,
+      "method": "EnterPassZone",
+      "parameterTypes": [],
+      "summary": "Called by LevelPassTrigger.OnTriggerEnter when the player enters the level completion trigger."
+    },
+    {
+      "target": "method",
+      "type": "IGame",
+      "name": null,
+      "method": "Fall",
+      "parameterTypes": [
+        "HumanBase",
+        "bool"
+      ],
+      "summary": "Called by FallTrigger.OnTriggerEnter with the HumanBase that left the play area; drown distinguishes drowning from an ordinary fall."
+    }
+  ]
+}

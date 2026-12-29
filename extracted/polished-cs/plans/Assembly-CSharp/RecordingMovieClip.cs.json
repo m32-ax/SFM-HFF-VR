@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RecordingMovieClip",
+      "name": "RecordingMovieClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Playback segment collected from child objects by RecordingMovie and launched via RecordingManager.BeginPlayback when its trigger time is crossed."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovieClip",
+      "name": "beginOnTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Elapsed movie playback time at which RecordingMovie starts this clip in LateUpdate."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovieClip",
+      "name": "startTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial recording time passed to RecordingManager.BeginPlayback, which seeks the binary recording stream to the corresponding 60 Hz frame."
+    },
+    {
+      "target": "method",
+      "type": "RecordingMovieClip",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Caches asset.bytes into bytes so RecordingMovie can hand the serialized recording data to RecordingManager."
+    }
+  ]
+}

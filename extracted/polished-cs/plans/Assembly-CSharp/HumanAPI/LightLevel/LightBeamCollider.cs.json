@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightBeamCollider",
+      "name": "LightBeamCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks non-trigger colliders entering and leaving a light beam\u0027s trigger volume in beam.hitColliders and triggers beam.UpdateLight()."
+    },
+    {
+      "target": "field",
+      "type": "LightBeamCollider",
+      "name": "beam",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owning LightBeam, resolved from the parent transform in Awake when left unassigned."
+    }
+  ]
+}

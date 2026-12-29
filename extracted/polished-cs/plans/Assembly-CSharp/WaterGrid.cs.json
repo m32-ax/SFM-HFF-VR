@@ -1,0 +1,272 @@
+{
+  "renames": [
+    {
+      "type": "WaterGrid",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "surfaceY",
+      "line": 76
+    },
+    {
+      "type": "WaterGrid",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "volumeIndex",
+      "line": 77
+    },
+    {
+      "type": "WaterGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "rowSurfaceY",
+      "line": 104
+    },
+    {
+      "type": "WaterGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "nextRowSurfaceY",
+      "line": 105
+    },
+    {
+      "type": "WaterGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "row",
+      "line": 114
+    },
+    {
+      "type": "WaterGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "leftSurfaceY",
+      "line": 116
+    },
+    {
+      "type": "WaterGrid",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "rightSurfaceY",
+      "line": 117
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "gridX",
+      "line": 129
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "gridZ",
+      "line": 130
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "xCell",
+      "line": 131
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "zCell",
+      "line": 132
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "xCellNext",
+      "line": 133
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "zCellNext",
+      "line": 134
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "nearLeftY",
+      "line": 153
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "farLeftY",
+      "line": 154
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num9",
+      "new": "nearRightY",
+      "line": 155
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num10",
+      "new": "farRightY",
+      "line": 156
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num11",
+      "new": "leftInterpY",
+      "line": 173
+    },
+    {
+      "type": "WaterGrid",
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num12",
+      "new": "rightInterpY",
+      "line": 174
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterGrid",
+      "name": "WaterGrid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "WaterBody heightmap whose grid cells hold downward-raycast surface heights from the collider volumes and whose SampleDepth bilinearly interpolates those heights for WaterSensor consumers."
+    },
+    {
+      "target": "field",
+      "type": "WaterGrid",
+      "name": "scanPad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inset applied to border raycasts as a fraction of dx/dz so edge samples stay inside the collider bounds."
+    },
+    {
+      "target": "field",
+      "type": "WaterGrid",
+      "name": "heightmap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Surface Y heights indexed by z * gridWidth \u002B x, with min (-100f) marking cells that missed all colliders."
+    },
+    {
+      "target": "field",
+      "type": "WaterGrid",
+      "name": "min",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel height for missing water samples, skipped by gizmo lines and replaced from neighboring cells during interpolation."
+    },
+    {
+      "target": "field",
+      "type": "WaterGrid",
+      "name": "globalFlow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local flow transformed to world space in Start and returned as the velocity out parameter of SampleDepth."
+    },
+    {
+      "target": "method",
+      "type": "WaterGrid",
+      "name": null,
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "summary": "Raycasts straight down from above the combined collider bounds at each grid cell and stores the highest hit Y, or min if no hit is within 1 unit of the bounds."
+    },
+    {
+      "target": "method",
+      "type": "WaterGrid",
+      "name": null,
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Bilinearly interpolates the four surrounding heightmap cells (substituting valid neighbors for min) and returns interpolated surface height minus pos.y."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "QualitySettingsOverride",
+      "name": "QualitySettingsOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caps Unity\u0027s global QualitySettings.shadowDistance and QualitySettings.shadowCascades to configured maxima while enabled and restores the original values on disable."
+    },
+    {
+      "target": "field",
+      "type": "QualitySettingsOverride",
+      "name": "cachedShadowDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores the original QualitySettings.shadowDistance captured in OnEnable so OnDisable can restore it."
+    },
+    {
+      "target": "field",
+      "type": "QualitySettingsOverride",
+      "name": "cachedShadowCascade",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores the original QualitySettings.shadowCascades captured in OnEnable so OnDisable can restore it."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Checkpoint",
+      "name": "Checkpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LevelObject trigger that reports checkpoint progress to IGame.EnterCheckpoint and exposes LoadHere/RespawnHere hooks; Level indexes its primary checkpoints by number."
+    },
+    {
+      "target": "field",
+      "type": "Checkpoint",
+      "name": "number",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sequential checkpoint index used by Level.OnEnable to store this checkpoint\u0027s transform in Level.checkpoints."
+    },
+    {
+      "target": "field",
+      "type": "Checkpoint",
+      "name": "subObjective",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-zero marks an order-independent sub-objective; Level excludes such checkpoints from its primary checkpoint list."
+    },
+    {
+      "target": "method",
+      "type": "Checkpoint",
+      "name": null,
+      "method": "Pass",
+      "parameterTypes": [],
+      "summary": "Forwards this checkpoint\u0027s number and subObjective to IGame.EnterCheckpoint when active, mirroring OnTriggerEnter for non-trigger activation."
+    }
+  ]
+}

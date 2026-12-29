@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "PlayMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasSavedCheckpoint",
+      "line": 21
+    },
+    {
+      "type": "PlayMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "savedLevelDlcUnavailable",
+      "line": 23
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayMenu",
+      "name": "PlayMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Main play menu whose Continue, New Game, and level-select buttons are driven by GameSave progress and DLC availability, with SelectPlayersMenu or SelectPlayersCoopMenu as its back target."
+    },
+    {
+      "target": "method",
+      "type": "PlayMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the workshop button, picks the continue or new-game button according to the saved checkpoint and whether its DLC bundle is installed, and refreshes AutoNavigation."
+    },
+    {
+      "target": "method",
+      "type": "PlayMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Returns to SelectPlayersCoopMenu when the local NetGame has at least two players, otherwise to SelectPlayersMenu."
+    },
+    {
+      "target": "method",
+      "type": "PlayMenu",
+      "name": null,
+      "method": "RestartClick",
+      "parameterTypes": [],
+      "summary": "Clears the saved checkpoint via GameSave.StartFromBeginning() and then launches the fresh single-player session through ContinueClick()."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "renames": [
+    {
+      "type": "Coal",
+      "method": "UpdateInternal",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "emissionStrength",
+      "line": 79
+    },
+    {
+      "type": "Coal",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 113
+    },
+    {
+      "type": "Coal",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 113
+    },
+    {
+      "type": "Coal",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 123
+    },
+    {
+      "type": "Coal",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 123
+    },
+    {
+      "type": "Coal",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 128
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Coal",
+      "name": "Coal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A piece of coal owned by a Boiler that pulses heat-driven emission and color on its MeshRenderer, with its ignited flag replicated as a single network bool."
+    },
+    {
+      "target": "field",
+      "type": "Coal",
+      "name": "targetHeat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "0.9f when ignited by Boiler and 0f when extinguished; CollectState serializes only whether this exceeds zero."
+    },
+    {
+      "target": "method",
+      "type": "Coal",
+      "name": null,
+      "method": "UpdateInternal",
+      "parameterTypes": [],
+      "summary": "Moves heat toward targetHeat using heatUpTime or coolDownTime and applies sinusoidal flicker to _EmissionColor and material.color."
+    },
+    {
+      "target": "method",
+      "type": "Coal",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Ignores the interpolation mix and takes the ignited flag from the later snapshot, since NetBoolEncoder cannot blend a bool."
+    },
+    {
+      "target": "method",
+      "type": "Coal",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes a single bool indicating whether the coal is ignited, matching NetBoolEncoder\u0027s 1-bit delta format."
+    }
+  ]
+}

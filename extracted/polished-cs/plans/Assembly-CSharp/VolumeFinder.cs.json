@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VolumeFinder",
+      "name": "VolumeFinder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reports an object\u0027s volume to WaterDisplacement, which adds it on trigger enter and subtracts it on trigger exit to raise or lower the water level."
+    },
+    {
+      "target": "field",
+      "type": "VolumeFinder",
+      "name": "volume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displacement volume read by WaterDisplacement.OnTriggerEnter/OnTriggerExit; inspector-authored for Custom shapes or derived from localScale at Start otherwise."
+    },
+    {
+      "target": "field",
+      "type": "VolumeFinder",
+      "name": "shapeType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the volume formula; Custom keeps the serialized volume untouched while Sphere and Box compute it from transform.localScale."
+    },
+    {
+      "target": "method",
+      "type": "VolumeFinder",
+      "name": null,
+      "method": "CalculateVolume",
+      "parameterTypes": [],
+      "summary": "Sphere treats localScale.x as the diameter (4.1887903f approximates 4*pi/3); Box multiplies all three localScale axes."
+    }
+  ]
+}

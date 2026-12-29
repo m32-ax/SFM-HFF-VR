@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "LanguageMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "dictionary",
+      "new": "buttonsByLanguage",
+      "line": 70
+    },
+    {
+      "type": "LanguageMenu",
+      "method": "SetLanguage",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "localizeComponents",
+      "line": 214
+    },
+    {
+      "type": "LanguageMenu",
+      "method": "SetLanguageOnStartup",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "localizeComponents",
+      "line": 231
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LanguageMenu",
+      "name": "LanguageMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu for choosing the I2 localization language, persisted under the \u0022Language\u0022 PlayerPrefs key and applied to all LocalizeOnAwake components."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenu",
+      "name": "_unsupportedLanguages",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Placeholder list of languages to exclude from the legacy menu; currently never populated."
+    },
+    {
+      "target": "method",
+      "type": "LanguageMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "For the legacy button layout, focuses the button whose key matches the current I2 language."
+    },
+    {
+      "target": "method",
+      "type": "LanguageMenu",
+      "name": null,
+      "method": "SetLanguage",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "summary": "Applies the language to I2 and all LocalizeOnAwake components, saves it to PlayerPrefs, and optionally returns to OptionsMenu."
+    },
+    {
+      "target": "method",
+      "type": "LanguageMenu",
+      "name": null,
+      "method": "SetLanguageOnStartup",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Restores the saved startup language to PlayerPrefs and I2 and refreshes all LocalizeOnAwake components without menu navigation."
+    }
+  ]
+}

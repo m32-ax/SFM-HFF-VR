@@ -1,0 +1,11 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BaseSkinTextureChunk",
+      "name": "BaseSkinTextureChunk",
+      "summary": "Shared state for chunked multiplayer skin-texture transfers: ClientSkinTextureChunk targets one NetHost while ServerSkinTextureChunk broadcasts to a list of NetHosts."
+    }
+  ]
+}

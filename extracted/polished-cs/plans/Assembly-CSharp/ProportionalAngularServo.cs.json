@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProportionalAngularServo",
+      "name": "ProportionalAngularServo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies the target angle (in degrees) from ProportionalServoMotor as a rotation of the attached Rigidbody around axis."
+    },
+    {
+      "target": "field",
+      "type": "ProportionalAngularServo",
+      "name": "startRot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline rotation recorded on enable for kinematic bodies, so target angles are applied relative to it."
+    },
+    {
+      "target": "method",
+      "type": "ProportionalAngularServo",
+      "name": null,
+      "method": "TargetValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Moves kinematic bodies with Rigidbody.MoveRotation relative to startRot, and wakes dynamic bodies while setting ConfigurableJoint.targetRotation."
+    }
+  ]
+}

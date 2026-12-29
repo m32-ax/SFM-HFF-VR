@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RockDespawnCollider",
+      "name": "RockDespawnCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that returns any Rock entering it to its owning RockSpawnHandler pool via Rock.Despawn."
+    },
+    {
+      "target": "method",
+      "type": "RockDespawnCollider",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Despawns a Rock on the entered collider so RockSpawnHandler.ReturnToPool reparents it to rockPoolRoot and disables its renderer and collider."
+    }
+  ]
+}

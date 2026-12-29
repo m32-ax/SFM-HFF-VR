@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "DisableLightsWhenFarAway",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "localPlayerInRange",
+      "line": 48
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DisableLightsWhenFarAway",
+      "name": "DisableLightsWhenFarAway",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggles its assigned lights off when the local NetPlayer is outside this object\u0027s BoxCollider, restoring only lights that were initially enabled."
+    },
+    {
+      "target": "field",
+      "type": "DisableLightsWhenFarAway",
+      "name": "isActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records each light\u0027s initial enabled state in Start so lights that began disabled are never switched back on."
+    },
+    {
+      "target": "method",
+      "type": "DisableLightsWhenFarAway",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Lazily locates the NetGame component and uses Physics.ComputePenetration against the local player\u0027s SphereCollider to decide whether to enable or disable the lights."
+    }
+  ]
+}

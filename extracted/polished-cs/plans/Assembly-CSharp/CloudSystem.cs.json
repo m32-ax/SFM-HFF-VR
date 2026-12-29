@@ -1,0 +1,160 @@
+{
+  "renames": [
+    {
+      "type": "CloudSystem",
+      "method": "InitializeCloud",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "uvs",
+      "line": 150
+    },
+    {
+      "type": "CloudSystem",
+      "method": "InitializeCloud",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "triangles",
+      "line": 151
+    },
+    {
+      "type": "CloudSystem",
+      "method": "GenerateCloud",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "startParticle",
+      "line": 186
+    },
+    {
+      "type": "CloudSystem",
+      "method": "GenerateCloud",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "endParticle",
+      "line": 187
+    },
+    {
+      "type": "CloudSystem",
+      "method": "GenerateCloud",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "halfExtents",
+      "line": 197
+    },
+    {
+      "type": "CloudSystem",
+      "method": "ColorCloud",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "minY",
+      "line": 222
+    },
+    {
+      "type": "CloudSystem",
+      "method": "ColorCloud",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxY",
+      "line": 223
+    },
+    {
+      "type": "CloudSystem",
+      "method": "ColorCloud",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "t",
+      "new": "tintBlend",
+      "line": 232
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CloudSystem",
+      "name": "CloudSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the shared cloud particle data and mesh buffers that CloudRender workers billboard, cull, and fade against CloudBox volumes."
+    },
+    {
+      "target": "field",
+      "type": "CloudSystem",
+      "name": "cloudSetSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wrapping volume used by CloudRender.CullClouds to tile the cloud set around the camera."
+    },
+    {
+      "target": "field",
+      "type": "CloudSystem",
+      "name": "cloudsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-cloud bounds and ranges into particlesData; worldPos is filled in by CloudRender.CullClouds each frame."
+    },
+    {
+      "target": "method",
+      "type": "CloudSystem",
+      "name": null,
+      "method": "SetQuality",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Applies quality tier 0-4 to thread, cloud, and particle counts and regenerates the cloud mesh; tier 0 disables clouds."
+    },
+    {
+      "target": "method",
+      "type": "CloudSystem",
+      "name": null,
+      "method": "InitializeCloud",
+      "parameterTypes": [],
+      "summary": "Stops CloudRender worker threads, regenerates the cloud set, and rebuilds the shared billboard UV and triangle buffers."
+    },
+    {
+      "target": "method",
+      "type": "CloudSystem",
+      "name": null,
+      "method": "ColorCloud",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Colors particles by normalized height using tintCenter, tintScale, and tintOffset to blend mainColor into tintColor."
+    },
+    {
+      "target": "method",
+      "type": "CloudSystem",
+      "name": null,
+      "method": "DistanceClipAlpha",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Fades alpha across the near and far clip bands to avoid abrupt cloud popping."
+    }
+  ]
+}

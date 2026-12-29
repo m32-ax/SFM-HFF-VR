@@ -1,0 +1,10 @@
+{
+  "shaderName": "CharacterCustomize/RenderCursor",
+  "slug": "CharacterCustomize__RenderCursor",
+  "guid": "1121873b1ac86a00d39f89a263a5166a",
+  "assetPath": "Assets/Shader/CharacterCustomize_RenderCursor.shader",
+  "sourceSha256": "37ba96afe455d4aca8687f41414b5212d330878ddea6cf195db44f135974307a",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:39:18.653Z"
+}

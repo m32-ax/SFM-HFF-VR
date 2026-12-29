@@ -1,0 +1,41 @@
+{
+  "renames": [
+    {
+      "type": "EmptyStart",
+      "method": "OnSceneUnloaded",
+      "parameterTypes": [
+        "Scene"
+      ],
+      "kind": "parameter",
+      "old": "arg0",
+      "new": "scene",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmptyStart",
+      "name": "EmptyStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bootstraps the game by preloading \u0027CurveStartScene\u0027 additively after the first scene loads, then unloading the initial startup scene."
+    },
+    {
+      "target": "field",
+      "type": "EmptyStart",
+      "name": "_runLoadLevelCoRoutine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot guard so LoadStartLevel starts only on the first sceneLoaded event."
+    },
+    {
+      "target": "method",
+      "type": "EmptyStart",
+      "name": null,
+      "method": "LoadStartLevel",
+      "parameterTypes": [],
+      "summary": "Waits 0.5s, holds activation until progress reaches 0.9, restores normal background loading priority, and unloads scene index 0."
+    }
+  ]
+}

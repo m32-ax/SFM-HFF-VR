@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VariableLengthSpring",
+      "name": "VariableLengthSpring",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On each physics step, drives the linear limit of every child ConfigurableJoint sinusoidally between 0 and 3 units based on Time.time."
+    }
+  ]
+}

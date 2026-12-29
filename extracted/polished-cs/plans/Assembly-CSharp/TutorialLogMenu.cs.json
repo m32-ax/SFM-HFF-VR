@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "TutorialLogMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "shownTutorialTexts",
+      "line": 13
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TutorialLogMenu",
+      "name": "TutorialLogMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extras menu screen reached from ExtrasMenu.TextLogClick that shows tutorial texts unlocked by the player\u0027s saved level and checkpoint progress."
+    },
+    {
+      "target": "method",
+      "type": "TutorialLogMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the human model and fills textArea with TutorialRepository.ListShownItems entries filtered by GameSave.GetProgress, separated by dashed lines."
+    }
+  ]
+}

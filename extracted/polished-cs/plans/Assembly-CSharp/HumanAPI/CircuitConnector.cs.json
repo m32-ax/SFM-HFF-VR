@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CircuitConnector",
+      "name": "CircuitConnector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour terminal on an ICircuitComponent whose paired links form the chains traversed by Circuit to solve and run current."
+    },
+    {
+      "target": "field",
+      "type": "CircuitConnector",
+      "name": "parent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The ICircuitComponent owning this terminal; Circuit invokes its CalculateVoltage, RunCurrent and StopCurrent while walking the chain."
+    },
+    {
+      "target": "field",
+      "type": "CircuitConnector",
+      "name": "isForward",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True for the component\u0027s forward terminal, false for the reverse terminal; Circuit uses it to select the next connector and the sign of the current."
+    },
+    {
+      "target": "field",
+      "type": "CircuitConnector",
+      "name": "connected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The opposite terminal this one is plugged into, assigned symmetrically by Circuit.Connect and cleared by Circuit.Disconnect."
+    }
+  ]
+}

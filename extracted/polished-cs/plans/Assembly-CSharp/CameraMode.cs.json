@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraMode",
+      "name": "CameraMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the third-person spring-arm distance preset (Far or Close) or first-person view held in CameraController3.mode, switched by the CheatCodes \u0027fps\u0027 command and used by RagdollTransparency.OnPreRender to force the full clip distance in FirstPerson."
+    }
+  ]
+}

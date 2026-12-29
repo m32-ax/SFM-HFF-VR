@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PresetSelectionOptionsMenu",
+      "name": "PresetSelectionOptionsMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preset picker opened from ComfortMenu.PresetsClick that returns to ComfortMenu after a choice instead of advancing to AfterPresetMenu on first launch."
+    }
+  ]
+}

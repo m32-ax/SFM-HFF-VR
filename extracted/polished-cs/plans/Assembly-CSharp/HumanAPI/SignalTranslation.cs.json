@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalTranslation",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedDistance",
+      "line": 35
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTranslation",
+      "name": "SignalTranslation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes a Rigidbody\u0027s displacement from its initial position, scaled by distance, through the value NodeOutput."
+    },
+    {
+      "target": "field",
+      "type": "SignalTranslation",
+      "name": "initialPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody transform position captured in OnEnable and used as the displacement origin."
+    },
+    {
+      "target": "field",
+      "type": "SignalTranslation",
+      "name": "distance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor that converts displacement magnitude into the emitted normalized signal."
+    },
+    {
+      "target": "field",
+      "type": "SignalTranslation",
+      "name": "clampOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, restricts the emitted signal to the 0..1 range."
+    }
+  ]
+}

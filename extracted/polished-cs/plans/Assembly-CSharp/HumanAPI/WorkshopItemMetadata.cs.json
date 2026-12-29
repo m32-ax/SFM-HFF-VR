@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "WorkshopItemMetadata",
+      "method": "Load",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "metadataJson",
+      "line": 112
+    },
+    {
+      "type": "WorkshopItemMetadata",
+      "method": "Reload",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "metadataJson",
+      "line": 204
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopItemMetadata",
+      "name": "WorkshopItemMetadata",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base metadata for a workshop item folder\u0027s metadata.json, consumed by WorkshopRepository to route items by WorkshopItemType."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopItemMetadata",
+      "name": "thumbnailRefCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference count for cachedThumbnail; asset-backed thumbnails start at 1 so ReleaseThumbnailReference never destroys them."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopItemMetadata",
+      "name": null,
+      "method": "Parse",
+      "parameterTypes": [],
+      "summary": "Lazily parses the serialized type string into WorkshopItemType, mapping an empty string to Level and \u0022LevelSumo\u0022 to Levels."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopItemMetadata",
+      "name": null,
+      "method": "Reload",
+      "parameterTypes": [],
+      "summary": "Destroys cachedThumbnail and overwrites this instance in place from metadata.json."
+    }
+  ]
+}

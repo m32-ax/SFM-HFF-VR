@@ -1,0 +1,79 @@
+{
+  "renames": [
+    {
+      "type": "HRes",
+      "method": "ToString",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "arg",
+      "new": "errorName",
+      "line": 116
+    },
+    {
+      "type": "HRes",
+      "method": "Log",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "s",
+      "new": "message",
+      "line": 124
+    },
+    {
+      "type": "HRes",
+      "method": "Succeeded",
+      "parameterTypes": [
+        "int",
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "s",
+      "new": "message",
+      "line": 129
+    },
+    {
+      "type": "HRes",
+      "method": "_Log",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "s",
+      "new": "message",
+      "line": 138
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HRes",
+      "name": "HRes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Formats HRESULT error codes using a lazily built table of COM, HTTP, Xbox Live, XAL, and XBL error names."
+    },
+    {
+      "target": "field",
+      "type": "HRes",
+      "name": "m_errmap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps unsigned HRESULT bit patterns to symbolic error names, initialized on first ToString call."
+    },
+    {
+      "target": "method",
+      "type": "HRes",
+      "name": null,
+      "method": "Succeeded",
+      "parameterTypes": [
+        "int",
+        "string"
+      ],
+      "summary": "Returns true for non-negative HRESULTs; the optional message parameter is accepted for call-site diagnostics but unused."
+    }
+  ]
+}

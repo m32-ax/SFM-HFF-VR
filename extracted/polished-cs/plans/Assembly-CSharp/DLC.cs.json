@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DLC",
+      "name": "DLC",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for DLC bundle and level-availability queries consumed via DLC.instance by menus, Game, and multiplayer lobbies."
+    },
+    {
+      "target": "field",
+      "type": "DLC",
+      "name": "DLCNameMappings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps built-in level names to their owning DLC bundle; populated by concrete DLC providers such as DLCSystem."
+    },
+    {
+      "target": "field",
+      "type": "DLC",
+      "name": "DLCLevelMappings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps built-in level indices to their owning DLC bundle for fast lookup from numeric level IDs."
+    },
+    {
+      "target": "method",
+      "type": "DLC",
+      "name": null,
+      "method": "LevelIsAvailable",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns true for unmapped levels and defers mapped levels to BundleActive, keeping base-game levels playable without DLC."
+    },
+    {
+      "target": "method",
+      "type": "DLC",
+      "name": null,
+      "method": "LevelIsDLC",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "summary": "Looks up the owning bundle only for numeric indices below 16 (Game.kMaxBuiltInLevels), returning kNone otherwise."
+    }
+  ]
+}

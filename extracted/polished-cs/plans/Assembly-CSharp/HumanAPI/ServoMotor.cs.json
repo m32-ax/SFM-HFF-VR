@@ -1,0 +1,165 @@
+{
+  "renames": [
+    {
+      "type": "ServoMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "previousPosition",
+      "line": 134
+    },
+    {
+      "type": "ServoMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "previousDirection",
+      "line": 135
+    },
+    {
+      "type": "ServoMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "powerRatio",
+      "line": 136
+    },
+    {
+      "type": "ServoMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "targetPosition",
+      "line": 149
+    },
+    {
+      "type": "ServoMotor",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 317
+    },
+    {
+      "type": "ServoMotor",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 317
+    },
+    {
+      "type": "ServoMotor",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 331
+    },
+    {
+      "type": "ServoMotor",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 331
+    },
+    {
+      "type": "ServoMotor",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 337
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ServoMotor",
+      "name": "ServoMotor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a JointBase from signal and power NodeInputs in position or speed mode, publishes motor/velocity NodeOutputs, and syncs those outputs over the network through NetSignal.encoder."
+    },
+    {
+      "target": "field",
+      "type": "ServoMotor",
+      "name": "oldpower",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Power ratio from the previous FixedUpdate, used to detect voltage changes that still require updating the joint."
+    },
+    {
+      "target": "field",
+      "type": "ServoMotor",
+      "name": "reachedEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Which travel limit speed mode has hit (-1 min, 1 max, 0 free); blocks motor output until the input reverses."
+    },
+    {
+      "target": "field",
+      "type": "ServoMotor",
+      "name": "disableMotorTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining reverseDelay cooldown after a direction reversal, during which the motor output stays disengaged."
+    },
+    {
+      "target": "method",
+      "type": "ServoMotor",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "When SignalManager.skipTransitions is set, snaps the joint to the input-derived target using spring/damper forces computed from JointBase."
+    },
+    {
+      "target": "method",
+      "type": "ServoMotor",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Advances the servo only on the authority side (skipped during replay playback or on clients) and treats power below 90% of neededVoltage as zero."
+    },
+    {
+      "target": "method",
+      "type": "ServoMotor",
+      "name": null,
+      "method": "PreResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Zeroes the joint value before a checkpoint state restore."
+    }
+  ]
+}

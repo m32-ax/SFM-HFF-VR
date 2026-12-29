@@ -1,0 +1,141 @@
+{
+  "renames": [
+    {
+      "type": "Wind2",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "axialDistance",
+      "line": 79
+    },
+    {
+      "type": "Wind2",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "radialOffset",
+      "line": 80
+    },
+    {
+      "type": "Wind2",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "radialWeight",
+      "line": 81
+    },
+    {
+      "type": "Wind2",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "axialWeight",
+      "line": 82
+    },
+    {
+      "type": "Wind2",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "effectiveMass",
+      "line": 84
+    },
+    {
+      "type": "Wind2",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "dragMass",
+      "line": 89
+    },
+    {
+      "type": "Wind2",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "windForce",
+      "line": 90
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Wind2",
+      "name": "Wind2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node-driven wind volume that applies drag and centering forces to rigidbodies in its trigger and can force grabbed bodies to be released."
+    },
+    {
+      "target": "field",
+      "type": "Wind2",
+      "name": "D",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Projection of the volume\u0027s origin onto the world wind direction, used as the reference for axial distance falloff."
+    },
+    {
+      "target": "field",
+      "type": "Wind2",
+      "name": "ignoreParents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Colliders under each parent transform have their collisions with this wind volume disabled in OnEnable."
+    },
+    {
+      "target": "field",
+      "type": "Wind2",
+      "name": "bodiesAffected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbodies already pushed this physics step; cleared in FixedUpdate so repeated trigger stays do not double-apply force."
+    },
+    {
+      "target": "field",
+      "type": "Wind2",
+      "name": "humanFlyForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra force applied along HumanControls.walkDirection to human ragdolls caught in the wind."
+    },
+    {
+      "target": "field",
+      "type": "Wind2",
+      "name": "maxAcceleration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caps the applied wind force at effectiveMass times this value."
+    },
+    {
+      "target": "method",
+      "type": "Wind2",
+      "name": null,
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Applies wind drag plus radial/axial centering scaled by falloff, and releases grabbed bodies via GrabManager when acceleration exceeds 10."
+    }
+  ]
+}

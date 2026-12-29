@@ -1,0 +1,109 @@
+{
+  "renames": [
+    {
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "grabbingHands",
+      "line": 23
+    },
+    {
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "totalLookAngle",
+      "line": 24
+    },
+    {
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "directionVoteSum",
+      "line": 25
+    },
+    {
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "v",
+      "new": "worldReferenceAxis",
+      "line": 26
+    },
+    {
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "v2",
+      "new": "lookForward",
+      "line": 30
+    },
+    {
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "signedLookAngle",
+      "line": 31
+    },
+    {
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "directionSign",
+      "line": 32
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "name": "SignalBroadcastLookAngleOnGrab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes a SignalBase value derived from the horizontal angle between each grabbing human\u0027s targetYawAngle look direction and a transformed reference axis."
+    },
+    {
+      "target": "field",
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "name": "grabTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Object that a human\u0027s left or right hand sensor must hold to contribute; defaults to this GameObject in Awake."
+    },
+    {
+      "target": "field",
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "name": "referenceAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local axis transformed by referenceTransform into the world-space direction representing a zero-degree look angle."
+    },
+    {
+      "target": "field",
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "name": "steerMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects Steer output (averaged signed look angle wrapped into the \u002B/-180 degree range) versus Acceleration output (sum of \u002B/-1 direction votes, quartered when below 2)."
+    },
+    {
+      "target": "method",
+      "type": "SignalBroadcastLookAngleOnGrab",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Accumulates signed look-angle offsets and \u002B/-1 direction votes from hands holding grabTarget, then writes the mode-specific value via SetValue."
+    }
+  ]
+}

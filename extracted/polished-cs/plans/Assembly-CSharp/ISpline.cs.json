@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ISpline",
+      "name": "ISpline",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space spline contract implemented by SplineComponent for sampling positions, tangent-derived orientation vectors, and arc-length-based lookups."
+    },
+    {
+      "target": "method",
+      "type": "ISpline",
+      "name": null,
+      "method": "GetNonUniformPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "t is a raw 0..1 parameter over control-point segments, so equal parameter steps do not correspond to equal arc lengths."
+    },
+    {
+      "target": "method",
+      "type": "ISpline",
+      "name": null,
+      "method": "GetDistance",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "distance is measured in world units along the spline and is divided by the cached total length to obtain the normalized sample parameter."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerMenu",
+      "name": "MultiplayerMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Main-menu hub reached from MainMenu.MultiplayerClick that routes to hosting via Multiplayer.App or to lobby browsing via MultiplayerSelectLobbyMenu."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerMenu",
+      "name": null,
+      "method": "HostClick",
+      "parameterTypes": null,
+      "summary": "Starts hosting through Multiplayer.App.HostGame, which creates the server and loads the multiplayer lobby on success."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerMenu",
+      "name": null,
+      "method": "JoinClick",
+      "parameterTypes": null,
+      "summary": "Advances to MultiplayerSelectLobbyMenu only when the active NetTransport supports lobby listings, otherwise falls back to MainMenu."
+    }
+  ]
+}

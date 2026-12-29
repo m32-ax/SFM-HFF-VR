@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "AutomaticDoor",
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "fullTravel",
+      "line": 18
+    },
+    {
+      "type": "AutomaticDoor",
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "springOffset",
+      "line": 19
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AutomaticDoor",
+      "name": "AutomaticDoor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LerpBase node that slides a physics door by setting a ConfigurableJoint\u0027s targetPosition and xDrive from the input value."
+    },
+    {
+      "target": "field",
+      "type": "AutomaticDoor",
+      "name": "tension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preload ratio in [0, 0.99] that scales the target offset by tension / (1 - tension) and softens positionSpring as it approaches 1."
+    },
+    {
+      "target": "method",
+      "type": "AutomaticDoor",
+      "name": null,
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Interpolates the joint target across \u002B/- springOffset as value goes from 0 to 1, retunes xDrive, and wakes the door\u0027s Rigidbody."
+    }
+  ]
+}

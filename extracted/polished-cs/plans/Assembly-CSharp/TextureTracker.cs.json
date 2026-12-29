@@ -1,0 +1,136 @@
+{
+  "renames": [
+    {
+      "type": "TextureTracker.TrackedResource",
+      "method": ".ctor",
+      "parameterTypes": [
+        "Object",
+        "CleanUpFunc",
+        "Object"
+      ],
+      "kind": "parameter",
+      "old": "res",
+      "new": "asset",
+      "line": 16
+    },
+    {
+      "type": "TextureTracker.TrackedResource",
+      "method": "RemoveOwner",
+      "parameterTypes": [
+        "Object"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "ownerIndex",
+      "line": 33
+    },
+    {
+      "type": "TextureTracker.TrackedResource",
+      "method": "Prune",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ownerIndex",
+      "line": 45
+    },
+    {
+      "type": "TextureTracker",
+      "method": "DontUnloadAsset",
+      "parameterTypes": [
+        "Object"
+      ],
+      "kind": "parameter",
+      "old": "res",
+      "new": "asset",
+      "line": 60
+    },
+    {
+      "type": "TextureTracker",
+      "method": "UnloadAsset",
+      "parameterTypes": [
+        "Object"
+      ],
+      "kind": "parameter",
+      "old": "res",
+      "new": "asset",
+      "line": 64
+    },
+    {
+      "type": "TextureTracker",
+      "method": "RemoveMapping",
+      "parameterTypes": [
+        "Object",
+        "Object"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "resourceCount",
+      "line": 97
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextureTracker",
+      "name": "TextureTracker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks shared Unity asset ownership by object and invokes a cleanup callback when the last owner releases an asset."
+    },
+    {
+      "target": "field",
+      "type": "TextureTracker",
+      "name": "instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton used by RagdollTexture and RagdollModel to register and release shared texture assets."
+    },
+    {
+      "target": "field",
+      "type": "TextureTracker.TrackedResource",
+      "name": "owners",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Objects currently requiring the tracked asset; destroyed (null) entries are pruned on removal."
+    },
+    {
+      "target": "method",
+      "type": "TextureTracker",
+      "name": null,
+      "method": "DontUnloadAsset",
+      "parameterTypes": [
+        "Object"
+      ],
+      "summary": "No-op cleanup callback passed by RagdollTexture so asset-backed textures are never unloaded."
+    },
+    {
+      "target": "method",
+      "type": "TextureTracker.TrackedResource",
+      "name": null,
+      "method": "RemoveOwner",
+      "parameterTypes": [
+        "Object"
+      ],
+      "summary": "Removes the given owner and any destroyed entries, returning the number of surviving owners."
+    },
+    {
+      "target": "method",
+      "type": "TextureTracker.TrackedResource",
+      "name": null,
+      "method": "Prune",
+      "parameterTypes": [],
+      "summary": "Removes destroyed (null) owner entries and returns the remaining owner count."
+    },
+    {
+      "target": "method",
+      "type": "TextureTracker",
+      "name": null,
+      "method": "RemoveMapping",
+      "parameterTypes": [
+        "Object",
+        "Object"
+      ],
+      "summary": "Releases an owner\u0027s claim on an asset and runs its cleanup callback once no owners or the asset itself remain."
+    }
+  ]
+}

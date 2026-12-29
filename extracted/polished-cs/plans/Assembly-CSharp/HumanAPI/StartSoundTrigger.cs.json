@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StartSoundTrigger",
+      "name": "StartSoundTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starts playback of an assigned Sound2 on Start, using loop to request continuous playback of the sound sample."
+    },
+    {
+      "target": "field",
+      "type": "StartSoundTrigger",
+      "name": "loop",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Passed as forceLoop to Sound2.Play, which queues the sample\u0027s Loop container clip in addition to its Start clip even when the sample is not configured as looping."
+    }
+  ]
+}

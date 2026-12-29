@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "ChatManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "statusPollFrameCount",
+      "line": 52
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChatManager",
+      "name": "ChatManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour maintaining the voice-chat user list and dispatching ChatUserUpdated/ChatListUpdated events to PopulatePlayer, MultiplayerMenuOptions, and OverheadNameTag."
+    },
+    {
+      "target": "field",
+      "type": "ChatManager",
+      "name": "m_frameCounter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Round-robin frame cursor in Update that gives each ChatUser two frames, polling its status on the even frame."
+    },
+    {
+      "target": "field",
+      "type": "ChatManager",
+      "name": "mNeedsRefresh",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when AddChatUser or RemoveChatUser changes the roster so RefreshUserList dispatches ChatListUpdated."
+    },
+    {
+      "target": "field",
+      "type": "ChatManager",
+      "name": "sRecentlyKickedPlayerName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GamerTag stored by KickPlayer and formatted into the kick-confirmation text by MultiplayerMenuOptions."
+    },
+    {
+      "target": "method",
+      "type": "ChatManager",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Polls one ChatUser\u0027s voice status every other frame in round-robin order and raises ChatUserUpdated when UpdateStatus succeeds."
+    },
+    {
+      "target": "method",
+      "type": "ChatManager",
+      "name": null,
+      "method": "OnChatUserUpdated",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Dispatches ChatUserUpdated with the user\u0027s list index and refreshes the OverheadNameTag registered under that user\u0027s XboxUserId."
+    },
+    {
+      "target": "method",
+      "type": "ChatManager",
+      "name": null,
+      "method": "ToggleChatUserMuteStateInternal",
+      "parameterTypes": [
+        "int",
+        "bool"
+      ],
+      "summary": "Maps the list index to an XboxUserId and NetHost in NetGame.instance.players, then forwards the mute state through NetGame.instance.transport.SetChatMuteState."
+    }
+  ]
+}

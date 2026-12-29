@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeGraphOutput",
+      "name": "NodeGraphOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable named output port descriptor used by NodeGraph to expose a value produced inside a nested graph to outer nodes."
+    },
+    {
+      "target": "field",
+      "type": "NodeGraphOutput",
+      "name": "outputSocket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeInput bound to this NodeGraph that receives the inner subgraph value, which NodeGraph.Process forwards to output."
+    },
+    {
+      "target": "field",
+      "type": "NodeGraphOutput",
+      "name": "output",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeOutput published by NodeGraph.ListNodeSockets; NodeGraph.Process sets it from outputSocket.value so connected outer consumers receive updates."
+    }
+  ]
+}

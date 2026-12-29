@@ -1,0 +1,20 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BareHandsForbiddenObject",
+      "name": "BareHandsForbiddenObject",
+      "summary": "Attached to objects that invalidate the bare-hands achievement when they collide with one of BareHandsAchievement's tracked shatterable walls."
+    },
+    {
+      "target": "method",
+      "type": "BareHandsForbiddenObject",
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Calls BareHandsAchievement.CancelAchievement when the collided object's VoronoiShatter appears in the achievement's walls array."
+    }
+  ]
+}

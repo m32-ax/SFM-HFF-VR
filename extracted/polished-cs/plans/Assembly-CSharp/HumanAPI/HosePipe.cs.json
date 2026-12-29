@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "HosePipe",
+      "method": "GetHandlePositions",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "handlePositions",
+      "line": 14
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HosePipe",
+      "name": "HosePipe",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rope whose endpoints are HoseConnector plugs, consumed by HoseSignal to report whether each plug is seated in a HoseSocket."
+    },
+    {
+      "target": "method",
+      "type": "HosePipe",
+      "name": null,
+      "method": "GetHandlePositions",
+      "parameterTypes": [],
+      "summary": "Extends the handle list with each plug\u0027s ropeFixPoint plus a point 2 units back along its alignmentTransform.forward so the rope leaves the plug along its axis."
+    },
+    {
+      "target": "method",
+      "type": "HosePipe",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Fixes the rope\u0027s start/end to the plug rigidbodies and gives each plug a grablist of itself and its two adjacent rope bones."
+    }
+  ]
+}

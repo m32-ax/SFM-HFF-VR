@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FadeToBlackSuppressor",
+      "name": "FadeToBlackSuppressor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that keeps CameraFadeoutController from fading to black on fall/spawn while a Player is inside it, clearing the flag on exit."
+    },
+    {
+      "target": "field",
+      "type": "FadeToBlackSuppressor",
+      "name": "attemptSuppression",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pending request set on player trigger entry and retried every Update until the local human leaves Fall, FreeFall, or Spawning."
+    },
+    {
+      "target": "field",
+      "type": "FadeToBlackSuppressor",
+      "name": "debugLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector-facing debug logging toggle whose reads survive in this build even though no log statements are emitted."
+    },
+    {
+      "target": "method",
+      "type": "FadeToBlackSuppressor",
+      "name": null,
+      "method": "SuppressFadeToBlack",
+      "parameterTypes": [],
+      "summary": "Sets CameraFadeoutController.fadeToBlackSuppressionActive only when HumanVRController.instance.Human.state is outside Fall, FreeFall, and Spawning, then consumes the pending attempt."
+    }
+  ]
+}

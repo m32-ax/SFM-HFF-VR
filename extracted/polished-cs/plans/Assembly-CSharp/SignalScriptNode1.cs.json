@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalScriptNode1",
+      "name": "SignalScriptNode1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI graph node that emits timed pulses on sendSignal for gameplay scripts such as PowerPlug, MechScriptCatapult1, MechScriptTreeCutting1, and ShatterAudio."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptNode1",
+      "name": "delayTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in unscaled realtime before ResetPostDelay clears the outgoing signal back to 0f."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptNode1",
+      "name": "useDelayTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates whether SendSignal starts the coroutine that automatically clears the outgoing signal."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptNode1",
+      "name": "ResetPostDelayTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached WaitForSecondsRealtime created in Awake from delayTimer and reused on every pulse reset."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptNode1",
+      "name": null,
+      "method": "SendSignal",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Publishes signalValue to sendSignal and optionally schedules its reset; callers pass 1f for connect/hit/cut events and 2f for PowerPlug disconnection."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptNode1",
+      "name": null,
+      "method": "ResetPostDelay",
+      "parameterTypes": [],
+      "summary": "Waits the cached unscaled realtime delay and then clears sendSignal to 0f."
+    }
+  ]
+}

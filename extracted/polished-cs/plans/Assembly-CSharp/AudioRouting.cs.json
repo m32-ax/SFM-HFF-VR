@@ -1,0 +1,26 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioRouting",
+      "name": "AudioRouting",
+      "summary": "Scene-level singleton that maps HumanAPI.AudioChannel categories to Unity AudioMixerGroup buses used by Sound2, SampleLibrary, and voice chat speakers."
+    },
+    {
+      "target": "field",
+      "type": "AudioRouting",
+      "name": "instance",
+      "summary": "Singleton registered in Awake; must be present in the scene before Sound2 or SampleLibrary request a mixer group."
+    },
+    {
+      "target": "method",
+      "type": "AudioRouting",
+      "method": "GetChannel",
+      "parameterTypes": [
+        "AudioChannel"
+      ],
+      "summary": "Resolves the mixer group for a sound channel, throwing InvalidOperationException for unmapped channel values."
+    }
+  ]
+}

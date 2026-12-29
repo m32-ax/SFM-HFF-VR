@@ -1,0 +1,123 @@
+{
+  "renames": [
+    {
+      "type": "GameProgress.ProgressData",
+      "method": "ToBytes",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "entry",
+      "line": 56
+    },
+    {
+      "type": "GameProgress",
+      "method": "ReadProgressFile",
+      "parameterTypes": [
+        "string",
+        "ProgressData"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "fileBytes",
+      "line": 103
+    },
+    {
+      "type": "GameProgress",
+      "method": "ReadProgressFile",
+      "parameterTypes": [
+        "string",
+        "ProgressData"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "entryCount",
+      "line": 108
+    },
+    {
+      "type": "GameProgress",
+      "method": "ReadProgressFile",
+      "parameterTypes": [
+        "string",
+        "ProgressData"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "levelHashes",
+      "line": 109
+    },
+    {
+      "type": "GameProgress",
+      "method": "ReadProgressFile",
+      "parameterTypes": [
+        "string",
+        "ProgressData"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "checkpoints",
+      "line": 110
+    },
+    {
+      "type": "GameProgress",
+      "method": "WriteProgress",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "progressBytes",
+      "line": 130
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameProgress",
+      "name": "GameProgress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persists workshop level checkpoints keyed by workshop level hash in Steam Remote Storage\u0027s Progress.bin and migrates any pending checkpoint from GameSave on construction."
+    },
+    {
+      "target": "type",
+      "type": "GameProgress.ProgressData",
+      "name": "ProgressData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps workshop level hashes to their highest reached checkpoints and serializes them behind a 65536 version header."
+    },
+    {
+      "target": "field",
+      "type": "GameProgress",
+      "name": "kNoProgress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel returned by ProgressData.Get when no checkpoint exists for a workshop level hash."
+    },
+    {
+      "target": "field",
+      "type": "GameProgress",
+      "name": "kSaveVersion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binary format version written as the leading 65536 header of Progress.bin by ProgressData.ToBytes."
+    },
+    {
+      "target": "method",
+      "type": "GameProgress",
+      "name": null,
+      "method": "ReadProgressFile",
+      "parameterTypes": [
+        "string",
+        "ProgressData"
+      ],
+      "summary": "Loads the version header, entry count, and (level hash, checkpoint) pairs from Steam Remote Storage, silently ignoring read or parse failures."
+    },
+    {
+      "target": "method",
+      "type": "GameProgress",
+      "name": null,
+      "method": "WriteProgress",
+      "parameterTypes": [],
+      "summary": "Serializes all workshop checkpoints via ProgressData.ToBytes and overwrites Progress.bin in Steam Remote Storage."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus Sample/Alpha Hand Outline (SBB)",
+  "slug": "Oculus_Sample__Alpha_Hand_Outline_(SBB)",
+  "guid": "1875c6a032067f44d8d2ffa0b37b7c24",
+  "assetPath": "Assets/Shader/Oculus Sample_Alpha Hand Outline (SBB).shader",
+  "sourceSha256": "fad45ced47feb0a332e6662b6b851462d84fe6f313655c87794493e2d55c8bf2",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:19:47.285Z"
+}

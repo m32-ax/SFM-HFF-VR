@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CaveTrigger",
+      "name": "CaveTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks local players inside a cave volume and forwards their normalized depth phase to the parent CaveLighting via SetPhase."
+    },
+    {
+      "target": "field",
+      "type": "CaveTrigger",
+      "name": "depth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Z extent of the trigger\u0027s BoxCollider, used as the denominator when normalizing player depth along the cave axis."
+    },
+    {
+      "target": "field",
+      "type": "CaveTrigger",
+      "name": "playerPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last reported depth phase for each local player currently inside the trigger, cleared on checkpoint reset."
+    },
+    {
+      "target": "method",
+      "type": "CaveTrigger",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Snaps the departing player\u0027s lighting phase to 1 or 0 according to the 0.5 midpoint before forgetting them."
+    },
+    {
+      "target": "method",
+      "type": "CaveTrigger",
+      "name": null,
+      "method": "GetPhase",
+      "parameterTypes": [
+        "NetPlayer"
+      ],
+      "summary": "Maps the player\u0027s trigger-local Z position over the collider depth plus a 0.5 offset into a normalized 0-1 cave phase."
+    }
+  ]
+}

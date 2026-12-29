@@ -1,0 +1,140 @@
+{
+  "renames": [
+    {
+      "type": "Bendable",
+      "method": "ReportBend",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "endWeight",
+      "line": 38
+    },
+    {
+      "type": "Bendable",
+      "method": "ReportBend",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "impactWeight",
+      "line": 39
+    },
+    {
+      "type": "Bendable",
+      "method": "ReportBend",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "bendOffset",
+      "line": 45
+    },
+    {
+      "type": "Bendable",
+      "method": "ReportBend",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "desiredPosition",
+      "line": 47
+    },
+    {
+      "type": "Bendable",
+      "method": "ReportBend",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "newPosition",
+      "line": 48
+    },
+    {
+      "type": "Bendable",
+      "method": "BendBone",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "centerWeight",
+      "line": 73
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Bendable",
+      "name": "Bendable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deforms a kinematic Rope\u0027s bone positions from collision impulses reported by BendableSegment and exposes isBent for BendTutorial."
+    },
+    {
+      "target": "field",
+      "type": "Bendable",
+      "name": "bendMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales a reported collision impulse vector into a bone displacement; defaults to 1E-05f."
+    },
+    {
+      "target": "field",
+      "type": "Bendable",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Copied onto each BendableSegment on enable as the accumulated impact required before it calls ReportBend."
+    },
+    {
+      "target": "field",
+      "type": "Bendable",
+      "name": "meshDirty",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Re-arms isDirty on the next CheckDirty so the rope mesh rebuilds after a reset."
+    },
+    {
+      "target": "field",
+      "type": "Bendable",
+      "name": "isBent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set once any bone deviates more than 0.1f from its original position and read by BendTutorial to detect a completed bend."
+    },
+    {
+      "target": "method",
+      "type": "Bendable",
+      "name": null,
+      "method": "ReportBend",
+      "parameterTypes": [
+        "int",
+        "Vector3"
+      ],
+      "summary": "Applies a smoothed, end-weighted deformation from the strongest collision impulse and realigns interior bone rotations."
+    },
+    {
+      "target": "method",
+      "type": "Bendable",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Restores the base rope state and clears isBent while flagging the mesh for rebuild."
+    }
+  ]
+}

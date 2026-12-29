@@ -1,0 +1,10 @@
+{
+  "shaderName": "CharacterCustomize/ShowMask",
+  "slug": "CharacterCustomize__ShowMask",
+  "guid": "c507e46242638fbddba7af30fe19d4f1",
+  "assetPath": "Assets/Shader/CharacterCustomize_ShowMask.shader",
+  "sourceSha256": "d1133f8a5623293520d5d205d5e1369e21fb8446cc97b6bc12df949fd5a8ffba",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:21:03.156Z"
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RespawningBody",
+      "name": "RespawningBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IReset MonoBehaviour holding initial rigidbody transforms and RespawningBodyOverride registrations used to respawn bodies at checkpoints."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBody",
+      "name": "despawnHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower Y threshold (-50 by default) at which a body counts as despawned and requires respawning."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBody",
+      "name": "respawnHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Y offset (5 by default) applied when restoring a body on respawn."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBody",
+      "name": "overrides",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RespawningBodyOverride entries providing checkpoint-specific transform relocations for registered net bodies."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBody",
+      "name": "initialState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial rigidbody position and rotation snapshots retained so bodies can be restored on reset or respawn."
+    },
+    {
+      "target": "method",
+      "type": "RespawningBody",
+      "name": null,
+      "method": "AddOverride",
+      "parameterTypes": [
+        "RespawningBodyOverride"
+      ],
+      "summary": "Registers a checkpoint override, lazily allocating the overrides list on first call."
+    }
+  ]
+}

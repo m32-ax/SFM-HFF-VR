@@ -1,0 +1,295 @@
+{
+  "renames": [
+    {
+      "type": "Controller",
+      "method": ".ctor",
+      "parameterTypes": [
+        "IInputDevice"
+      ],
+      "kind": "local",
+      "old": "key2",
+      "new": "axisId",
+      "line": 86
+    },
+    {
+      "type": "Controller",
+      "method": "GetAxis",
+      "parameterTypes": [
+        "ActionMapping[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "strongestAxis",
+      "line": 135
+    },
+    {
+      "type": "Controller",
+      "method": "GetAxis",
+      "parameterTypes": [
+        "ActionMapping[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "candidateAxis",
+      "line": 138
+    },
+    {
+      "type": "Controller",
+      "method": "GetActionLabel",
+      "parameterTypes": [
+        "int",
+        "eAxisDirection"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "actionLabel",
+      "line": 352
+    },
+    {
+      "type": "Controller",
+      "method": "GetActionLabel",
+      "parameterTypes": [
+        "string",
+        "eAxisDirection"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "actionLabel",
+      "line": 372
+    },
+    {
+      "type": "Controller",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isConnected",
+      "line": 422
+    },
+    {
+      "type": "Controller",
+      "method": "GetAxisWithDeadZoneApplied",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "axisMagnitude",
+      "line": 473
+    },
+    {
+      "type": "Controller",
+      "method": "GetActionLabelFromMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "eAxisDirection"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "actionLabel",
+      "line": 498
+    },
+    {
+      "type": "Controller",
+      "method": "GetActionLabelFromMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "eAxisDirection"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "deviceLabel",
+      "line": 501
+    },
+    {
+      "type": "Controller",
+      "method": "GetActionLabelFromMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "eAxisDirection"
+      ],
+      "kind": "local",
+      "old": "text3",
+      "new": "localisedLabel",
+      "line": 516
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "vertMappings",
+      "line": 526
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "vertMappings",
+      "line": 537
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "ActionMapping[]"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "stickMappings",
+      "line": 547
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "ActionMapping[]"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "usedMappings",
+      "line": 548
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "ActionMapping[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "vertMappingsToScan",
+      "line": 559
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "ActionMapping[]"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "buttonStickMapping",
+      "line": 578
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "ActionMapping[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "buttonMappingsToScan",
+      "line": 584
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickActionLabel",
+      "parameterTypes": [
+        "StickMapping[]",
+        "eStickDirection"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "stickActionLabel",
+      "line": 629
+    },
+    {
+      "type": "Controller",
+      "method": "GetStickActionLabel",
+      "parameterTypes": [
+        "StickMapping[]",
+        "eStickDirection"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "directionLabel",
+      "line": 633
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Controller",
+      "name": "Controller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wraps an IInputDevice to translate raw button and axis IDs into action states and localised labels for InputManager."
+    },
+    {
+      "target": "field",
+      "type": "Controller",
+      "name": "s_invalidInputID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel returned by GetPressedButtonInputId when no button was pressed during the current frame."
+    },
+    {
+      "target": "method",
+      "type": "Controller",
+      "name": null,
+      "method": "GetAxis",
+      "parameterTypes": [
+        "ActionMapping[]"
+      ],
+      "summary": "Combines all mappings for an action by returning the signed value with the greatest magnitude."
+    },
+    {
+      "target": "method",
+      "type": "Controller",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Polls the device, clears cached states on connection changes, then refreshes button and dead-zone-adjusted axis states."
+    },
+    {
+      "target": "method",
+      "type": "Controller",
+      "name": null,
+      "method": "GetAxisWithDeadZoneApplied",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Discards raw values below the dead zone and rescales the remainder from [deadZone, 1] to [0, 1] while preserving sign."
+    },
+    {
+      "target": "method",
+      "type": "Controller",
+      "name": null,
+      "method": "GetActionLabelFromMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "eAxisDirection"
+      ],
+      "summary": "Joins localised device labels for the requested direction across all mappings with \u0027/\u0027."
+    },
+    {
+      "target": "method",
+      "type": "Controller",
+      "name": null,
+      "method": "GetStickMappings",
+      "parameterTypes": [
+        "ActionMapping[]",
+        "ActionMapping[]"
+      ],
+      "summary": "Pairs unused horizontal and vertical mappings into axis- or four-button StickMapping entries, tracking consumed mappings so no input ID is reused."
+    }
+  ]
+}

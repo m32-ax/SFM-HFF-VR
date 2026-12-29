@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationConfirmDeleteMenu",
+      "name": "CustomizationConfirmDeleteMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Confirmation screen pushed by CustomizationPresetMenu.DeleteClick that reports the outcome via the deleteSelectedOnLoad or dontReload static flags when transitioning back."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationConfirmDeleteMenu",
+      "name": "confirmDelete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static Action hook unused by this menu; the deletion decision is instead conveyed through CustomizationPresetMenu.deleteSelectedOnLoad."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationConfirmDeleteMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "After restoring the focused UI element via the base class, switches the customization camera to the full-character view."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationConfirmDeleteMenu",
+      "name": null,
+      "method": "ConfirmClick",
+      "parameterTypes": [],
+      "summary": "Sets CustomizationPresetMenu.deleteSelectedOnLoad so the preset menu deletes its selected item when it regains focus, then transitions back to it."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationConfirmDeleteMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Sets CustomizationPresetMenu.dontReload so the preset menu keeps its current list and selection intact on return, and also serves as the OnBack handler."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetVolume",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "signalValue",
+      "line": 33
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetVolume",
+      "name": "SignalSetVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps a SignalBase value onto the volume and pitch ranges of the Sound2 or AudioSource on the same GameObject."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetVolume",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Uses the incoming signal value as a lerp factor between the min and max pitch/volume, applying it through Sound2 when available and otherwise directly to the AudioSource."
+    }
+  ]
+}

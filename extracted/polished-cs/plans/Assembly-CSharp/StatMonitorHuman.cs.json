@@ -1,0 +1,49 @@
+{
+  "renames": [
+    {
+      "type": "StatMonitorHuman",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "climbDistance",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StatMonitorHuman",
+      "name": "StatMonitorHuman",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks a Human\u0027s per-frame state and position transitions to report travel, climb, and jump stats to StatsAndAchievements and fire a haptic pulse on entering Unconscious."
+    },
+    {
+      "target": "field",
+      "type": "StatMonitorHuman",
+      "name": "walkStartPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal origin for walk-distance accumulation, committed to StatsAndAchievements.AddTravel above 0.5 m and rebased every 10 m."
+    },
+    {
+      "target": "field",
+      "type": "StatMonitorHuman",
+      "name": "climbStartPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical reference used to measure upward climb distance before it is reported to StatsAndAchievements.AddClimb on leaving Climb."
+    },
+    {
+      "target": "method",
+      "type": "StatMonitorHuman",
+      "name": null,
+      "method": "UnconsciousStateEntryCheck",
+      "parameterTypes": [
+        "HumanState"
+      ],
+      "summary": "Sends a short 0.1/0.1/0.03 UnconsciousStateEntry vibration via VibrationManager only on entering Unconscious while the menu is inactive."
+    }
+  ]
+}

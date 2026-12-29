@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReadOnlySumoAttribute",
+      "name": "ReadOnlySumoAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity PropertyAttribute marking a serialized field as read-only in the Inspector via a matching property drawer."
+    }
+  ]
+}

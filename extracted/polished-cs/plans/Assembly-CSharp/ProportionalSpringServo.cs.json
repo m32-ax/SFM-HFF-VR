@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "ProportionalSpringServo",
+      "method": "TargetValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "joint",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProportionalSpringServo",
+      "name": "ProportionalSpringServo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ProportionalServoMotor variant that drives the linear limit of every ConfigurableJoint on its Rigidbody from the clamped target value."
+    },
+    {
+      "target": "method",
+      "type": "ProportionalSpringServo",
+      "name": null,
+      "method": "TargetValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies the new target value to each joint\u0027s linearLimit and wakes the Rigidbody so the spring limits take effect."
+    }
+  ]
+}

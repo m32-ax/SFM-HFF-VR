@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "ReverbOverlay",
+      "method": "ShowReverbs",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "rect2",
+      "new": "sliderRect",
+      "line": 56
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReverbOverlay",
+      "name": "ReverbOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug IMGUI panel shown by AudioOverlay\u0027s Reverb tab to edit a scene\u0027s Reverb zones and save them via Reverb.Save."
+    },
+    {
+      "target": "field",
+      "type": "ReverbOverlay",
+      "name": "clipboard",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized zone state copied by the C button and pasted onto another zone by the V button."
+    },
+    {
+      "target": "method",
+      "type": "ReverbOverlay",
+      "name": null,
+      "method": "ShowReverbs",
+      "parameterTypes": [],
+      "summary": "Draws a scrollable row per zone, tinted when listed in ReverbManager.instance.zones, with sliders whose defaults are restored on right-click."
+    }
+  ]
+}

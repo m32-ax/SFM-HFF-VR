@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "Shell",
+      "method": "Print",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "str",
+      "new": "message",
+      "line": 82
+    },
+    {
+      "type": "Shell",
+      "method": "Print",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lineCount",
+      "line": 85
+    },
+    {
+      "type": "Shell",
+      "method": "Print",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "newlineIndex",
+      "line": 86
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Shell",
+      "name": "Shell",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug console that owns the static CommandRegistry used by Shell.RegisterCommand and Shell.RawInvoke, and mirrors Unity log messages into its TMP output."
+    },
+    {
+      "target": "field",
+      "type": "Shell",
+      "name": "commands",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared command table bound to Print so help text and all registered command output appear in this console."
+    },
+    {
+      "target": "field",
+      "type": "Shell",
+      "name": "contents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Console output buffer trimmed by Print to the most recent 40 newline-delimited lines."
+    },
+    {
+      "target": "method",
+      "type": "Shell",
+      "name": null,
+      "method": "Application_logMessageReceived",
+      "parameterTypes": [
+        "string",
+        "string",
+        "LogType"
+      ],
+      "summary": "Color-codes Unity errors, exceptions and warnings into the console, and flags \u0027device lost\u0027 messages without printing them."
+    },
+    {
+      "target": "method",
+      "type": "Shell",
+      "name": null,
+      "method": "Print",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Appends a line to contents, drops the oldest lines beyond 40, and refreshes the TMP display."
+    }
+  ]
+}

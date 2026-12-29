@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DisableOnClientRestart",
+      "name": "DisableOnClientRestart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implements HumanAPI.IPostEndReset to remove server-only level objects from network clients once a checkpoint reset completes."
+    },
+    {
+      "target": "method",
+      "type": "DisableOnClientRestart",
+      "name": null,
+      "method": "PostEndResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Deactivates the attached GameObject only when NetGame.isClient is true, ignoring the checkpoint index."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRVirtualNose",
+      "name": "VRVirtualNose",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parents a virtual nose to the XR camera and refreshes its size, color, and offset whenever VRSettingsData.onSettingChanged fires."
+    },
+    {
+      "target": "field",
+      "type": "VRVirtualNose",
+      "name": "_visual",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Nose mesh root enabled for Small/Medium/Big and hidden for VirtualNoseSize.None."
+    },
+    {
+      "target": "method",
+      "type": "VRVirtualNose",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "XROrigin",
+        "VRSettingsData"
+      ],
+      "summary": "Called by VRSettings.Start to attach the nose under the XR camera, apply current settings, and subscribe to setting changes."
+    },
+    {
+      "target": "method",
+      "type": "VRVirtualNose",
+      "name": null,
+      "method": "UpdateSize",
+      "parameterTypes": [
+        "VirtualNoseSize",
+        "Color",
+        "Vector3"
+      ],
+      "summary": "Maps VirtualNoseSize to uniform scales 0.15/0.17/0.19 and places the nose at base offset (0, -0.045, 0.0425) plus the user offset."
+    }
+  ]
+}

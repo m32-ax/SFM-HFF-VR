@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetBodyResetOverride",
+      "name": "NetBodyResetOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-body marker component read by NetBody.Start() to extend the FixedUpdate reset window before the respawn position and rotation are re-applied."
+    },
+    {
+      "target": "field",
+      "type": "NetBodyResetOverride",
+      "name": "FramesDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra frames added to NetBody\u0027s reset delay; the snap threshold is 5 - (1 \u002B FramesDelay) countdown frames remaining after Respawn()."
+    }
+  ]
+}

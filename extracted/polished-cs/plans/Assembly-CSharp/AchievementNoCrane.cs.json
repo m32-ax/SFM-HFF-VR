@@ -1,0 +1,17 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AchievementNoCrane",
+      "name": "AchievementNoCrane",
+      "summary": "HumanAPI node that records whether a crane signal occurred while forwarding that input value to its output."
+    },
+    {
+      "target": "field",
+      "type": "AchievementNoCrane",
+      "name": "usedCrane",
+      "summary": "Reset on Start and set whenever the input is non-zero; AchievementNoCraneVolume checks it to gate ACH_STEAM_WALK_THE_PLANK."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelPassTrigger",
+      "name": "LevelPassTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When this trigger is active per its parent Level and a collider tagged \u0022Player\u0022 enters it, calls EnterPassZone on the registered IGame to advance past the level\u0027s pass zone."
+    }
+  ]
+}

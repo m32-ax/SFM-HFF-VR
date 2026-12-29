@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "MultiplayerCreditsMenu",
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "joystickClear",
+      "line": 50
+    },
+    {
+      "type": "MultiplayerCreditsMenu",
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "player",
+      "line": 51
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerCreditsMenu",
+      "name": "MultiplayerCreditsMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplayer credits menu where resuming waits for jump input to clear and exiting routes through ConfirmMenu.MultiplayerExitGame()."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerCreditsMenu",
+      "name": null,
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "summary": "Waits until no local NetPlayer holds ControllerJumpPressed so the resume input does not trigger a jump after gameplay resumes."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerCreditsMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Enables the ping display and localizes ExitText to exit-to-lobby for the host or exit-to-main-menu for clients."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GapJoint",
+      "name": "GapJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aggregates two JointBase halves into one logical joint by splitting range, speed, force, and target/value evenly between jointA and jointB."
+    },
+    {
+      "target": "field",
+      "type": "GapJoint",
+      "name": "initialized",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards against re-splitting the tuning parameters onto jointA and jointB after the first EnsureInitialized call."
+    },
+    {
+      "target": "method",
+      "type": "GapJoint",
+      "name": null,
+      "method": "EnsureInitialized",
+      "parameterTypes": [],
+      "summary": "Distributes halved limits and motor tuning to both child joints and, for the 1.7f-range door, attaches the JamDoorAchievement trigger collider."
+    }
+  ]
+}

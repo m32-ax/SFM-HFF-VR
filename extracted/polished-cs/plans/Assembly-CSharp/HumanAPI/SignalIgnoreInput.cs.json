@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalIgnoreInput",
+      "name": "SignalIgnoreInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates propagation from input to output for ignoreTime seconds after a checkpoint or level reset, driven by the IReset/IPreReset callbacks."
+    },
+    {
+      "target": "field",
+      "type": "SignalIgnoreInput",
+      "name": "timer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining seconds during which Process suppresses input forwarding, decremented in Update until it reaches zero."
+    }
+  ]
+}

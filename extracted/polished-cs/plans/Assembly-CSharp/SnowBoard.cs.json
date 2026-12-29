@@ -1,0 +1,289 @@
+{
+  "renames": [
+    {
+      "type": "SnowBoard.Binding",
+      "method": "FixedUpdate",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "boardGrabbed",
+      "line": 50
+    },
+    {
+      "type": "SnowBoard.Binding",
+      "method": "AttachSpring",
+      "parameterTypes": [
+        "GameObject",
+        "Human"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "existingBinding",
+      "line": 67
+    },
+    {
+      "type": "SnowBoard",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "boardBindings",
+      "line": 139
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "anyBindingOccupied",
+      "line": 148
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "totalForceRelief",
+      "line": 150
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "g",
+      "new": "grabbedObject",
+      "line": 156
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "boardBindings",
+      "line": 166
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "bindingIndex",
+      "line": 167
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "bindingIndex",
+      "line": 180
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "boardVelocity",
+      "line": 185
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "rightAxisVelocity",
+      "line": 187
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "hitIndex",
+      "line": 193
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "normalForwardFactor",
+      "line": 199
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "lateralVelocityRatio",
+      "line": 203
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "steeringTorqueScale",
+      "line": 204
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "horizontalVelocity",
+      "line": 205
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num7",
+      "new": "signedSteeringAngle",
+      "line": 208
+    },
+    {
+      "type": "SnowBoard",
+      "method": "GetForceRelief",
+      "parameterTypes": [
+        "Human",
+        "HumanSegment"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "releaseAlignment",
+      "line": 222
+    },
+    {
+      "type": "SnowBoard",
+      "method": "OnDrowning",
+      "parameterTypes": [
+        "Human"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "boardBindings",
+      "line": 228
+    },
+    {
+      "type": "SnowBoard",
+      "method": "allBindingsUsed",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "boardBindings",
+      "line": 271
+    },
+    {
+      "type": "SnowBoard",
+      "method": "FindClosest",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "boardBindings",
+      "line": 288
+    },
+    {
+      "type": "SnowBoard",
+      "method": "Disconnect",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "boardBindings",
+      "line": 311
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SnowBoard",
+      "name": "SnowBoard",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grabbable snowboard whose Binding joints attach feet with springs, lock them in place, release under grabbing force, and steer via ground-contact torque."
+    },
+    {
+      "target": "field",
+      "type": "SnowBoard.Binding",
+      "name": "accumulatedRelease",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Release-pressure threshold at which a fixed binding disconnects while the board is being grabbed."
+    },
+    {
+      "target": "field",
+      "type": "SnowBoard",
+      "name": "breakNormal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local direction aligned with a player\u0027s walk direction to accelerate binding release."
+    },
+    {
+      "target": "field",
+      "type": "SnowBoard",
+      "name": "grabbedCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of humans currently grabbing the board; also gates foot binding attachment, which requires fewer than one grab."
+    },
+    {
+      "target": "method",
+      "type": "SnowBoard.Binding",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Accumulates release pressure while the board is grabbed, or upgrades a spring joint to a fixed joint once the foot is close to its binding."
+    },
+    {
+      "target": "method",
+      "type": "SnowBoard",
+      "name": null,
+      "method": "GetForceRelief",
+      "parameterTypes": [
+        "Human",
+        "HumanSegment"
+      ],
+      "summary": "Returns a 0..1 release boost when the given hand is grabbing the board and the player walks along breakNormal."
+    },
+    {
+      "target": "method",
+      "type": "SnowBoard",
+      "name": null,
+      "method": "OnDrowning",
+      "parameterTypes": [
+        "Human"
+      ],
+      "summary": "Disconnects the board when a bound player drowns; subscribed to Game.OnDrowning in OnEnable."
+    },
+    {
+      "target": "method",
+      "type": "SnowBoard",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Attaches the nearest free foot sensor while the board is ungrabbed and reports the attach to SnowboardAchievement."
+    }
+  ]
+}

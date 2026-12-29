@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintLock",
+      "name": "HintLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A Hint gated on a BreakableLock: Hint.HintCoroutine only displays its HintRemote if the lock has not shattered when the delay expires."
+    },
+    {
+      "target": "field",
+      "type": "HintLock",
+      "name": "theLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The BreakableLock whose shattered flag decides whether this hint is still shown."
+    },
+    {
+      "target": "method",
+      "type": "HintLock",
+      "name": null,
+      "method": "StillValid",
+      "parameterTypes": [],
+      "summary": "Returns false after theLock.shatters so Hint.HintCoroutine suppresses the remote hint."
+    }
+  ]
+}

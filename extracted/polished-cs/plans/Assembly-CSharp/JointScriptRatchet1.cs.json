@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "JointScriptRatchet1",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "toothIndex",
+      "line": 58
+    },
+    {
+      "type": "JointScriptRatchet1",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "toothMinAngle",
+      "line": 85
+    },
+    {
+      "type": "JointScriptRatchet1",
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "toothMaxAngle",
+      "line": 86
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JointScriptRatchet1",
+      "name": "JointScriptRatchet1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "AngularJoint that locks a mechanism into discrete angular teeth until \u0060release\u0060 restores the base joint limits; driven by MechScriptCatapult1 for catapult winding and firing."
+    },
+    {
+      "target": "field",
+      "type": "JointScriptRatchet1",
+      "name": "release",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, tooth limits are destroyed and base AngularJoint limits take over; set by MechScriptCatapult1 while firing and cleared on reset."
+    },
+    {
+      "target": "field",
+      "type": "JointScriptRatchet1",
+      "name": "currentTooth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last committed tooth index, used to trigger click audio on forward advancement and to resync limits during replay or client playback."
+    },
+    {
+      "target": "method",
+      "type": "JointScriptRatchet1",
+      "name": null,
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "summary": "Advances the tooth index from the current angle, plays both click sources on forward steps, and recreates a temporary limit joint spanning two tooth widths."
+    }
+  ]
+}

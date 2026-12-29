@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HandsScript",
+      "name": "HandsScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tags both hand boxes as \u0022Target\u0022 when Keypad0 is pressed through Game.GetKeyDown."
+    }
+  ]
+}

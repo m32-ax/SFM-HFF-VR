@@ -1,0 +1,122 @@
+{
+  "renames": [
+    {
+      "type": "Sail",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "f",
+      "new": "forceStrength",
+      "line": 35
+    },
+    {
+      "type": "Sail",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "forceAlignment",
+      "line": 37
+    },
+    {
+      "type": "Sail",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "relativeWind",
+      "line": 39
+    },
+    {
+      "type": "Sail",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "windRightAlignment",
+      "line": 40
+    },
+    {
+      "type": "Sail",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "crosswindFactor",
+      "line": 41
+    },
+    {
+      "type": "Sail",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "replayTimeDelta",
+      "line": 43
+    },
+    {
+      "type": "Sail",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "value2",
+      "new": "openWeight",
+      "line": 48
+    },
+    {
+      "type": "Sail",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "relativeWind",
+      "line": 70
+    },
+    {
+      "type": "Sail",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "windAlignment",
+      "line": 72
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Sail",
+      "name": "Sail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies wind force to the boom Rigidbody and drives sail cloth blend shapes and sailSound from that force using ReplayRecorder.time."
+    },
+    {
+      "target": "field",
+      "type": "Sail",
+      "name": "force",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aerodynamic force computed in FixedUpdate from sail area and squared relative wind speed; Update uses its magnitude for deformation and audio intensity."
+    },
+    {
+      "target": "field",
+      "type": "Sail",
+      "name": "lastFrameTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous Update\u0027s ReplayRecorder.time sample; the difference against the current time advances the cloth ripple phases in both live play and replay."
+    },
+    {
+      "target": "method",
+      "type": "Sail",
+      "name": null,
+      "method": "SetSignedShape",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "summary": "Writes a signed weight into the paired positive and negative blend shapes so the sail can billow to either side."
+    }
+  ]
+}

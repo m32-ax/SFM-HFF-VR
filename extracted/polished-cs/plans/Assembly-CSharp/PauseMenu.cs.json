@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "PauseMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "shownTutorialTexts",
+      "line": 41
+    },
+    {
+      "type": "PauseMenu",
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "allJumpsReleased",
+      "line": 65
+    },
+    {
+      "type": "PauseMenu",
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "player",
+      "line": 66
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PauseMenu",
+      "name": "PauseMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause-screen MenuTransition that displays either the active workshop level details or the latest unlocked tutorial hints, and routes resume/restart/exit actions through Game and MenuSystem."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Shows the five most recently unlocked paused-game tutorial hints for the current progress, or the workshop level panel when a workshop level is active."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "OnLostFocus",
+      "parameterTypes": [],
+      "summary": "Releases the thumbnail reference held for the active workshop level when the pause menu fades out."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "WaitForJoystickClear",
+      "parameterTypes": [],
+      "summary": "Waits until no local player holds the controller jump button before resuming, so the resume input cannot trigger an immediate jump."
+    }
+  ]
+}

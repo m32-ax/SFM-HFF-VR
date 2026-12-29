@@ -1,0 +1,95 @@
+{
+  "renames": [
+    {
+      "type": "SignalTime",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "triggerOutputs",
+      "line": 102
+    },
+    {
+      "type": "SignalTime",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "elapsedTime",
+      "line": 119
+    },
+    {
+      "type": "SignalTime",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "triggerOutputs",
+      "line": 160
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTime",
+      "name": "SignalTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timer node that advances output by Time.fixedDeltaTime each FixedUpdate and drives maxValueReached plus threshold-triggered extra outputs."
+    },
+    {
+      "target": "field",
+      "type": "SignalTime",
+      "name": "extraTriggerOutputs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generated parallel to extraTriggerTimes in CollectAllSockets, with each socket named \u0027\u003Cthreshold\u003E reached\u0027."
+    },
+    {
+      "target": "field",
+      "type": "SignalTime",
+      "name": "maxValueReached",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set to 1 when elapsedTime reaches maxValue and held at 1 for holdTime after the timer loops."
+    },
+    {
+      "target": "field",
+      "type": "SignalTime",
+      "name": "initialOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "output.value cached at OnEnable and restored by ResetState."
+    },
+    {
+      "target": "method",
+      "type": "SignalTime",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Handles rising and falling input edges to start, pause, or reset the timer according to the startTimerOnSignal, pauseTimerOnSignalOff, and resetTimerOnSignalOff flags."
+    },
+    {
+      "target": "method",
+      "type": "SignalTime",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Advances the running timer, clamps or loops at maxValue, and updates the threshold outputs."
+    },
+    {
+      "target": "method",
+      "type": "SignalTime",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Restores the cached initial output, clears all trigger outputs, and resets running state and input edge tracking."
+    }
+  ]
+}

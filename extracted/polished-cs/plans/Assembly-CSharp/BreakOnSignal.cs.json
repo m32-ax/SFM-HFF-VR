@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakOnSignal",
+      "name": "BreakOnSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Destroys a configured Joint when its watched SignalBase exceeds treshold, and re-acquires the joint after a checkpoint reset via IPostReset."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnSignal",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalBase value strictly above which SignalChanged breaks the joint."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnSignal",
+      "name": "jointHolder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GameObject queried in PostResetState for a replacement Joint after the original was destroyed; defaults to jointToBreak.gameObject."
+    },
+    {
+      "target": "method",
+      "type": "BreakOnSignal",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "On the first signal value above treshold, restores the CGShift on the joint, destroys the Joint, disables this listener, and plays a one-shot sound if assigned."
+    },
+    {
+      "target": "method",
+      "type": "BreakOnSignal",
+      "name": null,
+      "method": "PostResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Re-enables signal listening and fetches the fresh Joint from jointHolder when the checkpoint resets."
+    }
+  ]
+}

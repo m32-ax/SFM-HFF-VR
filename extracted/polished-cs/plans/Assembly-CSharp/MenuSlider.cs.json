@@ -1,0 +1,70 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuSlider",
+      "name": "MenuSlider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Options-menu Slider used by AudioMenu, ControllerMenu, and video settings panels that suppresses track-click value jumps outside the fill area and throttles drag updates."
+    },
+    {
+      "target": "field",
+      "type": "MenuSlider",
+      "name": "hitRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached RectTransform of the fill image\u0027s parent (Fill Area), used as the local-space bounds for pointer hit tests."
+    },
+    {
+      "target": "field",
+      "type": "MenuSlider",
+      "name": "lastPointerPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Screen-space position of the last forwarded drag; drags must exceed a 4-pixel threshold before updating the slider value."
+    },
+    {
+      "target": "method",
+      "type": "MenuSlider",
+      "name": null,
+      "method": "IsRightOfSlider",
+      "parameterTypes": [
+        "Vector2",
+        "Camera"
+      ],
+      "summary": "Checks whether the pointer\u0027s local x lies before hitRect\u0027s origin, flagging presses outside the adjustable fill area."
+    },
+    {
+      "target": "method",
+      "type": "MenuSlider",
+      "name": null,
+      "method": "OnPointerDown",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Routes outside-track presses through Selectable.OnPointerDown so they focus the control without snapping the slider to the click position."
+    },
+    {
+      "target": "method",
+      "type": "MenuSlider",
+      "name": null,
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Forwards drags started inside the fill area only after the pointer moves more than 4 screen pixels since the previous forwarded drag."
+    },
+    {
+      "target": "method",
+      "type": "MenuSlider",
+      "name": null,
+      "method": "OnPointerEnter",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Selects the slider on hover so menu and controller navigation focuses the options control."
+    }
+  ]
+}

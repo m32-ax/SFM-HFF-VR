@@ -1,0 +1,90 @@
+{
+  "renames": [
+    {
+      "type": "TutorialScreen",
+      "method": "get_audiosourceTime",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "playbackTime",
+      "line": 78
+    },
+    {
+      "type": "TutorialScreen",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "remainingDelay",
+      "line": 167
+    },
+    {
+      "type": "TutorialScreen",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "easedScale",
+      "line": 230
+    },
+    {
+      "type": "TutorialScreen",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "screenHeight",
+      "line": 231
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TutorialScreen",
+      "name": "TutorialScreen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grab-activated tutorial video screen driven by TutorialRemote that expands a double-sided mesh, streams a video with SRT subtitles, and pauses MusicManager while active."
+    },
+    {
+      "target": "field",
+      "type": "TutorialScreen",
+      "name": "pendingPlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When another tutorial screen is already playing, Show() queues a 1-second retry countdown that Update() decrements before calling Show() again."
+    },
+    {
+      "target": "field",
+      "type": "TutorialScreen",
+      "name": "audiosourceStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unscaled start time recorded when the movie starts, used as fallback playback time while AudioSource.time is still zero."
+    },
+    {
+      "target": "field",
+      "type": "TutorialScreen",
+      "name": "transitionSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Positive (0.3f) expands the screen, negative (-2f) collapses it, and 0f holds it open; signed phase progression drives both."
+    },
+    {
+      "target": "property",
+      "type": "TutorialScreen",
+      "name": "lockedVOAndSubtitles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static flag consumed by NarrativeBlock to suppress competing voiceovers and subtitles while a tutorial screen owns SubtitleManager."
+    },
+    {
+      "target": "method",
+      "type": "TutorialScreen",
+      "name": null,
+      "method": "Show",
+      "parameterTypes": [],
+      "summary": "Queues a delayed retry if another screen is active, otherwise pauses music, plays the open sound, and starts the expand transition."
+    }
+  ]
+}

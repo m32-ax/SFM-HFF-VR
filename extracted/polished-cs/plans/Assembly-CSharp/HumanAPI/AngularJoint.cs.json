@@ -1,0 +1,150 @@
+{
+  "renames": [
+    {
+      "type": "AngularJoint",
+      "method": "CreateMainJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "localAnchor",
+      "line": 51
+    },
+    {
+      "type": "AngularJoint",
+      "method": "CreateMainJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "localAxis",
+      "line": 54
+    },
+    {
+      "type": "AngularJoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "jointSensor",
+      "line": 102
+    },
+    {
+      "type": "AngularJoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "driveSpring",
+      "line": 116
+    },
+    {
+      "type": "AngularJoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "driveDamper",
+      "line": 117
+    },
+    {
+      "type": "AngularJoint",
+      "method": "GetValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "unwrappedAngle",
+      "line": 214
+    },
+    {
+      "type": "AngularJoint",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 264
+    },
+    {
+      "type": "AngularJoint",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 264
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AngularJoint",
+      "name": "AngularJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hinge-style JointImplementation driving a single ConfigurableJoint X-axis angle, read by JointSensor and synchronized over the network via INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "AngularJoint",
+      "name": "useLimitJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when maxValue - minValue exceeds 270 degrees, so angle bounds are enforced by a temporary 120-degree-window limitJoint rather than the main joint."
+    },
+    {
+      "target": "field",
+      "type": "AngularJoint",
+      "name": "connectedAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotation axis of axis.right expressed in anchorTransform space, used as the rotation axis by GetValue and SetValue."
+    },
+    {
+      "target": "field",
+      "type": "AngularJoint",
+      "name": "limitMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while limitJoint clamps the minValue side of the range, false while it clamps the maxValue side."
+    },
+    {
+      "target": "field",
+      "type": "AngularJoint",
+      "name": "lastKnownAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last reported angle used by GetValue to unwrap the signed vector angle into a continuous range within 180 degrees of the previous value."
+    },
+    {
+      "target": "method",
+      "type": "AngularJoint",
+      "name": null,
+      "method": "CreateMainJoint",
+      "parameterTypes": [],
+      "summary": "Creates the main ConfigurableJoint around axis.right in body space, shifting limits by centerValue unless the span requires a limitJoint."
+    },
+    {
+      "target": "method",
+      "type": "AngularJoint",
+      "name": null,
+      "method": "UpdateLimitJoint",
+      "parameterTypes": [],
+      "summary": "Creates or destroys the temporary limitJoint with 60/90-degree margins near minValue and maxValue when useLimitJoint is active."
+    },
+    {
+      "target": "method",
+      "type": "AngularJoint",
+      "name": null,
+      "method": "GetValue",
+      "parameterTypes": [],
+      "summary": "Measures the signed angle around connectedAxis and unwraps it to stay within 180 degrees of lastKnownAngle."
+    }
+  ]
+}

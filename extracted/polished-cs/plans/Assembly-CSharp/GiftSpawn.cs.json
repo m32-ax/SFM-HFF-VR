@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GiftSpawn",
+      "name": "GiftSpawn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A weighted gift spawn point collected by GiftGroup and drawn as a green unit cube when its GameObject is selected."
+    },
+    {
+      "target": "field",
+      "type": "GiftSpawn",
+      "name": "probability",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Relative selection weight accumulated into GiftGroup\u0027s cumulative spawnProbabilityMap rather than a 0..1 chance."
+    },
+    {
+      "target": "method",
+      "type": "GiftSpawn",
+      "name": null,
+      "method": "GetPosition",
+      "parameterTypes": [],
+      "summary": "Converts a random point inside the transform\u0027s local unit cube (-0.5 to 0.5 on each axis) into world space."
+    }
+  ]
+}

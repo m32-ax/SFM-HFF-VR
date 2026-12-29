@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "ElevatorServo",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "previousTargetPos",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ElevatorServo",
+      "name": "ElevatorServo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a Rigidbody or ConfigurableJoint between offPos and onPos according to triggerSignal.boolValue, rate-limited by maxVelocity and accompanied by ServoSound playback."
+    },
+    {
+      "target": "field",
+      "type": "ElevatorServo",
+      "name": "maxVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum local-space distance per second that targetPos advances toward the signal-selected endpoint."
+    },
+    {
+      "target": "method",
+      "type": "ElevatorServo",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Steps targetPos by maxVelocity * Time.fixedDeltaTime, applies it to the joint or kinematic body, and plays or stops servoSound depending on whether the target actually moved."
+    }
+  ]
+}

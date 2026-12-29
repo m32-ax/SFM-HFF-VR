@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SlideBehaviour",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "localVelocity",
+      "line": 35
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SlideBehaviour",
+      "name": "SlideBehaviour",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies grounding-gated lateral drag and a sideways-speed-scaled forward assist force to the attached Rigidbody while sliding."
+    },
+    {
+      "target": "field",
+      "type": "SlideBehaviour",
+      "name": "SideDrag",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Strength multiplier for both the opposing side-friction force and the forward boost derived from lateral speed."
+    },
+    {
+      "target": "field",
+      "type": "SlideBehaviour",
+      "name": "groundDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Length of the downward raycast from the transform position used to determine whether the player is grounded."
+    }
+  ]
+}

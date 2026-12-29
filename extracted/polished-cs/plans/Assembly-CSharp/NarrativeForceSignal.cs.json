@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NarrativeForceSignal",
+      "name": "NarrativeForceSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that plays the assigned NarrativeBlock subtitle and voiceover when its trigger input crosses the activation threshold."
+    },
+    {
+      "target": "field",
+      "type": "NarrativeForceSignal",
+      "name": "triggerSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeInput whose absolute value must be at least 0.5f to trigger narrative.Play() during Process."
+    }
+  ]
+}

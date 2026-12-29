@@ -1,0 +1,23 @@
+{
+  "renames": [
+    {
+      "type": "FeetPushPlatformSensor",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isNonsenseDetected",
+      "line": 15
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FeetPushPlatformSensor",
+      "name": "FeetPushPlatformSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reports external nonsense to FeetPushTutorial when a grounded player grabs the push platform without standing on it, and clears the report otherwise."
+    }
+  ]
+}

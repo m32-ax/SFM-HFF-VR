@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "ForceSleep",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "anyBodyMoved",
+      "line": 23
+    },
+    {
+      "type": "ForceSleep",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "squaredMoveThreshold",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ForceSleep",
+      "name": "ForceSleep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Watches child Rigidbody positions in FixedUpdate and forces them to sleep after sleepFrames consecutive fixed steps with no significant movement."
+    },
+    {
+      "target": "field",
+      "type": "ForceSleep",
+      "name": "sleepSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speed in units per second whose per-fixed-step displacement, squared, forms the stillness threshold used to detect motion."
+    },
+    {
+      "target": "field",
+      "type": "ForceSleep",
+      "name": "sleepFrames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of consecutive stationary fixed steps required before all child Rigidbodies are put to sleep."
+    }
+  ]
+}

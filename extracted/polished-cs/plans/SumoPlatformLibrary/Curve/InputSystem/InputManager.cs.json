@@ -1,0 +1,90 @@
+{
+  "renames": [
+    {
+      "type": "InputManager",
+      "method": "get_ActiveControllers",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "connectedCount",
+      "line": 21
+    },
+    {
+      "type": "InputManager",
+      "method": "GetAxis",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "strongestAxis",
+      "line": 136
+    },
+    {
+      "type": "InputManager",
+      "method": "GetAxis",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "strongestAxis",
+      "line": 153
+    },
+    {
+      "type": "InputManager",
+      "method": "GetAxis",
+      "parameterTypes": [
+        "TEnum"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "strongestAxis",
+      "line": 170
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InputManager",
+      "name": "InputManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract input hub owned by Game that updates registered Controllers and aggregates their button and axis queries."
+    },
+    {
+      "target": "field",
+      "type": "InputManager",
+      "name": "m_controllers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "All registered controllers, including disconnected ones; ActiveControllers and GetFirstActiveController filter by IsConnected."
+    },
+    {
+      "target": "field",
+      "type": "InputManager",
+      "name": "m_bAllowNonActiveControllers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, queries include inactive controllers; toggled through SetAllowNonActiveControllers."
+    },
+    {
+      "target": "field",
+      "type": "InputManager",
+      "name": "m_lastButtonPressedController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controller that most recently reported a pressed button during Update, returned by GetLastButtonPressController."
+    },
+    {
+      "target": "method",
+      "type": "InputManager",
+      "name": null,
+      "method": "GetAxis",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Picks the axis value with the largest absolute magnitude among eligible controllers rather than summing them."
+    }
+  ]
+}

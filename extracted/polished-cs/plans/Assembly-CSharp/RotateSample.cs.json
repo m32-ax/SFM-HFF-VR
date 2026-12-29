@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RotateSample",
+      "name": "RotateSample",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo component that starts an iTween.RotateBy on its GameObject in Start, rotating 0.25 turns around X with easeInOutBack in a pingPong loop after a 0.4-second delay."
+    }
+  ]
+}

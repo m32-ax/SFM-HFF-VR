@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DontBreakAway",
+      "name": "DontBreakAway",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps an attached FixedJoint from pulling apart by applying an opposing force to its connected rigidbody whenever joint tension exceeds thresholdForce."
+    },
+    {
+      "target": "field",
+      "type": "DontBreakAway",
+      "name": "thresholdForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Force magnitude on the FixedJoint above which Update counteracts the pull at this transform\u0027s position."
+    }
+  ]
+}

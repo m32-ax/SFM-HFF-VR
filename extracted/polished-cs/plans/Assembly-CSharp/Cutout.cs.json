@@ -1,0 +1,233 @@
+{
+  "renames": [
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "releasedHoleMaterials",
+      "line": 214
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item2",
+      "new": "releasedHoleMaterial",
+      "line": 215
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "raycastOrigins",
+      "line": 229
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "hitCount",
+      "line": 243
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "originHitCount",
+      "line": 247
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "distinctHits",
+      "line": 256
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "stillObstructing",
+      "line": 262
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "obstructionHitIndex",
+      "line": 263
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "releasedHoleMaterials",
+      "line": 276
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item3",
+      "new": "releasedHoleMaterial",
+      "line": 277
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item4",
+      "new": "newObstruction",
+      "line": 285
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "hitIndex",
+      "line": 290
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array3",
+      "new": "replacementMaterials",
+      "line": 311
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "materialIndex",
+      "line": 312
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "candidateHoleMaterials",
+      "line": 315
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "material2",
+      "new": "candidateHoleMaterial",
+      "line": 316
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "hasBackfacesTag",
+      "line": 353
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "value2",
+      "new": "cosFloorAngleThreshold",
+      "line": 375
+    },
+    {
+      "type": "Cutout",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "chestViewportPosition",
+      "line": 380
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Cutout",
+      "name": "Cutout",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Swaps renderers blocking the line from the VR camera to the player\u0027s chest to pooled hole materials and uploads global cutout shader parameters each FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "Cutout",
+      "name": "layerToHide",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Layers raycast from chest offsets to detect obstructing renderers that need hole materials."
+    },
+    {
+      "target": "field",
+      "type": "Cutout",
+      "name": "groundCheckLayerMask",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Layers for the downward chest raycast whose hit distance feeds the _CameraHeight shader property."
+    },
+    {
+      "target": "field",
+      "type": "Cutout",
+      "name": "usedHoleMaterials",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks hole materials currently loaned to obstructed renderers so the same pool is reused instead of allocating duplicates."
+    },
+    {
+      "target": "field",
+      "type": "Cutout",
+      "name": "extraHitsCaches",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preallocated four-hit buffers for each of the 11 chest-offset raycasts, merged into hitsCache without allocations."
+    },
+    {
+      "target": "method",
+      "type": "Cutout",
+      "name": "UpdateCutoutSize",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Sets global _EyeOffset and _CutoutSize from Options.controllerType for the active VR controller."
+    },
+    {
+      "target": "method",
+      "type": "Cutout",
+      "name": "FixedUpdate",
+      "method": null,
+      "parameterTypes": [],
+      "summary": "Restores obstructed renderers no longer in the way, swaps newly detected ones to hole materials, and pushes player/camera cutout parameters to shaders."
+    }
+  ]
+}

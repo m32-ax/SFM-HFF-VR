@@ -1,0 +1,85 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Curve.Game",
+      "name": "Game",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract persistent MonoBehaviour singleton that constructs and ticks the platform subsystems (localisation, users, input, saves, game events) and exposes them through static Get* accessors."
+    },
+    {
+      "target": "type",
+      "type": "Curve.Game.InitSettings",
+      "name": "InitSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Empty base holder for platform-specific initialisation settings created by OnInitializeSettings and exposed via GetInitSettings."
+    },
+    {
+      "target": "field",
+      "type": "Curve.Game",
+      "name": "m_StringTable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional game-specific XML string table loaded by Localiser.LoadStrings in addition to the shared Curve/common_strings asset."
+    },
+    {
+      "target": "field",
+      "type": "Curve.Game",
+      "name": "m_LocaliserDebugLanguage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-only language override used by Localiser.Initialise instead of GetSystemLanguage."
+    },
+    {
+      "target": "field",
+      "type": "Curve.Game",
+      "name": "m_LocaliserDebugMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localiser debug mode (scramble, longest strings, add missing strings) used while authoring string tables."
+    },
+    {
+      "target": "field",
+      "type": "Curve.Game",
+      "name": "m_NetworkManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Untyped placeholder for the platform network manager returned as object by GetNetworkManager."
+    },
+    {
+      "target": "method",
+      "type": "Curve.Game",
+      "name": null,
+      "method": "GetAllowedLanguages",
+      "parameterTypes": [],
+      "summary": "Returns the space-separated language codes parsed by Localiser.SetAllowedLanguages, defaulting to en fr es de ru ko ja zh-cn zh-tw."
+    },
+    {
+      "target": "method",
+      "type": "Curve.Game",
+      "name": null,
+      "method": "GetSaveGameSize",
+      "parameterTypes": [],
+      "summary": "Returns the default save-game buffer size in bytes (65536) for the platform save layer."
+    },
+    {
+      "target": "method",
+      "type": "Curve.Game",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Ticks UserManager, GameEventManager, SaveGameManager and InputManager each frame, and returns to the main menu when UserManager.removeUser is set."
+    },
+    {
+      "target": "method",
+      "type": "Curve.Game",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Installs the persistent singleton, constructs and initialises the platform managers, then starts OnInitialise to load the save before splash screens."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfirmDiscardVideoMenu",
+      "name": "ConfirmDiscardVideoMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prompt shown when leaving VideoMenu or AdvancedVideoMenu with unapplied settings; confirming clears the relevant hasUnappliedChanges flags before transitioning to the menu chosen by the caller."
+    },
+    {
+      "target": "field",
+      "type": "ConfirmDiscardVideoMenu",
+      "name": "confirmTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Destination set by VideoMenu/AdvancedVideoMenu before forwarding here; also determines which hasUnappliedChanges flags ConfirmClick resets."
+    },
+    {
+      "target": "field",
+      "type": "ConfirmDiscardVideoMenu",
+      "name": "backTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Origin menu set by VideoMenu/AdvancedVideoMenu so BackClick returns without discarding unapplied changes."
+    }
+  ]
+}

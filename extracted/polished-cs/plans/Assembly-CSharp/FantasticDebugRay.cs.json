@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FantasticDebugRay",
+      "name": "FantasticDebugRay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ExecuteInEditMode MonoBehaviour holding serialized settings (space, color, length) for a forward-direction debug ray."
+    },
+    {
+      "target": "field",
+      "type": "FantasticDebugRay",
+      "name": "local",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the ray direction follows transform.forward rather than the world-space Vector3.forward."
+    }
+  ]
+}

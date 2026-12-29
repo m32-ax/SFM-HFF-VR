@@ -1,0 +1,811 @@
+{
+  "renames": [
+    {
+      "type": "FloatingMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "uniqueVertices",
+      "line": 104
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "vertexPosition",
+      "line": 107
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "vertexIndex",
+      "line": 108
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyForces",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "horizontalStaticForce",
+      "line": 143
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyForces",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "ignoredForceWorld",
+      "line": 151
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyForces",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ignoredForceComponent",
+      "line": 152
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TransformVertices",
+      "parameterTypes": [
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "currentFlow",
+      "line": 183
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TransformVertices",
+      "parameterTypes": [
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "worldPos",
+      "line": 186
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TransformVertices",
+      "parameterTypes": [
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "bodyPointVelocity",
+      "line": 187
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "vertexA",
+      "line": 208
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "vertexB",
+      "line": 208
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "vertexC",
+      "line": 208
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "t",
+      "new": "shallowest",
+      "line": 215
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "middle",
+      "line": 216
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "deepest",
+      "line": 217
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "midSurfaceBlend",
+      "line": 266
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "topSurfaceBlend",
+      "line": 267
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "t2",
+      "new": "surfaceTopVertex",
+      "line": 268
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "m2",
+      "new": "surfaceMidVertex",
+      "line": 274
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "midEdgeBlend",
+      "line": 284
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "deepEdgeBlend",
+      "line": 285
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "local",
+      "old": "t3",
+      "new": "surfaceOnDeepEdge",
+      "line": 286
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplySumbergedTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "shallowest",
+      "line": 303
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplySumbergedTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "middle",
+      "line": 303
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplySumbergedTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "l",
+      "new": "deepest",
+      "line": 303
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "ApplySumbergedTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "splitBlend",
+      "line": 315
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "DrawTriangleGizmos",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "shallowest",
+      "line": 326
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "DrawTriangleGizmos",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "middle",
+      "line": 326
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "DrawTriangleGizmos",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "kind": "parameter",
+      "old": "l",
+      "new": "deepest",
+      "line": 326
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TrianglePointingDown",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "shallowest",
+      "line": 330
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TrianglePointingDown",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "middle",
+      "line": 330
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TrianglePointingDown",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "l",
+      "new": "deepest",
+      "line": 330
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TrianglePointingUp",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "shallowest",
+      "line": 336
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TrianglePointingUp",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "middle",
+      "line": 336
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "TrianglePointingUp",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "l",
+      "new": "deepest",
+      "line": 336
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "vertexA",
+      "line": 342
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "vertexB",
+      "line": 342
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "vertexC",
+      "line": 342
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "baseMidpoint",
+      "line": 345
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "buoyantForce",
+      "line": 350
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "centerOfPressureFraction",
+      "line": 351
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "pos2",
+      "new": "centerOfPressure",
+      "line": 355
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "vertexA",
+      "line": 360
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "vertexB",
+      "line": 360
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "vertexC",
+      "line": 360
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "unitNormal",
+      "line": 365
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "normalVelocityA",
+      "line": 374
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "dynamicForceA",
+      "line": 375
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "normalVelocityB",
+      "line": 389
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "dynamicForceB",
+      "line": 390
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "normalVelocityC",
+      "line": 404
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "dynamicForceC",
+      "line": 405
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "float",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "vertex",
+      "line": 415
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "normalVelocity",
+      "line": 424
+    },
+    {
+      "type": "FloatingMesh",
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "dynamicForce",
+      "line": 425
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FloatingMesh",
+      "name": "FloatingMesh",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Samples water depth and current at hull-mesh vertices via WaterSensor and WaterBody, accumulating hydrostatic and hydrodynamic forces applied to the Rigidbody on staggered FixedUpdate ticks."
+    },
+    {
+      "target": "field",
+      "type": "FloatingMesh",
+      "name": "horizontalHydrostaticTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnitude below which the horizontal component of static buoyancy is cancelled to stop sideways drift."
+    },
+    {
+      "target": "method",
+      "type": "FloatingMesh",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Deduplicates mesh triangle vertices into an index list and rebases them into hull-local space for per-vertex water sampling."
+    },
+    {
+      "target": "method",
+      "type": "FloatingMesh",
+      "name": null,
+      "method": "ApplyForces",
+      "parameterTypes": [],
+      "summary": "Accumulates per-triangle water forces, removes ignored/drift components, clamps force and moment, and applies them scaled by FloatingMeshSync.skipFrames."
+    },
+    {
+      "target": "method",
+      "type": "FloatingMesh",
+      "name": null,
+      "method": "TransformVertices",
+      "parameterTypes": [
+        "Matrix4x4"
+      ],
+      "summary": "Builds each FloatingVertex from its world position, velocity relative to the blended water current, and signed depth from WaterBody.SampleDepth."
+    },
+    {
+      "target": "method",
+      "type": "FloatingMesh",
+      "name": null,
+      "method": "ApplyTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex"
+      ],
+      "summary": "Sorts a triangle\u0027s vertices by depth and clips partially submerged triangles against the water plane before applying submerged forces."
+    },
+    {
+      "target": "method",
+      "type": "FloatingMesh",
+      "name": null,
+      "method": "ApplySumbergedTriangleForces",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "summary": "Splits a submerged triangle along a constant-depth line into upward- and downward-pointing sub-triangles for pressure integration."
+    },
+    {
+      "target": "method",
+      "type": "FloatingMesh",
+      "name": null,
+      "method": "Hydrostatic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "summary": "Applies triangular buoyant pressure force at the computed center of pressure, skipping degenerate or tiny triangles."
+    },
+    {
+      "target": "method",
+      "type": "FloatingMesh",
+      "name": null,
+      "method": "Hydrodynamic",
+      "parameterTypes": [
+        "FloatingVertex",
+        "FloatingVertex",
+        "FloatingVertex",
+        "Vector3"
+      ],
+      "summary": "Distributes per-vertex pressure or suction drag over a submerged triangle, bending the normal by bendWind and scaling by falloffPower."
+    }
+  ]
+}

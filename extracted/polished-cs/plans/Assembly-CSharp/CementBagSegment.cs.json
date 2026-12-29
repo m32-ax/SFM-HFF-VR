@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "CementBagSegment",
+      "method": "OnReportCollision",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "contactOffset",
+      "line": 46
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CementBagSegment",
+      "name": "CementBagSegment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards significant segment collisions to the parent CementBag and replicates them via a NetIdentity event for server or replay recording."
+    },
+    {
+      "target": "field",
+      "type": "CementBagSegment",
+      "name": "evtCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Network event ID registered on the parent NetIdentity for quantized collision reports."
+    },
+    {
+      "target": "method",
+      "type": "CementBagSegment",
+      "name": null,
+      "method": "OnReportCollision",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Decodes the quantized impulse and contact offset, reconstructs the world-space impact point, and passes both to CementBag.ReportCollision."
+    }
+  ]
+}

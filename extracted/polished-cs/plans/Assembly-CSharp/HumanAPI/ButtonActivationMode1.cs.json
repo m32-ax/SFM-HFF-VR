@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ButtonActivationMode1",
+      "name": "ButtonActivationMode1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects how SignalSctiptPushButton1 detects presses: via the slide joint\u0027s physical offset, touch/grab state, or both."
+    },
+    {
+      "target": "field",
+      "type": "ButtonActivationMode1",
+      "name": "Physics",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Activation comes only from the normalized slide-joint offset in Update; Snap does not move the joint target and grab state is ignored."
+    },
+    {
+      "target": "field",
+      "type": "ButtonActivationMode1",
+      "name": "Touch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snap drives the slide-joint target position directly and Update ignores the physical offset in favour of grab state."
+    },
+    {
+      "target": "field",
+      "type": "ButtonActivationMode1",
+      "name": "TouchAndPhysics",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Combines physical offset detection with touch/grab detection and disables the joint target snapping used by Touch."
+    }
+  ]
+}

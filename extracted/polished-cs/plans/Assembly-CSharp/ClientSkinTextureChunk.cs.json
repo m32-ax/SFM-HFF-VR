@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClientSkinTextureChunk",
+      "name": "ClientSkinTextureChunk",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds a queue of skin-texture byte chunks targeted at one NetHost, sent reliably by SkinTextureChunker.ProcessSendClientChunks."
+    }
+  ]
+}

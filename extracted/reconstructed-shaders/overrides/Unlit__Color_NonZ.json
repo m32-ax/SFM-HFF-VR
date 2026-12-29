@@ -1,0 +1,10 @@
+{
+  "shaderName": "Unlit/Color NonZ",
+  "slug": "Unlit__Color_NonZ",
+  "guid": "502672a987f7fa60ceba76135fe13c60",
+  "assetPath": "Assets/Shader/Unlit_Color NonZ.shader",
+  "sourceSha256": "62160d836a589f650dd72e92f86924b7eea753fad2cd21ce5ab1937eb76978e0",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:18:10.225Z"
+}

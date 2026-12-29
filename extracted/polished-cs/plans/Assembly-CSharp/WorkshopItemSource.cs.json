@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopItemSource",
+      "name": "WorkshopItemSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies the origin of a workshop item (built-in, editor pick, Steam subscription, local folder, or lobby variant), stored on WorkshopItemMetadata.levelType and used by WorkshopTypeRepository to group and filter items."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinnedDoll",
+      "name": "SkinnedDoll",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Display ragdoll mannequin whose built-in skin is set by GiftProgress and whose left hand can be pinned to the world until a gift goal is reached."
+    },
+    {
+      "target": "field",
+      "type": "SkinnedDoll",
+      "name": "skins",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root whose child transforms are named after lower-cased gift prize IDs and carry SkinnedDollPreset part paths."
+    },
+    {
+      "target": "field",
+      "type": "SkinnedDoll",
+      "name": "joint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "FixedJoint attached to the left hand that pins the doll in place while the gift goal is unmet."
+    },
+    {
+      "target": "method",
+      "type": "SkinnedDoll",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Destroys inherited CollisionSensor components so the display doll does not trigger collision responses."
+    },
+    {
+      "target": "method",
+      "type": "SkinnedDoll",
+      "name": null,
+      "method": "ApplySkin",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves the named child SkinnedDollPreset into a builtin: RagdollPresetMetadata and applies it, hiding the ragdoll when the skin is empty or missing."
+    },
+    {
+      "target": "method",
+      "type": "SkinnedDoll",
+      "name": null,
+      "method": "ApplyPreset",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "summary": "Forces a full RagdollCustomization rebuild, rebinds compressed colors, and clips the resulting skinned meshes against child RigClipVolumes."
+    },
+    {
+      "target": "method",
+      "type": "SkinnedDoll",
+      "name": null,
+      "method": "Nail",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "When pinning, respawns the ragdoll at zero offset before adding the left-hand FixedJoint; when unpinning, destroys that joint."
+    }
+  ]
+}

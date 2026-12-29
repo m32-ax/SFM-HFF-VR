@@ -1,0 +1,71 @@
+{
+  "renames": [
+    {
+      "type": "CollisionSound",
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "colliderAccepted",
+      "line": 48
+    },
+    {
+      "type": "CollisionSound",
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "volume",
+      "line": 64
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionSound",
+      "name": "CollisionSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a child Sound2 one-shot on qualifying collisions, scaling volume from impact impulse and throttling retriggers with minDelay."
+    },
+    {
+      "target": "field",
+      "type": "CollisionSound",
+      "name": "acceptPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, only colliders whose parent hierarchy contains a Human qualify; otherwise collisions are filtered through acceptColliders and Player-tagged colliders are ignored."
+    },
+    {
+      "target": "field",
+      "type": "CollisionSound",
+      "name": "minDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown in seconds between consecutive one-shot triggers."
+    },
+    {
+      "target": "field",
+      "type": "CollisionSound",
+      "name": "minVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound on the impulse-normalized volume required before calling Sound2.PlayOneShot."
+    },
+    {
+      "target": "method",
+      "type": "CollisionSound",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset implementation that clears lastSoundTime so collision sounds can fire immediately after a checkpoint reset."
+    }
+  ]
+}

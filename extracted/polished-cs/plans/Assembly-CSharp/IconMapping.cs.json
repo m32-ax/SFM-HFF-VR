@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "IconMapping",
+      "method": "GetSymbolForPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "normalizedPath",
+      "line": 25
+    },
+    {
+      "type": "IconMapping",
+      "method": "GetSymbolForPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "normalizedPairPath",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IconMapping",
+      "name": "IconMapping",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject that maps platform-specific InputAction binding paths to icon glyph strings for IconSwapManager."
+    },
+    {
+      "target": "field",
+      "type": "IconMapping.IconPair",
+      "name": "symbolCode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Literal glyph or \\uXXXX hexadecimal escape decoded to a Unicode character by GetSymbolForPath."
+    },
+    {
+      "target": "method",
+      "type": "IconMapping",
+      "name": null,
+      "method": "GetSymbolForPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Matches a binding path after stripping \u003C...\u003E tags and lowercasing, returning the mapped glyph or null if no pair matches."
+    }
+  ]
+}

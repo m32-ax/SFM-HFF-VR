@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationColorsMenuColor",
+      "name": "CustomizationColorsMenuColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single swatch button in the customization color palette: instantiated and bound by CustomizationColorsMenu, with its color applied to the selected body channel through CustomizationController.SetColor."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationColorsMenuColor",
+      "name": null,
+      "method": "SetActive",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles the selection marker and recolors it black for bright swatches whose RGB squared magnitude exceeds 2.5f so it stays visible."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationColorsMenuColor",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Assigns the palette color to the swatch graphic and clears any previous selection marker when spawned by CustomizationColorsMenu.AddColorButton."
+    }
+  ]
+}

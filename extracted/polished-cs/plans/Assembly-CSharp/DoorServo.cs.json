@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "DoorServo",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "previousTargetWidth",
+      "line": 48
+    },
+    {
+      "type": "DoorServo",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "appliedTargetWidth",
+      "line": 52
+    },
+    {
+      "type": "DoorServo",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "jointTargetPosition",
+      "line": 55
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DoorServo",
+      "name": "DoorServo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives two ConfigurableJoint-mounted door Rigidbodies to a width interpolated from triggerSignal.value, playing servoSound1/servoSound2 while the target width is changing."
+    },
+    {
+      "target": "field",
+      "type": "DoorServo",
+      "name": "maxTensionWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum per-step correction applied to targetWidth toward the measured door separation, limiting joint tension when the doors are obstructed."
+    },
+    {
+      "target": "field",
+      "type": "DoorServo",
+      "name": "maxVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum rate in world units per second at which targetWidth approaches the signal-derived width."
+    },
+    {
+      "target": "field",
+      "type": "DoorServo",
+      "name": "currentWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance between leftDoor and rightDoor measured each fixed physics step."
+    }
+  ]
+}

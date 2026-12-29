@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ContactSignal",
+      "name": "ContactSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that drives its value output to 1 while collisions with configured contactObjects are active, and stays latched at 1 when OneShotOn is set."
+    },
+    {
+      "target": "field",
+      "type": "ContactSignal",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeOutput set to 1f on contact entry and back to 0f once all contacts end, unless OneShotOn keeps it latched."
+    },
+    {
+      "target": "field",
+      "type": "ContactSignal",
+      "name": "contacts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Count of active collisions with contactObjects, so overlapping contacts do not clear the output prematurely."
+    },
+    {
+      "target": "field",
+      "type": "ContactSignal",
+      "name": "OneShotOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When enabled, prevents the output from returning to 0f after the first contact ends."
+    },
+    {
+      "target": "field",
+      "type": "ContactSignal",
+      "name": "contactObjects",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root GameObjects whose child hierarchies qualify as contacts via Transform.IsChildOf."
+    }
+  ]
+}

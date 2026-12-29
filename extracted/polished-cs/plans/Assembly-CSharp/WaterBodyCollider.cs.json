@@ -1,0 +1,110 @@
+{
+  "renames": [
+    {
+      "type": "WaterBodyCollider",
+      "method": "RespawnProcess",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "pendingIndex",
+      "line": 80
+    },
+    {
+      "type": "WaterBodyCollider",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "netBody",
+      "line": 104
+    },
+    {
+      "type": "WaterBodyCollider",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "ray2",
+      "new": "backwardRay",
+      "line": 174
+    },
+    {
+      "type": "WaterBodyCollider",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "cameraWasInWater",
+      "line": 175
+    },
+    {
+      "type": "WaterBodyCollider",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "waterColliders",
+      "line": 176
+    },
+    {
+      "type": "WaterBodyCollider",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "cameraInColliderBounds",
+      "line": 179
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterBodyCollider",
+      "name": "WaterBodyCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks WaterSensor entry and exit for a WaterBody, including client-side camera crossing detection, and queues delayed NetBody respawns on the host."
+    },
+    {
+      "target": "field",
+      "type": "WaterBodyCollider",
+      "name": "respawnNetBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When enabled on the host, respawn-enabled NetBody objects entering this trigger are queued for delayed respawn."
+    },
+    {
+      "target": "field",
+      "type": "WaterBodyCollider",
+      "name": "respawnNetBodyDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds a queued NetBody waits in objectsToRespawn before Respawn() is called."
+    },
+    {
+      "target": "field",
+      "type": "WaterBodyCollider",
+      "name": "kSizeDelayObjectCache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial capacity of the pooled objectsToRespawn and delayObjects lists."
+    },
+    {
+      "target": "field",
+      "type": "WaterBodyCollider",
+      "name": "waterMaster",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True only for the first WaterBodyCollider to run Awake(), making it solely responsible for processing queued respawns."
+    },
+    {
+      "target": "method",
+      "type": "WaterBodyCollider",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "On clients, raycasts the camera\u0027s previous-to-current movement segment through the water colliders so fast crossing is detected even when bounds checks alone miss it."
+    }
+  ]
+}

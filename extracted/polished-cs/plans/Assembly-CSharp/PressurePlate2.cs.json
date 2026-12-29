@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PressurePlate2",
+      "name": "PressurePlate2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalBase-driven pressure plate that emits a 0/1 signal from the local Y height of a Rigidbody sensor using hysteresis and a transition cooldown."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate2",
+      "name": "pressTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sensor local Y below which the plate presses and sets the signal to 1."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate2",
+      "name": "releaseTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sensor local Y above which the plate releases and sets the signal to 0; kept higher than pressTreshold to avoid oscillation."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate2",
+      "name": "holdState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown in seconds applied to timer after each press or release transition."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate2",
+      "name": "timer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown in seconds that must reach zero before another state change is allowed."
+    },
+    {
+      "target": "method",
+      "type": "PressurePlate2",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Scales the sensor Rigidbody sleepThreshold down to 10% so small plate deflections keep the sensor awake."
+    },
+    {
+      "target": "method",
+      "type": "PressurePlate2",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Toggles the SignalBase value via SetValue when sensor.localPosition.y crosses a threshold and timer has elapsed."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "renames": [
+    {
+      "type": "FreeRoamCam",
+      "method": "SyncCamera",
+      "parameterTypes": [
+        "CameraKeyFrame",
+        "CameraKeyFrame",
+        "float"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "prevRotation",
+      "line": 79
+    },
+    {
+      "type": "FreeRoamCam",
+      "method": "SyncCamera",
+      "parameterTypes": [
+        "CameraKeyFrame",
+        "CameraKeyFrame",
+        "float"
+      ],
+      "kind": "local",
+      "old": "pos2",
+      "new": "keyframePos",
+      "line": 80
+    },
+    {
+      "type": "FreeRoamCam",
+      "method": "SyncCamera",
+      "parameterTypes": [
+        "CameraKeyFrame",
+        "CameraKeyFrame",
+        "float"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "keyframeRotation",
+      "line": 81
+    },
+    {
+      "type": "FreeRoamCam",
+      "method": "SyncCamera",
+      "parameterTypes": [
+        "CameraKeyFrame",
+        "CameraKeyFrame",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "cameraPosition",
+      "line": 90
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FreeRoamCam",
+      "name": "FreeRoamCam",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interpolates up to nine user-placed CameraKeyFrames for the replay free-roam camera and removes the MenuCameraEffects override on cleanup."
+    },
+    {
+      "target": "type",
+      "type": "FreeRoamCam.CameraKeyFrame",
+      "name": "CameraKeyFrame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replay camera bookmark holding its activation frame, position, rotation, and look-at mode."
+    },
+    {
+      "target": "field",
+      "type": "FreeRoamCam.CameraKeyFrame",
+      "name": "frame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ReplayRecorder frame at which this bookmark activates; -1 marks an empty slot in the nine-entry keyframe array."
+    },
+    {
+      "target": "field",
+      "type": "FreeRoamCam.CameraKeyFrame",
+      "name": "targetFocus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, the camera aims at targetPos instead of using rot; ReplayUI labels such an indicator \u0027t\u0027."
+    },
+    {
+      "target": "field",
+      "type": "FreeRoamCam.CameraKeyFrame",
+      "name": "humanRelative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, pos is an offset from Human.all[0] and the camera aims at that human; ReplayUI labels such an indicator \u0027h\u0027."
+    },
+    {
+      "target": "field",
+      "type": "FreeRoamCam",
+      "name": "allowFreeRoam",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global free-roam flag checked by HumanVRController and GrabRay to suppress VR hand models, rays, and grab lines."
+    },
+    {
+      "target": "method",
+      "type": "FreeRoamCam",
+      "name": null,
+      "method": "ResetKeyFrames",
+      "parameterTypes": [],
+      "summary": "Marks all nine keyframe slots unset and hides the camera indicators through ReplayUI.instance."
+    },
+    {
+      "target": "method",
+      "type": "FreeRoamCam",
+      "name": null,
+      "method": "CleanUp",
+      "parameterTypes": [],
+      "summary": "Called by BuiltinLevel.OnDisable to end free-roam mode and restore the standard MenuCameraEffects camera."
+    },
+    {
+      "target": "method",
+      "type": "FreeRoamCam",
+      "name": null,
+      "method": "SyncCamera",
+      "parameterTypes": [
+        "CameraKeyFrame",
+        "CameraKeyFrame",
+        "float"
+      ],
+      "summary": "Blends prevKeyframe and keyframe at t, resolving human-relative offsets and target/human look-at rotations against Human.all[0]."
+    }
+  ]
+}

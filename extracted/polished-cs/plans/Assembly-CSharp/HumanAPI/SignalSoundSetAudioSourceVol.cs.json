@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundSetAudioSourceVol",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isSignalActive",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundSetAudioSourceVol",
+      "name": "SignalSoundSetAudioSourceVol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal node that applies targetVolume to a target AudioSource on the rising edge of input crossing 0.5, unless SignalManager.skipTransitions suppresses it."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundSetAudioSourceVol",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last processed active/inactive state of input, used so the volume is set only when the signal transitions."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundSetAudioSourceVol",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Updates knownState and sets target.volume when the input rises above 0.5 outside SignalManager reset/transition skipping."
+    }
+  ]
+}

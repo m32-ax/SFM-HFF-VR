@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WindowShortcutAchievement",
+      "name": "WindowShortcutAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Detects a player crossing a breakable window trigger from the local negative-X side to the opposite side and unlocks Achievement.ACH_BREAK_WINDOW_SHORTCUT through StatsAndAchievements."
+    },
+    {
+      "target": "field",
+      "type": "WindowShortcutAchievement",
+      "name": "trackedCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Player collider that entered from the local negative-X side; cleared once that player leaves the trigger."
+    },
+    {
+      "target": "field",
+      "type": "WindowShortcutAchievement",
+      "name": "entryX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local-space X of the tracked player at entry, multiplied with the exit X to check whether the player crossed to the opposite side."
+    },
+    {
+      "target": "method",
+      "type": "WindowShortcutAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Begins tracking the player collider and records its entry X only when approached from the local negative-X side."
+    },
+    {
+      "target": "method",
+      "type": "WindowShortcutAchievement",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Unlocks the window shortcut achievement when the tracked player exits on the opposite local-X side, then forgets the collider."
+    }
+  ]
+}

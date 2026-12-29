@@ -1,0 +1,10 @@
+{
+  "shaderName": "Particles/Alpha Blended Premultiply",
+  "slug": "Particles__Alpha_Blended_Premultiply",
+  "guid": "8f0fe820911a3c6ea655a9f44580798c",
+  "assetPath": "Assets/Shader/Particles_Alpha Blended Premultiply.shader",
+  "sourceSha256": "f2a6078c9576b887a3edef18c3e3b8d2d24d426d73ab8ba7a0283bb1442483a3",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:17:39.324Z"
+}

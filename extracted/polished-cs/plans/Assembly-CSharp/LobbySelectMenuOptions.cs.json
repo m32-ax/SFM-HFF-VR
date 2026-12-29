@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LobbySelectMenuOptions",
+      "name": "LobbySelectMenuOptions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR button-legend and lobby-filter labels for the multiplayer lobby select screen, enabled by ButtonLegendBar while MultiplayerSelectLobbyMenu.InLobbySelectMenu is active and driven by SetFriendText/UpdateLobbyGlyphsVR."
+    },
+    {
+      "target": "field",
+      "type": "LobbySelectMenuOptions",
+      "name": "FriendGame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent GameObject of FriendText, toggled by ShowFriendText and queried by FriendTextShown to hide or reveal the friends-lobby option."
+    },
+    {
+      "target": "field",
+      "type": "LobbySelectMenuOptions",
+      "name": "currentSecondPlayerStatus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last observed PlayerManager.instance.SecondPlayerStatus; Update only caches changes and performs no further action."
+    },
+    {
+      "target": "method",
+      "type": "LobbySelectMenuOptions",
+      "name": null,
+      "method": "UpdateLobbyGlyphsVR",
+      "parameterTypes": [],
+      "summary": "Assigns VR controller glyphs for refresh (Y), join game (A), and friend lobby (B), invoked from ButtonLegendBar.UpdateGlyphsVR."
+    },
+    {
+      "target": "method",
+      "type": "LobbySelectMenuOptions",
+      "name": null,
+      "method": "ShowJoinText",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Ignores value and always deactivates JoinGame, used by MultiplayerSelectLobbyMenu to suppress the join legend during the post-refresh wait."
+    },
+    {
+      "target": "method",
+      "type": "LobbySelectMenuOptions",
+      "name": null,
+      "method": "SetFriendText",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Shows \u0027MENU/PLAYERS/FRIENDS\u0027 when mode is false or \u0027MULTIPLAYER/LOBBY.ALL\u0027 when true, mirroring NetGame.friendly."
+    }
+  ]
+}

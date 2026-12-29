@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MyClass",
+      "name": "MyClass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable two-field payload used as the value type of QuaternionMyClassDictionary, which keys instances by Quaternion."
+    }
+  ]
+}

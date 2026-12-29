@@ -1,0 +1,173 @@
+{
+  "renames": [
+    {
+      "type": "SplineIndex",
+      "method": "ReIndex",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "tStep",
+      "line": 20
+    },
+    {
+      "type": "SplineIndex",
+      "method": "ReIndex",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sampledPoints",
+      "line": 22
+    },
+    {
+      "type": "SplineIndex",
+      "method": "ReIndex",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "sampleT",
+      "line": 23
+    },
+    {
+      "type": "SplineIndex",
+      "method": "ReIndex",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "minSquaredSpacing",
+      "line": 24
+    },
+    {
+      "type": "SplineIndex",
+      "method": "ReIndex",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "lastSampledPoint",
+      "line": 25
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "segmentCount",
+      "line": 43
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "segmentIndex",
+      "line": 44
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "pointCount",
+      "line": 45
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "u",
+      "new": "localT",
+      "line": 50
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "p0",
+      "line": 51
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "p1",
+      "line": 52
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "c",
+      "new": "p2",
+      "line": 53
+    },
+    {
+      "type": "SplineIndex",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "d",
+      "new": "p3",
+      "line": 54
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SplineIndex",
+      "name": "SplineIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches resampled points of a SplineComponent\u0027s non-uniform curve so positions can be interpolated by normalized curve parameter."
+    },
+    {
+      "target": "field",
+      "type": "SplineIndex",
+      "name": "linearPoints",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sampled curve positions serving as Catmull-Rom control points, rebuilt from the spline by ReIndex."
+    },
+    {
+      "target": "method",
+      "type": "SplineIndex",
+      "name": null,
+      "method": "ReIndex",
+      "parameterTypes": [],
+      "summary": "Steps through spline.GetNonUniformPoint in increments of 1E-05f, keeping a sample only once it lies at least length / 1024 units from the previous sample."
+    },
+    {
+      "target": "method",
+      "type": "SplineIndex",
+      "name": null,
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Interpolates normalized t across segmentCount = linearPoints.Length - (closed ? 0 : 3) Catmull-Rom segments, wrapping indices around the cached samples."
+    }
+  ]
+}

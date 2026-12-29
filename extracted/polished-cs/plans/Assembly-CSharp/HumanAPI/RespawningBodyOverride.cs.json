@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RespawningBodyOverride",
+      "name": "RespawningBodyOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint-scoped respawn pose override registered onto child NetBody components and applied by NetBody.Respawn when selecting the highest unlocked checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBodyOverride",
+      "name": "netBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root NetBody whose initial transform is the source space for the respawn relocation."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBodyOverride",
+      "name": "checkpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlock gate used by NetBody.Respawn to pick the active override among those whose number is at most Game.instance.currentCheckpointNumber."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBodyOverride",
+      "name": "initialToNewLocationMatrtix",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform from the root NetBody\u0027s initial local space to this override\u0027s world space; multiplied by the initial respawn position in NetBody.Respawn."
+    },
+    {
+      "target": "field",
+      "type": "RespawningBodyOverride",
+      "name": "initialToNewLocationRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotation delta from the root NetBody\u0027s initial orientation to this override\u0027s orientation, pre-multiplied onto the initial respawn rotation."
+    },
+    {
+      "target": "method",
+      "type": "RespawningBodyOverride",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Caches the position and rotation relocation offsets and registers this override with every NetBody in the root body\u0027s hierarchy."
+    }
+  ]
+}

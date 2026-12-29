@@ -1,0 +1,14 @@
+layers:
+  - from: /original/layer.yaml
+  - from: /original/extra/steam/layer.yaml
+  - from: /mods/BepInEx--BepInEx/layer.yaml
+  - name: BepInEx-config
+    operations:
+      - mode: bepinexConfigSet
+        path: /BepInEx/config/BepInEx.cfg
+        bepinexConfigSet:
+          Logging.Console:
+            Enabled: "false"
+  - from: /mods/mixa3607--SfmMods/src/Shared/Sfm.Mods.Shared/layer.yaml
+  - from: /mods/mixa3607--SfmMods/src/Mods.ConfigReloader/Sfm.Mods.ConfigReloader/layer.yaml
+  - from: /mods/mixa3607--SfmMods/src/Mods.RuntimeControl/Sfm.Mods.RuntimeControl/layer.yaml

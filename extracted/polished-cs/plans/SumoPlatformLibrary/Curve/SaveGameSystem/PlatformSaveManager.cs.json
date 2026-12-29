@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlatformSaveManager",
+      "name": "PlatformSaveManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Platform-specific SaveGameManager instantiated and ticked by SaveSystem, with saving and platform callbacks left as no-ops."
+    },
+    {
+      "target": "method",
+      "type": "PlatformSaveManager",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Queues eSaveState.Loading as the desired state so SaveGameManager.Update dispatches EOnLoadGame once the current state is idle."
+    }
+  ]
+}

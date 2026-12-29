@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JumpGapAchievement",
+      "name": "JumpGapAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Awards ACH_INTRO_JUMP_GAP through StatsAndAchievements when PathAchievementBase sees the tracked player reach the intro gap jump\u0027s pass collider."
+    }
+  ]
+}

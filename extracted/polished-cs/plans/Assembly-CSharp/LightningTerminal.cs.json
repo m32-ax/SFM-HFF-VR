@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightningTerminal",
+      "name": "LightningTerminal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reports whether a LightningOrb is inside its trigger so LightningCollector can require every terminal to be active before energizing its PowerOutlet."
+    },
+    {
+      "target": "field",
+      "type": "LightningTerminal",
+      "name": "orbContacts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference count of overlapping LightningOrb colliders, so one orb exiting does not deactivate the terminal while another remains inside."
+    }
+  ]
+}

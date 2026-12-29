@@ -1,0 +1,147 @@
+{
+  "renames": [
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "isMenuInactive",
+      "line": 365
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldActivateVignette",
+      "line": 368
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "easeInDuration",
+      "line": 410
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num7",
+      "new": "nextApertureSize",
+      "line": 415
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "easeInDuration",
+      "line": 427
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "nextApertureSize",
+      "line": 431
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num8",
+      "new": "easeOutDelayDuration",
+      "line": 456
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "easeOutDuration",
+      "line": 471
+    },
+    {
+      "type": "VRVignette",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "nextApertureSize",
+      "line": 475
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRVignette",
+      "name": "VRVignette",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the VR tunneling/blinders vignette by easing shader aperture size from VRSettingsData options and player movement/menu state; initialized by VRSettings.Setup."
+    },
+    {
+      "target": "field",
+      "type": "VRVignette",
+      "name": "providerRecord",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds the current EaseState along with the dynamically eased aperture size, ease-in lock status, and elapsed ease-out delay."
+    },
+    {
+      "target": "method",
+      "type": "VRVignette",
+      "name": null,
+      "method": "OnSettingsChanged",
+      "parameterTypes": [],
+      "summary": "Subscribed to VRSettingsData.onSettingChanged to refresh the default aperture size and tunnel/blinders mesh selection."
+    },
+    {
+      "target": "method",
+      "type": "VRVignette",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Maps VignetteActivationTime, Human state, and menu visibility onto EaseState transitions, then applies the eased aperture to the vignette material."
+    },
+    {
+      "target": "method",
+      "type": "VRVignette",
+      "name": null,
+      "method": "UpdateVignette",
+      "parameterTypes": [
+        "VignetteSize"
+      ],
+      "summary": "Translates the VignetteIntensity setting into the default aperture size (1 = none, 0.75 = strong)."
+    },
+    {
+      "target": "method",
+      "type": "VRVignette",
+      "name": null,
+      "method": "UpdateVignetteType",
+      "parameterTypes": [
+        "VignetteType"
+      ],
+      "summary": "Toggles between the tunnel and blinders meshes and orients the blinders for side or top/bottom vignette modes."
+    },
+    {
+      "target": "method",
+      "type": "VRVignette",
+      "name": null,
+      "method": "TrySetUpMaterial",
+      "parameterTypes": [],
+      "summary": "Lazily binds the active vignette mesh, MaterialPropertyBlock, and VR/TunnelingVignette shader material, returning false until a mesh and shader are available."
+    }
+  ]
+}

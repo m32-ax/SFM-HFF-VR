@@ -1,0 +1,80 @@
+{
+  "renames": [
+    {
+      "type": "SharkBehaviour2",
+      "method": "Flop",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "obj",
+      "new": "tailSegment",
+      "line": 87
+    },
+    {
+      "type": "SharkBehaviour2",
+      "method": "Flop",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "obj2",
+      "new": "tailSegment",
+      "line": 98
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SharkBehaviour2",
+      "name": "SharkBehaviour2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives periodic tail flops and, when a fish rests on the nearby FishBox, steers the shark\u0027s nose through sharkTargets to break the tank."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour2",
+      "name": "m_Strength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Torque impulse magnitude per tail segment during a flop, with a randomly chosen sign for each flop."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour2",
+      "name": "m_ShortFlop",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base interval (95% chance) between flops, scaled by a random factor plus twice the flop duration in fixed steps."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour2",
+      "name": "m_State",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Water disables gravity on the body and tail; BreakingTank pursues sharkTargets with the nose while Flopping keeps periodic tail impulses active."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour2",
+      "name": "sharkTargets",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered world-space waypoints followed by noseRigidbody while breaking the tank, ending in Idle at the last waypoint."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour2",
+      "name": "duration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of fixed-update steps in each flop phase: duration forward-impulse steps followed by duration half-strength reverse steps."
+    },
+    {
+      "target": "method",
+      "type": "SharkBehaviour2",
+      "name": null,
+      "method": "Flop",
+      "parameterTypes": [],
+      "summary": "Impulses every tail segment along dir for duration fixed steps, then repeats with reversed half-strength torque as recovery."
+    }
+  ]
+}

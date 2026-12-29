@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundManagerPrefab",
+      "name": "SoundManagerPrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable audio-state prefab instantiated by SoundManager.OnEnable that carries embedded samples plus sound, ambience, and reverb overrides consumed by SoundManager, Ambience, and Reverb."
+    },
+    {
+      "target": "field",
+      "type": "SoundManagerPrefab",
+      "name": "sounds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sound and grain parameter overrides applied by SoundManager.LoadStoredSounds and LoadOverlaySound to Sound2 objects matching fullName."
+    },
+    {
+      "target": "field",
+      "type": "SoundManagerPrefab",
+      "name": "ambience",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ambience zone mix state consumed by Ambience.Start through the parent SoundManager\u0027s storedState."
+    },
+    {
+      "target": "field",
+      "type": "SoundManagerPrefab",
+      "name": "reverb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reverb zone parameter state consumed by Reverb.Start through the parent SoundManager\u0027s storedState."
+    },
+    {
+      "target": "field",
+      "type": "SoundManagerPrefab",
+      "name": "samples",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Child SoundLibrarySample components indexed by GameObject name for SoundManager.GetSample fallback when SoundLibrary has no built-in sample."
+    },
+    {
+      "target": "method",
+      "type": "SoundManagerPrefab",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [],
+      "summary": "Builds the sound state lookup maps and indexes child SoundLibrarySample components before SoundManager applies stored overrides."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VignetteType",
+      "name": "VignetteType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the VR comfort vignette mode; its ordinal is persisted in Options.vignetteType and Options.insideWallVignetteType and determines which mesh VRVignette activates and the _VignetteMode shader value."
+    }
+  ]
+}

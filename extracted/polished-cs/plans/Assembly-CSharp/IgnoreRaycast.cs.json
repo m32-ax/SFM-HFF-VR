@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IgnoreRaycast",
+      "name": "IgnoreRaycast",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ICanvasRaycastFilter implementation that always rejects hits so a UI element or its children are transparent to GraphicRaycaster."
+    }
+  ]
+}

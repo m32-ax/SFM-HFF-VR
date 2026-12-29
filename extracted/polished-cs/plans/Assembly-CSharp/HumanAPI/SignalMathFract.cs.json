@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathFract",
+      "name": "SignalMathFract",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalFunction node that writes the non-negative fractional remainder of the incoming signal (input - Mathf.FloorToInt(input), in [0, 1)) to its output."
+    }
+  ]
+}

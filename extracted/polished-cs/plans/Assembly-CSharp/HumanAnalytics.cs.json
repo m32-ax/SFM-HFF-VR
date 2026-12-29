@@ -1,0 +1,34 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanAnalytics",
+      "name": "HumanAnalytics",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No-op analytics hook through which Game, NetGame, and App report level loads, game overs, multiplayer sessions, and the build version."
+    },
+    {
+      "target": "field",
+      "type": "HumanAnalytics",
+      "name": "instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton reference registered in OnEnable and accessed by Game, NetGame, and App to emit analytics events."
+    },
+    {
+      "target": "method",
+      "type": "HumanAnalytics",
+      "name": null,
+      "method": "LoadLevel",
+      "parameterTypes": [
+        "string",
+        "int",
+        "int",
+        "float"
+      ],
+      "summary": "Reports a built-in level start; Game.LoadLevel passes the level name, level number, checkpoint index, and a hardcoded 0f timeSinceStart."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerError",
+      "name": "MultiplayerError",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps multiplayer lobby and transport error codes to platform localization keys used in UI error dialogs."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerError",
+      "name": "m_displayedMessage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazily initialized Code-to-localization-key table whose missing entries fall back to MULTIPLAYER_UNKNOWN_ERROR."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerError",
+      "name": null,
+      "method": "CreateMap",
+      "parameterTypes": [],
+      "summary": "Populates the lookup with Steam (k_EResult*/k_EChatRoomEnterResponse*) and PS4 (PS4/ERROR.NotJoinable) message keys."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerError",
+      "name": null,
+      "method": "ErrorCodeToDisplayString",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Accepts a raw integer error code from transport/lobby callbacks and resolves it through the Code overload."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerError",
+      "name": null,
+      "method": "ErrorCodeToDisplayString",
+      "parameterTypes": [
+        "Code"
+      ],
+      "summary": "Builds the message-key map on first call and substitutes the unknown-error key for any code absent from it."
+    }
+  ]
+}

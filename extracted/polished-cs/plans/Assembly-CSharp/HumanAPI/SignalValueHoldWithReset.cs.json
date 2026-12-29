@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalValueHoldWithReset",
+      "name": "SignalValueHoldWithReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds output at 1 once input goes positive and returns it to 0 when the release input calls Reset()."
+    },
+    {
+      "target": "field",
+      "type": "SignalValueHoldWithReset",
+      "name": "release",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Positive release signal clears the held output and re-arms the node via Reset(), subject to the onlyTriggerOnce guard."
+    },
+    {
+      "target": "field",
+      "type": "SignalValueHoldWithReset",
+      "name": "onlyTriggerOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, blocks input and release handling while hasTriggered is set until Reset() clears the flag."
+    },
+    {
+      "target": "method",
+      "type": "SignalValueHoldWithReset",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Clears the trigger flags and drives output to 0 so a later positive input can latch again."
+    }
+  ]
+}

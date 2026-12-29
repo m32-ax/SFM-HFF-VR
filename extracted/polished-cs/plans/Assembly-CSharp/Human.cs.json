@@ -1,0 +1,339 @@
+{
+  "renames": [
+    {
+      "type": "Human",
+      "method": "get_Localplayer",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "candidate",
+      "line": 126
+    },
+    {
+      "type": "Human",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "wasGrabbed",
+      "line": 273
+    },
+    {
+      "type": "Human",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "previousVelocity",
+      "line": 331
+    },
+    {
+      "type": "Human",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "currentVelocity",
+      "line": 332
+    },
+    {
+      "type": "Human",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "velocityDelta",
+      "line": 333
+    },
+    {
+      "type": "Human",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "reversalCompensation",
+      "line": 338
+    },
+    {
+      "type": "Human",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxVelocityChange",
+      "line": 341
+    },
+    {
+      "type": "Human",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector4",
+      "new": "clampedDelta",
+      "line": 344
+    },
+    {
+      "type": "Human",
+      "method": "PushGroundAngle",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "sampledGroundAngle",
+      "line": 423
+    },
+    {
+      "type": "Human",
+      "method": "ProcessFall",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isSliding",
+      "line": 433
+    },
+    {
+      "type": "Human",
+      "method": "SpawnAt",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "initialVelocity",
+      "line": 516
+    },
+    {
+      "type": "Human",
+      "method": "SpawnAt",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "leadSeconds",
+      "line": 517
+    },
+    {
+      "type": "Human",
+      "method": "LimitHorizontalVelocity",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "bodies",
+      "line": 538
+    },
+    {
+      "type": "Human",
+      "method": "LimitHorizontalVelocity",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "totalVelocity",
+      "line": 539
+    },
+    {
+      "type": "Human",
+      "method": "LimitHorizontalVelocity",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "horizontalVelocity",
+      "line": 540
+    },
+    {
+      "type": "Human",
+      "method": "KillHorizontalVelocity",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "bodies",
+      "line": 557
+    },
+    {
+      "type": "Human",
+      "method": "KillHorizontalVelocity",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "totalVelocity",
+      "line": 558
+    },
+    {
+      "type": "Human",
+      "method": "KillHorizontalVelocity",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "horizontalVelocity",
+      "line": 559
+    },
+    {
+      "type": "Human",
+      "method": "ControlVelocity",
+      "parameterTypes": [
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "bodies",
+      "line": 571
+    },
+    {
+      "type": "Human",
+      "method": "ControlVelocity",
+      "parameterTypes": [
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "totalVelocity",
+      "line": 572
+    },
+    {
+      "type": "Human",
+      "method": "ControlVelocity",
+      "parameterTypes": [
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "horizontalVelocity",
+      "line": 573
+    },
+    {
+      "type": "Human",
+      "method": "ControlVelocity",
+      "parameterTypes": [
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "velocityCorrection",
+      "line": 575
+    },
+    {
+      "type": "Human",
+      "method": "ReleaseGrab",
+      "parameterTypes": [
+        "GameObject",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "grabbedObject",
+      "line": 648
+    },
+    {
+      "type": "Human",
+      "method": "LimitFallSpeed",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "outsidePlayingLevel",
+      "line": 693
+    },
+    {
+      "type": "Human",
+      "method": "GetClosestHuman",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "candidate",
+      "line": 712
+    },
+    {
+      "type": "Human",
+      "method": "GetClosestHuman",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "distance",
+      "line": 714
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Human",
+      "name": "Human",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Networked player ragdoll that coordinates HumanControls, GrabManager, GroundManager, vibration feedback, and HumanState transitions across NetGame clients."
+    },
+    {
+      "target": "property",
+      "type": "Human",
+      "name": "state",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Changing the state of a remote human broadcasts the new HumanState via NetGame.SendHumanState."
+    },
+    {
+      "target": "method",
+      "type": "Human",
+      "name": null,
+      "method": "ReceiveHit",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Records the strongest impulse of the frame; FixedUpdate makes the human unconscious when thisFrameHit plus lastFrameHit exceeds 30."
+    },
+    {
+      "target": "method",
+      "type": "Human",
+      "name": null,
+      "method": "ClimbVibration",
+      "parameterTypes": [],
+      "summary": "Pulses VibrationType.Climb for the local player while climbing once targetPitchAngle reaches about 17.5 degrees."
+    },
+    {
+      "target": "method",
+      "type": "Human",
+      "name": null,
+      "method": "ProcessFall",
+      "parameterTypes": [],
+      "summary": "Enters HumanState.Slide when the rolling average of 60 ground-angle samples exceeds 45 degrees and exits below 37 degrees with sufficient upward velocity."
+    },
+    {
+      "target": "method",
+      "type": "Human",
+      "name": null,
+      "method": "SpawnAt",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Backdates the spawn position by a 2-second ballistic lead from the remaining vertical velocity so the ragdoll arrives at pos."
+    },
+    {
+      "target": "method",
+      "type": "Human",
+      "name": null,
+      "method": "LimitFallSpeed",
+      "parameterTypes": [],
+      "summary": "Applies 0.1 rigidbody drag outside GameState.PlayingLevel and 0.05 during play to bound falling speed."
+    },
+    {
+      "target": "method",
+      "type": "Human",
+      "name": null,
+      "method": "Scroll",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Shifts the human plus the local player\u0027s CloudSystem and camera, fades in all CloudBoxes, and broadcasts the quantized offset over NetIdentity."
+    }
+  ]
+}

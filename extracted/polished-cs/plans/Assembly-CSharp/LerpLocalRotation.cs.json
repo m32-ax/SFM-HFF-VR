@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpLocalRotation",
+      "name": "LerpLocalRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captures the initial local rotation on Start and, when CheckRotation detects a deviation, smoothly returns the transform to it."
+    },
+    {
+      "target": "field",
+      "type": "LerpLocalRotation",
+      "name": "duration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds over which ReturnToRotation interpolates from the detected rotation back to startingRotation."
+    }
+  ]
+}

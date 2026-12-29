@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "GiftGroup",
+      "method": "GetRandomSpawn",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "spawnRoll",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GiftGroup",
+      "name": "GiftGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Picks a child GiftSpawn by weighted probability for Gift to respawn collected gifts."
+    },
+    {
+      "target": "field",
+      "type": "GiftGroup",
+      "name": "spawnProbabilityMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cumulative sums of child GiftSpawn.probability built in Awake, used as upper bounds for a weighted random roll."
+    }
+  ]
+}

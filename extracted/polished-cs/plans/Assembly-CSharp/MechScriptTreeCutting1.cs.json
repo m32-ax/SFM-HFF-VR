@@ -1,0 +1,82 @@
+{
+  "renames": [
+    {
+      "type": "MechScriptTreeCutting1",
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "treeRigidbody",
+      "line": 112
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MechScriptTreeCutting1",
+      "name": "MechScriptTreeCutting1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts hard axe impacts to fell a tree, releasing its Rigidbody with a push impulse and broadcasting quantized hit events through NetIdentity to drive the attached SignalScriptNode1."
+    },
+    {
+      "target": "field",
+      "type": "MechScriptTreeCutting1",
+      "name": "cutForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum collision relative-velocity magnitude for an axe hit to count as a cut; weaker hits only trigger the shared hit effect."
+    },
+    {
+      "target": "field",
+      "type": "MechScriptTreeCutting1",
+      "name": "cutsRequired",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of qualifying cuts before isCut is set, the tree Rigidbody is made non-kinematic, and pushDirection is applied at pushLocation."
+    },
+    {
+      "target": "field",
+      "type": "MechScriptTreeCutting1",
+      "name": "posEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes hit positions with a 500-unit range and 18 bits per axis for the evtHit network event."
+    },
+    {
+      "target": "method",
+      "type": "MechScriptTreeCutting1",
+      "name": null,
+      "method": "SendHit",
+      "parameterTypes": [
+        "HitType",
+        "Vector3"
+      ],
+      "summary": "Applies the local hit effect and, when running as server or recording a replay, broadcasts the hit type and quantized position over NetIdentity."
+    },
+    {
+      "target": "method",
+      "type": "MechScriptTreeCutting1",
+      "name": null,
+      "method": "DoHit",
+      "parameterTypes": [
+        "HitType",
+        "Vector3"
+      ],
+      "summary": "Activates the first inactive pooled cut effect at the hit position and emits a 1f pulse on the attached SignalScriptNode1."
+    },
+    {
+      "target": "method",
+      "type": "MechScriptTreeCutting1",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears stump contact, cut state, and cut count for checkpoint resets and respawns."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "renames": [
+    {
+      "type": "CrumblingFloor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isPlayerGrabbing",
+      "line": 104
+    },
+    {
+      "type": "CrumblingFloor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isPlayerStanding",
+      "line": 105
+    },
+    {
+      "type": "CrumblingFloor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ballHeightOffset",
+      "line": 116
+    },
+    {
+      "type": "CrumblingFloor",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 278
+    },
+    {
+      "type": "CrumblingFloor",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 278
+    },
+    {
+      "type": "CrumblingFloor",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 284
+    },
+    {
+      "type": "CrumblingFloor",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 284
+    },
+    {
+      "type": "CrumblingFloor",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 291
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CrumblingFloor",
+      "name": "CrumblingFloor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Breakaway platform held up by two configurable joints that weakens under players\u0027 standing or hanging weight and collapses when either health reaches zero."
+    },
+    {
+      "target": "field",
+      "type": "CrumblingFloor",
+      "name": "standHealth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining 0..1 standing durability, drained by fixedDeltaTime / standTime while a human stands on this floor and restored over standRecovery."
+    },
+    {
+      "target": "field",
+      "type": "CrumblingFloor",
+      "name": "hangHealth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining 0..1 grip durability, drained by fixedDeltaTime / hangTime while a human grabs this floor and restored over hangRecovery."
+    },
+    {
+      "target": "method",
+      "type": "CrumblingFloor",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Aggregates all humans\u0027 grab and ground state, plays a warning and weakens the lower joint once either health drops below 0.5, then destroys both joints when either reaches zero."
+    },
+    {
+      "target": "method",
+      "type": "CrumblingFloor",
+      "name": null,
+      "method": "OnJointBreak",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Destroys the opposite joint on the first Unity break callback and clears the remaining joint on the second so the platform fully detaches."
+    },
+    {
+      "target": "method",
+      "type": "CrumblingFloor",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Serializes leftJoint and rightJoint presence as two consecutive one-bit booleans via NetBoolEncoder for INetBehavior state replication."
+    }
+  ]
+}

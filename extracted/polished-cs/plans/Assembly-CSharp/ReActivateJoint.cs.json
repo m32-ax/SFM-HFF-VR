@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReActivateJoint",
+      "name": "ReActivateJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IReset component that rebinds the torch to the ice block with a fresh ConfigurableJoint when a checkpoint is restored."
+    },
+    {
+      "target": "field",
+      "type": "ReActivateJoint",
+      "name": "iceBlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supplies the Rigidbody used as connectedBody by the joint recreated on reset."
+    },
+    {
+      "target": "method",
+      "type": "ReActivateJoint",
+      "name": null,
+      "method": "IReset.ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Destroys any existing ConfigurableJoint on this object and adds one to the torch with all six motion axes locked and massScale 1.4."
+    }
+  ]
+}

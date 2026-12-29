@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Multiplayer.MultiplayerLobbySwitchLobbyTypeMenu",
+      "name": "MultiplayerLobbySwitchLobbyTypeMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Choice menu reached from SelectPlayersMenu whose Internet and Local buttons both transition forward to MultiplayerSelectLobbyMenu and report the selected lobby mode."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.MultiplayerLobbySwitchLobbyTypeMenu",
+      "name": null,
+      "method": "SetLobbyType",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Receives true for internet lobbies and false for local lobbies after the forward transition; currently an empty hook with no side effects."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BuildPaddedDebug",
+      "name": "BuildPaddedDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug component that replaces its MeshFilter\u0027s shared mesh on Start with the result of BuildPaddedMesh.GeneratePadded using 0.1 UV units of padding."
+    }
+  ]
+}

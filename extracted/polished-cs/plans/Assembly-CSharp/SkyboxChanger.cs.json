@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkyboxChanger",
+      "name": "SkyboxChanger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds a UI Dropdown\u0027s selected index to RenderSettings.skybox using the Skyboxes material array."
+    },
+    {
+      "target": "method",
+      "type": "SkyboxChanger",
+      "name": null,
+      "method": "ChangeSkybox",
+      "parameterTypes": [],
+      "summary": "Applies the material at the dropdown\u0027s current value and resets its \u0027_Rotation\u0027 shader property to zero."
+    }
+  ]
+}

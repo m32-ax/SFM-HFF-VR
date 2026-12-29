@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "ButtonLegendBar",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "showSplitScreenNotification",
+      "line": 89
+    },
+    {
+      "type": "ButtonLegendBar",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "showLegendBar",
+      "line": 95
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ButtonLegendBar",
+      "name": "ButtonLegendBar",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton controller that keeps the bottom button legend, split-screen/DLC/lobby notifications, and VR button glyphs in sync with the active menu and input device."
+    },
+    {
+      "target": "method",
+      "type": "ButtonLegendBar",
+      "name": null,
+      "method": "RefreshStatus",
+      "parameterTypes": [],
+      "summary": "Lets menu transitions and dialog overlays re-evaluate legend visibility immediately instead of waiting for the next Unity Update tick."
+    },
+    {
+      "target": "method",
+      "type": "ButtonLegendBar",
+      "name": null,
+      "method": "UpdateGlyphsVR",
+      "parameterTypes": [],
+      "summary": "Assigns the VR A/B/X controller glyphs from ButtonGlyphHelper to the play, back, and restart labels and refreshes the lobby glyphs."
+    }
+  ]
+}

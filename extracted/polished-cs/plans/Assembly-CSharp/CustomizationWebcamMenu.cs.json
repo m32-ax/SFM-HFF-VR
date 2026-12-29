@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationWebcamMenu",
+      "name": "CustomizationWebcamMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Streams a WebCamTexture into PaintTool to project a live webcam stroke onto the ragdoll, then hands the captured frame to CustomizationWebcamDoneMenu for accept/retake."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationWebcamMenu",
+      "name": "mirror",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "\u002B1/-1 horizontal mirror multiplier passed to PaintTool.Project; a saved value of 0 is normalized to 1 in OnGotFocus."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationWebcamMenu",
+      "name": "desiredCameraIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index into WebCamTexture.devices persisted under the PlayerPrefs key \u0027WebCamIdx\u0027 and incremented to find a playable device."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationWebcamMenu",
+      "name": "desiredCameraName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Device name persisted under \u0027WebCamName\u0027 and used to re-locate the saved camera when device indices change; nulled by SwitchCameraClick."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationWebcamMenu",
+      "name": "isStreaming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards the per-frame PaintTool.Project call in Update; cleared by StopWebCam and ReleaseWebCam."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationWebcamMenu",
+      "name": null,
+      "method": "Teardown",
+      "parameterTypes": [],
+      "summary": "Hides the countdown, restores the main-menu camera fade, releases the webcam, and switches PaintTool back to its paint shader; also called by CustomizationWebcamDoneMenu and Multiplayer.App.LeaveCustomization."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationWebcamMenu",
+      "name": null,
+      "method": "TakePicture",
+      "parameterTypes": [],
+      "summary": "Runs a 5-to-0 countdown, pauses the camera, and transitions forward to CustomizationWebcamDoneMenu, whose RetakeClick returns here."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationWebcamMenu",
+      "name": null,
+      "method": "MirrorToggleClick",
+      "parameterTypes": [],
+      "summary": "Flips the mirror multiplier sign, updates the button scale and marker, and persists the new value under \u0027WebCamMirror\u0027."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationWebcamMenu",
+      "name": null,
+      "method": "StartWebCam",
+      "parameterTypes": [],
+      "summary": "Opens the saved camera or tries successive device indices, beginning PaintTool\u0027s webcam stream or transitioning to CustomizeNoDeviceMenu with reason NoWebcam if none plays."
+    }
+  ]
+}

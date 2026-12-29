@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReleaseGrabSignal",
+      "name": "ReleaseGrabSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI signal node that forces all humans to release a grabbed GameObject once its connected input reaches a threshold, then temporarily blocks re-grabbing."
+    },
+    {
+      "target": "field",
+      "type": "ReleaseGrabSignal",
+      "name": "threshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum connected NodeInput value that arms the forced grab release."
+    },
+    {
+      "target": "field",
+      "type": "ReleaseGrabSignal",
+      "name": "item",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target GameObject passed to GrabManager.IsGrabbedAny and Release; child objects count as grabbed via the parent hierarchy."
+    },
+    {
+      "target": "field",
+      "type": "ReleaseGrabSignal",
+      "name": "blockTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds forwarded through GrabManager.Release and Human.ReleaseGrab to CollisionSensor.ReleaseGrab to block hands from re-grabbing the item."
+    },
+    {
+      "target": "method",
+      "type": "ReleaseGrabSignal",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Defaults item to this node\u0027s own GameObject so the signal can be placed directly on a grabbable prop."
+    },
+    {
+      "target": "method",
+      "type": "ReleaseGrabSignal",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Released every frame the input is at or above threshold while the target is grabbed, not just on the threshold crossing."
+    }
+  ]
+}

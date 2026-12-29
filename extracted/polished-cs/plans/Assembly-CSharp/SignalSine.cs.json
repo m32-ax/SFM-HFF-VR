@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSine",
+      "name": "SignalSine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Oscillates a SignalBase value between min and max once every period seconds, emitting through SetValue so sourceSignal chaining is preserved."
+    },
+    {
+      "target": "field",
+      "type": "SignalSine",
+      "name": "period",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds of one full sine cycle; the frame-wise phase increment is 2*PI*Time.deltaTime/period."
+    },
+    {
+      "target": "field",
+      "type": "SignalSine",
+      "name": "phase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulated angle in radians starting at zero, so the initial emitted value is the midpoint between min and max."
+    },
+    {
+      "target": "method",
+      "type": "SignalSine",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Remaps Sin(phase) from [-1, 1] to [0, 1] before lerping between min and max, then advances phase for the next frame."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+classPolish:
+  model: opencode-go/hy4-flash#high
+  assembly: InternalDebug
+  concurrency: 1
+  verifyConcurrency: 1
+  all: true

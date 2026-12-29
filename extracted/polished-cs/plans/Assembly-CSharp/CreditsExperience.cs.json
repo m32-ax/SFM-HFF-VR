@@ -1,0 +1,497 @@
+{
+  "renames": [
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "parsedBlocks",
+      "line": 163
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "lines",
+      "line": 164
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "lineY",
+      "line": 170
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "blockText",
+      "line": 179
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "tier0MaxBytes",
+      "line": 200
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "nextScopeNetId",
+      "line": 202
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "count2",
+      "new": "bucketCount",
+      "line": 208
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "bucketIndex",
+      "line": 209
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ParseContent",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "count3",
+      "new": "bucketTotal",
+      "line": 242
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "human",
+      "line": 288
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "toCenter",
+      "line": 415
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "velocityDelta",
+      "line": 416
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "heightAboveDoor",
+      "line": 470
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "SetCloudState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "clipScale",
+      "line": 530
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "UpdateFromState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "useFallingDrag",
+      "line": 541
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "UpdateFromState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "shouldFadeOut",
+      "line": 557
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "AnalyzeHumans",
+      "parameterTypes": [
+        "Human",
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "firstHuman",
+      "line": 591
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "AnalyzeHumans",
+      "parameterTypes": [
+        "Human",
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "humanCount",
+      "line": 596
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "AlignTransform",
+      "parameterTypes": [
+        "Transform",
+        "Human",
+        "Human",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "targetPosition",
+      "line": 635
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "AlignTransform",
+      "parameterTypes": [
+        "Transform",
+        "Human",
+        "Human",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "alignWeight",
+      "line": 639
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "AlignTransform",
+      "parameterTypes": [
+        "Transform",
+        "Human",
+        "Human",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "targetRotation",
+      "line": 645
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "Spawn",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "maxSpawnY",
+      "line": 653
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "Spawn",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "minSpawnY",
+      "line": 654
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "Despawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "despawnY",
+      "line": 668
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 705
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 705
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "state2",
+      "new": "targetState",
+      "line": 708
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "state2",
+      "new": "receivedState",
+      "line": 724
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 737
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 737
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousStateBits",
+      "line": 739
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "previousDoorOpen",
+      "line": 740
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "currentStateBits",
+      "line": 746
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "currentDoorOpen",
+      "line": 747
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 758
+    },
+    {
+      "type": "CreditsExperience",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "v",
+      "new": "groundOpen",
+      "line": 761
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsExperience",
+      "name": "CreditsExperience",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the falling credits sequence: parses ActiveContent into networked CreditsBlock instances, assigns them to NetScopes, pulls players down past them, and triggers CreditsFadeOutAndEnd."
+    },
+    {
+      "target": "field",
+      "type": "CreditsExperience",
+      "name": "bitsForState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit width of the serialized fall State value used by CollectState, ApplyState, CalculateDelta, and AddDelta."
+    },
+    {
+      "target": "field",
+      "type": "CreditsExperience",
+      "name": "blockSpacing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical gap added to each CreditsBlock\u0027s height when stacking credits lines downward."
+    },
+    {
+      "target": "method",
+      "type": "CreditsExperience",
+      "name": null,
+      "method": "CheckScopes",
+      "parameterTypes": [],
+      "summary": "Suspends NetScope state collection for buckets whose blocks are no longer spawned and resumes it when they are needed again."
+    },
+    {
+      "target": "method",
+      "type": "CreditsExperience",
+      "name": null,
+      "method": "UpdateFromState",
+      "parameterTypes": [],
+      "summary": "Applies the current fall State to cloud clipping, player drag, and starting or cancelling the CreditsFadeOutAndEnd sequence."
+    },
+    {
+      "target": "method",
+      "type": "CreditsExperience",
+      "name": null,
+      "method": "AnalyzeHumans",
+      "parameterTypes": [
+        "Human",
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Computes the lowest and highest in-level players plus their mean position and partBall velocity for centering forces and credit scrolling."
+    },
+    {
+      "target": "method",
+      "type": "CreditsExperience",
+      "name": null,
+      "method": "Spawn",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Spawns unspawned credits blocks in the visible vertical band, with bounds currently hardcoded to -15..40."
+    },
+    {
+      "target": "method",
+      "type": "CreditsExperience",
+      "name": null,
+      "method": "Despawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Despawns spawned credits blocks above the hardcoded y=40 cutoff, leaving lower lines visible."
+    },
+    {
+      "target": "method",
+      "type": "CreditsExperience",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Writes a one-bit change flag plus the 2-bit State and ground-open flag only when they differ from the previous network state."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BuildVersionNumber",
+      "name": "BuildVersionNumber",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds the build version string shown beneath the title in DebugMenu.OnGUI, loaded from the Curve/build_version_number TextAsset."
+    },
+    {
+      "target": "field",
+      "type": "BuildVersionNumber",
+      "name": "versionNumber",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defaults to the placeholder text \u0022build version number\u0022 until ReadVersionNumber succeeds."
+    },
+    {
+      "target": "method",
+      "type": "BuildVersionNumber",
+      "name": null,
+      "method": "ReadVersionNumber",
+      "parameterTypes": [],
+      "summary": "Loads the Curve/build_version_number TextAsset from Resources and overwrites versionNumber with its text, keeping the placeholder if the asset is missing."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterItemVolume",
+      "name": "WaterItemVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a water-displacement item whose Volume is applied once by WaterLevelUpdater when the item enters its trigger."
+    },
+    {
+      "target": "field",
+      "type": "WaterItemVolume",
+      "name": "hasBeenDrown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by WaterLevelUpdater after this volume has contributed its displacement so repeated triggers do not raise the level again."
+    },
+    {
+      "target": "field",
+      "type": "WaterItemVolume",
+      "name": "Volume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Height in world units added to WaterLevelUpdater\u0027s target water position on the first trigger."
+    }
+  ]
+}

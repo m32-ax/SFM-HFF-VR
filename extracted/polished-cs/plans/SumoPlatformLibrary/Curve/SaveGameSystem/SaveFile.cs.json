@@ -1,0 +1,369 @@
+{
+  "renames": [
+    {
+      "type": "SaveFile",
+      "method": "SetBytes",
+      "parameterTypes": [
+        "string",
+        "byte[]",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasBinData",
+      "line": 54
+    },
+    {
+      "type": "SaveFile",
+      "method": "SetBytes",
+      "parameterTypes": [
+        "string",
+        "byte[]",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "bytesDiffer",
+      "line": 60
+    },
+    {
+      "type": "SaveFile",
+      "method": "SetBytes",
+      "parameterTypes": [
+        "string",
+        "byte[]",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "existingBinBytes",
+      "line": 84
+    },
+    {
+      "type": "SaveFile",
+      "method": "SetBytes",
+      "parameterTypes": [
+        "string",
+        "byte[]",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "existingLength",
+      "line": 92
+    },
+    {
+      "type": "SaveFile",
+      "method": "SetInt",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "value",
+      "line": 115
+    },
+    {
+      "type": "SaveFile",
+      "method": "SetFloat",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "value",
+      "line": 133
+    },
+    {
+      "type": "SaveFile",
+      "method": "SetString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "value",
+      "line": 151
+    },
+    {
+      "type": "SaveFile",
+      "method": "GetBytes",
+      "parameterTypes": [
+        "string",
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "hexValue",
+      "line": 180
+    },
+    {
+      "type": "SaveFile",
+      "method": "HasValue",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "binBytes",
+      "line": 239
+    },
+    {
+      "type": "SaveFile",
+      "method": "ByteArrayToHex",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "hexChars",
+      "line": 309
+    },
+    {
+      "type": "SaveFile",
+      "method": "ByteArrayToHex",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "nibble",
+      "line": 312
+    },
+    {
+      "type": "SaveFile",
+      "method": "HexToByteArray",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "bytes",
+      "line": 327
+    },
+    {
+      "type": "SaveFile",
+      "method": "HexToByteArray",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "currentByte",
+      "line": 328
+    },
+    {
+      "type": "SaveFile",
+      "method": "HexToByteArray",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "c",
+      "new": "hexChar",
+      "line": 332
+    },
+    {
+      "type": "SaveFile",
+      "method": "ToBinary",
+      "parameterTypes": [
+        "MemoryStream"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "buffer",
+      "line": 375
+    },
+    {
+      "type": "SaveFile",
+      "method": "ToBinary",
+      "parameterTypes": [
+        "MemoryStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bufferLength",
+      "line": 376
+    },
+    {
+      "type": "SaveFile",
+      "method": "FromBinary",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "entryCount",
+      "line": 411
+    },
+    {
+      "type": "SaveFile",
+      "method": "FromBinary",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "val",
+      "new": "value",
+      "line": 415
+    },
+    {
+      "type": "SaveFile",
+      "method": "ConvertToSingleFromString",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "value",
+      "line": 433
+    },
+    {
+      "type": "SaveFile",
+      "method": "ConvertFromSingleToString",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "value",
+      "line": 448
+    },
+    {
+      "type": "SaveFile",
+      "method": "LoadFromTextFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "section",
+      "line": 487
+    },
+    {
+      "type": "SaveFile",
+      "method": "LoadFromTextFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "line",
+      "line": 488
+    },
+    {
+      "type": "SaveFile",
+      "method": "LoadFromTextFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "entryValue",
+      "line": 506
+    },
+    {
+      "type": "SaveFile",
+      "method": "LoadFromTextFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "entryParts",
+      "line": 507
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SaveFile",
+      "name": "SaveFile",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Key/value save container owned by SaveGameManager that holds string settings, hex-encoded game data, optional raw binary data, and a dirty flag."
+    },
+    {
+      "target": "field",
+      "type": "SaveFile",
+      "name": "c_iVersionNum",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Format version 101 written as the first Int32 by ToBinary and required by FromBinary."
+    },
+    {
+      "target": "field",
+      "type": "SaveFile",
+      "name": "c_iMaxByteSizeCheck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "65536-byte threshold for trimming the MemoryStream backing buffer and warning about console save-buffer size."
+    },
+    {
+      "target": "field",
+      "type": "SaveFile",
+      "name": "PreferedSaveBufferSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Byte size of the last serialized or deserialized save, used by platform managers to size their I/O buffer."
+    },
+    {
+      "target": "method",
+      "type": "SaveFile",
+      "name": null,
+      "method": "SetBytes",
+      "parameterTypes": [
+        "string",
+        "byte[]",
+        "bool"
+      ],
+      "summary": "Stores bytes as hex in m_GameData when asHex is true or raw in m_BinGameData otherwise, skipping the write if the value is unchanged."
+    },
+    {
+      "target": "method",
+      "type": "SaveFile",
+      "name": null,
+      "method": "ToBinary",
+      "parameterTypes": [
+        "MemoryStream"
+      ],
+      "summary": "Serializes version, settings, and game data into output and returns its backing buffer, trimming it when longer than MaxSaveSize."
+    },
+    {
+      "target": "method",
+      "type": "SaveFile",
+      "name": null,
+      "method": "FromBinary",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "summary": "Loads a version 101 binary save with an empty settings section, restores all game data entries, and clears the dirty flag on success."
+    },
+    {
+      "target": "method",
+      "type": "SaveFile",
+      "name": null,
+      "method": "ConvertToSingleFromString",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "summary": "Parses invariant-culture floats from saved strings, returning defaultValue on FormatException or OverflowException."
+    },
+    {
+      "target": "method",
+      "type": "SaveFile",
+      "name": null,
+      "method": "LoadFromTextFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Reads [Settings], [Game], and [BinGame] sections written by SaveToTextStream but applies only [Game] and [BinGame] entries."
+    }
+  ]
+}

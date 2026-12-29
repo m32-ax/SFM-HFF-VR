@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterLevelUpdater",
+      "name": "WaterLevelUpdater",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raises a water surface toward a clamped target height as WaterItemVolume triggers report their displaced volume."
+    },
+    {
+      "target": "field",
+      "type": "WaterLevelUpdater",
+      "name": "liftSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-second rate multiplier passed to Vector3.Lerp with Time.deltaTime each frame."
+    },
+    {
+      "target": "field",
+      "type": "WaterLevelUpdater",
+      "name": "targetPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulated water-surface goal, incremented by each newly drowned WaterItemVolume.Volume and clamped to startingHeight \u002B maxHeight."
+    },
+    {
+      "target": "field",
+      "type": "WaterLevelUpdater",
+      "name": "maxHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum allowable rise above startingHeight rather than an absolute world Y limit."
+    },
+    {
+      "target": "field",
+      "type": "WaterLevelUpdater",
+      "name": "startingHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial transform.position.y captured in Awake as the baseline for the maxHeight clamp."
+    },
+    {
+      "target": "method",
+      "type": "WaterLevelUpdater",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Consumes each WaterItemVolume only once by setting hasBeenDrown before adding its Volume to targetPosition."
+    }
+  ]
+}

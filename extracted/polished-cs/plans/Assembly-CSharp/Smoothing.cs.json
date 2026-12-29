@@ -1,0 +1,395 @@
+{
+  "renames": [
+    {
+      "type": "Smoothing",
+      "method": "FillValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 34
+    },
+    {
+      "type": "Smoothing",
+      "method": "FillValueMid",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 39
+    },
+    {
+      "type": "Smoothing",
+      "method": "FillValueBig",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 44
+    },
+    {
+      "type": "Smoothing",
+      "method": "FillValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "float[]"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 49
+    },
+    {
+      "type": "Smoothing",
+      "method": "FillValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 59
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 69
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValueMid",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 74
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValueBig",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 79
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "float[]"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 84
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "weightedSum",
+      "line": 91
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "weightSum",
+      "line": 92
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "weight",
+      "line": 95
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003CVector3\u003E",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 102
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValueMid",
+      "parameterTypes": [
+        "List\u003CVector3\u003E",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 107
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValueBig",
+      "parameterTypes": [
+        "List\u003CVector3\u003E",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 112
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003CVector3\u003E",
+        "Vector3",
+        "float[]"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 117
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003CVector3\u003E",
+        "Vector3",
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "weightSum",
+      "line": 125
+    },
+    {
+      "type": "Smoothing",
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003CVector3\u003E",
+        "Vector3",
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "weight",
+      "line": 128
+    },
+    {
+      "type": "Smoothing",
+      "method": "PushValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 135
+    },
+    {
+      "type": "Smoothing",
+      "method": "Average",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 144
+    },
+    {
+      "type": "Smoothing",
+      "method": "Average",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sum",
+      "line": 154
+    },
+    {
+      "type": "Smoothing",
+      "method": "Average",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "endIndex",
+      "line": 155
+    },
+    {
+      "type": "Smoothing",
+      "method": "Average",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "startIndex",
+      "line": 156
+    },
+    {
+      "type": "Smoothing",
+      "method": "Unpush",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "history",
+      "line": 168
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Smoothing",
+      "name": "Smoothing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static helper that smooths and averages fixed-length float and Vector3 history buffers with preset weighted kernels, used by Sail for blend-shape driving."
+    },
+    {
+      "target": "field",
+      "type": "Smoothing",
+      "name": "smoothingKernel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "4-tap linearly decaying weights (0.4, 0.3, 0.2, 0.1) for short-history smoothing."
+    },
+    {
+      "target": "field",
+      "type": "Smoothing",
+      "name": "smoothingKernelMid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "10-tap linearly decaying weights (10 down to 1) for medium-history smoothing."
+    },
+    {
+      "target": "field",
+      "type": "Smoothing",
+      "name": "smoothingKernelBig",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "30-tap weights (30 - i)^2 * (i \u002B 1) biasing recent samples for long-history smoothing."
+    },
+    {
+      "target": "field",
+      "type": "Smoothing",
+      "name": "decayKernel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "1000-entry ramp of 1 \u002B 0.1 * i weights for progressive decay."
+    },
+    {
+      "target": "method",
+      "type": "Smoothing",
+      "name": null,
+      "method": "FillValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "float[]"
+      ],
+      "summary": "Clears the history buffer and fills it with smoothingKernel.Length copies of value, returning value."
+    },
+    {
+      "target": "method",
+      "type": "Smoothing",
+      "name": null,
+      "method": "SmoothValue",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "float",
+        "float[]"
+      ],
+      "summary": "Prepends value, trims history to smoothingKernel.Length, and returns the kernel-normalized weighted average."
+    },
+    {
+      "target": "method",
+      "type": "Smoothing",
+      "name": null,
+      "method": "Average",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "int",
+        "int"
+      ],
+      "summary": "Averages the last take samples starting delay positions back from the tail, clamping the start to 0 and returning 0 for an empty buffer."
+    },
+    {
+      "target": "method",
+      "type": "Smoothing",
+      "name": null,
+      "method": "Unpush",
+      "parameterTypes": [
+        "List\u003Cfloat\u003E",
+        "int"
+      ],
+      "summary": "Pops up to samples entries from the tail of history, reversing a corresponding PushValue."
+    }
+  ]
+}

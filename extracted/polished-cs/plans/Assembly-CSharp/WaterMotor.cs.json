@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "WaterMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "throttle",
+      "line": 46
+    },
+    {
+      "type": "WaterMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isOutOfWater",
+      "line": 68
+    },
+    {
+      "type": "WaterMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "useSecondMedium",
+      "line": 94
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterMotor",
+      "name": "WaterMotor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a floating rigidbody with signal-scaled thrust at forcePoint and selects motor/servo audio variants from the parent FloatingMesh\u0027s WaterSensor.waterBody."
+    },
+    {
+      "target": "field",
+      "type": "WaterMotor",
+      "name": "forcePoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supplies both thrust direction (forward) and force application point (position), with magnitude growing linearly and quadratically with rigidbody speed."
+    },
+    {
+      "target": "field",
+      "type": "WaterMotor",
+      "name": "isPlayingSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether motorSound was started by this motor, preventing it from stopping audio that was already playing before activation."
+    }
+  ]
+}

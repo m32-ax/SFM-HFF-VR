@@ -1,0 +1,86 @@
+{
+  "renames": [
+    {
+      "type": "FlammableCollider",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "otherFlammable",
+      "line": 19
+    },
+    {
+      "type": "FlammableCollider",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component3",
+      "new": "extinguisher",
+      "line": 24
+    },
+    {
+      "type": "FlammableCollider",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "otherFlammable",
+      "line": 38
+    },
+    {
+      "type": "FlammableCollider",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component3",
+      "new": "extinguisher",
+      "line": 43
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FlammableCollider",
+      "name": "FlammableCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges trigger overlaps to register and unregister nearby Flame, Flammable, and FlammableExtinguisher components with the parent Flammable\u0027s heat network."
+    },
+    {
+      "target": "field",
+      "type": "FlammableCollider",
+      "name": "flammable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent Flammable whose flame, neighbor, and cooling lists are updated by this collider\u0027s trigger events."
+    },
+    {
+      "target": "method",
+      "type": "FlammableCollider",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Adds overlapping heat sources, neighboring flammables, and cooling extinguishers to the parent Flammable and registers this collider\u0027s parent on the neighbor."
+    },
+    {
+      "target": "method",
+      "type": "FlammableCollider",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Removes departing heat sources, neighboring flammables, and cooling extinguishers from the parent Flammable and unregisters this collider\u0027s parent from the neighbor."
+    }
+  ]
+}

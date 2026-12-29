@@ -1,0 +1,118 @@
+{
+  "renames": [
+    {
+      "type": "CollisionAudioEngine",
+      "method": "RebuildMap",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "dictionary",
+      "new": "surfacePairs",
+      "line": 51
+    },
+    {
+      "type": "CollisionAudioEngine",
+      "method": "RebuildMap",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nextNetId",
+      "line": 62
+    },
+    {
+      "type": "CollisionAudioEngine",
+      "method": "RebuildMap",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "dictionary2",
+      "new": "defaultPairs",
+      "line": 75
+    },
+    {
+      "type": "CollisionAudioEngine",
+      "method": "RebuildMap",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "partnerSurface",
+      "line": 76
+    },
+    {
+      "type": "CollisionAudioEngine",
+      "method": "Resolve",
+      "parameterTypes": [
+        "SurfaceType",
+        "SurfaceType"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "pairConfig",
+      "line": 124
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionAudioEngine",
+      "name": "CollisionAudioEngine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds and resolves surface-pair collision audio configs and assigns network IDs to default hit/slide configs used by CollisionAudioSensor."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioEngine",
+      "name": "runtimeConfigs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent transform for runtime-generated mirror and cloned configs; destroyed and repopulated on each RebuildMap."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioEngine",
+      "name": "configIdMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps the 8-bit netId of each default hit/slide config to its CollisionAudioHitConfig for CollisionAudioSensor.OnReceiveCollisionAudio."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioEngine",
+      "name": "soloSurface",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When not Unknown, ReportCollision plays only impacts where at least one of the two surfaces matches this surface."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioEngine",
+      "name": "minVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum relative-velocity magnitude a collision must reach before CollisionAudioSensor.ReportCollision forwards it."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioEngine",
+      "name": "minImpulse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum impulse magnitude a collision must reach before CollisionAudioSensor.ReportCollision forwards it."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioEngine",
+      "name": "hitDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base multiplier for the randomized per-sensor cooldown applied after a successfully played impact."
+    },
+    {
+      "target": "method",
+      "type": "CollisionAudioEngine",
+      "name": null,
+      "method": "RebuildMap",
+      "parameterTypes": [],
+      "summary": "Destroys generated configs, rebuilds the full surface-pair matrix, clones default configs onto missing pairs, and assigns netIds to default hit/slide configs."
+    }
+  ]
+}

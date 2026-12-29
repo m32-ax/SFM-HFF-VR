@@ -1,0 +1,81 @@
+{
+  "renames": [
+    {
+      "type": "PopulatePlayer",
+      "method": "UpdateNavigation",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "selectedSelectable",
+      "line": 61
+    },
+    {
+      "type": "PopulatePlayer",
+      "method": "EOnChatListUpdated",
+      "parameterTypes": [
+        "object",
+        "EventArgs"
+      ],
+      "kind": "parameter",
+      "old": "e",
+      "new": "eventArgs",
+      "line": 98
+    },
+    {
+      "type": "PopulatePlayer",
+      "method": "EOnChatUserUpdated",
+      "parameterTypes": [
+        "object",
+        "ChatUserEventArgs"
+      ],
+      "kind": "parameter",
+      "old": "e",
+      "new": "chatUserArgs",
+      "line": 103
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PopulatePlayer",
+      "name": "PopulatePlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders ChatManager\u0027s chat users as voice-chat slot buttons, subscribing to its list and per-user update events and keeping AutoNavigation focus valid."
+    },
+    {
+      "target": "field",
+      "type": "PopulatePlayer",
+      "name": "MaxPlayerCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of slot buttons instantiated in Awake and the upper bound of slots refreshed from ChatManager."
+    },
+    {
+      "target": "field",
+      "type": "PopulatePlayer",
+      "name": "m_bIsGridList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when a GridCellScaler is attached, which fixes AutoNavigation\u0027s group size to four slots per row."
+    },
+    {
+      "target": "method",
+      "type": "PopulatePlayer",
+      "name": null,
+      "method": "UpdateNavigation",
+      "parameterTypes": [],
+      "summary": "Uses one navigation group for up to four chat users and two for larger lobbies, then moves focus from a disabled slot to the corresponding active player button."
+    },
+    {
+      "target": "method",
+      "type": "PopulatePlayer",
+      "name": null,
+      "method": "UpdatePlayer",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Falls back to the localized MULTIPLAYER/VOICECHAT/JOINING term when the chat user\u0027s GamerTag is empty."
+    }
+  ]
+}

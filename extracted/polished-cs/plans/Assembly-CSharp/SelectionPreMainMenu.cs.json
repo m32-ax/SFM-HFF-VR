@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SelectionPreMainMenu",
+      "name": "SelectionPreMainMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu that picks the VR hand control mode (Options.handMode 1 for stationary, 0 for standing) before transitioning forward to SelectPlayersMenu."
+    },
+    {
+      "target": "field",
+      "type": "SelectionPreMainMenu",
+      "name": "stationaryActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static state flag set when the stationary option is chosen, mutually exclusive with standingActive."
+    },
+    {
+      "target": "field",
+      "type": "SelectionPreMainMenu",
+      "name": "standingActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static state flag set when the standing option is chosen, mutually exclusive with stationaryActive."
+    },
+    {
+      "target": "method",
+      "type": "SelectionPreMainMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Invalidates AutoNavigation before base focus handling so the button navigation links are rebuilt on entry."
+    },
+    {
+      "target": "method",
+      "type": "SelectionPreMainMenu",
+      "name": null,
+      "method": "StationaryClick",
+      "parameterTypes": [],
+      "summary": "Selects stationary hand mode (Options.handMode = 1) and transitions forward to SelectPlayersMenu when MenuSystem.CanInvoke permits."
+    },
+    {
+      "target": "method",
+      "type": "SelectionPreMainMenu",
+      "name": null,
+      "method": "StandingClick",
+      "parameterTypes": [],
+      "summary": "Selects standing hand mode (Options.handMode = 0) and transitions forward to SelectPlayersMenu when MenuSystem.CanInvoke permits."
+    },
+    {
+      "target": "method",
+      "type": "SelectionPreMainMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Transitions back to MainMenu when MenuSystem.CanInvoke permits; both branches of the local player count check perform the same transition."
+    }
+  ]
+}

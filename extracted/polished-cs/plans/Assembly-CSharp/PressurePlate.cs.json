@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PressurePlate",
+      "name": "PressurePlate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether a pressure plate is held down from the sensor\u0027s local Y position using hysteresis thresholds and a debounce timer."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate",
+      "name": "pressTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sensor local Y below this lower threshold presses the plate once the debounce timer reaches zero."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate",
+      "name": "releaseTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sensor local Y above this higher threshold releases the plate; keeping it above pressTreshold prevents chattering near the press point."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate",
+      "name": "holdState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown in seconds applied to the debounce timer after every press or release transition."
+    },
+    {
+      "target": "field",
+      "type": "PressurePlate",
+      "name": "timer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown that blocks further state changes until it expires, reset to holdState on each transition."
+    }
+  ]
+}

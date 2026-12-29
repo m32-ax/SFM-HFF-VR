@@ -1,0 +1,69 @@
+{
+  "renames": [
+    {
+      "type": "LightTweekBasedOnRange",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "lightSettings",
+      "line": 28
+    },
+    {
+      "type": "LightTweekBasedOnRange",
+      "method": "GetInterpolationRatio",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "segmentLength",
+      "line": 40
+    },
+    {
+      "type": "LightTweekBasedOnRange",
+      "method": "GetInterpolationRatio",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "projectedDistance",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightTweekBasedOnRange",
+      "name": "LightTweekBasedOnRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lerps each configured light\u0027s intensity between two endpoints according to where Human.Localplayer projects onto that light\u0027s position1-to-position2 segment."
+    },
+    {
+      "target": "field",
+      "type": "LightTweekBasedOnRange",
+      "name": "lights",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-light intensity endpoints and world-space segment pairs driven by the local player\u0027s position."
+    },
+    {
+      "target": "method",
+      "type": "LightTweekBasedOnRange",
+      "name": null,
+      "method": "GetInterpolationRatio",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Projects vPoint onto the vA-to-vB segment and returns the clamped 0..1 fraction used as the intensity lerp factor."
+    }
+  ]
+}

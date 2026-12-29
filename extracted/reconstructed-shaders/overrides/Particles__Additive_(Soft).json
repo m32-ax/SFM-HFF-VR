@@ -1,0 +1,10 @@
+{
+  "shaderName": "Particles/Additive (Soft)",
+  "slug": "Particles__Additive_(Soft)",
+  "guid": "55cbc83375c70bf6d44cf4e6b6517e26",
+  "assetPath": "Assets/Shader/Particles_Additive (Soft).shader",
+  "sourceSha256": "455c0bd70930d7230ca4994b16063712daf3eee102d8461a685b885b4a63d65f",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-07-37-225Z-0c469379",
+  "verifiedAt": "2026-12-25T19:09:11.910Z"
+}

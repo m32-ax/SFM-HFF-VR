@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "Dependencies",
+      "method": "Initialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "val",
+      "new": "dependency",
+      "line": 20
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Dependencies",
+      "name": "Dependencies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static registry that lazily finds and initializes MonoBehaviour IDependency singletons and resolves them through Get\u003CT\u003E() for consumers such as IGame lookups."
+    },
+    {
+      "target": "field",
+      "type": "Dependencies",
+      "name": "initializing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks types currently inside Initialize so cyclic dependency initialization throws InvalidOperationException."
+    },
+    {
+      "target": "field",
+      "type": "Dependencies",
+      "name": "initialized",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps concrete dependency types, their base types, and their implemented interfaces to the registered singleton instance."
+    },
+    {
+      "target": "method",
+      "type": "Dependencies",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [],
+      "summary": "Locates the scene MonoBehaviour of type T and invokes its IDependency.Initialize, throwing if T is already being initialized."
+    },
+    {
+      "target": "method",
+      "type": "Dependencies",
+      "name": null,
+      "method": "OnInitialized",
+      "parameterTypes": [
+        "T"
+      ],
+      "summary": "Registers dependency under every implemented interface and its entire base-type chain so Get\u003CT\u003E() can resolve it by any of those keys."
+    },
+    {
+      "target": "method",
+      "type": "Dependencies",
+      "name": null,
+      "method": "Get",
+      "parameterTypes": [],
+      "summary": "Resolves a registered dependency by T, throwing InvalidOperationException when T was never registered via OnInitialized."
+    }
+  ]
+}

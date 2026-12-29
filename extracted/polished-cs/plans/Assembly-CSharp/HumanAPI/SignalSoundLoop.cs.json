@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundLoop",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldPlay",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundLoop",
+      "name": "SignalSoundLoop",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays or stops the attached Sound2 loop based on whether the absolute input signal reaches the 0.5 activation threshold."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundLoop",
+      "name": "sound2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Looped sound effect driven by this node; falls back to the Sound2 on the same GameObject during OnEnable."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundLoop",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last applied play/stop state, preventing repeated Sound2.Play or Sound2.Stop calls while the input stays on the same side of the 0.5 threshold."
+    }
+  ]
+}

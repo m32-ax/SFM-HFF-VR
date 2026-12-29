@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControllerMenu",
+      "name": "ControllerMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR controller settings screen opened from OptionsMenu.ControlsClick that writes controller options to Options, previews haptics, and links forward to ConfigureKeysMenu."
+    },
+    {
+      "target": "field",
+      "type": "ControllerMenu",
+      "name": "layoutImages",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active button-diagram GameObject set toggled by RebindControllerImage to match Options.controllerType and Options.controllerLayout."
+    },
+    {
+      "target": "method",
+      "type": "ControllerMenu",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Picks Quest 3 diagrams when an Oculus Touch controller is connected, otherwise Valve Index diagrams, and hides platform-specific selectors."
+    },
+    {
+      "target": "method",
+      "type": "ControllerMenu",
+      "name": null,
+      "method": "ChangeLayoutImage",
+      "parameterTypes": [],
+      "summary": "Maps Options.controllerType 0-3 to Quest 2, Quest 3, Valve Index, or PS VR2 diagram sets and refreshes their visibility."
+    },
+    {
+      "target": "method",
+      "type": "ControllerMenu",
+      "name": null,
+      "method": "VibrationStrengthChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Converts the 0-10 slider value into Options.vibrationStrength (0-1) and plays a short Grab haptic preview while this slider has focus."
+    },
+    {
+      "target": "method",
+      "type": "ControllerMenu",
+      "name": null,
+      "method": "SnapModeChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Shows the vertical sensitivity slider only when snap turning is off (Options.controllerSnapMode == 0)."
+    },
+    {
+      "target": "method",
+      "type": "ControllerMenu",
+      "name": null,
+      "method": "HandModeChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Shows horizontal/vertical rotation sliders for hand mode 1 and arm-length/lean sliders for hand mode 0."
+    }
+  ]
+}

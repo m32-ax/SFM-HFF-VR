@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerWaitConnectMenu",
+      "name": "MultiplayerWaitConnectMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu shown while a client connection is in progress, hiding the game behind a blacked-out camera and letting the player cancel back to the main menu."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerWaitConnectMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Aborts the pending client join through App.CancelConnect only while the app is in a client state and menu input is enabled."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerWaitConnectMenu",
+      "name": null,
+      "method": "ApplyMenuEffects",
+      "parameterTypes": [],
+      "summary": "Calls MenuCameraEffects.FadeToBlack with a 0.001s transition duration to immediately black out the background while the connection is pending."
+    }
+  ]
+}

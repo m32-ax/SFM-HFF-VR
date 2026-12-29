@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathInvert",
+      "name": "SignalMathInvert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalFunction node that inverts the input signal to 1 - input, or to a thresholded 0/1 value when binaryOutput is enabled."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathInvert",
+      "name": "binaryOutput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects thresholded inversion (input \u003C 0.5f yields 1, otherwise 0) instead of continuous 1f - input."
+    }
+  ]
+}

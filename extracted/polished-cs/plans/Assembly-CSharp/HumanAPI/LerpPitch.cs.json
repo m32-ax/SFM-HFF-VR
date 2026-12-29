@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpPitch",
+      "name": "LerpPitch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lerps the pitch of a sibling Sound2 or AudioSource from two cent offsets using the LerpBase node input value."
+    },
+    {
+      "target": "field",
+      "type": "LerpPitch",
+      "name": "from",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Start detuning in cents (1200 cents = one octave), converted to a frequency ratio by AudioUtils.CentsToRatio."
+    },
+    {
+      "target": "field",
+      "type": "LerpPitch",
+      "name": "to",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "End detuning in cents (1200 cents = one octave), converted to a frequency ratio by AudioUtils.CentsToRatio."
+    },
+    {
+      "target": "method",
+      "type": "LerpPitch",
+      "name": null,
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Interpolates the cent offsets as frequency ratios and drives Sound2.SetPitch (rtPitch) when a Sound2 is attached, otherwise AudioSource.pitch."
+    }
+  ]
+}

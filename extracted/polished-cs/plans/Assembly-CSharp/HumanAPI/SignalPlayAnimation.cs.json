@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalPlayAnimation",
+      "name": "SignalPlayAnimation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that plays a named Animator clip on the same GameObject when its input crosses a magnitude threshold."
+    },
+    {
+      "target": "field",
+      "type": "SignalPlayAnimation",
+      "name": "isOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latched threshold state used to fire the animation only on a rising edge."
+    },
+    {
+      "target": "method",
+      "type": "SignalPlayAnimation",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Calls Animator.Play(animationName) when |input.value| rises to at least 0.5f; dropping below 0.5f re-arms the trigger."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "renames": [
+    {
+      "type": "StatsAndAchievements",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "statsStored",
+      "line": 157
+    },
+    {
+      "type": "StatsAndAchievements",
+      "method": "AddTravel",
+      "parameterTypes": [
+        "Human",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "meters",
+      "line": 387
+    },
+    {
+      "type": "StatsAndAchievements",
+      "method": "AddClimb",
+      "parameterTypes": [
+        "Human",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "meters",
+      "line": 418
+    },
+    {
+      "type": "StatsAndAchievements",
+      "method": "AddCarry",
+      "parameterTypes": [
+        "Human",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "meters",
+      "line": 445
+    },
+    {
+      "type": "StatsAndAchievements",
+      "method": "AddShip",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "meters",
+      "line": 468
+    },
+    {
+      "type": "StatsAndAchievements",
+      "method": "AddDrive",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "meters",
+      "line": 485
+    },
+    {
+      "type": "StatsAndAchievements",
+      "method": "AddDumpster",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "m",
+      "new": "meters",
+      "line": 502
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StatsAndAchievements",
+      "name": "StatsAndAchievements",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks cumulative distance and event stats, unlocks achievements through SteamUserStats, and forwards remote-player progress over NetGame."
+    },
+    {
+      "target": "field",
+      "type": "StatsAndAchievements",
+      "name": "m_bBlockClimb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set via BlockClimb, suppresses all climb-distance accumulation in AddClimb."
+    },
+    {
+      "target": "field",
+      "type": "StatsAndAchievements",
+      "name": "unlocked",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Session cache of Steam achievements unlocked so far, repopulated from SteamUserStats on UserStatsReceived."
+    },
+    {
+      "target": "method",
+      "type": "StatsAndAchievements",
+      "name": null,
+      "method": "SyncStats",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Reads from or writes all nine stats to Steam and snapshots their integer values so saves happen only at fixed distance intervals."
+    },
+    {
+      "target": "method",
+      "type": "StatsAndAchievements",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Requests Steam stats once on startup and flushes pending stats when both the received-data and store-request flags are set."
+    },
+    {
+      "target": "method",
+      "type": "StatsAndAchievements",
+      "name": null,
+      "method": "OnNotifyUnlockAchievement",
+      "parameterTypes": [
+        "Achievement",
+        "float"
+      ],
+      "summary": "Routes multiplayer achievement notifications into the matching distance or count increment, or unlocks the achievement locally."
+    },
+    {
+      "target": "method",
+      "type": "StatsAndAchievements",
+      "name": null,
+      "method": "PassLevel",
+      "parameterTypes": [
+        "string",
+        "Human"
+      ],
+      "summary": "Awards level-completion achievements, checks the Halloween PlanksNoThanks condition, and records base-level completion in GameSave."
+    }
+  ]
+}

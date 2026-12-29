@@ -1,0 +1,648 @@
+{
+  "renames": [
+    {
+      "type": "NetStream",
+      "method": "ReleaseStream",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "tierAndFlags",
+      "line": 162
+    },
+    {
+      "type": "NetStream",
+      "method": "TickPools",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "pooledCount",
+      "line": 181
+    },
+    {
+      "type": "NetStream",
+      "method": "TickPools",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "buffersToFree",
+      "line": 187
+    },
+    {
+      "type": "NetStream",
+      "method": "TickPools",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "buffersFromTier",
+      "line": 194
+    },
+    {
+      "type": "NetStream",
+      "method": "TickPools",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "streamsToFree",
+      "line": 211
+    },
+    {
+      "type": "NetStream",
+      "method": "AllocateBuffer",
+      "parameterTypes": [
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "allocatedBuffer",
+      "line": 262
+    },
+    {
+      "type": "NetStream",
+      "method": "Alloc",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "oldBuffer",
+      "line": 325
+    },
+    {
+      "type": "NetStream",
+      "method": "Alloc",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "oldTierAndFlags",
+      "line": 326
+    },
+    {
+      "type": "NetStream",
+      "method": "EnsureFitsBits",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "requiredBytes",
+      "line": 376
+    },
+    {
+      "type": "NetStream",
+      "method": "EnsureFitsBytes",
+      "parameterTypes": [
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "extraBits",
+      "line": 385
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "bitMask",
+      "line": 422
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadBool",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "bitMask",
+      "line": 438
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "byte"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "value",
+      "line": 449
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "int",
+        "ushort",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "smallLimit",
+      "line": 461
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "int",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "smallLimit",
+      "line": 476
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "int",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "mediumLimit",
+      "line": 484
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "uint",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bytesRemaining",
+      "line": 504
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "uint",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "byteMask",
+      "line": 511
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "uint",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "b2",
+      "new": "lowBits",
+      "line": 514
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "uint",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "b3",
+      "new": "highBits",
+      "line": 522
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "uint",
+        "ushort",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "smallLimit",
+      "line": 533
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "uint",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "smallLimit",
+      "line": 548
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "uint",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "mediumLimit",
+      "line": 556
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadUInt32",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bytesRemaining",
+      "line": 584
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadUInt32",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "result",
+      "line": 585
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadUInt32",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "byteBits",
+      "line": 590
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadInt32",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "value",
+      "line": 611
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadInt32",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "signBit",
+      "line": 612
+    },
+    {
+      "type": "NetStream",
+      "method": "ToArray",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "usedBytes",
+      "line": 666
+    },
+    {
+      "type": "NetStream",
+      "method": "ToArray",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "result",
+      "line": 667
+    },
+    {
+      "type": "NetStream",
+      "method": "WriteArray",
+      "parameterTypes": [
+        "byte[]",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "data",
+      "line": 691
+    },
+    {
+      "type": "NetStream",
+      "method": "WriteArray",
+      "parameterTypes": [
+        "byte[]",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "length",
+      "line": 695
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadArray",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "length",
+      "line": 704
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadArray",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "result",
+      "line": 705
+    },
+    {
+      "type": "NetStream",
+      "method": "WriteArray2",
+      "parameterTypes": [
+        "byte[]",
+        "ushort"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "data",
+      "line": 711
+    },
+    {
+      "type": "NetStream",
+      "method": "WriteArray2",
+      "parameterTypes": [
+        "byte[]",
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "length",
+      "line": 713
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadArray2",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "length",
+      "line": 723
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadArray2",
+      "parameterTypes": [
+        "ushort"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "result",
+      "line": 725
+    },
+    {
+      "type": "NetStream",
+      "method": "WriteFixedArray",
+      "parameterTypes": [
+        "byte[]",
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "array",
+      "new": "data",
+      "line": 731
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadFixedArray",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "result",
+      "line": 742
+    },
+    {
+      "type": "NetStream",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "smallDynamicId",
+      "line": 772
+    },
+    {
+      "type": "NetStream",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "largeDynamicId",
+      "line": 776
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadNetId",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "netId",
+      "line": 822
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadString",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "bytes",
+      "line": 861
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "value",
+      "line": 865
+    },
+    {
+      "type": "NetStream",
+      "method": "Write",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "bytes",
+      "line": 867
+    },
+    {
+      "type": "NetStream",
+      "method": "WriteStream",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "streamSize",
+      "line": 880
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadStream",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "streamSize",
+      "line": 913
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadStream",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "substreamOffsetBits",
+      "line": 945
+    },
+    {
+      "type": "NetStream",
+      "method": "ReadStream",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "substreamOffsetBits",
+      "line": 960
+    },
+    {
+      "type": "NetStream",
+      "method": "GetCRC",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "hashBytes",
+      "line": 972
+    },
+    {
+      "type": "NetStream",
+      "method": "GetCRC",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "hexHash",
+      "line": 977
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetStream",
+      "name": "NetStream",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit-packed, reference-counted network message buffer used by NetGame, NetScope, and NetTransportSteam with pooled NetStream instances and tiered byte[] backing arrays."
+    },
+    {
+      "target": "field",
+      "type": "NetStream",
+      "name": "bufferPoolMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Low-water mark of bufferPoolTotal since the last TickPools; bufferPoolMin2 and bufferPoolMin3 retain the two preceding frames\u0027 values."
+    },
+    {
+      "target": "field",
+      "type": "NetStream",
+      "name": "bufferRefCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference counts byte[] buffers shared between NetStream views and transport-owned packet data so ReleaseBuffer only pools the final owner\u0027s array."
+    },
+    {
+      "target": "field",
+      "type": "NetStream",
+      "name": "dynamicIds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial queue of scope IDs 8..287 dispensed by GetDynamicScopeId; returned IDs of 32 or greater are recycled via bigDynamicIds."
+    },
+    {
+      "target": "method",
+      "type": "NetStream",
+      "name": null,
+      "method": "TickPools",
+      "parameterTypes": [],
+      "summary": "Called from NetGame.PostUpdate each frame to trim idle pooled buffers and streams once the low-water mark exceeds 1000 for five consecutive ticks or 5000 immediately."
+    },
+    {
+      "target": "method",
+      "type": "NetStream",
+      "name": null,
+      "method": "WriteStream",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes a (4, 14, 22)-bit tiered byte length followed by the payload, or zero length for a null stream."
+    },
+    {
+      "target": "method",
+      "type": "NetStream",
+      "name": null,
+      "method": "ReadStream",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Reads a length-prefixed substream either as an independent buffer copy or as an offset view sharing this stream\u0027s backing array."
+    },
+    {
+      "target": "method",
+      "type": "NetStream",
+      "name": null,
+      "method": "GetCRC",
+      "parameterTypes": [],
+      "summary": "Clears unused trailing bits in the current byte and returns the uppercase hexadecimal MD5 hash of the used buffer bytes."
+    }
+  ]
+}

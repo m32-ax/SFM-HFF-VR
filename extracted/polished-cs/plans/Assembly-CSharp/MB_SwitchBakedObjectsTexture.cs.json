@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "MB_SwitchBakedObjectsTexture",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "materialIndex",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_SwitchBakedObjectsTexture",
+      "name": "MB_SwitchBakedObjectsTexture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo MonoBehaviour that bakes combined meshes on Start and, on Space, switches one renderer\u0027s material and refreshes its baked UVs via MB3_MeshBaker."
+    },
+    {
+      "target": "method",
+      "type": "MB_SwitchBakedObjectsTexture",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Cycles targetRenderer.sharedMaterial through materials on Space and calls MB3_MeshBaker.UpdateGameObjects with only updateUV enabled to reapply the shared Texture Bake Result."
+    }
+  ]
+}

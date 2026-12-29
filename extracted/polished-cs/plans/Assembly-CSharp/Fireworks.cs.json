@@ -1,0 +1,71 @@
+{
+  "renames": [
+    {
+      "type": "Fireworks",
+      "method": "OnPreFixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "projectileIndex",
+      "line": 94
+    },
+    {
+      "type": "Fireworks",
+      "method": "SyncWeapons",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "targetWeaponCount",
+      "line": 106
+    },
+    {
+      "type": "Fireworks",
+      "method": "SyncWeapons",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "rightExtendTarget",
+      "line": 131
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Fireworks",
+      "name": "Fireworks",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetScope that pools FireworksProjectile objects and mounts one FireworksWeapon per human while lobby weapons are enabled."
+    },
+    {
+      "target": "field",
+      "type": "Fireworks",
+      "name": "enableWeapons",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by GiftProgress from the unlocked \u0022Guns\u0022 prize and the lobbyGuns toggle to control FireworksWeapon spawning."
+    },
+    {
+      "target": "method",
+      "type": "Fireworks",
+      "name": null,
+      "method": "OnPreFixedUpdate",
+      "parameterTypes": [],
+      "summary": "Host-only NetGame.preUpdate hook that recycles inactive projectiles before driving weapon placement and firing."
+    },
+    {
+      "target": "method",
+      "type": "Fireworks",
+      "name": null,
+      "method": "SyncWeapons",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Reconciles the weapon list with Human.all.Count, and when fire is true overrides rightExtend for the launcher pose and shoots on demand."
+    }
+  ]
+}

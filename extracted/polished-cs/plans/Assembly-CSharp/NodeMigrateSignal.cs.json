@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeMigrateSignal",
+      "name": "NodeMigrateSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges a SignalBase into the HumanAPI node graph by mirroring input.value and input.onValueChanged into the value NodeOutput."
+    }
+  ]
+}

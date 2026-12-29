@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LimitVelocity",
+      "name": "LimitVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clamps the attached Rigidbody\u0027s velocity magnitude to maxSpeed every frame and disables itself in Start if no Rigidbody is present."
+    },
+    {
+      "target": "field",
+      "type": "LimitVelocity",
+      "name": "maxSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on Rigidbody velocity magnitude in Unity units per second before Vector3.ClampMagnitude is applied."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathAbs",
+      "name": "SignalMathAbs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalFunction math node that publishes Mathf.Abs(input.value) to output on Awake and every Process call, listed under the Human/Signals/Math menu."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GiftBase",
+      "name": "GiftBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base for grabbable Christmas gifts (Gift, BigGift) that attributes a grab to a player\u0027s Steam ID so GiftHole can report delivery through GiftService."
+    },
+    {
+      "target": "field",
+      "type": "GiftBase",
+      "name": "giftId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Network scene ID assigned by Gift.StartNetwork and sent as the gift identifier to the delivery API."
+    },
+    {
+      "target": "field",
+      "type": "GiftBase",
+      "name": "userId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-serialized Steam ID of the grabbing player, populated only on the server and consumed by GiftHole when the gift enters the chute."
+    },
+    {
+      "target": "method",
+      "type": "GiftBase",
+      "name": null,
+      "method": "OnGrab",
+      "parameterTypes": [],
+      "summary": "On the server, resolves the grabbing Human via GrabManager and stores its host Steam ID in userId for delivery attribution."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OtherCollisionSensor",
+      "name": "OtherCollisionSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives its NodeOutput to 1 on collision enter/stay and 0 on exit, exposing collider contact state to the HumanAPI node graph."
+    }
+  ]
+}

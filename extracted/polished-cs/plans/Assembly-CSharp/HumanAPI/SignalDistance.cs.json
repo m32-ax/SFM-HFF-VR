@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalDistance",
+      "name": "SignalDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes the world-space distance between two assigned transforms through its distance NodeOutput every Update."
+    },
+    {
+      "target": "field",
+      "type": "SignalDistance",
+      "name": "distance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Output socket collected by Node reflection; SetValue only raises onValueChanged when the computed magnitude changes."
+    }
+  ]
+}

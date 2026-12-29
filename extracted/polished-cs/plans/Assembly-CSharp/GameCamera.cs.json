@@ -1,0 +1,75 @@
+{
+  "renames": [
+    {
+      "type": "GameCamera",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "culledLayerIndex",
+      "line": 60
+    },
+    {
+      "type": "GameCamera",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "cullDistance",
+      "line": 61
+    },
+    {
+      "type": "GameCamera",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "layerCullDistances",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameCamera",
+      "name": "GameCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR in-game camera wrapper whose fade cube, progress/error overlays, and post-process layer are driven by CameraFadeoutController, HumanVRController, and NameTag callbacks."
+    },
+    {
+      "target": "method",
+      "type": "GameCamera",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Disables post-processing, forces forward rendering, and culls layer 24 beyond 90 units before syncing the fade state."
+    },
+    {
+      "target": "method",
+      "type": "GameCamera",
+      "name": null,
+      "method": "InitCameraFade",
+      "parameterTypes": [],
+      "summary": "Applies CameraFadeoutController.Instance.currentAlpha to the fade cube and shows the localized loading overlay while a level load or scene switch is fading."
+    },
+    {
+      "target": "method",
+      "type": "GameCamera",
+      "name": null,
+      "method": "NameTagCallback",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Disables antialiasing while name-tag renderers are visible and restores the previous post-process antialiasing mode afterward."
+    },
+    {
+      "target": "method",
+      "type": "GameCamera",
+      "name": null,
+      "method": "ShowErrorMessage",
+      "parameterTypes": [],
+      "summary": "Shows the localized ALREADYJOINED error overlay and automatically hides it after 4 seconds, cancelling any prior hide timer."
+    }
+  ]
+}

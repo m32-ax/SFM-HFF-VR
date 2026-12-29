@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShrinkColliderOnImpact",
+      "name": "ShrinkColliderOnImpact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Restores the attached BoxCollider from a shrunk scale back to its original size at a fixed rate during FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "ShrinkColliderOnImpact",
+      "name": "size",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Original BoxCollider.size cached in OnEnable as the reference size for scale restoration."
+    },
+    {
+      "target": "field",
+      "type": "ShrinkColliderOnImpact",
+      "name": "scale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier on the cached collider size, moved back toward 1f by 0.01f each FixedUpdate step."
+    }
+  ]
+}

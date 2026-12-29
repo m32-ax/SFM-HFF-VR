@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "HingeMotorOnSignal",
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "targetVelocity",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HingeMotorOnSignal",
+      "name": "HingeMotorOnSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the attached HingeJoint motor from SignalTweenBase.OnValueChanged, scaling the incoming signal by speedOn and turning the motor off when the resulting target velocity is zero."
+    },
+    {
+      "target": "field",
+      "type": "HingeMotorOnSignal",
+      "name": "speedOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier applied to the signal value to produce the hinge motor\u0027s target angular velocity in degrees per second."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# External non-UPM / patched embedded Unity plugins (./vendor/unity-plugins/fetch.sh).
+unityPlugins:
+  plugins:
+    - name: com.unity.xr.interaction.toolkit
+      version: "2.3.2"
+      source: https://packages.unity.com/com.unity.xr.interaction.toolkit/-/com.unity.xr.interaction.toolkit-2.3.2.tgz
+      archives:
+        - url: https://packages.unity.com/com.unity.xr.interaction.toolkit/-/com.unity.xr.interaction.toolkit-2.3.2.tgz
+          sha256: "5d93489f2eea7f3da292727af4e5e2fbe6571efd50c29bc056567e66cb2b4714"
+          extract:
+            - from: package/Runtime
+              to: Runtime
+            - from: package/Runtime.meta
+              to: Runtime.meta
+            - from: package/Editor
+              to: Editor
+            - from: package/Editor.meta
+              to: Editor.meta
+            - from: package/package.json
+              to: package.json
+            - from: package/package.json.meta
+              to: package.json.meta
+            - from: package/LICENSE.md
+              to: LICENSE.md
+            - from: package/LICENSE.md.meta
+              to: LICENSE.md.meta
+            - from: package/Third Party Notices.md
+              to: Third Party Notices.md
+            - from: package/Third Party Notices.md.meta
+              to: Third Party Notices.md.meta
+      patches:
+        - vendor/unity-plugins/patches/xri-2.3.2-reticle-instance.patch
+        - vendor/unity-plugins/patches/xri-2.3.2-serialize-xr-origin.patch
+    - name: xri-tunneling-vignette
+      version: "2.3.2"
+      source: https://packages.unity.com/com.unity.xr.interaction.toolkit/-/com.unity.xr.interaction.toolkit-2.3.2.tgz
+      archives:
+        - url: https://packages.unity.com/com.unity.xr.interaction.toolkit/-/com.unity.xr.interaction.toolkit-2.3.2.tgz
+          sha256: "5d93489f2eea7f3da292727af4e5e2fbe6571efd50c29bc056567e66cb2b4714"
+          extract:
+            - from: package/Samples~/Tunneling Vignette/TunnelingVignette.shader
+              to: TunnelingVignette.shader

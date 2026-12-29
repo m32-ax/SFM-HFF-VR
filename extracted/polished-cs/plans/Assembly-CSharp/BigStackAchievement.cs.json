@@ -1,0 +1,36 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BigStackAchievement",
+      "name": "BigStackAchievement",
+      "summary": "Unlocks Achievement.ACH_CARRY_BIG_STACK when the combined horizontal bounds of its tracked box colliders fit within limit."
+    },
+    {
+      "target": "field",
+      "type": "BigStackAchievement",
+      "name": "boxes",
+      "summary": "Colliders whose world-space bounds are encapsulated each frame to measure the carried stack footprint."
+    },
+    {
+      "target": "field",
+      "type": "BigStackAchievement",
+      "name": "limit",
+      "summary": "Maximum allowed width and depth (in world units) of the encapsulated stack bounds."
+    },
+    {
+      "target": "field",
+      "type": "BigStackAchievement",
+      "name": "currentlyStacked",
+      "summary": "Edge-trigger guard so the achievement is unlocked only on the frame the stack enters the compact state."
+    },
+    {
+      "target": "method",
+      "type": "BigStackAchievement",
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Recomputes the stack's XZ bounding box each frame and calls StatsAndAchievements.UnlockAchievement on the transition into the compact state."
+    }
+  ]
+}

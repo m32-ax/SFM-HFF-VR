@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SafeForces",
+      "name": "SafeForces",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody extension methods that reject NaN components and excessive vector magnitudes before applying physics impulses."
+    },
+    {
+      "target": "method",
+      "type": "SafeForces",
+      "name": null,
+      "method": "SafeAddForce",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "ForceMode"
+      ],
+      "summary": "Applies the force only when all components are non-NaN and its squared magnitude does not exceed 2.5E\u002B11f."
+    },
+    {
+      "target": "method",
+      "type": "SafeForces",
+      "name": null,
+      "method": "SafeAddForceAtPosition",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3",
+        "ForceMode"
+      ],
+      "summary": "Applies the force only when the force and position pass the NaN check and squared-magnitude limit of 2.5E\u002B11f."
+    },
+    {
+      "target": "method",
+      "type": "SafeForces",
+      "name": null,
+      "method": "SafeAddTorque",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "ForceMode"
+      ],
+      "summary": "Applies the torque only when all components are non-NaN and its squared magnitude does not exceed 1E\u002B10f."
+    }
+  ]
+}

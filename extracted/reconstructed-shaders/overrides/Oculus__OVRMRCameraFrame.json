@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/OVRMRCameraFrame",
+  "slug": "Oculus__OVRMRCameraFrame",
+  "guid": "e8fb80800d99981697e2c93a1112bbcb",
+  "assetPath": "Assets/Resources/ovrmrcameraframe.shader",
+  "sourceSha256": "86ca4f92bf71ef1bc9d9ca4e47ffcdbb47a33100538bb7cdb21eba0c30c3d47d",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:53:02.265Z"
+}

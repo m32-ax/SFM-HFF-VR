@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Knockout",
+      "name": "Knockout",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Turns collisions with a CollisionSensor into knockdown hits on its owning Human, unless the human is holding this object."
+    },
+    {
+      "target": "method",
+      "type": "Knockout",
+      "name": null,
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Passes the negated contact impulse divided by the colliding rigidbody mass and scaled by CollisionSensor.knockdown to Human.ReceiveHit, skipping objects already grabbed by that human."
+    }
+  ]
+}

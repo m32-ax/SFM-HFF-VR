@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BendTutorial",
+      "name": "BendTutorial",
+      "summary": "Tutorial block that succeeds when the player has bent any Bendable under bendableParent while inside its trigger."
+    },
+    {
+      "target": "field",
+      "type": "BendTutorial",
+      "name": "bendableParent",
+      "summary": "Root whose child Bendable components are cached on enable and polled via Bendable.isBent."
+    },
+    {
+      "target": "method",
+      "type": "BendTutorial",
+      "method": "CheckInstantSuccess",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Returns true if the player is inside the trigger and a cached Bendable is already bent, prompting TutorialBlock.Update to call OnSucceed."
+    },
+    {
+      "target": "method",
+      "type": "BendTutorial",
+      "method": "IsPlayerActivityMakingSense",
+      "parameterTypes": [],
+      "summary": "Always false so TutorialBlock relies on instant bend detection or the nonsense timer rather than a meaningful-activity timer."
+    }
+  ]
+}

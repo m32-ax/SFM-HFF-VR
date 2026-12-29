@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Sfm.FlatBridge.Preloader</AssemblyName>
+    <RootNamespace>Sfm.FlatBridge.Preloader</RootNamespace>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <IsPublishable>false</IsPublishable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="$(GameRefsPackageId)"
+                      Version="$(GameRefsPackageVersion)"
+                      PrivateAssets="all"
+                      Condition="'$(GameRefsPackageId)' != '' And '$(GameRefsPackageVersion)' != ''" />
+  </ItemGroup>
+
+</Project>

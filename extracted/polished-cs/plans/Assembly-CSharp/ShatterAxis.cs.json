@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShatterAxis",
+      "name": "ShatterAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the local thickness (extrusion) axis for 2D Voronoi projection in VoronoiShatter and VoronoiTriangulate."
+    }
+  ]
+}

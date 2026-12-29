@@ -1,0 +1,67 @@
+{
+  "renames": [
+    {
+      "type": "DebugMenu",
+      "method": "OnSceneLoaded",
+      "parameterTypes": [
+        "Scene",
+        "LoadSceneMode"
+      ],
+      "kind": "parameter",
+      "old": "arg0",
+      "new": "loadedScene",
+      "line": 72
+    },
+    {
+      "type": "DebugMenu",
+      "method": "OnSceneLoaded",
+      "parameterTypes": [
+        "Scene",
+        "LoadSceneMode"
+      ],
+      "kind": "parameter",
+      "old": "arg1",
+      "new": "loadSceneMode",
+      "line": 72
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DebugMenu",
+      "name": "DebugMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug HUD controller that syncs a selectable checkpoint index with Game and exposes shell and cheat toggles for debug UI buttons."
+    },
+    {
+      "target": "field",
+      "type": "DebugMenu",
+      "name": "currentDebugCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clamped to [0, Game.currentLevel.checkpoints.Count()] by CurrentDebugCheckpoint, which also updates currentCheckpointText."
+    },
+    {
+      "target": "method",
+      "type": "DebugMenu",
+      "name": null,
+      "method": "OnSceneLoaded",
+      "parameterTypes": [
+        "Scene",
+        "LoadSceneMode"
+      ],
+      "summary": "Resynchronizes the displayed checkpoint with Game.instance.currentCheckpointNumber whenever a scene finishes loading."
+    },
+    {
+      "target": "method",
+      "type": "DebugMenu",
+      "name": null,
+      "method": "GoToCheckpoint",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Clamps the requested checkpoint through CurrentDebugCheckpoint and restarts Game at that checkpoint with sub-objective 0."
+    }
+  ]
+}

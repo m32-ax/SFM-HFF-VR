@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CGShift",
+      "name": "CGShift",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shifts a lever body\u0027s Rigidbody centre of mass and inertia tensor at runtime, and restores the captured defaults via ResetCG when BreakOnSignal or HumanAPI.BreakableLever breaks the joint."
+    },
+    {
+      "target": "field",
+      "type": "CGShift",
+      "name": "offset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space centre-of-mass offset converted into localOffset in OnEnable when localOffset is unset; drawn directly in the edit-mode gizmo preview."
+    },
+    {
+      "target": "field",
+      "type": "CGShift",
+      "name": "inertiaMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Component-wise multiplier applied to originalInertia when enabling the shift or restoring it on a checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "CGShift",
+      "name": "originalCG",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Centre of mass recorded in Awake so ResetCG can undo the shift when the joint breaks."
+    },
+    {
+      "target": "field",
+      "type": "CGShift",
+      "name": "originalInertia",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inertia tensor recorded in Awake and scaled by inertiaMultiplier whenever the shifted centre of mass is applied."
+    },
+    {
+      "target": "field",
+      "type": "CGShift",
+      "name": "SeenString1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot guard paired with SeenString2 and SeenString3 so each OnDrawGizmosSelected debug branch reports only once via showdebug."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FryMeToTheMoonAchievement",
+      "name": "FryMeToTheMoonAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlocks ACH_HALLOWEEN_FRY_ME_TO_THE_MOON via StatsAndAchievements when GrabManager reports that the checked GameObject is grabbed."
+    }
+  ]
+}

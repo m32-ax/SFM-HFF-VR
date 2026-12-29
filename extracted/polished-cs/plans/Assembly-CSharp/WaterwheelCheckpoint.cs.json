@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterwheelCheckpoint",
+      "name": "WaterwheelCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint that only activates after the waterwheel dam log is broken, and shatters that log when respawning here."
+    },
+    {
+      "target": "field",
+      "type": "WaterwheelCheckpoint",
+      "name": "damLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Breakable whose broken NodeOutput above 0.5 gates activation; LoadHere forces it to shatter."
+    },
+    {
+      "target": "field",
+      "type": "WaterwheelCheckpoint",
+      "name": "fenceSupport",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fence support transform nudged 0.5 units along world -Z when this checkpoint is loaded."
+    },
+    {
+      "target": "method",
+      "type": "WaterwheelCheckpoint",
+      "name": null,
+      "method": "BreakFence",
+      "parameterTypes": [],
+      "summary": "Delays one frame, shatters the dam log, then drives fenceSupport 0.5 units along world -Z to clear the fence."
+    }
+  ]
+}

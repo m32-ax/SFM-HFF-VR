@@ -1,0 +1,58 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MagneticCrane",
+      "name": "MagneticCrane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that grabs a colliding MagneticCraneTarget with a FixedJoint while the activateMagnet input is active, and releases it on deactivation or checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "MagneticCrane",
+      "name": "magnetActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when |activateMagnet.value| reaches the 0.5f activation threshold."
+    },
+    {
+      "target": "field",
+      "type": "MagneticCrane",
+      "name": "fixJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "FixedJoint binding the currently held target\u0027s Rigidbody to this crane\u0027s Rigidbody, or null when nothing is held."
+    },
+    {
+      "target": "method",
+      "type": "MagneticCrane",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Updates magnetActive from the input socket and destroys the attachment joint when the magnet is released."
+    },
+    {
+      "target": "method",
+      "type": "MagneticCrane",
+      "name": null,
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "On first contact with a MagneticCraneTarget while the magnet is active, makes its Rigidbody non-kinematic and attaches it via a FixedJoint."
+    },
+    {
+      "target": "method",
+      "type": "MagneticCrane",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset implementation that drops any held target by destroying the attachment joint."
+    }
+  ]
+}

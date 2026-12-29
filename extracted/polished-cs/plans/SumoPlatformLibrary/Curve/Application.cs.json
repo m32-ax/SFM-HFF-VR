@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Application",
+      "name": "Application",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static compatibility facade forwarding level-load requests to Curve.Loader.Load, which starts a coroutine-based SceneManager load on the SumoPlatformLib component."
+    },
+    {
+      "target": "method",
+      "type": "Application",
+      "name": null,
+      "method": "LoadLevelAdditiveAsync",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Delegates to LoadLevelAdditive; progress is tracked through Loader.AsyncLoader rather than a returned coroutine."
+    },
+    {
+      "target": "method",
+      "type": "Application",
+      "name": null,
+      "method": "LoadLevelAync",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Misspelled legacy alias that delegates to LoadLevel, so callers still receive the synchronous single-scene load path."
+    }
+  ]
+}

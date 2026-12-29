@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Sfm.FlatBridge.Flat</AssemblyName>
+    <RootNamespace>Sfm.FlatBridge.Flat</RootNamespace>
+    <IsFlatBepInExTarget>true</IsFlatBepInExTarget>
+  </PropertyGroup>
+
+  <Import Project="$(_SfmModsSrcDir)/Build/FlatBepInEx.Plugin.targets" />
+
+</Project>

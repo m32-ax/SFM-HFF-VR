@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "NavalCaveLightChanger",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "t",
+      "new": "blendWeight",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalCaveLightChanger",
+      "name": "NavalCaveLightChanger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Blends RenderSettings.ambientLight toward targetColor as Human.Localplayer approaches inside inDirection\u0027s 90-degree cone, and restores the original ambient light on ResetState."
+    },
+    {
+      "target": "field",
+      "type": "NavalCaveLightChanger",
+      "name": "inDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forward axis of a 90-degree cone that gates whether the local player\u0027s position influences ambient light."
+    },
+    {
+      "target": "field",
+      "type": "NavalCaveLightChanger",
+      "name": "transition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Curve mapping normalized player distance into the Color.Lerp blend weight between originalColor and targetColor."
+    },
+    {
+      "target": "field",
+      "type": "NavalCaveLightChanger",
+      "name": "transitionDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance at which the blend reaches full targetColor; blending is skipped once the player is farther than this plus 1f."
+    },
+    {
+      "target": "field",
+      "type": "NavalCaveLightChanger",
+      "name": "originalColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RenderSettings.ambientLight captured at Start and reapplied when the checkpoint reset state is invoked."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StopRigidBodyDrift",
+      "name": "StopRigidBodyDrift",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity MonoBehaviour that counters rigidbody drift by forcing the center of mass to the origin and the inertia tensor rotation to identity on every physics step."
+    },
+    {
+      "target": "method",
+      "type": "StopRigidBodyDrift",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Repeatedly resets Rigidbody.centerOfMass and Rigidbody.inertiaTensorRotation each FixedUpdate so Unity\u0027s automatic inertia recalculation cannot accumulate rotational drift."
+    }
+  ]
+}

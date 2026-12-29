@@ -1,0 +1,121 @@
+{
+  "renames": [
+    {
+      "type": "PowerSocket",
+      "method": "Scan",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bestScore",
+      "line": 59
+    },
+    {
+      "type": "PowerSocket",
+      "method": "Scan",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "candidateScore",
+      "line": 63
+    },
+    {
+      "type": "PowerSocket",
+      "method": "Align",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "alignWeight",
+      "line": 85
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PowerSocket",
+      "name": "PowerSocket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CircuitConnector that PowerPlug scans for cable attachment and uses for spring-based snap alignment."
+    },
+    {
+      "target": "field",
+      "type": "PowerSocket",
+      "name": "power",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent applied to normalized proximity falloff to sharpen the preference for closer sockets during Scan and Align."
+    },
+    {
+      "target": "field",
+      "type": "PowerSocket",
+      "name": "springAlign",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotational spring strength passed to HumanMotion2.AlignToVector to align a plug with this socket\u0027s forward axis."
+    },
+    {
+      "target": "field",
+      "type": "PowerSocket",
+      "name": "springSnap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Linear spring strength scaling the AddForceAtPosition pull applied by Align while a plug is within radius."
+    },
+    {
+      "target": "field",
+      "type": "PowerSocket",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registry of enabled sockets maintained in OnEnable/OnDisable and searched by Scan and FindById."
+    },
+    {
+      "target": "field",
+      "type": "PowerSocket",
+      "name": "sceneId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity scene identifier serialized in PowerPlug network state and resolved with FindById on clients."
+    },
+    {
+      "target": "method",
+      "type": "PowerSocket",
+      "name": null,
+      "method": "FindById",
+      "parameterTypes": [
+        "UInt32"
+      ],
+      "summary": "Resolves a live socket from the NetIdentity sceneId sent in PowerPlug\u0027s replicated connection state."
+    },
+    {
+      "target": "method",
+      "type": "PowerSocket",
+      "name": null,
+      "method": "Scan",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns the in-range socket with the highest power-weighted proximity score, or null if none is within its radius."
+    },
+    {
+      "target": "method",
+      "type": "PowerSocket",
+      "name": null,
+      "method": "Align",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Applies a proximity-weighted snap force at pos and aligns body\u0027s direction to this socket\u0027s forward via HumanMotion2."
+    }
+  ]
+}

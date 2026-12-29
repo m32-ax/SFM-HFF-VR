@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalAddImpulse",
+      "name": "SignalAddImpulse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot HumanAPI node that applies a configured impulse force and torque to a Rigidbody when its input signal rises above 0.5."
+    },
+    {
+      "target": "field",
+      "type": "SignalAddImpulse",
+      "name": "applyImpulseToChildren",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the impulse is distributed to every Rigidbody under transform instead of the single body field."
+    },
+    {
+      "target": "field",
+      "type": "SignalAddImpulse",
+      "name": "appliedImpulse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latches the impulse so later Process calls ignore sustained or repeated input above the 0.5 threshold."
+    },
+    {
+      "target": "method",
+      "type": "SignalAddImpulse",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "On the first input value above 0.5, applies force and torque with ForceMode.Impulse to body or all child Rigidbodies and latches."
+    }
+  ]
+}

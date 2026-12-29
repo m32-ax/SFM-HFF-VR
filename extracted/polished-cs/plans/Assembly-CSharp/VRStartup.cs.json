@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRStartup",
+      "name": "VRStartup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Configures the VR splash camera and world-space startup canvases, and is destroyed by NetPlayer.SpawnPlayer once a player spawns."
+    },
+    {
+      "target": "field",
+      "type": "VRStartup",
+      "name": "Instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton reference checked by NetPlayer.SpawnPlayer to destroy the startup scene object before spawning a player."
+    },
+    {
+      "target": "method",
+      "type": "VRStartup",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Disables the flat cameras, positions the XR camera 2000 units before the startup canvas, and binds both canvases to the XR camera in world space."
+    },
+    {
+      "target": "field",
+      "type": "VRStartup",
+      "name": "spinnerCanvas",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loading spinner canvas assigned sorting order 1 so it draws above startupCanvas."
+    }
+  ]
+}

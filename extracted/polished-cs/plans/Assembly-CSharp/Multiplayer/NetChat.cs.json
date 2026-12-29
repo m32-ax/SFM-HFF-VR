@@ -1,0 +1,150 @@
+{
+  "renames": [
+    {
+      "type": "NetChat",
+      "method": "GetClient",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "parts",
+      "line": 120
+    },
+    {
+      "type": "NetChat",
+      "method": "GetClient",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "arg",
+      "new": "noPlayerMessage",
+      "line": 137
+    },
+    {
+      "type": "NetChat",
+      "method": "OnList",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "clientNumber",
+      "line": 150
+    },
+    {
+      "type": "NetChat",
+      "method": "OnMute",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "mutedText",
+      "line": 183
+    },
+    {
+      "type": "NetChat",
+      "method": "OnMute",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "unmutedText",
+      "line": 189
+    },
+    {
+      "type": "NetChat",
+      "method": "Print",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "str",
+      "new": "message",
+      "line": 294
+    },
+    {
+      "type": "NetChat",
+      "method": "CropContents",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "lines",
+      "line": 316
+    },
+    {
+      "type": "NetChat",
+      "method": "CropContents",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "firstNewlineIndex",
+      "line": 334
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetChat",
+      "name": "NetChat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders multiplayer chat messages and owns the CommandRegistry instances through which NetGame registers and dispatches the \u0027list\u0027, \u0027mute\u0027, and \u0027kick\u0027 commands."
+    },
+    {
+      "target": "field",
+      "type": "NetChat",
+      "name": "colors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-client name colors indexed by clientId % colors.Length for chat messages delivered by NetGame."
+    },
+    {
+      "target": "method",
+      "type": "NetChat",
+      "name": null,
+      "method": "GetClient",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a 1-based index from the \u0027list\u0027 command to a NetHost (1 is the server, 2\u002B index NetGame.readyclients), printing the error and list on failure."
+    },
+    {
+      "target": "method",
+      "type": "NetChat",
+      "name": null,
+      "method": "OnList",
+      "parameterTypes": [],
+      "summary": "Prints the 1-based index, name, and mute status of the server followed by NetGame.readyclients, matching the numbering GetClient parses."
+    },
+    {
+      "target": "method",
+      "type": "NetChat",
+      "name": null,
+      "method": "OnMute",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Toggles NetHost.mute for a numbered client, rejecting attempts to mute the local player."
+    },
+    {
+      "target": "method",
+      "type": "NetChat",
+      "name": null,
+      "method": "Print",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Appends a line to the static chat buffer after expanding \u0027\u003C#RRGGBB\u003E\u0027 tags into color elements, then trims overflow and resets the dismiss timer to 3 seconds."
+    },
+    {
+      "target": "method",
+      "type": "NetChat",
+      "name": null,
+      "method": "CropContents",
+      "parameterTypes": [],
+      "summary": "Trims the oldest lines from the static chat buffer until the Text fits its rectTransform height according to cachedTextGeneratorForLayout."
+    }
+  ]
+}

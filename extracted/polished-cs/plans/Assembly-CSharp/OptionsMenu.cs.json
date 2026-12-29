@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OptionsMenu",
+      "name": "OptionsMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Options hub reached from MainMenu or the pause menus that forwards to the audio, video, comfort, controls, and language submenus."
+    },
+    {
+      "target": "field",
+      "type": "OptionsMenu",
+      "name": "returnToPause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set to true by PauseMenu and MultiplayerPauseMenu before opening this menu so BackClick returns to the pause menu rather than MainMenu."
+    },
+    {
+      "target": "method",
+      "type": "OptionsMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the hardcoded \u0027MenuPanel/Buttons/VideoButton\u0027 entry when the options panel gains focus."
+    }
+  ]
+}

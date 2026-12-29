@@ -1,0 +1,204 @@
+{
+  "renames": [
+    {
+      "type": "CollisionAudioHitConfig",
+      "method": "Play",
+      "parameterTypes": [
+        "CollisionAudioSensor",
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedImpulse",
+      "line": 34
+    },
+    {
+      "type": "CollisionAudioHitConfig",
+      "method": "Play",
+      "parameterTypes": [
+        "CollisionAudioSensor",
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalizedVelocity",
+      "line": 35
+    },
+    {
+      "type": "CollisionAudioHitConfig",
+      "method": "Play",
+      "parameterTypes": [
+        "CollisionAudioSensor",
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "emit",
+      "line": 46
+    },
+    {
+      "type": "CollisionAudioHitConfig",
+      "method": "PlayWithKnownEmit",
+      "parameterTypes": [
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceAttenuation",
+      "line": 66
+    },
+    {
+      "type": "CollisionAudioHitConfig",
+      "method": "PlayWithKnownEmit",
+      "parameterTypes": [
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "compressionThreshold",
+      "line": 67
+    },
+    {
+      "type": "CollisionAudioHitConfig",
+      "method": "PlayWithKnownEmit",
+      "parameterTypes": [
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "compressionGain",
+      "line": 68
+    },
+    {
+      "type": "CollisionAudioHitConfig",
+      "method": "PlayWithKnownEmit",
+      "parameterTypes": [
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "emitDB",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionAudioHitConfig",
+      "name": "CollisionAudioHitConfig",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable hit/slide audio tuning for a surface pair owned by CollisionAudioSurfSurfConfig and indexed by netId for network playback."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioHitConfig",
+      "name": "compTresholdDB",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emit level in dB above which compressionGain is reduced, scaled by distance attenuation."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioHitConfig",
+      "name": "impulseComp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor softening the normalized impulse above CollisionAudioEngine.unitImpulse (100f)."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioHitConfig",
+      "name": "velocityComp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor softening the normalized velocity above CollisionAudioEngine.unitVelocity (5f)."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioHitConfig",
+      "name": "pitch0velocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower velocity bound of the range mapped from pitch0 to pitch1."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioHitConfig",
+      "name": "pitch1velocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper velocity bound of the range mapped from pitch0 to pitch1."
+    },
+    {
+      "target": "method",
+      "type": "CollisionAudioHitConfig",
+      "name": null,
+      "method": "Play",
+      "parameterTypes": [
+        "CollisionAudioSensor",
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Normalizes and compresses impulse and velocity, broadcasts emit when server or recording, and derives stereo balance from Right/Left sensor names."
+    },
+    {
+      "target": "method",
+      "type": "CollisionAudioHitConfig",
+      "name": null,
+      "method": "PlayWithKnownEmit",
+      "parameterTypes": [
+        "AudioChannel",
+        "CollisionAudioHitMonitor",
+        "Vector3",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Applies listener-distance attenuation (full volume within 2f) and compRatio compression above compTresholdDB before playing through sampleLib."
+    }
+  ]
+}

@@ -1,0 +1,1738 @@
+{
+  "renames": [
+    {
+      "type": "iTween.CRSpline",
+      "method": "Interp",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "segmentCount",
+      "line": 109
+    },
+    {
+      "type": "iTween.CRSpline",
+      "method": "Interp",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "segmentIndex",
+      "line": 110
+    },
+    {
+      "type": "iTween.CRSpline",
+      "method": "Interp",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "localT",
+      "line": 111
+    },
+    {
+      "type": "iTween.CRSpline",
+      "method": "Interp",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "p0",
+      "line": 112
+    },
+    {
+      "type": "iTween.CRSpline",
+      "method": "Interp",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "p1",
+      "line": 113
+    },
+    {
+      "type": "iTween.CRSpline",
+      "method": "Interp",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "p2",
+      "line": 114
+    },
+    {
+      "type": "iTween.CRSpline",
+      "method": "Interp",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "p3",
+      "line": 115
+    },
+    {
+      "type": "iTween",
+      "method": "ColorFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "originalColor",
+      "line": 266
+    },
+    {
+      "type": "iTween",
+      "method": "ColorFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 270
+    },
+    {
+      "type": "iTween",
+      "method": "ColorTo",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 346
+    },
+    {
+      "type": "iTween",
+      "method": "AudioFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "originalVolumePitch",
+      "line": 383
+    },
+    {
+      "type": "iTween",
+      "method": "AudioFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "fromVolumePitch",
+      "line": 384
+    },
+    {
+      "type": "iTween",
+      "method": "MoveFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "useLocalSpace",
+      "line": 527
+    },
+    {
+      "type": "iTween",
+      "method": "MoveFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "pathPoints",
+      "line": 530
+    },
+    {
+      "type": "iTween",
+      "method": "MoveFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "sourcePoints",
+      "line": 533
+    },
+    {
+      "type": "iTween",
+      "method": "MoveFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array3",
+      "new": "pathTransforms",
+      "line": 539
+    },
+    {
+      "type": "iTween",
+      "method": "MoveFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array4",
+      "new": "extendedPath",
+      "line": 548
+    },
+    {
+      "type": "iTween",
+      "method": "MoveFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "fromPosition",
+      "line": 577
+    },
+    {
+      "type": "iTween",
+      "method": "MoveFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "originalPosition",
+      "line": 578
+    },
+    {
+      "type": "iTween",
+      "method": "ScaleFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "originalScale",
+      "line": 675
+    },
+    {
+      "type": "iTween",
+      "method": "RotateFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "useLocalSpace",
+      "line": 763
+    },
+    {
+      "type": "iTween",
+      "method": "RotateFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "fromAngles",
+      "line": 764
+    },
+    {
+      "type": "iTween",
+      "method": "RotateFrom",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "originalAngles",
+      "line": 765
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateVector3Targets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1081
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateVector2Targets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "a",
+      "new": "fromPoint",
+      "line": 1093
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateVector2Targets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "toPoint",
+      "line": 1094
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateVector2Targets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1095
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateFloatTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1107
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateColorToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "materialIndex",
+      "line": 1150
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateColorToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "m",
+      "new": "materialIndex",
+      "line": 1157
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateColorToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "n",
+      "new": "materialIndex",
+      "line": 1164
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateColorToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "materialIndex",
+      "line": 1172
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateColorToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "materialIndex",
+      "line": 1179
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateLookToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1282
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "pathPoints",
+      "line": 1289
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "sourcePoints",
+      "line": 1292
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array3",
+      "new": "pathTransforms",
+      "line": 1302
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "prependCurrentPosition",
+      "line": 1313
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "startIndex",
+      "line": 1314
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array4",
+      "new": "reorderedPoints",
+      "line": 1348
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "pathLength",
+      "line": 1358
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1407
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateMoveByTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1445
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateScaleToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1483
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateScaleByTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1513
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateScaleAddTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1543
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateRotateToTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1589
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateRotateAddTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1619
+    },
+    {
+      "type": "iTween",
+      "method": "GenerateRotateByTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "travelDistance",
+      "line": 1649
+    },
+    {
+      "type": "iTween",
+      "method": "ApplyMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "lookAhead",
+      "line": 1924
+    },
+    {
+      "type": "iTween",
+      "method": "ApplyMoveToPathTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "value2",
+      "new": "lookAheadPercentage",
+      "line": 1925
+    },
+    {
+      "type": "iTween",
+      "method": "ApplyShakePositionTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "amplitudeFactor",
+      "line": 2094
+    },
+    {
+      "type": "iTween",
+      "method": "ApplyShakeScaleTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "amplitudeFactor",
+      "line": 2124
+    },
+    {
+      "type": "iTween",
+      "method": "ApplyShakeRotationTargets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "amplitudeFactor",
+      "line": 2139
+    },
+    {
+      "type": "iTween",
+      "method": "Vector3Update",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "delta",
+      "line": 2363
+    },
+    {
+      "type": "iTween",
+      "method": "Vector2Update",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "delta",
+      "line": 2370
+    },
+    {
+      "type": "iTween",
+      "method": "FloatUpdate",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "delta",
+      "line": 2377
+    },
+    {
+      "type": "iTween",
+      "method": "ColorUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "colorValues",
+      "line": 2396
+    },
+    {
+      "type": "iTween",
+      "method": "ColorUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 2399
+    },
+    {
+      "type": "iTween",
+      "method": "ColorUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "updateInterval",
+      "line": 2404
+    },
+    {
+      "type": "iTween",
+      "method": "AudioUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "volumePitch",
+      "line": 2467
+    },
+    {
+      "type": "iTween",
+      "method": "AudioUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "updateInterval",
+      "line": 2468
+    },
+    {
+      "type": "iTween",
+      "method": "RotateUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "angles",
+      "line": 2514
+    },
+    {
+      "type": "iTween",
+      "method": "RotateUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "updateInterval",
+      "line": 2516
+    },
+    {
+      "type": "iTween",
+      "method": "RotateUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "useLocalSpace",
+      "line": 2526
+    },
+    {
+      "type": "iTween",
+      "method": "ScaleUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "scales",
+      "line": 2573
+    },
+    {
+      "type": "iTween",
+      "method": "ScaleUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "updateInterval",
+      "line": 2574
+    },
+    {
+      "type": "iTween",
+      "method": "MoveUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "positions",
+      "line": 2626
+    },
+    {
+      "type": "iTween",
+      "method": "MoveUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "updateInterval",
+      "line": 2628
+    },
+    {
+      "type": "iTween",
+      "method": "MoveUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "useLocalSpace",
+      "line": 2638
+    },
+    {
+      "type": "iTween",
+      "method": "LookUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "lookTargets",
+      "line": 2708
+    },
+    {
+      "type": "iTween",
+      "method": "LookUpdate",
+      "parameterTypes": [
+        "GameObject",
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "updateInterval",
+      "line": 2709
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2772
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "totalLength",
+      "line": 2773
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "previousPoint",
+      "line": 2779
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sampleCount",
+      "line": 2780
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "currentPoint",
+      "line": 2784
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "totalLength",
+      "line": 2793
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "previousPoint",
+      "line": 2795
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sampleCount",
+      "line": 2796
+    },
+    {
+      "type": "iTween",
+      "method": "PathLength",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "currentPoint",
+      "line": 2800
+    },
+    {
+      "type": "iTween",
+      "method": "PutOnPath",
+      "parameterTypes": [
+        "GameObject",
+        "Transform[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2819
+    },
+    {
+      "type": "iTween",
+      "method": "PutOnPath",
+      "parameterTypes": [
+        "Transform",
+        "Transform[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2829
+    },
+    {
+      "type": "iTween",
+      "method": "PointOnPath",
+      "parameterTypes": [
+        "Transform[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2839
+    },
+    {
+      "type": "iTween",
+      "method": "DrawLine",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2867
+    },
+    {
+      "type": "iTween",
+      "method": "DrawLine",
+      "parameterTypes": [
+        "Transform[]",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2880
+    },
+    {
+      "type": "iTween",
+      "method": "DrawLineGizmos",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2909
+    },
+    {
+      "type": "iTween",
+      "method": "DrawLineGizmos",
+      "parameterTypes": [
+        "Transform[]",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2922
+    },
+    {
+      "type": "iTween",
+      "method": "DrawLineHandles",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2951
+    },
+    {
+      "type": "iTween",
+      "method": "DrawLineHandles",
+      "parameterTypes": [
+        "Transform[]",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2964
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPath",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 2998
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPath",
+      "parameterTypes": [
+        "Transform[]",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 3011
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPathGizmos",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 3040
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPathGizmos",
+      "parameterTypes": [
+        "Transform[]",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 3053
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPathHandles",
+      "parameterTypes": [
+        "Transform[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 3082
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPathHandles",
+      "parameterTypes": [
+        "Transform[]",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pathPoints",
+      "line": 3095
+    },
+    {
+      "type": "iTween",
+      "method": "Resume",
+      "parameterTypes": [
+        "GameObject",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 3121
+    },
+    {
+      "type": "iTween",
+      "method": "Resume",
+      "parameterTypes": [
+        "GameObject",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 3157
+    },
+    {
+      "type": "iTween",
+      "method": "Pause",
+      "parameterTypes": [
+        "GameObject",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 3209
+    },
+    {
+      "type": "iTween",
+      "method": "Pause",
+      "parameterTypes": [
+        "GameObject",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 3257
+    },
+    {
+      "type": "iTween",
+      "method": "Count",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "matchCount",
+      "line": 3292
+    },
+    {
+      "type": "iTween",
+      "method": "Count",
+      "parameterTypes": [
+        "GameObject",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "matchCount",
+      "line": 3312
+    },
+    {
+      "type": "iTween",
+      "method": "Stop",
+      "parameterTypes": [
+        "GameObject",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 3380
+    },
+    {
+      "type": "iTween",
+      "method": "Stop",
+      "parameterTypes": [
+        "GameObject",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 3430
+    },
+    {
+      "type": "iTween",
+      "method": "StopByName",
+      "parameterTypes": [
+        "GameObject",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "child",
+      "line": 3452
+    },
+    {
+      "type": "iTween",
+      "method": ".ctor",
+      "parameterTypes": [
+        "Hashtable"
+      ],
+      "kind": "parameter",
+      "old": "h",
+      "new": "args",
+      "line": 3472
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPathHelper",
+      "parameterTypes": [
+        "Vector3[]",
+        "Color",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sampleCount",
+      "line": 3598
+    },
+    {
+      "type": "iTween",
+      "method": "DrawPathHelper",
+      "parameterTypes": [
+        "Vector3[]",
+        "Color",
+        "string"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "currentPoint",
+      "line": 3602
+    },
+    {
+      "type": "iTween",
+      "method": "PathControlPointGenerator",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "extraPoints",
+      "line": 3617
+    },
+    {
+      "type": "iTween",
+      "method": "PathControlPointGenerator",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "controlPoints",
+      "line": 3618
+    },
+    {
+      "type": "iTween",
+      "method": "PathControlPointGenerator",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "reorderedPoints",
+      "line": 3624
+    },
+    {
+      "type": "iTween",
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "segmentCount",
+      "line": 3636
+    },
+    {
+      "type": "iTween",
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "segmentIndex",
+      "line": 3637
+    },
+    {
+      "type": "iTween",
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "localT",
+      "line": 3638
+    },
+    {
+      "type": "iTween",
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "p0",
+      "line": 3639
+    },
+    {
+      "type": "iTween",
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "p1",
+      "line": 3640
+    },
+    {
+      "type": "iTween",
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "p2",
+      "line": 3641
+    },
+    {
+      "type": "iTween",
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "p3",
+      "line": 3642
+    },
+    {
+      "type": "iTween",
+      "method": "CleanArgs",
+      "parameterTypes": [
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "arg",
+      "new": "sourceEntry",
+      "line": 3664
+    },
+    {
+      "type": "iTween",
+      "method": "CleanArgs",
+      "parameterTypes": [
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "entry",
+      "line": 3668
+    },
+    {
+      "type": "iTween",
+      "method": "CleanArgs",
+      "parameterTypes": [
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "floatValue",
+      "line": 3672
+    },
+    {
+      "type": "iTween",
+      "method": "CleanArgs",
+      "parameterTypes": [
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "floatValue",
+      "line": 3677
+    },
+    {
+      "type": "iTween",
+      "method": "CleanArgs",
+      "parameterTypes": [
+        "Hashtable"
+      ],
+      "kind": "local",
+      "old": "arg2",
+      "new": "normalizedEntry",
+      "line": 3681
+    },
+    {
+      "type": "iTween",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "minAngle",
+      "line": 4049
+    },
+    {
+      "type": "iTween",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxAngle",
+      "line": 4050
+    },
+    {
+      "type": "iTween",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "halfRange",
+      "line": 4051
+    },
+    {
+      "type": "iTween",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "deltaAngle",
+      "line": 4053
+    },
+    {
+      "type": "iTween",
+      "method": "easeInBounce",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 4243
+    },
+    {
+      "type": "iTween",
+      "method": "easeInOutBounce",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 4272
+    },
+    {
+      "type": "iTween",
+      "method": "easeInBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "overshoot",
+      "line": 4284
+    },
+    {
+      "type": "iTween",
+      "method": "easeOutBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "overshoot",
+      "line": 4290
+    },
+    {
+      "type": "iTween",
+      "method": "easeInOutBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "overshoot",
+      "line": 4298
+    },
+    {
+      "type": "iTween",
+      "method": "punch",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "phaseOffset",
+      "line": 4313
+    },
+    {
+      "type": "iTween",
+      "method": "punch",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 4322
+    },
+    {
+      "type": "iTween",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 4330
+    },
+    {
+      "type": "iTween",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 4331
+    },
+    {
+      "type": "iTween",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "phaseOffset",
+      "line": 4332
+    },
+    {
+      "type": "iTween",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "amplitude",
+      "line": 4333
+    },
+    {
+      "type": "iTween",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 4357
+    },
+    {
+      "type": "iTween",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 4358
+    },
+    {
+      "type": "iTween",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "phaseOffset",
+      "line": 4359
+    },
+    {
+      "type": "iTween",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "amplitude",
+      "line": 4360
+    },
+    {
+      "type": "iTween",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 4384
+    },
+    {
+      "type": "iTween",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 4385
+    },
+    {
+      "type": "iTween",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "phaseOffset",
+      "line": 4386
+    },
+    {
+      "type": "iTween",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "amplitude",
+      "line": 4387
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "iTween",
+      "name": "iTween",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour that drives easing-based interpolation of GameObject properties from Hashtable argument sets queued in the static tweens list."
+    },
+    {
+      "target": "type",
+      "type": "iTween.CRSpline",
+      "name": "CRSpline",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Catmull-Rom spline over reflection-padded control points used by MoveToPath tweens to evaluate positions along a path."
+    },
+    {
+      "target": "type",
+      "type": "iTween.Defaults",
+      "name": "Defaults",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback argument values applied by Launch and RetrieveArgs when a tween Hashtable omits the corresponding key."
+    },
+    {
+      "target": "field",
+      "type": "iTween",
+      "name": "tweens",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static list of pending tween argument Hashtables; Launch inserts new entries at index 0 and attaches an iTween component to consume them."
+    },
+    {
+      "target": "method",
+      "type": "iTween",
+      "name": null,
+      "method": "PathControlPointGenerator",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "summary": "Copies the path with two virtual endpoints extrapolated from the first and last segments so Catmull-Rom interpolation is defined at both ends."
+    },
+    {
+      "target": "method",
+      "type": "iTween",
+      "name": null,
+      "method": "Interp",
+      "parameterTypes": [
+        "Vector3[]",
+        "float"
+      ],
+      "summary": "Evaluates the Catmull-Rom spline at a 0..1 path fraction over control points produced by PathControlPointGenerator."
+    },
+    {
+      "target": "method",
+      "type": "iTween",
+      "name": null,
+      "method": "CleanArgs",
+      "parameterTypes": [
+        "Hashtable"
+      ],
+      "summary": "Normalizes int and double entries to float and lowercases all keys so argument lookups are numeric and case-insensitive."
+    },
+    {
+      "target": "method",
+      "type": "iTween",
+      "name": null,
+      "method": "PathLength",
+      "parameterTypes": [
+        "Vector3[]"
+      ],
+      "summary": "Approximates spline arc length using 20 straight-line samples per original path segment."
+    }
+  ]
+}

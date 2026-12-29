@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakOnDisplacement",
+      "name": "BreakOnDisplacement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that destroys its Joint and signals broken once an armed Rigidbody moves beyond breakDiscplacement from its Start() position."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnDisplacement",
+      "name": "breakDiscplacement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance in world units from startingPos that triggers Joint destruction; the misspelled name is serialized in Unity scenes."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnDisplacement",
+      "name": "startChecking",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeInput whose value above 0.5f arms displacement monitoring when Process() runs."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnDisplacement",
+      "name": "broken",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeOutput set to 1f after the Joint is destroyed, notifying connected HumanAPI nodes via onValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnDisplacement",
+      "name": "areWeBroken",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arming state set by Process() that gates the displacement check in Update()."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnDisplacement",
+      "name": "showDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector toggle advertised for debug logging, though this class never reads it."
+    },
+    {
+      "target": "field",
+      "type": "BreakOnDisplacement",
+      "name": "startingPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody position captured in Start() as the baseline for the displacement threshold."
+    },
+    {
+      "target": "method",
+      "type": "BreakOnDisplacement",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Arms displacement monitoring when startChecking.value exceeds 0.5f."
+    },
+    {
+      "target": "method",
+      "type": "BreakOnDisplacement",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Destroys the attached Joint and emits broken = 1f once an armed Rigidbody exceeds breakDiscplacement from startingPos."
+    }
+  ]
+}

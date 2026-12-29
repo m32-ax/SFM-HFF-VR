@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetTranslationForObject",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "signalValue",
+      "line": 67
+    },
+    {
+      "type": "SignalSetTranslationForObject",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "translationOffset",
+      "line": 70
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetTranslationForObject",
+      "name": "SignalSetTranslationForObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that positions objectToMove at initialPosition plus translationVector scaled by multiplier and the signal value, driven by triggerSignal.onValueChanged or by Process() from the node graph."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetTranslationForObject",
+      "name": "initialPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline local or world position of objectToMove captured in OnEnable; every signal update writes an absolute position relative to it."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetTranslationForObject",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies signalValue * multiplier * translationVector via Rigidbody.MovePosition when a body exists, otherwise through localPosition or position according to transformLocal."
+    }
+  ]
+}

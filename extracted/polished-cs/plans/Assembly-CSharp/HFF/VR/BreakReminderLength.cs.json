@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakReminderLength",
+      "name": "BreakReminderLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selected via Options.breakLength and stored in VRSettingsData.SessionBreakReminder to set the session break interval used by VRBreakReminder."
+    },
+    {
+      "target": "field",
+      "type": "BreakReminderLength",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Disables the break reminder (0 seconds)."
+    },
+    {
+      "target": "field",
+      "type": "BreakReminderLength",
+      "name": "Short",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Triggers a break subtitle after 900 seconds (15 minutes)."
+    },
+    {
+      "target": "field",
+      "type": "BreakReminderLength",
+      "name": "Medium",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Triggers a break subtitle after 1800 seconds (30 minutes)."
+    },
+    {
+      "target": "field",
+      "type": "BreakReminderLength",
+      "name": "Long",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Triggers a break subtitle after 3600 seconds (60 minutes)."
+    }
+  ]
+}

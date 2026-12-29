@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathConstant",
+      "name": "SignalMathConstant",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-configurable HumanAPI node that exposes four constant float values through reflection-discovered NodeOutput sockets for signal graphs."
+    },
+    {
+      "target": "method",
+      "type": "SignalMathConstant",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Pushes each outputValue field to its matching NodeOutput via SetValue, so downstream onValueChanged listeners fire only when a constant is edited."
+    }
+  ]
+}

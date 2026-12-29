@@ -1,0 +1,95 @@
+{
+  "renames": [
+    {
+      "type": "SerializableDictionaryBase",
+      "method": ".ctor",
+      "parameterTypes": [
+        "IDictionary\u003CTKey, TValue\u003E"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "entry",
+      "line": 20
+    },
+    {
+      "type": "SerializableDictionaryBase",
+      "method": "CopyFrom",
+      "parameterTypes": [
+        "IDictionary\u003CTKey, TValue\u003E"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "entry",
+      "line": 38
+    },
+    {
+      "type": "SerializableDictionaryBase",
+      "method": "OnAfterDeserialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "keyCount",
+      "line": 49
+    },
+    {
+      "type": "SerializableDictionaryBase",
+      "method": "OnBeforeSerialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "entryIndex",
+      "line": 64
+    },
+    {
+      "type": "SerializableDictionaryBase",
+      "method": "OnBeforeSerialize",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "enumerator",
+      "new": "entryEnumerator",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SerializableDictionaryBase",
+      "name": "SerializableDictionaryBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract Dictionary\u003CTKey, TValue\u003E that bridges to Unity serialization by mirroring entries into parallel m_keys and m_values arrays via ISerializationCallbackReceiver."
+    },
+    {
+      "target": "field",
+      "type": "SerializableDictionaryBase",
+      "name": "m_keys",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized key array written by OnBeforeSerialize and released after OnAfterDeserialize rebuilds the dictionary."
+    },
+    {
+      "target": "field",
+      "type": "SerializableDictionaryBase",
+      "name": "m_values",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized value-storage array; subclasses convert between TValue and TValueStorage in SetValue and GetValue."
+    },
+    {
+      "target": "method",
+      "type": "SerializableDictionaryBase",
+      "name": null,
+      "method": "OnAfterDeserialize",
+      "parameterTypes": [],
+      "summary": "Rebuilds the dictionary only when both serialized arrays exist and have equal length, then clears both arrays."
+    },
+    {
+      "target": "method",
+      "type": "SerializableDictionaryBase",
+      "name": null,
+      "method": "OnBeforeSerialize",
+      "parameterTypes": [],
+      "summary": "Writes each dictionary entry into the parallel serialized arrays using the subclass value-storage conversion."
+    }
+  ]
+}

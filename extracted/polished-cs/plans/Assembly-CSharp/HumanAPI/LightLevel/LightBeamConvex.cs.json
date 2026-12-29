@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "LightBeamConvex",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "baseVertex",
+      "line": 62
+    },
+    {
+      "type": "LightBeamConvex",
+      "method": "UpdateCone",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "focalPoint",
+      "line": 78
+    },
+    {
+      "type": "LightBeamConvex",
+      "method": "UpdateCone",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "endVertexIndex",
+      "line": 82
+    },
+    {
+      "type": "LightBeamConvex",
+      "method": "SetSize",
+      "parameterTypes": [
+        "Bounds"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "bounds",
+      "line": 91
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightBeamConvex",
+      "name": "LightBeamConvex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled cone-shaped light beam spawned by ConvexLens that widens or narrows its mesh end-cap vertices to match the ray-cast range."
+    },
+    {
+      "target": "field",
+      "type": "LightBeamConvex",
+      "name": "focalLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance from the beam origin to the cone focal point, assigned by ConvexLens when creating the beam."
+    },
+    {
+      "target": "field",
+      "type": "LightBeamConvex",
+      "name": "vertEndids",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Indices of the mesh\u0027s far-end vertices whose y differs from the first vertex, later displaced by UpdateCone."
+    },
+    {
+      "target": "method",
+      "type": "LightBeamConvex",
+      "name": null,
+      "method": "UpdateCone",
+      "parameterTypes": [],
+      "summary": "Stretches the end-cap vertices toward the focal point so the cone\u0027s length equals the current range."
+    }
+  ]
+}

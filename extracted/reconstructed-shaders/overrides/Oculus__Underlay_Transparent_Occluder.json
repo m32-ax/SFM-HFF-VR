@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/Underlay Transparent Occluder",
+  "slug": "Oculus__Underlay_Transparent_Occluder",
+  "guid": "021ffc7aa10635856846f536f9bc75db",
+  "assetPath": "Assets/Resources/underlay transparent occluder.shader",
+  "sourceSha256": "7cb51826d0777177384138c4cd3005c9717aa7773f0a861e1d57f0f2fc57573a",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-07-37-225Z-0c469379",
+  "verifiedAt": "2026-12-25T19:11:43.023Z"
+}

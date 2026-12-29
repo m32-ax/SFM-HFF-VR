@@ -1,0 +1,90 @@
+{
+  "renames": [
+    {
+      "type": "HumanAudio",
+      "method": "HandGrabLeft",
+      "parameterTypes": [
+        "GameObject",
+        "Vector3",
+        "PhysicMaterial",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "arg3",
+      "new": "surfaceMaterial",
+      "line": 46
+    },
+    {
+      "type": "HumanAudio",
+      "method": "HandGrabLeft",
+      "parameterTypes": [
+        "GameObject",
+        "Vector3",
+        "PhysicMaterial",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "arg4",
+      "new": "contactImpulse",
+      "line": 46
+    },
+    {
+      "type": "HumanAudio",
+      "method": "HandGrabRight",
+      "parameterTypes": [
+        "GameObject",
+        "Vector3",
+        "PhysicMaterial",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "arg3",
+      "new": "surfaceMaterial",
+      "line": 51
+    },
+    {
+      "type": "HumanAudio",
+      "method": "HandGrabRight",
+      "parameterTypes": [
+        "GameObject",
+        "Vector3",
+        "PhysicMaterial",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "arg4",
+      "new": "contactImpulse",
+      "line": 51
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanAudio",
+      "name": "HumanAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Handles grab sound, hand-controller haptics, and network replication of grab events for a Human, wired to the left/right hand CollisionSensor.onGrabTap callbacks."
+    },
+    {
+      "target": "method",
+      "type": "HumanAudio",
+      "name": null,
+      "method": "HandGrab",
+      "parameterTypes": [
+        "Boolean"
+      ],
+      "summary": "Plays the grab sound at the grabbing hand, fires a 0.1s 0.25-strength haptic on the local player\u0027s matching controller, and broadcasts the hand side when server or recording."
+    },
+    {
+      "target": "method",
+      "type": "HumanAudio",
+      "name": null,
+      "method": "OnHandGrab",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Network event handler that replays a grab from the stream\u0027s hand-side boolean."
+    }
+  ]
+}

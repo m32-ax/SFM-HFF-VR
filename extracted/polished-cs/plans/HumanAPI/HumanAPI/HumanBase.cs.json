@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanBase",
+      "name": "HumanBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root marker component on a human rig: FallTrigger resolves it via GetComponentInParent and passes it to IGame.Fall, while Level.BeginLevel finds every HumanBase to dispatch IBeginLevel to its children."
+    }
+  ]
+}

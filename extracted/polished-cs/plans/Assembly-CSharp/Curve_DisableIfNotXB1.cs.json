@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Curve_DisableIfNotXB1",
+      "name": "Curve_DisableIfNotXB1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deactivates its own GameObject in Start to hide Xbox One-only curve content on non-XB1 builds."
+    }
+  ]
+}

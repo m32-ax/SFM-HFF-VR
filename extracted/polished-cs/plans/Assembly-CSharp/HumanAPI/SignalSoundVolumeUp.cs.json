@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundVolumeUp",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isSignalHigh",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundVolumeUp",
+      "name": "SignalSoundVolumeUp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On a rising edge of its input signal, sets the base volume of the Sound2 on the GameObject named soundGameObjectName to 0.35."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundVolumeUp",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous threshold state of the input, used to detect a rising edge rather than react every update."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundVolumeUp",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Treats input.value \u003E= 0.5f as high and only applies the volume boost on a low-to-high transition when SignalManager.skipTransitions is false."
+    }
+  ]
+}

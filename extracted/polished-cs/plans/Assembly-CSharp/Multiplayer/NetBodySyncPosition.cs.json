@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetBodySyncPosition",
+      "name": "NetBodySyncPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the coordinate frame NetBody uses to quantize, delta-encode, and apply networked transform positions."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncPosition",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Disables position synchronization so NetBody writes no position data to the NetStream."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncPosition",
+      "name": "Absolute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Encodes full world-space transform.position from the origin (basePos = zero), used by NetPlayer for ragdoll root bodies with a large posRangeOverride."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncPosition",
+      "name": "World",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Encodes world-space transform.position as an offset from the initial position captured in NetBody.Start."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncPosition",
+      "name": "Local",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Encodes transform.localPosition as an offset from the initial local position, narrowing posRange to 10f and posfull by 6 bits."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncPosition",
+      "name": "Relative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Encodes position relative to NetBody.relativeTo (e.g. a parent ragdoll segment) as an offset from the initial relative offset, narrowing posRange to 10f and posfull by 6 bits."
+    }
+  ]
+}

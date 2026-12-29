@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HideObject",
+      "name": "HideObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour that hides its GameObject by freezing any attached Rigidbody, deactivating it, and applying a local-position offset that Show never reverts."
+    },
+    {
+      "target": "field",
+      "type": "HideObject",
+      "name": "Translation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local-position offset added once when Hide runs; Show does not subtract it."
+    },
+    {
+      "target": "method",
+      "type": "HideObject",
+      "name": null,
+      "method": "Hide",
+      "parameterTypes": [],
+      "summary": "Sets any attached Rigidbody kinematic, deactivates the GameObject, then shifts transform.localPosition by Translation."
+    },
+    {
+      "target": "method",
+      "type": "HideObject",
+      "name": null,
+      "method": "Show",
+      "parameterTypes": [],
+      "summary": "Reactivates the GameObject without restoring its pre-Hide local position or Rigidbody kinematic state."
+    }
+  ]
+}

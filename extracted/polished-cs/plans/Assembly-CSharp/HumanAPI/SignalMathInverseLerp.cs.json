@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathInverseLerp",
+      "name": "SignalMathInverseLerp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalFunction node whose Calculate normalizes input.value to 0..1 between the from and to bounds before SignalFunction publishes it via output.SetValue."
+    }
+  ]
+}

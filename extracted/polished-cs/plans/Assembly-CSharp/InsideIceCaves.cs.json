@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InsideIceCaves",
+      "name": "InsideIceCaves",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks snowballs within ice-cave trigger volumes so SnowBallGrowth.FixedUpdate suppresses snow-surface rolling growth while they are sheltered."
+    },
+    {
+      "target": "field",
+      "type": "InsideIceCaves",
+      "name": "kMaxSnowballs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Expected maximum of four snowballs that can occupy an ice cave."
+    },
+    {
+      "target": "method",
+      "type": "InsideIceCaves",
+      "name": null,
+      "method": "SnowballInsideCave",
+      "parameterTypes": [
+        "SnowBallGrowth"
+      ],
+      "summary": "Reports whether the given snowball is currently inside a cave, which gates growth on snowy surfaces in SnowBallGrowth.FixedUpdate."
+    }
+  ]
+}

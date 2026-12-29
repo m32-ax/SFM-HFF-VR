@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "Listener",
+      "method": "OverrideTransform",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "parentTransform",
+      "line": 60
+    },
+    {
+      "type": "Listener",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "averagePosition",
+      "line": 122
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Listener",
+      "name": "Listener",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton spatial-audio listener whose transform tracks registered ear transforms (human heads) or an override camera, consumed by AudioGrid, GridSnapshot, and Ambience."
+    },
+    {
+      "target": "field",
+      "type": "Listener",
+      "name": "originalParent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback hierarchy restored when no single ear determines the parent; captured from this transform or GameAudio\u0027s parent in Awake."
+    },
+    {
+      "target": "field",
+      "type": "Listener",
+      "name": "earList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transforms whose positions and rotations are averaged to drive the audio listener pose."
+    },
+    {
+      "target": "field",
+      "type": "Listener",
+      "name": "transformOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppresses hierarchy and pose updates while MenuCameraEffects drives the listener from an override camera."
+    },
+    {
+      "target": "method",
+      "type": "Listener",
+      "name": null,
+      "method": "UpdateHierarchy",
+      "parameterTypes": [],
+      "summary": "Parents the listener directly to the sole ear or restores originalParent when multiple ears are registered."
+    },
+    {
+      "target": "method",
+      "type": "Listener",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Accumulates ear positions and rotations with incremental Lerp/Slerp weights of 1/(i\u002B1) to place the spatial audio listener."
+    }
+  ]
+}

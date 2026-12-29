@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalAllowOnPlatforms",
+      "name": "SignalAllowOnPlatforms",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards input to output only on platforms enabled by its serialized allow flags; Process currently checks only allowedSteam, leaving the other platform flags unused."
+    },
+    {
+      "target": "method",
+      "type": "SignalAllowOnPlatforms",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Invoked by SignalManager when this node is dirty; copies input.value to output only when allowedSteam is set, otherwise leaves output unchanged."
+    }
+  ]
+}

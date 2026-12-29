@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AmbienceMix",
+      "name": "AmbienceMix",
+      "summary": "Zone-specific ambient sound mix referenced by AmbienceZoneTrigger.mix and applied by AmbienceManager when the highest-priority active zone changes."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceMix",
+      "name": "sources",
+      "summary": "Audio sources registered with AmbienceManager when this mix activates, paired by index with volumes."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceMix",
+      "name": "volumes",
+      "summary": "Volume multipliers relative to each AmbienceSource's original volume, paired by index with sources."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceMix",
+      "method": "TransitionTo",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Called by AmbienceManager.TransitionToMix to register every source for the incoming mix and fade it to its target volume over duration seconds."
+    }
+  ]
+}

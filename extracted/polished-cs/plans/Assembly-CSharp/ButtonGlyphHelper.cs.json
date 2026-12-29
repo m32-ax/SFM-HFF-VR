@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ButtonGlyphHelper",
+      "name": "ButtonGlyphHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides Unicode controller-button glyphs consumed by I2.Loc.LocalizationManager\u0027s {[...]} token decoding and by VR menu legend labels in ButtonLegendBar and LobbySelectMenuOptions."
+    },
+    {
+      "target": "field",
+      "type": "ButtonGlyphHelper",
+      "name": "isEnterButtonSwapped",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, InputModuleActionAdapter binds Submit to Action2 and Cancel to Action1 instead of the default Action1/Action2 mapping."
+    },
+    {
+      "target": "property",
+      "type": "ButtonGlyphHelper",
+      "name": "glyphString_A",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Returns the Oculus Touch face-button glyph when an Oculus Touch controller is connected, otherwise the fallback glyph; B, X, and Y switch the same way."
+    }
+  ]
+}

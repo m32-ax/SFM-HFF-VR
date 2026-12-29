@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BackFromMineCheckpoint",
+      "name": "BackFromMineCheckpoint",
+      "summary": "Coal-delivery checkpoint that unlocks only after neededCoal distinct colliders under validCoalParent arrive, and shows or hides deliveredCoalContainer via its NetSetActive children on LoadHere and IReset.ResetState."
+    },
+    {
+      "target": "field",
+      "type": "BackFromMineCheckpoint",
+      "name": "neededCoal",
+      "summary": "Number of distinct coal colliders under validCoalParent required before the base Checkpoint can activate."
+    },
+    {
+      "target": "field",
+      "type": "BackFromMineCheckpoint",
+      "name": "deliveredCoalContainer",
+      "summary": "Container whose NetSetActive children are switched on by LoadHere and off by ResetState to reflect delivered coal."
+    },
+    {
+      "target": "field",
+      "type": "BackFromMineCheckpoint",
+      "name": "ignoreParents",
+      "summary": "Roots whose child colliders have collisions ignored with this checkpoint's own collider on enable."
+    },
+    {
+      "target": "field",
+      "type": "BackFromMineCheckpoint",
+      "name": "delivered",
+      "summary": "Distinct coal colliders counted toward neededCoal, so repeated trigger events do not double-count."
+    },
+    {
+      "target": "method",
+      "type": "BackFromMineCheckpoint",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Records colliders belonging to validCoalParent until neededCoal is reached, then delegates to Checkpoint.OnTriggerEnter."
+    },
+    {
+      "target": "method",
+      "type": "BackFromMineCheckpoint",
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Re-invokes the base checkpoint trigger while the delivered coal count satisfies neededCoal."
+    },
+    {
+      "target": "method",
+      "type": "BackFromMineCheckpoint",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset handler that hides all NetSetActive children of deliveredCoalContainer when the checkpoint state is reset."
+    }
+  ]
+}

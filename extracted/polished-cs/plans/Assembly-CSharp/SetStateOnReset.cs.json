@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SetStateOnReset",
+      "name": "SetStateOnReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IReset implementation that restores this object\u0027s active state to activeOnReset on checkpoint reset, delegating to NetBody.SetVisible for network-managed bodies."
+    },
+    {
+      "target": "method",
+      "type": "SetStateOnReset",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Calls NetBody.SetVisible(activeOnReset) when a NetBody is attached so manageActive/despawnHeight still apply, and falls back to gameObject.SetActive(activeOnReset) otherwise."
+    }
+  ]
+}

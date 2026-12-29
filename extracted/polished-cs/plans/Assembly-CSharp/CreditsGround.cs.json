@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsGround",
+      "name": "CreditsGround",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controls the two halves of the credits startup door/floor, which drop away when the falling credits reach ground level; CreditsExperience replicates isOpen as part of its network state."
+    },
+    {
+      "target": "field",
+      "type": "CreditsGround",
+      "name": "doorReleaseSample",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Played once when the door transitions from closed to open."
+    },
+    {
+      "target": "property",
+      "type": "CreditsGround",
+      "name": "isOpen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Door state collected by CreditsExperience.CollectState and applied by ApplyState/ApplyLerpedState for network synchronization."
+    },
+    {
+      "target": "method",
+      "type": "CreditsGround",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset implementation that closes the door on every checkpoint reset, regardless of checkpoint or sub-objective."
+    },
+    {
+      "target": "method",
+      "type": "CreditsGround",
+      "name": null,
+      "method": "ChangeState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles both Rigidbody halves and their NetBody.isKinematic flags in lockstep; opening also records the halves\u0027 transforms and plays doorReleaseSample."
+    }
+  ]
+}

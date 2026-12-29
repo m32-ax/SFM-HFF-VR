@@ -1,0 +1,72 @@
+{
+  "renames": [
+    {
+      "type": "GetVoltage",
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "inputCurrent",
+      "line": 25
+    },
+    {
+      "type": "GetVoltage",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "inputCurrent",
+      "line": 30
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GetVoltage",
+      "name": "GetVoltage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ICircuitComponent that converts current flowing between its minus and plus PowerSockets into a voltage output for the node graph."
+    },
+    {
+      "target": "field",
+      "type": "GetVoltage",
+      "name": "resistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor applied to circuit current to produce voltage (V = I / resistance)."
+    },
+    {
+      "target": "field",
+      "type": "GetVoltage",
+      "name": "ignorePhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, negative current is rectified with Mathf.Abs before voltage is emitted."
+    },
+    {
+      "target": "method",
+      "type": "GetVoltage",
+      "name": null,
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Returns I / resistance, used by Circuit.CalculateU while solving circuit current."
+    },
+    {
+      "target": "method",
+      "type": "GetVoltage",
+      "name": null,
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Emits I / resistance on voltage, unlocks ACH_POWER_3VOLTS when |voltage| exceeds 2.5, and stores the applied current."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "AmbienceZone",
+      "method": "OnDrawGizmosSelected",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "meshCollider",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AmbienceZone",
+      "name": "AmbienceZone",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines a spatial audio mix applied by Ambience.TransitionToZone when this zone becomes active, setting per-source volumes and GameAudio mixer levels."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceZone",
+      "name": "priority",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zone selection tie-breaker: Ambience trigger-based selection picks the lowest priority, while position-based selection picks the highest."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceZone",
+      "name": "transitionDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds over which source volumes and mixer levels fade when entering this zone; exposed in AmbienceOverlay as a logarithmic 0.5-10 s slider."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceZone",
+      "name": "volumes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parallel to sources, holding per-source volume in this zone; serialized by Ambience.LoadJson and Ambience.Save."
+    }
+  ]
+}

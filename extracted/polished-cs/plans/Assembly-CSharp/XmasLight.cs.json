@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "XmasLight",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "shadowLevel",
+      "line": 13
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XmasLight",
+      "name": "XmasLight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales a Christmas light\u0027s enabled state and shadow quality from Options.advancedVideoShadows and its own priority."
+    },
+    {
+      "target": "field",
+      "type": "XmasLight",
+      "name": "priority",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Higher priorities subtract from the effective shadow level and, when positive, cap shadow resolution one step below QualitySettings.shadowResolution."
+    },
+    {
+      "target": "method",
+      "type": "XmasLight",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Maps Options.advancedVideoShadows minus priority to soft shadows (\u003E=2), hard shadows (\u003E=1), no shadows (\u003E=0), or disables the light (\u003C0)."
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "renames": [
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "fixedEdgePoint",
+      "line": 79
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "outerEdgePoint",
+      "line": 80
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "rowFraction",
+      "line": 81
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "columnFraction",
+      "line": 84
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "boatTransferWeight",
+      "line": 85
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "triangles",
+      "line": 123
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "triangleIndex",
+      "line": 125
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "column",
+      "line": 128
+    },
+    {
+      "type": "ClothMesh",
+      "method": "UpdateVertices",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "vertexOffset",
+      "line": 170
+    },
+    {
+      "type": "ClothMesh",
+      "method": "UpdateVertices",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "column",
+      "line": 173
+    },
+    {
+      "type": "ClothMesh",
+      "method": "Sample",
+      "parameterTypes": [
+        "float[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lowerIndex",
+      "line": 203
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "forwardWindAlignment",
+      "line": 217
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "upperLeftPosition",
+      "line": 230
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "leftPosition",
+      "line": 231
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "currentPosition",
+      "line": 232
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "forceDirection",
+      "line": 233
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "relativeWind",
+      "line": 236
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "windIncidence",
+      "line": 237
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "speedRatio",
+      "line": 244
+    },
+    {
+      "type": "ClothMesh",
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "aeroForce",
+      "line": 245
+    },
+    {
+      "type": "ClothMesh",
+      "method": "CreateSpring",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "r1",
+      "new": "row1",
+      "line": 278
+    },
+    {
+      "type": "ClothMesh",
+      "method": "CreateSpring",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "c1",
+      "new": "col1",
+      "line": 278
+    },
+    {
+      "type": "ClothMesh",
+      "method": "CreateSpring",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "r2",
+      "new": "row2",
+      "line": 278
+    },
+    {
+      "type": "ClothMesh",
+      "method": "CreateSpring",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "c2",
+      "new": "col2",
+      "line": 278
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClothMesh",
+      "name": "ClothMesh",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds a triangular sail from rigidbody masses joined by SpringJoints and applies per-panel aerodynamic pressure forces to the sail and its attached boat."
+    },
+    {
+      "target": "field",
+      "type": "ClothMesh",
+      "name": "weights",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-mass fraction of aerodynamic force transferred to c1fix, initialized in Start as 0.25 \u002B rowFraction * (1 - columnFraction)."
+    },
+    {
+      "target": "field",
+      "type": "ClothMesh",
+      "name": "bendWind",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-frame bend factor interpolated between bendBeam, bendRun, and bendClose from wind alignment with forwardDirection."
+    },
+    {
+      "target": "field",
+      "type": "ClothMesh",
+      "name": "transferToBoat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fraction of each panel\u0027s aerodynamic force applied to c1fix instead of the sail mass."
+    },
+    {
+      "target": "method",
+      "type": "ClothMesh",
+      "name": null,
+      "method": "Sample",
+      "parameterTypes": [
+        "float[]",
+        "float"
+      ],
+      "summary": "Linearly interpolates the lift/drag coefficient tables using deg / 10 as the index, clamping to the final entry."
+    },
+    {
+      "target": "method",
+      "type": "ClothMesh",
+      "name": null,
+      "method": "ApplyAeroDynamic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Applies per-triangle aerodynamic pressure to sail masses and c1fix when apply is true, or draws red force rays for gizmos when false."
+    },
+    {
+      "target": "method",
+      "type": "ClothMesh",
+      "name": null,
+      "method": "CreateSpring",
+      "parameterTypes": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "summary": "Joins the masses at (row1, col1) and (row2, col2) with a SpringJoint whose rest length equals their initial separation."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "SignalObjectSpawner",
+      "method": "SetObjectActive",
+      "parameterTypes": [
+        "GameObject",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "targetObject",
+      "line": 84
+    },
+    {
+      "type": "SignalObjectSpawner",
+      "method": "SetObjectActive",
+      "parameterTypes": [
+        "GameObject",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "obj2",
+      "new": "childNetBody",
+      "line": 87
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalObjectSpawner",
+      "name": "SignalObjectSpawner",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Recycles up to maxSpawnedObjects clones of objectToDuplicate under spawnLocation when the input signal exceeds 0.5, restoring them to the origin on IReset.ResetState."
+    },
+    {
+      "target": "field",
+      "type": "SignalObjectSpawner",
+      "name": "kNameSuffix",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tags spawned clones so Awake can reclaim existing managed children of spawnLocation after a scene reload."
+    },
+    {
+      "target": "field",
+      "type": "SignalObjectSpawner",
+      "name": "nextObjToSpawn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Round-robin index into spawnedObjects, advanced on each activating signal and wrapped back to zero at maxSpawnedObjects."
+    },
+    {
+      "target": "method",
+      "type": "SignalObjectSpawner",
+      "name": null,
+      "method": "SetObjectActive",
+      "parameterTypes": [
+        "GameObject",
+        "bool"
+      ],
+      "summary": "Keeps child NetBody GameObjects enabled while toggling their network visibility, then activates or deactivates the root object."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalBroadcastAngularVelocity",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "angularSpeedDegrees",
+      "line": 47
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalBroadcastAngularVelocity",
+      "name": "SignalBroadcastAngularVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that broadcasts a Rigidbody\u0027s signed angular velocity around a configured local axis as a normalized output signal."
+    },
+    {
+      "target": "field",
+      "type": "SignalBroadcastAngularVelocity",
+      "name": "worldAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local axis transformed into world space on enable so angular velocity can be projected onto it each physics tick."
+    },
+    {
+      "target": "method",
+      "type": "SignalBroadcastAngularVelocity",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Converts the projected angular velocity to degrees per second (57.29578f), maps negative and positive dead-zone/velocity ranges to a signed signal, and pushes it to output.SetValue."
+    }
+  ]
+}

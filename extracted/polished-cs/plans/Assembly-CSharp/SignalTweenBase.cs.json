@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "SignalTweenBase",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "signalValue",
+      "line": 57
+    },
+    {
+      "type": "SignalTweenBase",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "targetValue",
+      "line": 59
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTweenBase",
+      "name": "SignalTweenBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribes to a SignalBase and eases toward its changes over tweenTime, forwarding the eased, optionally inverted value to OnValueChanged while playing a Sound2 or ServoSound during the transition."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenBase",
+      "name": "isDiscrete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, reads the signal as 0 or 1 via SignalBase.boolValue instead of its continuous value."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenBase",
+      "name": "invert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, passes 1 - value to OnValueChanged so subclass effects run in the opposite direction."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenBase",
+      "name": "restartServoOnSwitch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, retriggers sound or servoSound on every new target instead of playing only while idle."
+    },
+    {
+      "target": "method",
+      "type": "SignalTweenBase",
+      "name": null,
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Invoked on enable and each Update frame with the eased, optionally inverted value for subclasses such as SignalTweenPosition and SignalTweenRotation to apply."
+    }
+  ]
+}

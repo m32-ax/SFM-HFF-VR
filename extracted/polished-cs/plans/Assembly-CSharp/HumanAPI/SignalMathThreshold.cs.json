@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathThreshold",
+      "name": "SignalMathThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalFunction node exposed in the Human/Signals/Math menu that converts an analog signal into a binary 0/1 step at the configured treshold."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathThreshold",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cutoff for the step function: Calculate returns 1 only for inputs strictly greater than this value and 0 otherwise."
+    }
+  ]
+}

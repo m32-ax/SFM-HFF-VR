@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPostReset",
+      "name": "IPostReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by level child components that Level.Reset notifies after IPreReset and IReset components have restored their state for the target checkpoint."
+    }
+  ]
+}

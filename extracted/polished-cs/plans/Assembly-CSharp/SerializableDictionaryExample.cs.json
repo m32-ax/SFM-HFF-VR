@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SerializableDictionaryExample",
+      "name": "SerializableDictionaryExample",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo MonoBehaviour showcasing Unity-serializable dictionary variants with sample entries seeded in Reset()."
+    },
+    {
+      "target": "property",
+      "type": "SerializableDictionaryExample",
+      "name": "StringStringDictionary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Setter copies entries into the serialized backing dictionary via CopyFrom rather than replacing the dictionary instance."
+    },
+    {
+      "target": "method",
+      "type": "SerializableDictionaryExample",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Seeds sample string-to-string and Unity-object-to-color entries when the component is added or reset in the Editor."
+    }
+  ]
+}

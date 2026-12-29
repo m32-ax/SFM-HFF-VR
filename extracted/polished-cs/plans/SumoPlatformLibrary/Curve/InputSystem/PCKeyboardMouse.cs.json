@@ -1,0 +1,34 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PCKeyboardMouse",
+      "name": "PCKeyboardMouse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines PC keyboard key and mouse axis identifiers for ActionMapping factories; on this platform both factories return a default, unpopulated ActionMapping."
+    },
+    {
+      "target": "method",
+      "type": "PCKeyboardMouse",
+      "name": null,
+      "method": "ButtonMapping",
+      "parameterTypes": [
+        "eKeyCode",
+        "eAxisDirection"
+      ],
+      "summary": "Returns a default ActionMapping without binding the requested key code or direction."
+    },
+    {
+      "target": "method",
+      "type": "PCKeyboardMouse",
+      "name": null,
+      "method": "AxisMapping",
+      "parameterTypes": [
+        "eMouseAxis"
+      ],
+      "summary": "Returns a default ActionMapping without binding the requested mouse axis."
+    }
+  ]
+}

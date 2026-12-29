@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "NamePickGui",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "savedUserName",
+      "line": 16
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NamePickGui",
+      "name": "NamePickGui",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prompts for a Photon Chat display name, pre-filling idInput from the \u0027NamePickUserName\u0027 PlayerPrefs key and handing the trimmed value to ChatGui on submit."
+    },
+    {
+      "target": "method",
+      "type": "NamePickGui",
+      "name": null,
+      "method": "StartChat",
+      "parameterTypes": [],
+      "summary": "Sets ChatGui.UserName from the trimmed input, calls ChatGui.Connect, disables this picker, and persists the chosen name to PlayerPrefs."
+    },
+    {
+      "target": "method",
+      "type": "NamePickGui",
+      "name": null,
+      "method": "EndEditOnEnter",
+      "parameterTypes": [],
+      "summary": "Triggers StartChat when Return or KeypadEnter is held while the name is being edited."
+    }
+  ]
+}

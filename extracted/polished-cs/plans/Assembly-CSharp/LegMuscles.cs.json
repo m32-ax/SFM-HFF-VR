@@ -1,0 +1,362 @@
+{
+  "renames": [
+    {
+      "type": "LegMuscles",
+      "method": "OnFixedUpdate",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "activeBallFriction",
+      "line": 50
+    },
+    {
+      "type": "LegMuscles",
+      "method": "OnFixedUpdate",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "alignAngleThreshold",
+      "line": 67
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "jumpHeight",
+      "line": 154
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "jumpSpeedBaseFactor",
+      "line": 155
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "jumpVelocity",
+      "line": 156
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "f",
+      "new": "boostedUpwardGroundSpeed",
+      "line": 157
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "desiredUpImpulse",
+      "line": 159
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "desiredForwardImpulse",
+      "line": 160
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "jumpForwardMomentum",
+      "line": 162
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "airForwardSpeedFactor",
+      "line": 194
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "maxAirForwardForce",
+      "line": 195
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num9",
+      "new": "targetForwardMomentum",
+      "line": 196
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num10",
+      "new": "currentForwardMomentum",
+      "line": 197
+    },
+    {
+      "type": "LegMuscles",
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num11",
+      "new": "airControlForce",
+      "line": 198
+    },
+    {
+      "type": "LegMuscles",
+      "method": "ApplyJumpImpulses",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "grabImpulseScale",
+      "line": 205
+    },
+    {
+      "type": "LegMuscles",
+      "method": "ApplyJumpImpulses",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "upImpulseVector",
+      "line": 213
+    },
+    {
+      "type": "LegMuscles",
+      "method": "ApplyJumpImpulses",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "forwardImpulseVector",
+      "line": 214
+    },
+    {
+      "type": "LegMuscles",
+      "method": "RotateBall",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "targetTangentialSpeed",
+      "line": 235
+    },
+    {
+      "type": "LegMuscles",
+      "method": "RotateBall",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "spinAxis",
+      "line": 236
+    },
+    {
+      "type": "LegMuscles",
+      "method": "AddWalkForce",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "walkForceMagnitude",
+      "line": 243
+    },
+    {
+      "type": "LegMuscles",
+      "method": "AddWalkForce",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "walkForce",
+      "line": 244
+    },
+    {
+      "type": "LegMuscles",
+      "method": "AnimateLeg",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "float",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "footLiftForce",
+      "line": 264
+    },
+    {
+      "type": "LegMuscles",
+      "method": "AnimateLeg",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "float",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "midStanceFootFeedback",
+      "line": 277
+    },
+    {
+      "type": "LegMuscles",
+      "method": "AnimateLeg",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "float",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "pushOffFootFeedback",
+      "line": 285
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LegMuscles",
+      "name": "LegMuscles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives leg, foot, and ball forces for the current HumanState using torso feedback supplied by HumanMotion2 from TorsoMuscles."
+    },
+    {
+      "target": "field",
+      "type": "LegMuscles",
+      "name": "stepToAlignOverrideDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration of half-speed idle stepping triggered when the hips are too far from the player\u0027s target yaw."
+    },
+    {
+      "target": "field",
+      "type": "LegMuscles",
+      "name": "legPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared walk-cycle phase (realtimeSeconds * 1.5) offset by 0.5 between the left and right legs."
+    },
+    {
+      "target": "field",
+      "type": "LegMuscles",
+      "name": "framesToApplyJumpImpulse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining fixed frames over which the computed jump impulses are distributed to the ragdoll."
+    },
+    {
+      "target": "method",
+      "type": "LegMuscles",
+      "name": null,
+      "method": "OnFixedUpdate",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Zeroes ball and foot friction while sliding and dispatches the leg animation for the current HumanState."
+    },
+    {
+      "target": "method",
+      "type": "LegMuscles",
+      "name": null,
+      "method": "JumpAnimation",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Computes upward and forward jump impulses boosted by upward ground velocity, then applies air-control force to the chest in later frames."
+    },
+    {
+      "target": "method",
+      "type": "LegMuscles",
+      "name": null,
+      "method": "ApplyJumpImpulses",
+      "parameterTypes": [],
+      "summary": "Distributes upward and forward jump impulses across ragdoll parts at 75% strength while a ground object is grabbed and pushes back on the ground."
+    },
+    {
+      "target": "method",
+      "type": "LegMuscles",
+      "name": null,
+      "method": "RotateBall",
+      "parameterTypes": [],
+      "summary": "Spins the ball about the horizontal axis perpendicular to walkDirection at 2.5 (walking) or 1.2 divided by ballRadius."
+    },
+    {
+      "target": "method",
+      "type": "LegMuscles",
+      "name": null,
+      "method": "AddWalkForce",
+      "parameterTypes": [],
+      "summary": "Applies a 300-force walk push to the ball and sends the opposite reaction to the ground or a grabbed object."
+    },
+    {
+      "target": "method",
+      "type": "LegMuscles",
+      "name": null,
+      "method": "AnimateLeg",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "float",
+        "Vector3",
+        "float"
+      ],
+      "summary": "Aligns one leg\u0027s thigh and shin for its walk-cycle phase and returns the counter-force to apply to the torso."
+    }
+  ]
+}

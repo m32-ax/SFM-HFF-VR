@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SharkState2",
+      "name": "SharkState2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State machine values owned by SharkBehaviour2 that switch the shark between gravity-free swimming, periodic tail flops, and driving its nose toward fish-tank targets."
+    }
+  ]
+}

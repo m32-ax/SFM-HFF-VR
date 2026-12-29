@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "type": "SparkEmitter",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "inputActive",
+      "line": 41
+    },
+    {
+      "type": "SparkEmitter",
+      "method": "BurstSignal_onValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "signalValue",
+      "line": 49
+    },
+    {
+      "type": "SparkEmitter",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nearestHumanDistance",
+      "line": 67
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SparkEmitter",
+      "name": "SparkEmitter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that emits pooled sparks through SparkPool.instance on signal transitions and at a randomized rate while active, gated by nearby local players."
+    },
+    {
+      "target": "field",
+      "type": "SparkEmitter",
+      "name": "isOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current active state, driven by burstSignal.boolValue or the node input exceeding 0.5f."
+    },
+    {
+      "target": "field",
+      "type": "SparkEmitter",
+      "name": "delay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown to the next continuous spark, randomized between 1f / maxRate and 1f / minRate."
+    },
+    {
+      "target": "method",
+      "type": "SparkEmitter",
+      "name": null,
+      "method": "BurstSignal_onValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Subscribed to burstSignal.onValueChanged to emit burstOn or burstOff sparks when the signal\u0027s boolean state flips."
+    },
+    {
+      "target": "method",
+      "type": "SparkEmitter",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "While active, emits one spark per delay only when the nearest local player\u0027s ragdoll is within 30 units of this emitter."
+    }
+  ]
+}

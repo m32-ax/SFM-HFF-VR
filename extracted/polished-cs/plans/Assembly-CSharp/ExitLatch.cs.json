@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExitLatch",
+      "name": "ExitLatch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node and IReset that releases the exit portcullis and flanking doors when its logic input exceeds 0.5, and re-latches them on checkpoint reset."
+    },
+    {
+      "target": "method",
+      "type": "ExitLatch",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Starts the exit release coroutine whenever the connected NodeInput signal exceeds 0.5."
+    },
+    {
+      "target": "method",
+      "type": "ExitLatch",
+      "name": null,
+      "method": "TheEnd",
+      "parameterTypes": [],
+      "summary": "Drops the portcullis immediately, then after a 2-second delay frees the left and right doors and plays doorReleaseSound, falling back to doorReleaseSample when no Sound2 is assigned."
+    },
+    {
+      "target": "method",
+      "type": "ExitLatch",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Cancels any in-progress release coroutine and re-latches the portcullis and both doors as kinematic; checkpoint and subObjectives are unused."
+    }
+  ]
+}

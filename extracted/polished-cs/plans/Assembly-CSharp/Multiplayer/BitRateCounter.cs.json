@@ -1,0 +1,79 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BitRateCounter",
+      "name": "BitRateCounter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulates reported message bits per fixed frame for NetGame send/receive and NetScope delta/event/ack channels, publishing a 15-frame extrapolated bit rate consumed by NetScope.RenderGUI."
+    },
+    {
+      "target": "field",
+      "type": "BitRateCounter",
+      "name": "bitsLastFrame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Total bits reported during the most recently completed fixed frame, displayed per category in NetScope.RenderGUI."
+    },
+    {
+      "target": "field",
+      "type": "BitRateCounter",
+      "name": "bps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bits per second estimated by multiplying the sum of the trailing 15-frame window by 4 (15 fixed frames at 60 Hz = 0.25 s)."
+    },
+    {
+      "target": "field",
+      "type": "BitRateCounter",
+      "name": "_framebits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bits accumulated by ReportBits since the previous FrameComplete call."
+    },
+    {
+      "target": "field",
+      "type": "BitRateCounter",
+      "name": "_secbits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Running sum of queued frame bit counts scaled by 4 to project the sliding window onto one second."
+    },
+    {
+      "target": "field",
+      "type": "BitRateCounter",
+      "name": "queue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds at most the last 15 per-frame bit totals so FrameComplete can subtract the expired frame."
+    },
+    {
+      "target": "property",
+      "type": "BitRateCounter",
+      "name": "kbps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "bps converted to kibibits per second and truncated to 0.1 kbps steps for the network debug overlay."
+    },
+    {
+      "target": "method",
+      "type": "BitRateCounter",
+      "name": null,
+      "method": "ReportBits",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Adds the bit length of a sent or received payload to the current frame\u0027s running total."
+    },
+    {
+      "target": "method",
+      "type": "BitRateCounter",
+      "name": null,
+      "method": "FrameComplete",
+      "parameterTypes": [],
+      "summary": "Closes the current frame, slides the 15-frame window, and refreshes bitsLastFrame and bps."
+    }
+  ]
+}

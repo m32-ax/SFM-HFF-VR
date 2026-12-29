@@ -1,0 +1,80 @@
+{
+  "renames": [
+    {
+      "type": "MirrorReflection",
+      "method": "RemoveLight",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "reflectedBeam",
+      "line": 120
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MirrorReflection",
+      "name": "MirrorReflection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LightFilter that reflects, forwards, or passes through incoming LightBase beams by spawning one pooled LightBeam per source."
+    },
+    {
+      "target": "field",
+      "type": "MirrorReflection",
+      "name": "ignoreBackfacing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, hits whose travel direction aligns with Direction are cancelled instead of producing a reflected beam."
+    },
+    {
+      "target": "field",
+      "type": "MirrorReflection",
+      "name": "reflectedLights",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the reflected LightBase spawned for each incoming source so it can be updated, disabled, and removed on light exit."
+    },
+    {
+      "target": "field",
+      "type": "MirrorReflection",
+      "name": "_direction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local-space mirror orientation returned in world space by Direction and used for reflection and backfacing checks."
+    },
+    {
+      "target": "method",
+      "type": "MirrorReflection",
+      "name": null,
+      "method": "CreateLight",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Creates a pooled LightBeam parented to the mirror; ConvexLens overrides this to produce a converging LightBeamConvex."
+    },
+    {
+      "target": "method",
+      "type": "MirrorReflection",
+      "name": null,
+      "method": "GetPosition",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Picks the reflected beam origin according to reflectFrom: contact point, collider closest point, or mirror center."
+    },
+    {
+      "target": "method",
+      "type": "MirrorReflection",
+      "name": null,
+      "method": "GetDirection",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "summary": "Derives the outgoing beam direction from MirrorType: fixed Direction, reflected source direction, or unchanged source direction."
+    }
+  ]
+}

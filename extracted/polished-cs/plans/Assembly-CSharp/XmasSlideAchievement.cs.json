@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XmasSlideAchievement",
+      "name": "XmasSlideAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that grants Achievement.ACH_XMAS_SLIDE through StatsAndAchievements.UnlockAchievement when the player reaches the Christmas slide."
+    },
+    {
+      "target": "field",
+      "type": "XmasSlideAchievement",
+      "name": "achieved",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot guard preventing duplicate unlock calls if the player re-enters or lingers in the trigger."
+    },
+    {
+      "target": "method",
+      "type": "XmasSlideAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "On the first Player-tagged collider entry, marks the achievement achieved and delegates Steam persistence and multiplayer notification to StatsAndAchievements."
+    }
+  ]
+}

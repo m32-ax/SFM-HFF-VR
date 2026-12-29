@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "ProceduralDroneMix",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "voiceChanged",
+      "line": 105
+    },
+    {
+      "type": "ProceduralDroneMix",
+      "method": "ApplyMasterVolume",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "masterVolume",
+      "line": 130
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProceduralDroneMix",
+      "name": "ProceduralDroneMix",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mixes looping drone voices from child Sound2 components with randomized voice changes, master fade in/out, and ducking driven by MusicManager."
+    },
+    {
+      "target": "field",
+      "type": "ProceduralDroneMix",
+      "name": "duckVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum volume multiplier applied to all drone voices at full duck, ramping up to 1 as duckPhase recovers."
+    },
+    {
+      "target": "field",
+      "type": "ProceduralDroneMix",
+      "name": "unduckAfter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining time before the ducked mix begins recovering; set to float.MaxValue when no duck is scheduled."
+    },
+    {
+      "target": "method",
+      "type": "ProceduralDroneMix",
+      "name": null,
+      "method": "Duck",
+      "parameterTypes": [
+        "Sound2"
+      ],
+      "summary": "Ducks the drone mix for the active clip length of mainsound, falling back to a one-second duck when no clip is playing."
+    },
+    {
+      "target": "method",
+      "type": "ProceduralDroneMix",
+      "name": null,
+      "method": "ApplyMasterVolume",
+      "parameterTypes": [],
+      "summary": "Combines the clamped master fade curve with the duck envelope and sets the resulting volume on both active and inactive drone voices."
+    }
+  ]
+}

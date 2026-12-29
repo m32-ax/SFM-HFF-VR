@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MusicPlayerOnBreak",
+      "name": "MusicPlayerOnBreak",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Triggers level music when an assigned breakable wall shatters, replicating the trigger to clients through a NetIdentity event."
+    },
+    {
+      "target": "field",
+      "type": "MusicPlayerOnBreak",
+      "name": "wall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Breakable wall whose shattered flag causes this component to fire the music once and then disable itself."
+    },
+    {
+      "target": "field",
+      "type": "MusicPlayerOnBreak",
+      "name": "evtCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event ID broadcast on shatter so clients run OnTriggerMusic."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayerOnBreak",
+      "name": null,
+      "method": "OnTriggerMusic",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Client-side network event handler that triggers this music, or mainPlayer when a shared main player is assigned."
+    },
+    {
+      "target": "method",
+      "type": "MusicPlayerOnBreak",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Server/standalone-only check that fires the music and NetIdentity event on the first frame wall.shattered is true, then disables this component."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteerMode",
+      "name": "SteerMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects how SignalBroadcastLookAngleOnGrab interprets hand grabs on its target: as a steering angle or as an acceleration signal."
+    },
+    {
+      "target": "field",
+      "type": "SteerMode",
+      "name": "Steer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Broadcasts the average signed angle in degrees between the reference axis and the yaw direction of hands grabbing the target."
+    },
+    {
+      "target": "field",
+      "type": "SteerMode",
+      "name": "Acceleration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Broadcasts a signed grab-count signal derived from the average front/back orientation of hands grabbing the target."
+    }
+  ]
+}

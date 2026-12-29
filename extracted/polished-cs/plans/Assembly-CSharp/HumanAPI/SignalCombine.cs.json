@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "SignalCombine",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "result",
+      "line": 38
+    },
+    {
+      "type": "SignalCombine",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "n",
+      "new": "inputIndex",
+      "line": 44
+    },
+    {
+      "type": "SignalCombine",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "inputIndex",
+      "line": 68
+    },
+    {
+      "type": "SignalCombine",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "inputIndex",
+      "line": 80
+    },
+    {
+      "type": "SignalCombine",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "m",
+      "new": "inputIndex",
+      "line": 89
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCombine",
+      "name": "SignalCombine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Combines an array of NodeInput signals into one NodeOutput using the selected SignalBoolOperation."
+    },
+    {
+      "target": "field",
+      "type": "SignalCombine",
+      "name": "operation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the combining rule; And/Or/Xor treat |input.value| \u003E= 0.5f as a true signal."
+    },
+    {
+      "target": "field",
+      "type": "SignalCombine",
+      "name": "invert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, publishes 1f - result instead of result through the output socket."
+    },
+    {
+      "target": "method",
+      "type": "SignalCombine",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Recomputes the aggregate from all inputs for the current operation and pushes it to output via SetValue."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "RecordingMovie",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "camIndex",
+      "line": 114
+    },
+    {
+      "type": "RecordingMovie",
+      "method": "InterpolateCam",
+      "parameterTypes": [
+        "RecordingMovieCamera",
+        "RecordingMovieCamera"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "lerpedPosition",
+      "line": 132
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RecordingMovie",
+      "name": "RecordingMovie",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replays recorded Human transforms through RecordingManager while driving the main camera along timed RecordingMovieCamera keyframes and soundtrack audio."
+    },
+    {
+      "target": "field",
+      "type": "RecordingMovie",
+      "name": "startOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starting 60 Hz frame offset used for both currentFrame and the soundtrack\u0027s initial audio timeSamples."
+    },
+    {
+      "target": "method",
+      "type": "RecordingMovie",
+      "name": null,
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "summary": "Handles Alpha1/Alpha5/Alpha6 hotkeys, dispatches RecordingMovieClip data to RecordingManager.BeginPlayback, and selects or interpolates the active camera keyframe."
+    },
+    {
+      "target": "method",
+      "type": "RecordingMovie",
+      "name": null,
+      "method": "InterpolateCam",
+      "parameterTypes": [
+        "RecordingMovieCamera",
+        "RecordingMovieCamera"
+      ],
+      "summary": "Bridges gaps between camera keyframes by easing rotation, position, distance, orthographic size, and clip planes with Ease.easeInOutQuad."
+    }
+  ]
+}

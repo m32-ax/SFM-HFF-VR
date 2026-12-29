@@ -1,0 +1,172 @@
+{
+  "renames": [
+    {
+      "type": "Node",
+      "method": "GetOutput",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 64
+    },
+    {
+      "type": "Node",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 98
+    },
+    {
+      "type": "Node",
+      "method": "OnDisable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 108
+    },
+    {
+      "type": "Node",
+      "method": "OnValidate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "socket",
+      "line": 126
+    },
+    {
+      "type": "Node",
+      "method": "PrintInputs",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 139
+    },
+    {
+      "type": "Node",
+      "method": "PrintInputs",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "inputLines",
+      "line": 140
+    },
+    {
+      "type": "Node",
+      "method": "PrintOutputs",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 156
+    },
+    {
+      "type": "Node",
+      "method": "PrintOutputs",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "outputLines",
+      "line": 157
+    },
+    {
+      "type": "Node",
+      "method": "ResetOutputs",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 171
+    },
+    {
+      "type": "Node",
+      "method": "ResetInputs",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 183
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Node",
+      "name": "Node",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for signal-graph components that discovers NodeInput/NodeOutput fields by reflection and queues dirty nodes in SignalManager for prioritized processing."
+    },
+    {
+      "target": "field",
+      "type": "Node",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registry of enabled nodes that SignalManager.EndReset iterates to reset outputs, inputs, and dirty flags."
+    },
+    {
+      "target": "field",
+      "type": "Node",
+      "name": "priority",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the SignalManager processing queue (Signal, FixedUpdate, or Update) used when this node is dirty."
+    },
+    {
+      "target": "field",
+      "type": "Node",
+      "name": "isDirty",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards enqueueing in SignalManager so a node is processed once per change and cleared before Process() runs."
+    },
+    {
+      "target": "method",
+      "type": "Node",
+      "name": null,
+      "method": "CollectReflectionSockets",
+      "parameterTypes": [
+        "List\u003CNodeSocket\u003E"
+      ],
+      "summary": "Instantiates missing socket fields and binds each socket\u0027s name and owning node so inputs can resolve connections by field name."
+    },
+    {
+      "target": "method",
+      "type": "Node",
+      "name": null,
+      "method": "OnValidate",
+      "parameterTypes": [],
+      "summary": "Propagates printOutputsOnChange to output sockets and starts the debug print coroutines while playing."
+    },
+    {
+      "target": "method",
+      "type": "Node",
+      "name": null,
+      "method": "ResetOutputs",
+      "parameterTypes": [],
+      "summary": "Restores every output to its initialValue before SignalManager.EndReset re-resets inputs."
+    },
+    {
+      "target": "method",
+      "type": "Node",
+      "name": null,
+      "method": "ResetInputs",
+      "parameterTypes": [],
+      "summary": "Restores each input from its connected output\u0027s value, falling back to initialValue when no output is connected."
+    },
+    {
+      "target": "method",
+      "type": "Node",
+      "name": null,
+      "method": "SetDirty",
+      "parameterTypes": [],
+      "summary": "Calls SignalManager.AddDirtyNode only on the first dirty transition so the node is not enqueued repeatedly."
+    }
+  ]
+}

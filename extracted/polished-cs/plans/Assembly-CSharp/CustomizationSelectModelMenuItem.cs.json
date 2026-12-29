@@ -1,0 +1,72 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationSelectModelMenuItem",
+      "method": "Bind",
+      "parameterTypes": [
+        "int",
+        "object"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "modelPrefabName",
+      "line": 23
+    },
+    {
+      "type": "CustomizationSelectModelMenuItem",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isWithinVisibleRange",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationSelectModelMenuItem",
+      "name": "CustomizationSelectModelMenuItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ListViewItem for the character-model customization menu that shows a workshop item\u0027s localized name, thumbnail, and active-selection marker."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationSelectModelMenuItem",
+      "name": "boundData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Metadata whose cached thumbnail reference is held by this row and must be released before rebinding or on destruction."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSelectModelMenuItem",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "int",
+        "object"
+      ],
+      "summary": "Resolves built-in model labels from the \u0027SKINS/\u003CmodelPrefabName\u003E\u0027 localization term, workshop items from WorkshopItemMetadata.title, and acquires a thumbnail reference."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSelectModelMenuItem",
+      "name": null,
+      "method": "SetActive",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Marks the row selected by scaling it to 1.05, toggling activeMarker, and mirroring the state onto MenuButton.isOn."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSelectModelMenuItem",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Hides the thumbnail and label while the row\u0027s world X position is outside the [-10, 10] visible range."
+    }
+  ]
+}

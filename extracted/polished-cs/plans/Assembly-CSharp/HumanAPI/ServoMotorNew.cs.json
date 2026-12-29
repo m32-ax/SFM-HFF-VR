@@ -1,0 +1,157 @@
+{
+  "renames": [
+    {
+      "type": "ServoMotorNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "previousPosition",
+      "line": 134
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "previousDirection",
+      "line": 135
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "powerRatio",
+      "line": 136
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "targetPosition",
+      "line": 149
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "positionError",
+      "line": 150
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "targetDirection",
+      "line": 151
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 306
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 306
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 322
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 322
+    },
+    {
+      "type": "ServoMotorNew",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 329
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ServoMotorNew",
+      "name": "ServoMotorNew",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a JointBase from NodeInput signals in Position or Speed mode and replicates only its motor and velocity outputs through INetBehavior, since clients and replay skip local FixedUpdate motion."
+    },
+    {
+      "target": "method",
+      "type": "ServoMotorNew",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Runs only when SignalManager.skipTransitions is set, snapping the joint directly to the input-derived position."
+    },
+    {
+      "target": "method",
+      "type": "ServoMotorNew",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Integrates joint position from input, voltage-scaled power ratio, acceleration, and reverseDelay, then applies it with SetPosition or a tension-scaled SetJoint."
+    },
+    {
+      "target": "method",
+      "type": "ServoMotorNew",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Reserves two NetSignal.encoder state slots, one for motor and one for velocity."
+    }
+  ]
+}

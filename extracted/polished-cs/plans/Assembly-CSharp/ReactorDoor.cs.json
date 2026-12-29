@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReactorDoor",
+      "name": "ReactorDoor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the reactor door\u0027s closed state from its trigger collider; AlchemyReactor resets pressure whenever IsClosed() returns false."
+    },
+    {
+      "target": "field",
+      "type": "ReactorDoor",
+      "name": "closedTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sensor collider whose enter and exit events toggle the door\u0027s closed state; other colliders are ignored."
+    },
+    {
+      "target": "field",
+      "type": "ReactorDoor",
+      "name": "initiallyClosed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starting state copied into isClosed on Start before any trigger event updates it."
+    }
+  ]
+}

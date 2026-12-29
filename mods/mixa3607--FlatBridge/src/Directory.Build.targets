@@ -1,0 +1,3 @@
+<Project>
+  <Import Project="$(_SfmModsSrcDir)/Build/ModVersion.targets" />
+</Project>

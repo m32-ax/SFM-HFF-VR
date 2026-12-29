@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "ProximityVoiceTrigger",
+      "method": "ToggleTransmission",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldTransmit",
+      "line": 56
+    },
+    {
+      "type": "ProximityVoiceTrigger",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "groupsToAddBatch",
+      "line": 118
+    },
+    {
+      "type": "ProximityVoiceTrigger",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "groupsToRemoveBatch",
+      "line": 119
+    },
+    {
+      "type": "ProximityVoiceTrigger",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "updatedSubscribedGroups",
+      "line": 136
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProximityVoiceTrigger",
+      "name": "ProximityVoiceTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Proximity trigger that subscribes the Photon Voice client to nearby players\u0027 interest groups and gates parent recorder transmission on having subscribed groups."
+    },
+    {
+      "target": "field",
+      "type": "ProximityVoiceTrigger",
+      "name": "subscribedGroups",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached interest groups currently registered with PhotonVoiceNetwork.Instance.Client; non-empty values also enable recorder transmission."
+    },
+    {
+      "target": "method",
+      "type": "ProximityVoiceTrigger",
+      "name": null,
+      "method": "ToggleTransmission",
+      "parameterTypes": [],
+      "summary": "Aligns the parent PhotonVoiceView recorder\u0027s InterestGroup with TargetInterestGroup and sets TransmitEnabled according to whether any groups are subscribed."
+    },
+    {
+      "target": "method",
+      "type": "ProximityVoiceTrigger",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Flushes queued group additions and removals to PhotonVoiceNetwork.Instance.Client.OpChangeGroups, updates subscribedGroups on success, then toggles transmission."
+    }
+  ]
+}

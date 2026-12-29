@@ -1,0 +1,75 @@
+{
+  "renames": [
+    {
+      "type": "GrainOverlay",
+      "method": "ShowGrains",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "rowIndex",
+      "line": 45
+    },
+    {
+      "type": "GrainOverlay",
+      "method": "ShowGrains",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "frequency",
+      "line": 76
+    },
+    {
+      "type": "GrainOverlay",
+      "method": "ShowGrains",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "volume",
+      "line": 82
+    },
+    {
+      "type": "GrainOverlay",
+      "method": "ShowGrains",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "pitch",
+      "line": 94
+    },
+    {
+      "type": "GrainOverlay",
+      "method": "ShowGrains",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "jitter",
+      "line": 106
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrainOverlay",
+      "name": "GrainOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug IMGUI panel hosted by the Grain tab of AudioOverlay for editing Grain parameters on SoundManager.level sounds."
+    },
+    {
+      "target": "field",
+      "type": "GrainOverlay",
+      "name": "clipFrequency",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Start of the clipboard snapshot copied with the C button and reapplied to any grain row with the V button."
+    },
+    {
+      "target": "method",
+      "type": "GrainOverlay",
+      "name": null,
+      "method": "ShowGrains",
+      "parameterTypes": [],
+      "summary": "Draws a striped row of sliders per Grain sound for frequency, volume, pitch and jitter, with sample picking and C/V copy-paste buttons."
+    }
+  ]
+}

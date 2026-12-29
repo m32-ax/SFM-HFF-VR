@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RigidBodyConstrainTransform",
+      "name": "RigidBodyConstrainTransform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the attached Rigidbody on Awake, applies the start-time freeze flags on Start, and exposes runtime toggles for freezing all position or rotation axes."
+    },
+    {
+      "target": "field",
+      "type": "RigidBodyConstrainTransform",
+      "name": "FreezePositionAtStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether Start freezes all three position axes on the cached Rigidbody through ConstrainPosition."
+    },
+    {
+      "target": "field",
+      "type": "RigidBodyConstrainTransform",
+      "name": "FreezeRotationAtStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether Start freezes all three rotation axes on the cached Rigidbody through ConstrainRotation."
+    },
+    {
+      "target": "method",
+      "type": "RigidBodyConstrainTransform",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Caches the sibling Rigidbody queried and mutated by the ConstrainPosition and ConstrainRotation properties."
+    },
+    {
+      "target": "method",
+      "type": "RigidBodyConstrainTransform",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Applies the configured start-time position and rotation freeze flags to the cached Rigidbody."
+    },
+    {
+      "target": "property",
+      "type": "RigidBodyConstrainTransform",
+      "name": "ConstrainPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Getter reports whether all three position axes are frozen; clearing uses mask -15 so rotation constraints remain untouched."
+    },
+    {
+      "target": "property",
+      "type": "RigidBodyConstrainTransform",
+      "name": "ConstrainRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Getter reports whether all three rotation axes are frozen; clearing uses mask -113 so position constraints remain untouched."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameAudio",
+      "name": "GameAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton AudioMixer controller that combines Options user volumes, ReverbManager reverb level, and HumanAPI.Ambience zone mixes into mainMixer group levels."
+    },
+    {
+      "target": "field",
+      "type": "GameAudio",
+      "name": "physicsLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base -18 dB offset added to PhysicsVolume on top of the active AmbienceZone physicsLevel."
+    },
+    {
+      "target": "field",
+      "type": "GameAudio",
+      "name": "characterLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base -8 dB offset added to CharacterVolume on top of the active AmbienceZone characterLevel."
+    },
+    {
+      "target": "field",
+      "type": "GameAudio",
+      "name": "transitionPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized 0..1 progress of the current AmbienceZone crossfade; 1 means no zone transition is in progress."
+    },
+    {
+      "target": "method",
+      "type": "GameAudio",
+      "name": null,
+      "method": "SetMusicLevel",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Caches the Options-derived logarithmic music gain so zone crossfades can add their music offset without losing the user setting."
+    },
+    {
+      "target": "method",
+      "type": "GameAudio",
+      "name": null,
+      "method": "SetReverbLevel",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies the weighted reverb level from ReverbManager plus the zone\u0027s current main verb offset to ReverbVolume."
+    },
+    {
+      "target": "method",
+      "type": "GameAudio",
+      "name": null,
+      "method": "SetAmbienceZoneMix",
+      "parameterTypes": [
+        "AmbienceZone",
+        "float"
+      ],
+      "summary": "Called by Ambience.TransitionToZone to snapshot current group levels and lerp toward the new zone over transitionDuration seconds."
+    },
+    {
+      "target": "method",
+      "type": "GameAudio",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Advances the zone crossfade and writes its levels to mainMixer, plus fixed gains for Grab (\u002B5 dB), Body (-5 dB), and Footsteps (-10 dB)."
+    }
+  ]
+}

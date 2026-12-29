@@ -1,0 +1,72 @@
+{
+  "renames": [
+    {
+      "type": "VoltageToSignal",
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "circuitCurrent",
+      "line": 25
+    },
+    {
+      "type": "VoltageToSignal",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "circuitCurrent",
+      "line": 30
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VoltageToSignal",
+      "name": "VoltageToSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ICircuitComponent that turns circuit current through its minus/plus PowerSockets into a NodeOutput signal of current / resistance and unlocks ACH_POWER_3VOLTS above 2.5."
+    },
+    {
+      "target": "field",
+      "type": "VoltageToSignal",
+      "name": "resistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor applied to the circuit current to produce the signal value on output."
+    },
+    {
+      "target": "field",
+      "type": "VoltageToSignal",
+      "name": "ignorePhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, RunCurrent takes the absolute value of incoming current so reversed polarity still drives a positive output."
+    },
+    {
+      "target": "method",
+      "type": "VoltageToSignal",
+      "name": null,
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Returns the component\u0027s voltage contribution for the given circuit current, used by Circuit.CalculateU to solve for current."
+    },
+    {
+      "target": "method",
+      "type": "VoltageToSignal",
+      "name": null,
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Emits current / resistance on output, unlocks ACH_POWER_3VOLTS when the output magnitude exceeds 2.5, and stores the incoming current."
+    }
+  ]
+}

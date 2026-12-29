@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JointBase",
+      "name": "JointBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for HumanAPI joints, defining the value/target contract and servo tuning parameters shared by JointImplementation, GapJoint, JointSensor, and ServoMotor."
+    },
+    {
+      "target": "field",
+      "type": "JointBase",
+      "name": "initialValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resting value matching the model\u0027s initial pose, used by ServoMotor and ServoMotorNew as the position target in non-position modes."
+    },
+    {
+      "target": "field",
+      "type": "JointBase",
+      "name": "useLimits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates normalized minValue..maxValue network encoding in JointImplementation and joint limit clamping in the servo motors."
+    },
+    {
+      "target": "field",
+      "type": "JointBase",
+      "name": "tensionDist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tolerance around the target used to derive spring stiffness (maxForce / tensionDist) and detect motor engagement; JointImplementation raises it to at least maxSpeed * Time.fixedDeltaTime."
+    },
+    {
+      "target": "field",
+      "type": "JointBase",
+      "name": "useSpring",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When false, ServoMotor drives the joint directly via SetValue instead of spring/damper forces; JointParamsOnGrab toggles it off while the object is grabbed."
+    },
+    {
+      "target": "field",
+      "type": "JointBase",
+      "name": "useTension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Derived flag set by JointImplementation.EnsureInitialized when both spring and damper are zero."
+    },
+    {
+      "target": "field",
+      "type": "JointBase",
+      "name": "_isKinematic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached kinematic state of the driven rigid body; kinematic joints are positioned directly instead of driven by spring forces."
+    }
+  ]
+}

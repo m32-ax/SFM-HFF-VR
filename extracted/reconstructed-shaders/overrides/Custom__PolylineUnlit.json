@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/PolylineUnlit",
+  "slug": "Custom__PolylineUnlit",
+  "guid": "354bcdd42b2a0a7af525f22eeb608704",
+  "assetPath": "Assets/Resources/polylineunlit.shader",
+  "sourceSha256": "a5a7b51fd9da31aee53b87ac0549897aeba0ef654aa95ddb0ccc4ecf1d7ecc43",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:15:05.666Z"
+}

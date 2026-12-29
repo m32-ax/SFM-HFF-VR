@@ -1,0 +1,26 @@
+{
+  "renames": [
+    {
+      "type": "TransformExtensions",
+      "method": "FindRecursive",
+      "parameterTypes": [
+        "Transform",
+        "string"
+      ],
+      "kind": "local",
+      "old": "transform2",
+      "new": "foundTransform",
+      "line": 13
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransformExtensions",
+      "name": "TransformExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides a depth-first recursive Transform lookup that checks the starting Transform itself before descending through its children."
+    }
+  ]
+}

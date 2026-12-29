@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTweenRotation",
+      "name": "SignalTweenRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies SignalTweenBase\u0027s tweened signal value to rotate a transform or Rigidbody between offRot and onRot."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenRotation",
+      "name": "eulerInterpolate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lerps Euler angles component-wise before converting to a quaternion instead of slerping between the endpoint rotations."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenRotation",
+      "name": "relative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Composes the tweened rotation with initialRot captured on enable rather than replacing the local rotation outright."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenRotation",
+      "name": "body",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When present, rotation is driven through MoveRotation in parent world space; otherwise transform.localRotation is assigned."
+    },
+    {
+      "target": "method",
+      "type": "SignalTweenRotation",
+      "name": null,
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Invoked by SignalTweenBase on enable and each tween frame with the normalized value, optionally inverted by the base class."
+    }
+  ]
+}

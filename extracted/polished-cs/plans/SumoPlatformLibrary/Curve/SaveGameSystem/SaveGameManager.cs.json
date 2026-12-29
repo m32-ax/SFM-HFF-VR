@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SaveGameManager",
+      "name": "SaveGameManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract platform save coordinator owned by Game that forwards key/value access to SaveFile and drives queued load/save state transitions from Update()."
+    },
+    {
+      "target": "field",
+      "type": "SaveGameManager",
+      "name": "m_eDesiredState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Queued load or save request that Update() consumes only after m_eCurrentState returns to Idle."
+    },
+    {
+      "target": "method",
+      "type": "SaveGameManager",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Dispatches EOnLoadGame or EOnSaveGame for a queued state change and ticks EOnUpdate only outside the editor."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "HarborCheckpoint",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "alignmentDot",
+      "line": 18
+    },
+    {
+      "type": "HarborCheckpoint",
+      "method": "LoadHere",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nextWaitFrame",
+      "line": 31
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HarborCheckpoint",
+      "name": "HarborCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint that records whether the ship is inverted relative to harborShipAlign and respawns it at the corresponding forward or reverse harbor transform."
+    },
+    {
+      "target": "field",
+      "type": "HarborCheckpoint",
+      "name": "reverse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, LoadHere places the ship at harborShipAlignReverse instead of harborShipAlign."
+    },
+    {
+      "target": "method",
+      "type": "HarborCheckpoint",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Sets reverse from the sign of Vector3.Dot(ship.up, harborShipAlign.up) before delegating to Checkpoint.OnTriggerEnter."
+    },
+    {
+      "target": "method",
+      "type": "HarborCheckpoint",
+      "name": null,
+      "method": "LoadHere",
+      "parameterTypes": [],
+      "summary": "Waits five frames for the net body to respawn before snapping the ship\u0027s rotation and position to the selected harbor alignment transform."
+    }
+  ]
+}

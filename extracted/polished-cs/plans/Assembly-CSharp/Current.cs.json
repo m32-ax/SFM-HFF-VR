@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "type": "Current",
+      "method": "Sample",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "influence",
+      "line": 44
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Current",
+      "name": "Current",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spherical water-current volume whose world-space flow is blended by Sample and applied as water velocity by FloatingMesh."
+    },
+    {
+      "target": "field",
+      "type": "Current",
+      "name": "radius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance from the transform at which this current\u0027s radial influence reaches zero."
+    },
+    {
+      "target": "field",
+      "type": "Current",
+      "name": "power",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent applied to the linear radial falloff before this current contributes to Sample."
+    },
+    {
+      "target": "field",
+      "type": "Current",
+      "name": "flow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local-space current velocity converted into world space and cached in globalFlow when enabled."
+    },
+    {
+      "target": "field",
+      "type": "Current",
+      "name": "globalFlow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space current velocity computed once in OnEnable and summed by Sample."
+    },
+    {
+      "target": "field",
+      "type": "Current",
+      "name": "allArray",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazy cached snapshot of all enabled currents, cleared whenever a current is enabled or disabled."
+    },
+    {
+      "target": "method",
+      "type": "Current",
+      "name": null,
+      "method": "Sample",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "summary": "Accumulates falloff-weighted globalFlow from all enabled currents at pos, normalizing when total weight exceeds one; FloatingMesh uses weight to lerp water velocity."
+    }
+  ]
+}

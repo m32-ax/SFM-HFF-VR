@@ -1,0 +1,188 @@
+{
+  "renames": [
+    {
+      "type": "MenuCameraEffects.GameCamera",
+      "method": "SetViewport",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "xMin",
+      "line": 47
+    },
+    {
+      "type": "MenuCameraEffects.GameCamera",
+      "method": "SetViewport",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "xMax",
+      "line": 48
+    },
+    {
+      "type": "MenuCameraEffects.GameCamera",
+      "method": "SetViewport",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "yMin",
+      "line": 49
+    },
+    {
+      "type": "MenuCameraEffects.GameCamera",
+      "method": "SetViewport",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "yMax",
+      "line": 50
+    },
+    {
+      "type": "MenuCameraEffects.FloatTransition",
+      "method": "Step",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousValue",
+      "line": 106
+    },
+    {
+      "type": "MenuCameraEffects",
+      "method": "AddCamera",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "gameCamera",
+      "line": 310
+    },
+    {
+      "type": "MenuCameraEffects",
+      "method": "RemoveCamera",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "gameCameraIndex",
+      "line": 326
+    },
+    {
+      "type": "MenuCameraEffects",
+      "method": "RemoveCamera",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "activeCameraIndex",
+      "line": 333
+    },
+    {
+      "type": "MenuCameraEffects",
+      "method": "Step",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "fadeChanged",
+      "line": 486
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuCameraEffects",
+      "name": "MenuCameraEffects",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the menu post-processing profiles, animated camera fade transitions, credits skybox tint, and split-screen viewport layout for active game cameras."
+    },
+    {
+      "target": "field",
+      "type": "MenuCameraEffects",
+      "name": "sonyScreenClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized screen-space rectangle that clips every game camera viewport in SetViewport, defaulting to the full screen."
+    },
+    {
+      "target": "field",
+      "type": "MenuCameraEffects",
+      "name": "bonusViewports",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra viewport slot reserved while the multiplayer net-join local spinner is visible."
+    },
+    {
+      "target": "field",
+      "type": "MenuCameraEffects",
+      "name": "superMasterFade",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global fade whose value snaps immediately to its target while DialogOverlay is displayed."
+    },
+    {
+      "target": "method",
+      "type": "MenuCameraEffects.GameCamera",
+      "name": null,
+      "method": "SetViewport",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Lays out up to four cameras in a 2x2 grid within sonyScreenClip and parks surplus viewports off-screen."
+    },
+    {
+      "target": "method",
+      "type": "MenuCameraEffects.FloatTransition",
+      "name": null,
+      "method": "Step",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Advances the eased interpolation and returns whether the current value changed."
+    },
+    {
+      "target": "method",
+      "type": "MenuCameraEffects",
+      "name": null,
+      "method": "Step",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Advances all fade transitions and reapplies blur, vignette, skybox tint, and the credits volume when their values change."
+    },
+    {
+      "target": "method",
+      "type": "MenuCameraEffects",
+      "name": null,
+      "method": "EnableEffects",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool",
+        "bool",
+        "bool",
+        "bool",
+        "bool"
+      ],
+      "summary": "Applies advanced video options to the post-processing profiles and active cameras, forcing MSAA regardless of the requested antialiasing index."
+    }
+  ]
+}

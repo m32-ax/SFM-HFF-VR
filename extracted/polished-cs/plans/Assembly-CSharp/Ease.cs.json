@@ -1,0 +1,370 @@
+{
+  "renames": [
+    {
+      "type": "Ease",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "angleMin",
+      "line": 13
+    },
+    {
+      "type": "Ease",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "angleRange",
+      "line": 14
+    },
+    {
+      "type": "Ease",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "maxAngleDelta",
+      "line": 15
+    },
+    {
+      "type": "Ease",
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "wrappedDelta",
+      "line": 17
+    },
+    {
+      "type": "Ease",
+      "method": "easeInBounce",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 207
+    },
+    {
+      "type": "Ease",
+      "method": "easeInOutBounce",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 236
+    },
+    {
+      "type": "Ease",
+      "method": "easeInBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "overshoot",
+      "line": 248
+    },
+    {
+      "type": "Ease",
+      "method": "easeOutBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "overshoot",
+      "line": 254
+    },
+    {
+      "type": "Ease",
+      "method": "easeInOutBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "overshoot",
+      "line": 262
+    },
+    {
+      "type": "Ease",
+      "method": "punch",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "phaseOffset",
+      "line": 277
+    },
+    {
+      "type": "Ease",
+      "method": "punch",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 286
+    },
+    {
+      "type": "Ease",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 294
+    },
+    {
+      "type": "Ease",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 295
+    },
+    {
+      "type": "Ease",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "phaseShift",
+      "line": 296
+    },
+    {
+      "type": "Ease",
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "amplitude",
+      "line": 297
+    },
+    {
+      "type": "Ease",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 321
+    },
+    {
+      "type": "Ease",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 322
+    },
+    {
+      "type": "Ease",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "phaseShift",
+      "line": 323
+    },
+    {
+      "type": "Ease",
+      "method": "easeOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "amplitude",
+      "line": 324
+    },
+    {
+      "type": "Ease",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "duration",
+      "line": 348
+    },
+    {
+      "type": "Ease",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "period",
+      "line": 349
+    },
+    {
+      "type": "Ease",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "phaseShift",
+      "line": 350
+    },
+    {
+      "type": "Ease",
+      "method": "easeInOutElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "amplitude",
+      "line": 351
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Ease",
+      "name": "Ease",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static library of easing curves that map normalized progress from a start to an end value for tween drivers such as SignalTweenBase, GiftProgress, and CustomizationController."
+    },
+    {
+      "target": "method",
+      "type": "Ease",
+      "name": null,
+      "method": "clerp",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Interpolates start-to-end angles over a 360-degree circle, taking the shorter arc when the endpoints straddle zero."
+    },
+    {
+      "target": "method",
+      "type": "Ease",
+      "name": null,
+      "method": "easeInBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Uses the 1.70158 back-overshoot constant to produce an initial anticipation dip before accelerating toward end."
+    },
+    {
+      "target": "method",
+      "type": "Ease",
+      "name": null,
+      "method": "easeInOutBack",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Scales the 1.70158 overshoot constant by 1.525 for symmetric anticipation in the first half and overshoot in the second half."
+    },
+    {
+      "target": "method",
+      "type": "Ease",
+      "name": null,
+      "method": "punch",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Produces a decaying 0.3-period sine pulse scaled by amplitude that returns zero at progress 0 and 1."
+    },
+    {
+      "target": "method",
+      "type": "Ease",
+      "name": null,
+      "method": "easeInElastic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Decaying elastic curve with a 0.3-period spring that resets amplitude to end and uses a quarter-period phase shift when end exceeds the current amplitude."
+    }
+  ]
+}

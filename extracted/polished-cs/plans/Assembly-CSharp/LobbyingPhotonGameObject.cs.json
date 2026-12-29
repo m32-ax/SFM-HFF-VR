@@ -1,0 +1,430 @@
+{
+  "renames": [
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "get_IsConnectedToPhotonNetwork",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "isConnectedOnline",
+      "line": 213
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "get_IsConnectedToPhotonNetwork",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isInOnlineRoom",
+      "line": 214
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetForIndex",
+      "parameterTypes": [
+        "int",
+        "string"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "audioSource",
+      "line": 398
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetPlayerFromHost",
+      "parameterTypes": [
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "hostUserId",
+      "line": 470
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetPlayerFromHost",
+      "parameterTypes": [
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "roomPlayer",
+      "line": 471
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetHostFromPlayer",
+      "parameterTypes": [
+        "Player"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "hostPlayerPair",
+      "line": 492
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetHostFromPlayer",
+      "parameterTypes": [
+        "Player"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "playerNickname",
+      "line": 505
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetClient",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "matchingClients",
+      "line": 521
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "HasHostLeft",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hostStillInRoom",
+      "line": 575
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "NetworkCreatedGO",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "voiceDataSync",
+      "line": 597
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetCustomRoomKeyDefinitions",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "roomKeyNames",
+      "line": 683
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "GetCustomRoomKeyDefinitions",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "settingKey",
+      "line": 687
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "IsInCollection",
+      "parameterTypes": [
+        "List\u003Culong\u003E",
+        "List\u003Culong\u003E"
+      ],
+      "kind": "parameter",
+      "old": "list1",
+      "new": "candidateIDs",
+      "line": 701
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "IsInCollection",
+      "parameterTypes": [
+        "List\u003Culong\u003E",
+        "List\u003Culong\u003E"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "chatID",
+      "line": 705
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "SetMuteOnAllPlayers",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldTransmit",
+      "line": 723
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "LobbyToByteArray",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "serializedBytes",
+      "line": 856
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "ByteArrayToLobbyEntry",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "headerIntCount",
+      "line": 877
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "ByteArrayToLobbyEntry",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "headerInts",
+      "line": 878
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "ByteArrayToLobbyEntry",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "headerByteCount",
+      "line": 883
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "ByteArrayToLobbyEntry",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "titleBytes",
+      "line": 884
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "Convert",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "charCount",
+      "line": 892
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "Convert",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "decodedTitle",
+      "line": 893
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "Convert",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "byteOffset",
+      "line": 894
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "Convert",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "encodedBytes",
+      "line": 905
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "NetworkingClient_EventReceived",
+      "parameterTypes": [
+        "EventData"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "eventData",
+      "line": 1049
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "OnDataRecieved",
+      "parameterTypes": [
+        "EventData"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "eventData",
+      "line": 1057
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "OnDataRecieved",
+      "parameterTypes": [
+        "EventData"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "matchingClients",
+      "line": 1069
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "SendTo",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "trimmedBytes",
+      "line": 1147
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "OnPlayerEnteredRoom",
+      "parameterTypes": [
+        "Player"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldTransmit",
+      "line": 1204
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "RemovePlayersFromAliveList",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "senderID",
+      "line": 1264
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "value2",
+      "new": "masterVolume",
+      "line": 1434
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isSpeakerRestricted",
+      "line": 1437
+    },
+    {
+      "type": "LobbyingPhotonGameObject",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "localVoiceDataSync",
+      "line": 1447
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LobbyingPhotonGameObject",
+      "name": "LobbyingPhotonGameObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity MonoBehaviour bridging Photon PUN rooms, voice speakers, and lobby lifecycle with the multiplayer transport by relaying RaiseEvent packets to NetGame."
+    },
+    {
+      "target": "field",
+      "type": "LobbyingPhotonGameObject",
+      "name": "Tier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Payload length threshold above which SendTo copies outgoing bytes into a length-trimmed buffer before raising a Photon event."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhotonGameObject",
+      "name": null,
+      "method": "GetCustomRoomKeyDefinitions",
+      "parameterTypes": [],
+      "summary": "Returns every LobbySetting name except Length for RoomOptions.CustomRoomPropertiesForLobby."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhotonGameObject",
+      "name": null,
+      "method": "NetworkCreatedGO",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Registers a Photon-instantiated voice prefab as a Lab42SpeakerMan with its actor ID, nickname, PS5 ID, and initial local mute state."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhotonGameObject",
+      "name": null,
+      "method": "NetworkingClient_EventReceived",
+      "parameterTypes": [
+        "EventData"
+      ],
+      "summary": "Forwards incoming Photon events to OnDataRecieved only when the transport config is initialised and the event code is a valid NetworkEventType."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhotonGameObject",
+      "name": null,
+      "method": "OnDataRecieved",
+      "parameterTypes": [
+        "EventData"
+      ],
+      "summary": "Maps Photon sender IDs to Client entries and dispatches data, connection, disconnection, and still-alive events to NetGame."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhotonGameObject",
+      "name": null,
+      "method": "SendTo",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int",
+        "bool"
+      ],
+      "summary": "Raises a Photon event targeting the master client from clients or the destination host\u0027s sender actor from the server, with reliable or unreliable delivery."
+    },
+    {
+      "target": "method",
+      "type": "LobbyingPhotonGameObject",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Refreshes per-second send statistics and applies voice/master mixer volumes plus blocked-player restrictions to every Lab42SpeakerMan."
+    }
+  ]
+}

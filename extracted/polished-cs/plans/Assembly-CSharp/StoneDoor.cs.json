@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StoneDoor",
+      "name": "StoneDoor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Monitors the displacement of block from its start position to release the boulders in stoneContainer with spitVelocity, unlock Achievement.ACH_BREAK_SURPRISE, and re-freeze everything on ResetState."
+    },
+    {
+      "target": "field",
+      "type": "StoneDoor",
+      "name": "distTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance block must be pushed from its initial position before FixedUpdate releases the boulders and disables this component."
+    },
+    {
+      "target": "method",
+      "type": "StoneDoor",
+      "name": null,
+      "method": "SetKinematic",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles isKinematic on all boulders and scaffold pieces while also setting enabled, so kinematic=false stops further FixedUpdate checks."
+    }
+  ]
+}

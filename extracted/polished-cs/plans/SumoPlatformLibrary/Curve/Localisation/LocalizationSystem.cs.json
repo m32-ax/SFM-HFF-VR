@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocalizationSystem",
+      "name": "LocalizationSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persistent MonoBehaviour that owns the lazily created PlatformLocaliser singleton used for platform-specific string lookups."
+    },
+    {
+      "target": "property",
+      "type": "LocalizationSystem",
+      "name": "Manager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazily constructs and initialises the PlatformLocaliser, loading the active language\u0027s string table and _pc-suffixed key variants on first access."
+    },
+    {
+      "target": "method",
+      "type": "LocalizationSystem",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Survives scene loads and ensures the shared PlatformLocaliser is instantiated and initialised at startup."
+    }
+  ]
+}

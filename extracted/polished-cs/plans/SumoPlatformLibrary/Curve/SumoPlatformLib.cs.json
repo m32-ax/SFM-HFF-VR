@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SumoPlatformLib",
+      "name": "SumoPlatformLib",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour required alongside SaveSystem and Loader that exposes the platform\u0027s InputManager and UserManager and defines the shared InputAction identifiers."
+    },
+    {
+      "target": "property",
+      "type": "SumoPlatformLib",
+      "name": "AssemblyVersionDateTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Decodes the assembly version Build as days since 2000-01-01 UTC and Revision as two-second increments to produce the build timestamp."
+    },
+    {
+      "target": "method",
+      "type": "SumoPlatformLib",
+      "name": null,
+      "method": "SetupController",
+      "parameterTypes": [
+        "Controller"
+      ],
+      "summary": "Extension point for platform-specific subclasses to configure a Controller; the base implementation is a no-op."
+    },
+    {
+      "target": "method",
+      "type": "SumoPlatformLib",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Keeps only the first SumoPlatformLib instance, marks its GameObject to survive scene loads, and initialises the input and user managers."
+    }
+  ]
+}

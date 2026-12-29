@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeInput",
+      "name": "NodeInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable input socket of a HumanAPI Node that mirrors its connected NodeOutput\u0027s value and marks the owning node dirty when the value changes."
+    },
+    {
+      "target": "field",
+      "type": "NodeInput",
+      "name": "connectedSocket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the output field on connectedNode, resolved via Node.GetOutput() to obtain the source NodeOutput."
+    },
+    {
+      "target": "field",
+      "type": "NodeInput",
+      "name": "initialValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback value used by Node.ResetInputs() when this socket has no connected NodeOutput."
+    },
+    {
+      "target": "method",
+      "type": "NodeInput",
+      "name": null,
+      "method": "CanConnect",
+      "parameterTypes": [
+        "NodeOutput"
+      ],
+      "summary": "Rejects NodeEntry outputs because they represent execution flow rather than signal values."
+    },
+    {
+      "target": "method",
+      "type": "NodeInput",
+      "name": null,
+      "method": "ConnectedOutput_onValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Subscribed to the connected output\u0027s onValueChanged event; updates value and calls Node.SetDirty() so SignalManager reprocesses the owning node."
+    }
+  ]
+}

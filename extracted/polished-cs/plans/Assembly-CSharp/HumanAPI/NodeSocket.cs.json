@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeSocket",
+      "name": "NodeSocket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base class for NodeInput and NodeOutput whose runtime links are populated by Node.CollectReflectionSockets or NodeGraph.CollectAllSockets and whose OnEnable/OnDisable are invoked by the owning Node."
+    },
+    {
+      "target": "field",
+      "type": "NodeSocket",
+      "name": "node",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-serialized back-reference to the owning Node, re-established when sockets are collected on load."
+    },
+    {
+      "target": "field",
+      "type": "NodeSocket",
+      "name": "name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-serialized socket identifier taken from the declaring field or NodeGraph entry name, used by Node.GetOutput to resolve wired connections."
+    },
+    {
+      "target": "method",
+      "type": "NodeSocket",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Called by Node.OnEnable so subclasses can register listeners, such as NodeInput subscribing to its connected NodeOutput.onValueChanged."
+    },
+    {
+      "target": "method",
+      "type": "NodeSocket",
+      "name": null,
+      "method": "OnDisable",
+      "parameterTypes": [],
+      "summary": "Called by Node.OnDisable so subclasses can unregister listeners established in OnEnable."
+    }
+  ]
+}

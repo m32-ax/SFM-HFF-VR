@@ -1,0 +1,81 @@
+{
+  "renames": [
+    {
+      "type": "PresetRepository",
+      "method": "CopyPartTexture",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "WorkshopItemType",
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "targetTexturePath",
+      "line": 132
+    },
+    {
+      "type": "PresetRepository",
+      "method": "GenerateNewPresetPath",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "candidatePath",
+      "line": 170
+    },
+    {
+      "type": "PresetRepository",
+      "method": "MigrateLegacySkin",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "legacyTexturePath",
+      "line": 181
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PresetRepository",
+      "name": "PresetRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Manages built-in player character skins and local ragdoll presets with their per-part PNG textures on top of WorkshopTypeRepository\u003CRagdollPresetMetadata\u003E."
+    },
+    {
+      "target": "field",
+      "type": "PresetRepository",
+      "name": "skinPaths",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persistent folders for the main and co-op character built-in skins, indexed by player index 0 and 1."
+    },
+    {
+      "target": "method",
+      "type": "PresetRepository",
+      "name": null,
+      "method": "CopyPartTexture",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "WorkshopItemType",
+        "string"
+      ],
+      "summary": "Copies or deletes the part\u0027s PNG in the destination folder based on modelPath and suppressCustomTexture, then clears the suppression flag."
+    },
+    {
+      "target": "method",
+      "type": "PresetRepository",
+      "name": null,
+      "method": "GenerateNewPresetPath",
+      "parameterTypes": [],
+      "summary": "Returns the first free pr:Presets slot among 0-99, throwing InvalidOperationException once all 100 are occupied."
+    },
+    {
+      "target": "method",
+      "type": "PresetRepository",
+      "name": null,
+      "method": "MigrateLegacySkin",
+      "parameterTypes": [],
+      "summary": "Imports the old characterTexture0.png into a new local preset using the builtin:LegacyBody model and deletes the legacy file."
+    }
+  ]
+}

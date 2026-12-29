@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ForceReleaseOnCollision",
+      "name": "ForceReleaseOnCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that forces any overlapping Human to drop both hands\u0027 grabs and temporarily blocks re-grabbing."
+    },
+    {
+      "target": "method",
+      "type": "ForceReleaseOnCollision",
+      "name": null,
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Resolves the colliding collider\u0027s parent Human and calls ReleaseGrab(3f), suppressing re-grabs for 3 seconds as on knockout."
+    }
+  ]
+}

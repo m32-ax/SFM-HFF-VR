@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XmasLandingAchievementHelper",
+      "name": "XmasLandingAchievementHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger proxy that marks entering players and snowboard riders as jumping on XmasLandAchievement so a subsequent landing can unlock ACH_XMAS_SKI_LAND."
+    },
+    {
+      "target": "field",
+      "type": "XmasLandingAchievementHelper",
+      "name": "achiScript",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The XmasLandAchievement component notified by OnTriggerEnter when a player or SnowBoard enters this launch zone."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Multiplayer.MultiplayerLobbyController",
+      "name": "MultiplayerLobbyController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene controller for the multiplayer lobby that owns lobby UI visibility and is torn down by App.ExitLobby when the lobby is left."
+    },
+    {
+      "target": "field",
+      "type": "Multiplayer.MultiplayerLobbyController",
+      "name": "uiVisible",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether the lobby menu is currently shown; pause and Command inputs only trigger ShowUI while this is false."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.MultiplayerLobbyController",
+      "name": null,
+      "method": "Teardown",
+      "parameterTypes": [],
+      "summary": "Called by App.ExitLobby to remove the menu camera override, complete the scene-switch fade, and invoke Game.AfterUnload()."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.MultiplayerLobbyController",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Opens the lobby UI on VR pause and, on the server, rescues humans below y = -50 by moving them to the origin and knocking them unconscious."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.MultiplayerLobbyController",
+      "name": null,
+      "method": "HideUI",
+      "parameterTypes": [],
+      "summary": "Hides the lobby menu and menu camera override only when at least one local NetPlayer is present."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.MultiplayerLobbyController",
+      "name": null,
+      "method": "ShowUI",
+      "parameterTypes": [],
+      "summary": "Fades in MultiplayerLobbyMenu, enters menu input mode, resets MenuSystem state to MainMenu, and hides subtitles."
+    }
+  ]
+}

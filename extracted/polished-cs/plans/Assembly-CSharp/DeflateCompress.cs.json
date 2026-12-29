@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DeflateCompress",
+      "name": "DeflateCompress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static DEFLATE codec called by CompressionImpl; Compress and Decompress consume only the first len_src bytes of buffer_src and return a newly allocated byte array through the out parameter."
+    }
+  ]
+}

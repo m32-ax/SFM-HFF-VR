@@ -1,0 +1,101 @@
+{
+  "renames": [
+    {
+      "type": "CrossFadingSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "previousFadeTime",
+      "line": 86
+    },
+    {
+      "type": "CrossFadingSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "fadeProgress",
+      "line": 103
+    },
+    {
+      "type": "CrossFadingSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "f",
+      "new": "fadeOutFactor",
+      "line": 104
+    },
+    {
+      "type": "CrossFadingSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "f2",
+      "new": "fadeInFactor",
+      "line": 105
+    },
+    {
+      "type": "CrossFadingSource",
+      "method": "SetPitch",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "inactiveSource",
+      "line": 162
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CrossFadingSource",
+      "name": "CrossFadingSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dual-AudioSource crossfade player driven by ServoSound, applying square-root fade curves, delayed clip swaps, and ramped pause volume."
+    },
+    {
+      "target": "field",
+      "type": "CrossFadingSource",
+      "name": "fadeTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Elapsed crossfade time; negative values delay swapping to the queued clip until zero is reached."
+    },
+    {
+      "target": "field",
+      "type": "CrossFadingSource",
+      "name": "pauseVol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Volume multiplier ramped between 0 and 1 by Pause/Resume, applied to both sources even during a crossfade."
+    },
+    {
+      "target": "method",
+      "type": "CrossFadingSource",
+      "name": null,
+      "method": "CrossFade",
+      "parameterTypes": [
+        "AudioClip",
+        "float",
+        "bool",
+        "float",
+        "float"
+      ],
+      "summary": "Queues a clip swap with symmetric fade-in and fade-out durations after the given delay."
+    },
+    {
+      "target": "method",
+      "type": "CrossFadingSource",
+      "name": null,
+      "method": "SetPitch",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Assigns the same pitch to both the active and inactive sources so queued clips start at the current pitch."
+    }
+  ]
+}

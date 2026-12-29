@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "MainMenu",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "showLogo",
+      "line": 47
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MainMenu",
+      "name": "MainMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root menu page whose click handlers forward to play, multiplayer, options, extras, confirmation, and customization flows via MenuSystem."
+    },
+    {
+      "target": "field",
+      "type": "MainMenu",
+      "name": "transitioning",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards click handlers against re-entry while the asynchronous fade-to-black customization transition is in progress."
+    },
+    {
+      "target": "field",
+      "type": "MainMenu",
+      "name": "InMainMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static focus indicator set when this menu gains focus and cleared on focus loss for other systems to query."
+    },
+    {
+      "target": "method",
+      "type": "MainMenu",
+      "name": null,
+      "method": "TransitionToCustomisation",
+      "parameterTypes": [],
+      "summary": "Fades out the menu and camera over 0.5 seconds before forwarding to CustomizationRootMenu with a 10000f fade-in."
+    },
+    {
+      "target": "method",
+      "type": "MainMenu",
+      "name": null,
+      "method": "RemoveStartExperienceLogo",
+      "parameterTypes": [],
+      "summary": "Shows the main menu logo and deactivates and destroys StartupExperienceUI when the splash experience is still present."
+    }
+  ]
+}

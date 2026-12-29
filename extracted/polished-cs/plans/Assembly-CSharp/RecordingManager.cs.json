@@ -1,0 +1,82 @@
+{
+  "renames": [
+    {
+      "type": "RecordingManager",
+      "method": "BeginPlayback",
+      "parameterTypes": [
+        "byte[]",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "startFrame",
+      "line": 104
+    },
+    {
+      "type": "RecordingManager",
+      "method": "Serialize",
+      "parameterTypes": [
+        "RecordingStream"
+      ],
+      "kind": "local",
+      "old": "data2",
+      "new": "localRotation",
+      "line": 160
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RecordingManager",
+      "name": "RecordingManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captures and replays local transform pose snapshots of the human rig to/from Recording.bytes, driven by Alpha1-Alpha4 hotkeys or RecordingMovie clip playback."
+    },
+    {
+      "target": "field",
+      "type": "RecordingManager",
+      "name": "transformFrameBytes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Byte size of one transform snapshot: 12 bytes for localPosition plus 16 bytes for localRotation."
+    },
+    {
+      "target": "field",
+      "type": "RecordingManager",
+      "name": "roots",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root transforms, including Human.instance.transform, whose hierarchies are flattened into transforms during Start()."
+    },
+    {
+      "target": "method",
+      "type": "RecordingManager",
+      "name": null,
+      "method": "BeginPlayback",
+      "parameterTypes": [
+        "byte[]",
+        "float"
+      ],
+      "summary": "Seeks the playback stream to startingTime using a 60 Hz frame index past the 4-byte version header and 28 bytes per transform per frame."
+    },
+    {
+      "target": "method",
+      "type": "RecordingManager",
+      "name": null,
+      "method": "StripBehaviors",
+      "parameterTypes": [],
+      "summary": "Prevents live simulation from overriding recorded poses by making rigidbodies kinematic, disabling Human, and destroying other non-rendering components."
+    },
+    {
+      "target": "method",
+      "type": "RecordingManager",
+      "name": null,
+      "method": "Serialize",
+      "parameterTypes": [
+        "RecordingStream"
+      ],
+      "summary": "Reads or writes one 28-byte local position and rotation snapshot per tracked transform, applying read values back to the transform."
+    }
+  ]
+}

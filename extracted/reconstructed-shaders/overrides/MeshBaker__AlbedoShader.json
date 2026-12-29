@@ -1,0 +1,10 @@
+{
+  "shaderName": "MeshBaker/AlbedoShader",
+  "slug": "MeshBaker__AlbedoShader",
+  "guid": "3b967efc4ef5d432d890f81d53702ace",
+  "assetPath": "Assets/Resources/shaders/albedoshader.shader",
+  "sourceSha256": "ae6afd284b8f4ec65f903390041c5bce98bd93c487ed8af4e4082ebe168c30cf",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:14:50.661Z"
+}

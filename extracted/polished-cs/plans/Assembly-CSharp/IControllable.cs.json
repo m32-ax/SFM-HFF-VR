@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "IControllable",
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "controlValue",
+      "line": 3
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IControllable",
+      "name": "IControllable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for scene mechanisms driven by control sources such as ControlFromAngle, which pushes its current value to the target GameObject."
+    },
+    {
+      "target": "method",
+      "type": "IControllable",
+      "name": null,
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies a normalized control value (typically 0..1, or down to -1 for rotations allowing negatives) that implementers use to lerp joint/rotation limits, sample a spline, or set rope extension."
+    }
+  ]
+}

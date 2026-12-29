@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalOnDisplace",
+      "name": "SignalOnDisplace",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalBase subclass that latches its signal to 1 when the attached Rigidbody moves beyond breakDiscplacement from its Start position."
+    },
+    {
+      "target": "field",
+      "type": "SignalOnDisplace",
+      "name": "breakDiscplacement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance threshold in world units from the initial Rigidbody position that triggers the signal."
+    },
+    {
+      "target": "method",
+      "type": "SignalOnDisplace",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Sets the SignalBase value to 1 once displacement exceeds breakDiscplacement; SignalBase.ResetState restores the original value without clearing startingPos."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakForceScale",
+      "name": "BreakForceScale",
+      "summary": "Weakens a Joint's breakForce while contactBody collides with this object and restores the original value once contact ends."
+    },
+    {
+      "target": "field",
+      "type": "BreakForceScale",
+      "name": "scaleFactor",
+      "summary": "Multiplier applied to the initial breakForce on first contact with contactBody (defaults to 0.1f)."
+    },
+    {
+      "target": "field",
+      "type": "BreakForceScale",
+      "name": "contacts",
+      "summary": "Count of active collisions with contactBody; breakForce is only changed on the 0-to-1 and 1-to-0 transitions."
+    },
+    {
+      "target": "field",
+      "type": "BreakForceScale",
+      "name": "initialBreakForce",
+      "summary": "Joint's original breakForce captured in Start and restored when contactBody is no longer colliding."
+    }
+  ]
+}

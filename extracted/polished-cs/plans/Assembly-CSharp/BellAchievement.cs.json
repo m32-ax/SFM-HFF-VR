@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BellAchievement",
+      "name": "BellAchievement",
+      "summary": "Unlocks Achievement.ACH_SIEGE_BELL through StatsAndAchievements when a rock strikes the siege bell with enough force or speed."
+    },
+    {
+      "target": "field",
+      "type": "BellAchievement",
+      "name": "impulseThreshold",
+      "summary": "Collision impulse magnitude (default 100) that a rock impact must exceed to count as ringing the bell."
+    },
+    {
+      "target": "field",
+      "type": "BellAchievement",
+      "name": "velocityThreshold",
+      "summary": "Fallback rigidbody speed (default 5) that qualifies a rock impact when the collision impulse is below impulseThreshold."
+    },
+    {
+      "target": "method",
+      "type": "BellAchievement",
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Unlocks ACH_SIEGE_BELL on collisions with objects whose name contains \"Rock\" when either impact threshold is exceeded."
+    }
+  ]
+}

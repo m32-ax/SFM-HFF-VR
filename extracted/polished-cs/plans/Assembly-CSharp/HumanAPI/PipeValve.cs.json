@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PipeValve",
+      "name": "PipeValve",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Joins two SteamNodes with a pair of zero-pressure passthrough ports that are coupled or uncoupled by the close input."
+    },
+    {
+      "target": "type",
+      "type": "PipeValve.PipeValvePort",
+      "name": "PipeValvePort",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero-pressure, non-open SteamPort whose otherSide link makes SteamSystem.Recalculate traverse between the two valve nodes instead of stopping at a boundary port."
+    },
+    {
+      "target": "field",
+      "type": "PipeValve",
+      "name": "close",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When its absolute value reaches 0.5, the valve ports are paired so node1 and node2 share one steam system; below 0.5 they are separated."
+    },
+    {
+      "target": "method",
+      "type": "PipeValve",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Attaches a PipeValvePort to each referenced SteamNode, registers it in node.ports, and triggers SteamSystem.Recalculate for newly registered ports."
+    },
+    {
+      "target": "method",
+      "type": "PipeValve",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Couples or splits the two ports according to the 0.5 close threshold and recalculates the affected SteamNode steam systems."
+    }
+  ]
+}

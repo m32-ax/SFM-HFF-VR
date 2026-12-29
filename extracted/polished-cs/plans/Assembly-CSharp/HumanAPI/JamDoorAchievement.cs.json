@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "JamDoorAchievement",
+      "method": "CheckLevelName",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "currentLevelName",
+      "line": 58
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JamDoorAchievement",
+      "name": "JamDoorAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume created by GapJoint.EnsureInitialized that unlocks Achievement.ACH_CARRY_JAM_DOOR when a player carries a door through it from the opposite side of entry in the Carry level."
+    },
+    {
+      "target": "field",
+      "type": "JamDoorAchievement",
+      "name": "door",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The GapJoint whose ServoMotor input gates tracking and whose 1.7f maxValue causes GapJoint to spawn this trigger."
+    },
+    {
+      "target": "field",
+      "type": "JamDoorAchievement",
+      "name": "trackedHuman",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Player collider retained only while the door\u0027s ServoMotor input stays at or below 0.5f."
+    },
+    {
+      "target": "field",
+      "type": "JamDoorAchievement",
+      "name": "entryX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local-space X of the player on entry; exiting with the opposite sign (exitX * entryX \u003C 0) unlocks the achievement."
+    },
+    {
+      "target": "method",
+      "type": "JamDoorAchievement",
+      "name": null,
+      "method": "CheckLevelName",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Checks whether Game.instance.levels at currentLevelNumber equals whatWeNeed, returning false for a null Game or out-of-range level index."
+    }
+  ]
+}

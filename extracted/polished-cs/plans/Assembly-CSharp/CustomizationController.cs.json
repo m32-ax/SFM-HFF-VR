@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationController",
+      "method": "EnsureThumbnails",
+      "parameterTypes": [
+        "List\u003CRagdollPresetMetadata\u003E"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "capturedAnyThumbnail",
+      "line": 245
+    },
+    {
+      "type": "CustomizationController",
+      "method": "EnsureThumbnails",
+      "parameterTypes": [
+        "List\u003CRagdollPresetMetadata\u003E"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "restoreBothCharacters",
+      "line": 246
+    },
+    {
+      "type": "CustomizationController",
+      "method": "EnsureThumbnails",
+      "parameterTypes": [
+        "List\u003CRagdollPresetMetadata\u003E"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "preset",
+      "line": 247
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationController",
+      "name": "CustomizationController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton scene controller for the customization menus, owning the two player ragdoll customizations, turntable rotation, thumbnail camera, and preset skin operations."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationController",
+      "name": "transitionPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized 0..1 progress of the turntable rotation from angleFrom to angleTo; Update advances it by Time.deltaTime / transitionDuration."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationController",
+      "name": null,
+      "method": "EnsureThumbnails",
+      "parameterTypes": [
+        "List\u003CRagdollPresetMetadata\u003E"
+      ],
+      "summary": "Renders thumbnails for presets whose thumbPath does not exist, temporarily switching the character skin and visibility before restoring the active skin."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationController",
+      "name": null,
+      "method": "CaptureThumbnail",
+      "parameterTypes": [
+        "Camera",
+        "string"
+      ],
+      "summary": "Renders the character to a 512x512 ARGB32 target, blits it down to 256x256, and writes the result as a PNG to thumbPath."
+    }
+  ]
+}

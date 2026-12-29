@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TrackObject",
+      "name": "TrackObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mirrors the serialized objectToTrack transform onto this object during FixedUpdate, except on network clients where the server supplies the authoritative transform."
+    },
+    {
+      "target": "method",
+      "type": "TrackObject",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Skips transform mirroring when NetGame.isClient is true so client-side objects keep their server-replicated pose."
+    }
+  ]
+}

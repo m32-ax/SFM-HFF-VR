@@ -1,0 +1,8 @@
+<!-- Generated from SFM-HFF-Flat via sfm-tools mods pack-refs; update after Flat baseline bumps. -->
+<Project>
+  <PropertyGroup>
+    <FlatScriptingBackend>mono</FlatScriptingBackend>
+    <FlatGameRefsPackageId>Sfm.GameRefs.HumanFallFlat</FlatGameRefsPackageId>
+    <FlatGameRefsPackageVersion>0.0.0-vpublic.26159008.sfm39121d2c</FlatGameRefsPackageVersion>
+  </PropertyGroup>
+</Project>

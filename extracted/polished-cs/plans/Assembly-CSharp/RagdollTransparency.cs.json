@@ -1,0 +1,78 @@
+{
+  "renames": [
+    {
+      "type": "RagdollTransparency",
+      "method": "Initialize",
+      "parameterTypes": [
+        "CameraController3",
+        "Ragdoll"
+      ],
+      "kind": "local",
+      "old": "dictionary",
+      "new": "replacementMaterials",
+      "line": 18
+    },
+    {
+      "type": "RagdollTransparency",
+      "method": "OnPreRender",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "cameraToBallDistance",
+      "line": 57
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollTransparency",
+      "name": "RagdollTransparency",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Attached by MenuCameraEffects.AddHuman to each player\u0027s game camera; clones the ragdoll\u0027s opaque Standard materials and swaps them to transparent cutout shaders while the camera is close to the character or a wall."
+    },
+    {
+      "target": "field",
+      "type": "RagdollTransparency",
+      "name": "cutoutTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "0..1 blend timer driven by camera-to-head-ball proximity and wallOffset that controls the _ClipDist cutout distance."
+    },
+    {
+      "target": "field",
+      "type": "RagdollTransparency",
+      "name": "replaced",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether OnPreRender swapped the cloned materials to transparent shaders so OnPostRender restores the opaque human shader."
+    },
+    {
+      "target": "method",
+      "type": "RagdollTransparency",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [
+        "CameraController3",
+        "Ragdoll"
+      ],
+      "summary": "Clones each opaque Standard material on the ragdoll\u0027s child renderers into materials so this camera\u0027s cutout changes do not affect other players."
+    },
+    {
+      "target": "method",
+      "type": "RagdollTransparency",
+      "name": null,
+      "method": "OnPreRender",
+      "parameterTypes": [],
+      "summary": "Swaps cloned materials to transparent cutout shaders and sets _ClipDist when wallOffset is small, cutoutTimer is active, or the camera is within one unit of the head ball."
+    },
+    {
+      "target": "method",
+      "type": "RagdollTransparency",
+      "name": null,
+      "method": "OnPostRender",
+      "parameterTypes": [],
+      "summary": "Restores the opaque human shader on all cloned materials when the preceding OnPreRender replaced them."
+    }
+  ]
+}

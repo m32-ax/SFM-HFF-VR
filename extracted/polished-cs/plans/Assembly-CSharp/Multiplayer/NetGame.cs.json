@@ -1,0 +1,628 @@
+{
+  "renames": [
+    {
+      "type": "NetGame",
+      "method": "OnNetLog",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "commandArgs",
+      "line": 252
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientThreading",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "commandArgs",
+      "line": 277
+    },
+    {
+      "type": "NetGame",
+      "method": "OnServerThreading",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "commandArgs",
+      "line": 299
+    },
+    {
+      "type": "NetGame",
+      "method": "StopLocalGame",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "playerIndex",
+      "line": 385
+    },
+    {
+      "type": "NetGame",
+      "method": "OnConnect",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hostId",
+      "line": 402
+    },
+    {
+      "type": "NetGame",
+      "method": "OnConnect",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "hostIdAvailable",
+      "line": 403
+    },
+    {
+      "type": "NetGame",
+      "method": "OnConnect",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "smallestQueueSize",
+      "line": 424
+    },
+    {
+      "type": "NetGame",
+      "method": "UpdateLevelInstanceID",
+      "parameterTypes": [
+        "ulong",
+        "bool",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "instanceIdChanged",
+      "line": 631
+    },
+    {
+      "type": "NetGame",
+      "method": "ServerLoadLobby",
+      "parameterTypes": [
+        "ulong",
+        "WorkshopItemSource",
+        "bool",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "x2",
+      "new": "levelIdLow",
+      "line": 660
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveLevelAck",
+      "parameterTypes": [
+        "NetHost",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "activeLevel",
+      "line": 713
+    },
+    {
+      "type": "NetGame",
+      "method": "Assert",
+      "parameterTypes": [
+        "bool",
+        "string",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "arg1",
+      "new": "detail",
+      "line": 754
+    },
+    {
+      "type": "NetGame",
+      "method": "Assert",
+      "parameterTypes": [
+        "bool",
+        "string",
+        "object"
+      ],
+      "kind": "parameter",
+      "old": "arg1",
+      "new": "detail",
+      "line": 759
+    },
+    {
+      "type": "NetGame",
+      "method": "SendVoice",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "compressedVoice",
+      "line": 770
+    },
+    {
+      "type": "NetGame",
+      "method": "SendVoice",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "clientIndex",
+      "line": 784
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveVoiceChat",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pcmBuffer",
+      "line": 866
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveVoiceChat",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sampleCount",
+      "line": 869
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveVoiceChat",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "masterVolumeDb",
+      "line": 871
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveVoiceChat",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "voiceVolumeScale",
+      "line": 872
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveVoiceChat",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "masterVolumeScale",
+      "line": 873
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveVoiceChat",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "pcmSamples",
+      "line": 875
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveVoiceChat",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "sampleIndex",
+      "line": 876
+    },
+    {
+      "type": "NetGame",
+      "method": "IsSpeaking",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "clipSamples",
+      "line": 932
+    },
+    {
+      "type": "NetGame",
+      "method": "IsSpeaking",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "amplitudeSum",
+      "line": 934
+    },
+    {
+      "type": "NetGame",
+      "method": "IsSpeaking",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "samples",
+      "line": 935
+    },
+    {
+      "type": "NetGame",
+      "method": "IsSpeaking",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "kind": "local",
+      "old": "f",
+      "new": "sample",
+      "line": 936
+    },
+    {
+      "type": "NetGame",
+      "method": "scale",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "oldRange",
+      "line": 1014
+    },
+    {
+      "type": "NetGame",
+      "method": "scale",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "newRange",
+      "line": 1015
+    },
+    {
+      "type": "NetGame",
+      "method": "OnHelo",
+      "parameterTypes": [
+        "object",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "serverNetCode",
+      "line": 1063
+    },
+    {
+      "type": "NetGame",
+      "method": "OnServerReceive",
+      "parameterTypes": [
+        "NetHost",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousIgnoreDeltasMask",
+      "line": 1212
+    },
+    {
+      "type": "NetGame",
+      "method": "OnServerReceive",
+      "parameterTypes": [
+        "NetHost",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "inputChanged",
+      "line": 1251
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientReceive",
+      "parameterTypes": [
+        "object",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousIgnoreDeltasMask",
+      "line": 1343
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientReceive",
+      "parameterTypes": [
+        "object",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "remoteHostId",
+      "line": 1378
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientReceive",
+      "parameterTypes": [
+        "object",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "hostName",
+      "line": 1385
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientReceive",
+      "parameterTypes": [
+        "object",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "remoteHost",
+      "line": 1396
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientHumanStateReceived",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "playerNetId",
+      "line": 1521
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientHumanStateReceived",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "human",
+      "line": 1523
+    },
+    {
+      "type": "NetGame",
+      "method": "DestroyHostObjects",
+      "parameterTypes": [
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "hostPlayers",
+      "line": 1709
+    },
+    {
+      "type": "NetGame",
+      "method": "OnAddPlayerClient",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "playerNetId",
+      "line": 1727
+    },
+    {
+      "type": "NetGame",
+      "method": "OnAddPlayerClient",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "hostId",
+      "line": 1729
+    },
+    {
+      "type": "NetGame",
+      "method": "OnAddPlayerClient",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "localCoopIndex",
+      "line": 1730
+    },
+    {
+      "type": "NetGame",
+      "method": "OnAddPlayerClient",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isLocalPlayer",
+      "line": 1736
+    },
+    {
+      "type": "NetGame",
+      "method": "OnServerConnect",
+      "parameterTypes": [
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "v",
+      "new": "isServerFull",
+      "line": 1886
+    },
+    {
+      "type": "NetGame",
+      "method": "OnClientHelo",
+      "parameterTypes": [
+        "NetHost",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "clientNetCode",
+      "line": 1908
+    },
+    {
+      "type": "NetGame",
+      "method": "Kick",
+      "parameterTypes": [
+        "NetHost"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "alreadyKicked",
+      "line": 2009
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveSkin",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "localCoopIndex",
+      "line": 2070
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveSkin",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "hostId",
+      "line": 2071
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveSkin",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "skinBytes",
+      "line": 2086
+    },
+    {
+      "type": "NetGame",
+      "method": "OnReceiveSkin",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "queuedClients",
+      "line": 2095
+    },
+    {
+      "type": "NetGame",
+      "method": "OnRequestSkinServer",
+      "parameterTypes": [
+        "NetHost",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hostId",
+      "line": 2113
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetGame",
+      "name": "NetGame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central MonoBehaviour coordinating Steam sessions, reliable and unreliable NetStream messaging, level-instance synchronization, and NetScope state distribution between server and clients."
+    },
+    {
+      "target": "field",
+      "type": "NetGame",
+      "name": "oldLevelID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initialized to 0xDEADBEEF so the first level start is always treated as a changed level."
+    },
+    {
+      "target": "field",
+      "type": "NetGame",
+      "name": "nextLevelInstanceID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wraps 1..15 on level transitions; NetHost.Buffer and container handlers use it to discard unreliable data from a stale level instance."
+    },
+    {
+      "target": "field",
+      "type": "NetGame",
+      "name": "ignoreDeltasMask",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit 0 is set while a container carries a mismatched level instance ID, restricting delta and event acknowledgements to NetPlayer scopes."
+    },
+    {
+      "target": "field",
+      "type": "NetGame",
+      "name": "encoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantized NetFloat codec used to serialize achievement progress in NetMsgId.Achievement messages."
+    },
+    {
+      "target": "field",
+      "type": "NetGame",
+      "name": "Container_FrameIdBits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit width of the frame ID packed into each unreliable NetMsgId.Container header."
+    },
+    {
+      "target": "method",
+      "type": "NetGame",
+      "name": null,
+      "method": "scale",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Linearly remaps OldValue from [OldMin, OldMax] into [NewMin, NewMax], used to convert mixer dB volumes to linear gain."
+    }
+  ]
+}

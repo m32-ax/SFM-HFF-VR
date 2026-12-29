@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "UL_GUI_Examples",
+      "method": "OnGUI_Tools",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "newIntensity",
+      "line": 112
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_GUI_Examples",
+      "name": "UL_GUI_Examples",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo overlay showing FPS and exposing UPGEN_Lighting intensity, target animation offsets, UL_RayTracedGI ray-matrix size, and example scene navigation."
+    },
+    {
+      "target": "field",
+      "type": "UL_GUI_Examples",
+      "name": "description",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bottom banner text; when empty, the entire scene-navigation bar and description box are hidden."
+    },
+    {
+      "target": "field",
+      "type": "UL_GUI_Examples",
+      "name": "animationKind",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the axis driven sinusoidally in LateUpdate during play mode; the other axes remain adjustable via sliders."
+    },
+    {
+      "target": "field",
+      "type": "UL_GUI_Examples",
+      "name": "_nextUpdate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unscaled-time timestamp ending the current one-second FPS sampling window."
+    },
+    {
+      "target": "method",
+      "type": "UL_GUI_Examples",
+      "name": null,
+      "method": "OnGUI_Tools",
+      "parameterTypes": [],
+      "summary": "Draws the left-hand control panel with intensity in 0\u20132, X/Y offsets in -2\u20132, Z offset in -3\u20133, and ray-matrix size in 2\u201315."
+    },
+    {
+      "target": "method",
+      "type": "UL_GUI_Examples",
+      "name": null,
+      "method": "OnGUI_Scene",
+      "parameterTypes": [],
+      "summary": "Draws the description banner and prev/next scene buttons, which only load in play mode when multiple scenes exist in Build Settings."
+    }
+  ]
+}

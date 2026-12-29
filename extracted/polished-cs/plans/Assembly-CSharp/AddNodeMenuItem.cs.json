@@ -1,0 +1,11 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AddNodeMenuItem",
+      "name": "AddNodeMenuItem",
+      "summary": "Marker attribute placed on Node-derived classes such as HumanAPI signal nodes and Multiplayer.NetSignal to expose them as entries in the node-addition menu."
+    }
+  ]
+}

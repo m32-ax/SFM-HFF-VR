@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RowBoatAchievement",
+      "name": "RowBoatAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlocks Achievement.ACH_WATER_ROW_BOAT via StatsAndAchievements when the collider entering this trigger is the configured rowboat collider."
+    }
+  ]
+}

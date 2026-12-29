@@ -1,0 +1,58 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CementBag",
+      "name": "CementBag",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Receives collision impulses from child CementBagSegment colliders and spawns a short-lived particle burst on strong impacts."
+    },
+    {
+      "target": "field",
+      "type": "CementBag",
+      "name": "impactTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum collision impulse magnitude required to trigger a particle burst."
+    },
+    {
+      "target": "field",
+      "type": "CementBag",
+      "name": "explodeDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown in seconds between bursts so sustained contact from OnCollisionStay does not spawn particles every frame."
+    },
+    {
+      "target": "field",
+      "type": "CementBag",
+      "name": "lastExplode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time of the last burst, used with explodeDelay to rate-limit spawns."
+    },
+    {
+      "target": "method",
+      "type": "CementBag",
+      "name": null,
+      "method": "ReportCollision",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "summary": "Records the peak impulse in maxImpulse and returns true only when impulse exceeds impactTreshold after the cooldown, causing CementBagSegment to broadcast the networked collision event."
+    },
+    {
+      "target": "method",
+      "type": "CementBag",
+      "name": null,
+      "method": "Explode",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Instantiates particlesPrefab at the contact point and destroys the instance after one second."
+    }
+  ]
+}

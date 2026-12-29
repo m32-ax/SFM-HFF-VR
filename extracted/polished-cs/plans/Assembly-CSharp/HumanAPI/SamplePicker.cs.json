@@ -1,0 +1,81 @@
+{
+  "renames": [
+    {
+      "type": "SamplePicker",
+      "method": "Window",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "rect2",
+      "new": "mainCategoryRect",
+      "line": 48
+    },
+    {
+      "type": "SamplePicker",
+      "method": "Window",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isCurrentSample",
+      "line": 68
+    },
+    {
+      "type": "SamplePicker",
+      "method": "Window",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "rect3",
+      "new": "sampleRect",
+      "line": 69
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SamplePicker",
+      "name": "SamplePicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IMGUI popup driven by SoundOverlay that reassigns a SoundManager.SoundMaster\u0027s sample from the level or main SoundLibrary."
+    },
+    {
+      "target": "field",
+      "type": "SamplePicker",
+      "name": "pickSampleSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pending sound master whose sample is being edited; SoundOverlay sets it and Window clears it after applying the selection."
+    },
+    {
+      "target": "field",
+      "type": "SamplePicker",
+      "name": "pickCategoryName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selected category seeded by SoundOverlay from the sound\u0027s current sample, filtering which samples the picker lists."
+    },
+    {
+      "target": "method",
+      "type": "SamplePicker",
+      "name": null,
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "summary": "Shows the \u0022Pick Sample\u0022 window (IMGUI window id 15) only while a sound master is awaiting a sample."
+    },
+    {
+      "target": "method",
+      "type": "SamplePicker",
+      "name": null,
+      "method": "Window",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Draws level/main category toggles and the matching sample list, calling SoundMaster.SetSample() on click and closing the picker."
+    }
+  ]
+}

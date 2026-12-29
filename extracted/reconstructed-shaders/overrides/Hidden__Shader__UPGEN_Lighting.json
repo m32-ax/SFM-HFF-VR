@@ -1,0 +1,10 @@
+{
+  "shaderName": "Hidden/Shader/UPGEN_Lighting",
+  "slug": "Hidden__Shader__UPGEN_Lighting",
+  "guid": "f092ef10e1d4a00f47c4c66ce51a978a",
+  "assetPath": "Assets/Resources/upgen lighting.shader",
+  "sourceSha256": "50cf1e1b990f7e30a31a403cf63d38aaa04802b346265f1645d9ec4e31ee2548",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:54:19.097Z"
+}

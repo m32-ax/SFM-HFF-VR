@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ButtonAction1",
+      "name": "ButtonAction1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects how SignalSctiptPushButton1 drives its value output on press, release, and reset."
+    },
+    {
+      "target": "field",
+      "type": "ButtonAction1",
+      "name": "Press",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latches the output to 1 after a press and keeps it until the reset input fires."
+    },
+    {
+      "target": "field",
+      "type": "ButtonAction1",
+      "name": "Hold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the output to 1 while held down and back to 0 on release."
+    },
+    {
+      "target": "field",
+      "type": "ButtonAction1",
+      "name": "Toggle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alternates the output between 1 and 0 on successive release transitions."
+    }
+  ]
+}

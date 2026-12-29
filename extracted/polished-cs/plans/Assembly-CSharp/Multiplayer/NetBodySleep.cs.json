@@ -1,0 +1,114 @@
+{
+  "renames": [
+    {
+      "type": "NetBodySleep",
+      "method": ".ctor",
+      "parameterTypes": [
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "thresholdMassScale",
+      "line": 48
+    },
+    {
+      "type": "NetBodySleep",
+      "method": ".ctor",
+      "parameterTypes": [
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "dragMassScale",
+      "line": 53
+    },
+    {
+      "type": "NetBodySleep",
+      "method": "HandleSleep",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "linearEnergyTerm",
+      "line": 82
+    },
+    {
+      "type": "NetBodySleep",
+      "method": "HandleSleep",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "localAngularVelocity",
+      "line": 85
+    },
+    {
+      "type": "NetBodySleep",
+      "method": "HandleSleep",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "inertiaSpaceAngularVelocity",
+      "line": 86
+    },
+    {
+      "type": "NetBodySleep",
+      "method": "HandleSleep",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "freezeDragBlend",
+      "line": 89
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetBodySleep",
+      "name": "NetBodySleep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Created per rigidbody by NetBody and HumanAPI.Rope to blend drag toward freeze values as motion energy drops, so networked bodies settle to sleep consistently on the host."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleep",
+      "name": "sleepTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base sleep energy threshold scaled by 5/mass, floored at 0.001f, and assigned to Rigidbody.sleepThreshold unless overridden by NetBodySleepOverride."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleep",
+      "name": "dampFrom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower energy bound of the drag-blending band, scaled by 5/mass; at or below it drag reaches the freeze values."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleep",
+      "name": "dampTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper energy bound of the drag-blending band, scaled by 5/mass; at or above it drag stays at the body\u0027s normal values."
+    },
+    {
+      "target": "method",
+      "type": "NetBodySleep",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [
+        "Rigidbody"
+      ],
+      "summary": "Scales thresholds and freeze drag by mass, then applies any NetBodySleepOverride from the rigidbody\u0027s parent hierarchy."
+    },
+    {
+      "target": "method",
+      "type": "NetBodySleep",
+      "name": null,
+      "method": "HandleSleep",
+      "parameterTypes": [],
+      "summary": "Server-only fixed-step update that converts linear displacement and inertia-tensor angular velocity into energy over mass to interpolate Rigidbody.drag and angularDrag."
+    }
+  ]
+}

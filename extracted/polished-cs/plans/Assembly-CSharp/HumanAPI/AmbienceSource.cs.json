@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AmbienceSource",
+      "name": "AmbienceSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Looping Sound2 that fades rtVolume to the level assigned by Ambience.TransitionToZone whenever the active AmbienceZone changes."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceSource",
+      "name": "transitionSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fade progress per second (1/duration); the 1e7 default makes the initial silent startup fade finish on the first Update frame."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceSource",
+      "name": "transitionPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized 0..1 fade progress whose square root eases rtVolume between transitionFrom and transitionTo."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceSource",
+      "name": "transitionFrom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starting rtVolume of the current fade, captured from the live volume when FadeVolume is called."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceSource",
+      "name": "transitionTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target rtVolume for the active zone, supplied by Ambience.TransitionToZone from AmbienceZone.volumes."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceSource",
+      "name": null,
+      "method": "FadeVolume",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Starts a fade from the current rtVolume to volume over duration seconds; called by Ambience.TransitionToZone with AmbienceZone.transitionDuration."
+    }
+  ]
+}

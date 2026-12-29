@@ -1,0 +1,10 @@
+{
+  "shaderName": "Console/FXAA III (Console)",
+  "slug": "Console__FXAA_III_(Console)",
+  "guid": "082fafcf64ff4993fa4caa669f72a114",
+  "assetPath": "Assets/Shader/Console_FXAA III (Console).shader",
+  "sourceSha256": "25c2ba39df749e5994e52e6d62d30fb1f8fab6582fdc4dea4383e40b170cd98c",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:38:30.637Z"
+}

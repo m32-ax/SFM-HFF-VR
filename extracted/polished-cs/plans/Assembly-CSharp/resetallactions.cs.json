@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "resetallactions",
+      "method": "ResetAllActions",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "rebindUIs",
+      "line": 23
+    },
+    {
+      "type": "resetallactions",
+      "method": "CheckForDuplicates",
+      "parameterTypes": [
+        "RebindingOperation"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "reboundControlPath",
+      "line": 34
+    },
+    {
+      "type": "resetallactions",
+      "method": "CheckForDuplicates",
+      "parameterTypes": [
+        "RebindingOperation"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "rebindUIs",
+      "line": 35
+    },
+    {
+      "type": "resetallactions",
+      "method": "CheckForDuplicates",
+      "parameterTypes": [
+        "RebindingOperation"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "candidateControlPath",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "resetallactions",
+      "name": "resetallactions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Manages the child RebindActionUI components by resetting bindings to defaults, applying the VR pause override, and clearing duplicate control assignments after interactive rebinds."
+    },
+    {
+      "target": "method",
+      "type": "resetallactions",
+      "name": null,
+      "method": "ResetAllActions",
+      "parameterTypes": [],
+      "summary": "Removes all binding overrides from child RebindActionUI components, then pins the pause action to the left XR controller secondary button."
+    },
+    {
+      "target": "method",
+      "type": "resetallactions",
+      "name": null,
+      "method": "CheckForDuplicates",
+      "parameterTypes": [
+        "RebindingOperation"
+      ],
+      "summary": "Called by RebindActionUI on rebind completion; clears the binding override of any other action whose effective control path (with \u003C...\u003E device tags stripped and lowercased) matches the newly rebound path."
+    }
+  ]
+}

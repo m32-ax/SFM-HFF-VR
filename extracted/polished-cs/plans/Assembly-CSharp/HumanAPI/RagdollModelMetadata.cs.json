@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollModelMetadata",
+      "name": "RagdollModelMetadata",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "WorkshopItemMetadata subclass deserialized by WorkshopItemMetadata.Load for model item types and consumed by RagdollCustomization and the part repositories."
+    },
+    {
+      "target": "field",
+      "type": "RagdollModelMetadata",
+      "name": "model",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset name loaded from the item\u0027s workshop AssetBundle by RagdollCustomization.BindToSkin when modelPrefab is null."
+    },
+    {
+      "target": "field",
+      "type": "RagdollModelMetadata",
+      "name": "modelPrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-serialized Model prefab supplied by builtin WorkshopRagdollModel assets; when present it is instantiated directly instead of loading from an AssetBundle."
+    },
+    {
+      "target": "field",
+      "type": "RagdollModelMetadata",
+      "name": "allowedRegions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "REGION flag mask checked by CustomizationSelectModelMenu to filter out models whose regionLocked flag is set."
+    }
+  ]
+}

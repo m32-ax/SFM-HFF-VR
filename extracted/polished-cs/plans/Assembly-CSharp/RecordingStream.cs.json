@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RecordingStream",
+      "name": "RecordingStream",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bidirectional binary serializer over a MemoryStream that RecordingManager uses to record and replay transform position/rotation frames."
+    },
+    {
+      "target": "field",
+      "type": "RecordingStream",
+      "name": "CURRENT_VERSION",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Format version written as the first int of a recording; RecordingManager seeks past this 4-byte header when starting playback at a given time."
+    },
+    {
+      "target": "field",
+      "type": "RecordingStream",
+      "name": "version",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Round-tripped through the stream header by the constructor: written when recording, overwritten with the stored value when playback begins."
+    },
+    {
+      "target": "field",
+      "type": "RecordingStream",
+      "name": "write",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects BinaryWriter versus BinaryReader mode, exposed as isWriting/isReading so callers know whether Serialize stores or applies values."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "renames": [
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "Clear",
+      "parameterTypes": [
+        "WorkshopItemSource"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "sourceItems",
+      "line": 36
+    },
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "AllSources",
+      "parameterTypes": [
+        "LevelSelectMenuMode",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "allItems",
+      "line": 51
+    },
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "AllSources",
+      "parameterTypes": [
+        "LevelSelectMenuMode",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "metadata",
+      "line": 58
+    },
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "AllSourcesLobbies",
+      "parameterTypes": [
+        "LevelSelectMenuMode"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "lobbyItems",
+      "line": 68
+    },
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "AllSourcesLobbies",
+      "parameterTypes": [
+        "LevelSelectMenuMode"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "metadata",
+      "line": 75
+    },
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "AddItem",
+      "parameterTypes": [
+        "WorkshopItemSource",
+        "WorkshopItemMetadata"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "metadata",
+      "line": 83
+    },
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "AddItem",
+      "parameterTypes": [
+        "WorkshopItemSource",
+        "WorkshopItemMetadata"
+      ],
+      "kind": "local",
+      "old": "item2",
+      "new": "existingItem",
+      "line": 86
+    },
+    {
+      "type": "WorkshopTypeRepository",
+      "method": "RemoveItem",
+      "parameterTypes": [
+        "WorkshopItemSource",
+        "WorkshopItemMetadata"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "metadata",
+      "line": 101
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopTypeRepository",
+      "name": "WorkshopTypeRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generic catalog of WorkshopItemMetadata subclasses maintained both as a flat list and as per-WorkshopItemSource buckets, extended by LevelRepository, PresetRepository, and ModelPartRepository."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopTypeRepository",
+      "name": "bySource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-source buckets pre-created for every WorkshopItemSource so source-scoped clearing and lookup never need to allocate a bucket."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopTypeRepository",
+      "name": null,
+      "method": "AllSources",
+      "parameterTypes": [
+        "LevelSelectMenuMode",
+        "bool"
+      ],
+      "summary": "Collects items from every source bucket except LocalWorkshop when isMultiplayer is true; the mode parameter is unused."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopTypeRepository",
+      "name": null,
+      "method": "AllSourcesLobbies",
+      "parameterTypes": [
+        "LevelSelectMenuMode"
+      ],
+      "summary": "Collects items from the Subscription, BuiltInLobbies, and SubscriptionLobbies buckets, skipping BuiltIn, EditorPick, and LocalWorkshop; the mode parameter is unused."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopTypeRepository",
+      "name": null,
+      "method": "AddItem",
+      "parameterTypes": [
+        "WorkshopItemSource",
+        "WorkshopItemMetadata"
+      ],
+      "summary": "Stamps metadata.levelType with source and replaces an existing item with the same folder in both the flat list and its source bucket, or appends it to both when new."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopTypeRepository",
+      "name": null,
+      "method": "RemoveItem",
+      "parameterTypes": [
+        "WorkshopItemSource",
+        "WorkshopItemMetadata"
+      ],
+      "summary": "Removes the item from the flat list and every source bucket; the source parameter is unused."
+    }
+  ]
+}

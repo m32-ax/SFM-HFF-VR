@@ -1,0 +1,126 @@
+{
+  "renames": [
+    {
+      "type": "MagneticBody",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "points",
+      "line": 57
+    },
+    {
+      "type": "MagneticBody",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "canFixTarget",
+      "line": 71
+    },
+    {
+      "type": "MagneticBody",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "otherMagneticPoints",
+      "line": 116
+    },
+    {
+      "type": "MagneticBody",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "otherPoints",
+      "line": 122
+    },
+    {
+      "type": "MagneticBody",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "otherMagneticPoints",
+      "line": 139
+    },
+    {
+      "type": "MagneticBody",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "otherPoints",
+      "line": 144
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MagneticBody",
+      "name": "MagneticBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node owning a set of child MagneticPoints, tracking nearby and colliding magnetic bodies, and optionally welding bodyToFix with a FixedJoint after sustained ungrabbed contact."
+    },
+    {
+      "target": "field",
+      "type": "MagneticBody",
+      "name": "contactMagnetBodies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbodies of other MagneticBody instances currently colliding with this one, queried by MagneticPoint for disableOnContact and by FixedUpdate to time joint creation."
+    },
+    {
+      "target": "field",
+      "type": "MagneticBody",
+      "name": "magneticPoints",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Child MagneticPoint components back-linked to this MagneticBody during Start so each point can read body state and nearby magnets."
+    },
+    {
+      "target": "field",
+      "type": "MagneticBody",
+      "name": "nearbyMagnetics",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MagneticPoints of other MagneticBody instances registered by trigger enter/exit and exposed as a distinct sequence for MagneticPoint force calculations."
+    },
+    {
+      "target": "field",
+      "type": "MagneticBody",
+      "name": "fixTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulates fixedDeltaTime while bodyToFix is in contact and not held by any GrabManager, resetting to zero when that stops."
+    },
+    {
+      "target": "method",
+      "type": "MagneticBody",
+      "name": null,
+      "method": "CalculateMagnetActive",
+      "parameterTypes": [],
+      "summary": "Recomputes magnetActive from the signal input threshold of 0.5 and whether a fixing joint has already been created."
+    },
+    {
+      "target": "method",
+      "type": "MagneticBody",
+      "name": null,
+      "method": "IsInContact",
+      "parameterTypes": [
+        "Rigidbody"
+      ],
+      "summary": "Reports whether the given Rigidbody is a currently colliding MagneticBody, used by MagneticPoint to suppress repulsion on contact."
+    }
+  ]
+}

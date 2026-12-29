@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "SignalServoSound",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "signalValue",
+      "line": 35
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalServoSound",
+      "name": "SignalServoSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a looping HumanAPI sound from a SignalBase threshold, scaling pitch with the signal magnitude."
+    },
+    {
+      "target": "field",
+      "type": "SignalServoSound",
+      "name": "playOnReverse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Allows negative triggerSignal values below -treshold to start playback in addition to positive ones."
+    },
+    {
+      "target": "field",
+      "type": "SignalServoSound",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal magnitude above which playback starts and below which it stops (negative signals require playOnReverse)."
+    },
+    {
+      "target": "method",
+      "type": "SignalServoSound",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Toggles playback as triggerSignal crosses treshold and sets pitch via Mathf.Lerp(pitchLow, pitchHigh, |triggerSignal.value|)."
+    }
+  ]
+}

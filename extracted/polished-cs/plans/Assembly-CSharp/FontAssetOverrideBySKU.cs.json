@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FontAssetOverrideBySKU",
+      "name": "FontAssetOverrideBySKU",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replaces a TextMeshProUGUI component\u0027s font and optional material when the build\u0027s SKU region and active language satisfy the serialized overrides."
+    },
+    {
+      "target": "field",
+      "type": "FontAssetOverrideBySKU",
+      "name": "LanguageMatch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, SwapFont requires Localiser.GetLanguage() to equal TargetLanguage; when false, the active language does not gate the override."
+    },
+    {
+      "target": "field",
+      "type": "FontAssetOverrideBySKU",
+      "name": "SwapOnStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects Start instead of Awake as the lifecycle hook that triggers SwapFont."
+    },
+    {
+      "target": "method",
+      "type": "FontAssetOverrideBySKU",
+      "name": null,
+      "method": "GetRegion",
+      "parameterTypes": [],
+      "summary": "Hardcodes REGION.EU as the active build region, so IsSKUMatch only succeeds when the serialized Sku equals EU."
+    },
+    {
+      "target": "method",
+      "type": "FontAssetOverrideBySKU",
+      "name": null,
+      "method": "SwapFont",
+      "parameterTypes": [],
+      "summary": "Applies FontAsset and, if assigned, FontMaterial to ComponentToOverride after both IsSKUMatch and the language gate pass."
+    }
+  ]
+}

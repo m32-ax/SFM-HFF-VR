@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SampleInfo",
+      "name": "SampleInfo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo MonoBehaviour whose OnGUI panel shows an iTween feature summary and opens http://itween.pixelplacement.com when its link button is pressed."
+    }
+  ]
+}

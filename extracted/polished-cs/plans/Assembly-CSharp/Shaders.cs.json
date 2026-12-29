@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Shaders",
+      "name": "Shaders",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton registry of inspector-assigned shaders shared by ragdoll transparency, customization texture painting, mask visualization, and color picking."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "opaqueHumanShader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Default ragdoll shader restored by RagdollTransparency.OnPostRender after camera cutout and by RagdollModel.ShowMask(false)."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "transparentHumanShader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applied by RagdollTransparency.OnPreRender with _ClipDist to cut away the character near the camera or wall, for materials without a metallic gloss map."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "transparentHumanShaderMetal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Metal-aware variant of transparentHumanShader selected when a ragdoll material has a _MetallicGlossMap."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "applyMaskedColors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Used by RagdollTexture.ApplyColors to blit base texture with preset color1/color2/color3 through _MaskTex."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "paintShader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shader of PaintTool\u0027s unproject material for cursor brushing and texture projection; restored after a webcam stream ends."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "webcamShader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Temporarily assigned to PaintTool\u0027s unproject material by BeginStream while projecting a live webcam texture."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "showMaskShader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned by RagdollModel.ShowMask to visualize the part\u0027s _MaskTex on textured renderers."
+    },
+    {
+      "target": "field",
+      "type": "Shaders",
+      "name": "customizeUnlitShader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Installed as the customization camera\u0027s RenderType replacement shader by PaintPicker while eyedropper picking is enabled."
+    }
+  ]
+}

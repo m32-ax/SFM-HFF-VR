@@ -1,0 +1,35 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CurveExtension",
+      "name": "CurveExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extension methods that rewrite AnimationCurve keyframe tangents as linear secants to adjacent keys."
+    },
+    {
+      "target": "method",
+      "type": "CurveExtension",
+      "name": null,
+      "method": "UpdateTangentsFromMode",
+      "parameterTypes": [
+        "AnimationCurve",
+        "int"
+      ],
+      "summary": "Sets the key\u0027s inTangent from the previous key and outTangent from the next key, calling MoveKey because Keyframe is a value type."
+    },
+    {
+      "target": "method",
+      "type": "CurveExtension",
+      "name": null,
+      "method": "CalculateLinearTangent",
+      "parameterTypes": [
+        "Keyframe",
+        "Keyframe"
+      ],
+      "summary": "Computes the secant slope (value delta over time delta) in double precision to avoid float cancellation."
+    }
+  ]
+}

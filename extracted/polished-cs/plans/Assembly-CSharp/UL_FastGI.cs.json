@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_FastGI",
+      "name": "UL_FastGI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Approximates global illumination by registering a scaled virtual light derived from the attached Spot or Point Light with UL_Renderer."
+    },
+    {
+      "target": "field",
+      "type": "UL_FastGI",
+      "name": "expand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier (1-10) on the attached Light\u0027s range for the injected GI light, widening its influence without altering the real Light."
+    },
+    {
+      "target": "field",
+      "type": "UL_FastGI",
+      "name": "intensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fraction (0-1) of the attached Light\u0027s intensity used to scale the injected GI light\u0027s linear color."
+    },
+    {
+      "target": "field",
+      "type": "UL_FastGI",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active-component registry iterated by UL_Renderer.SetupForCamera to gather fake GI lights for each camera frame."
+    },
+    {
+      "target": "method",
+      "type": "UL_FastGI",
+      "name": null,
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "summary": "Called by UL_Renderer.SetupForCamera to submit one virtual light one unit ahead of a Spot Light or at a Point Light\u0027s position, ignoring other LightTypes."
+    }
+  ]
+}

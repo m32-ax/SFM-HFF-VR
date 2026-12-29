@@ -1,0 +1,10 @@
+{
+  "shaderName": "Hidden/ProBuilder/FacePicker",
+  "slug": "Hidden__ProBuilder__FacePicker",
+  "guid": "99f99c6e4c12341db41dc9da6bd621f5",
+  "assetPath": "Assets/Shader/Hidden_ProBuilder_FacePicker.shader",
+  "sourceSha256": "4c3e4fbe7b8c57fcce43d3389316a2de00b2c5379034335a394c1a0bb5080cd9",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:49:59.971Z"
+}

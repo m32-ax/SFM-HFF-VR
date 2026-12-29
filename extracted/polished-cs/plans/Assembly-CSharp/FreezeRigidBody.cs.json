@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FreezeRigidBody",
+      "name": "FreezeRigidBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the attached Rigidbody on Awake and halts linear and angular motion on demand by zeroing both velocities rather than setting constraints."
+    }
+  ]
+}

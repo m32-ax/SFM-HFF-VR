@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Sfm.FlatBridge.VR</AssemblyName>
+    <RootNamespace>Sfm.FlatBridge.VR</RootNamespace>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsBepInExTarget>true</IsBepInExTarget>
+    <DefineConstants>$(DefineConstants);SFM_MONO;HFF_VR</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(_SfmModsSrcDir)/Shared/Sfm.Mods.Shared/Sfm.Mods.Shared.csproj">
+      <Private>false</Private>
+    </ProjectReference>
+    <ProjectReference Include="../FlatBridge.Preloader/Sfm.FlatBridge.Preloader.csproj"
+                      ReferenceOutputAssembly="false"
+                      Private="false"
+                      SkipGetTargetFrameworkProperties="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../prebuilt/flat-shaders.bundle"
+          Link="assets/flat-shaders.bundle"
+          CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <Import Project="$(_SfmModsSrcDir)/Build/BepInEx.Plugin.targets" />
+
+  <!-- Use clean 'BepInEx/plugins/FlatBridge/' folder. -->
+  <Target Name="RenameFlatBridgePluginPublishDir"
+          AfterTargets="NestBepInExPublishFiles"
+          Condition="'$(DesignTimeBuild)' != 'true'">
+    <ItemGroup>
+      <ResolvedFileToPublish Update="@(ResolvedFileToPublish)"
+                             Condition="$([System.String]::Copy('%(RelativePath)').StartsWith('BepInEx/plugins/$(AssemblyName)/'))">
+        <RelativePath>$([System.String]::Copy('%(RelativePath)').Replace('BepInEx/plugins/$(AssemblyName)/', 'BepInEx/plugins/FlatBridge/'))</RelativePath>
+      </ResolvedFileToPublish>
+    </ItemGroup>
+  </Target>
+
+  <!-- Stage FlatBridge.Preloader into BepInEx/patchers/FlatBridge/ alongside plugins/FlatBridge/ so vr/layer.yaml is one self-contained layer. -->
+  <Target Name="StageFlatBridgePreloaderPayload"
+          AfterTargets="Publish"
+          Condition="'$(DesignTimeBuild)' != 'true'">
+    <PropertyGroup>
+      <_PreloaderBinDir>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../FlatBridge.Preloader/bin/$(_BuildHost)/$(Configuration)/netstandard2.1'))</_PreloaderBinDir>
+      <_PrebuiltDir>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../prebuilt'))</_PrebuiltDir>
+      <_PatcherStageDir>$(PublishDir)BepInEx/patchers/FlatBridge/</_PatcherStageDir>
+    </PropertyGroup>
+    <ItemGroup>
+      <_PreloaderPayload Include="$(_PreloaderBinDir)/Sfm.FlatBridge.Preloader.dll" />
+      <_PreloaderPayload Include="$(_PreloaderBinDir)/Sfm.FlatBridge.Preloader.pdb" Condition="Exists('$(_PreloaderBinDir)/Sfm.FlatBridge.Preloader.pdb')" />
+      <_PreloaderPayload Include="$(_PrebuiltDir)/Sfm.FlatBridge.CompatScripts.dll" />
+      <_PreloaderPayload Include="$(_PrebuiltDir)/flat-scripts-manifest.tsv" />
+    </ItemGroup>
+    <Error Condition="!Exists('$(_PreloaderBinDir)/Sfm.FlatBridge.Preloader.dll')"
+           Text="Missing Sfm.FlatBridge.Preloader.dll at '$(_PreloaderBinDir)'." />
+    <MakeDir Directories="$(_PatcherStageDir)" />
+    <Copy SourceFiles="@(_PreloaderPayload)" DestinationFolder="$(_PatcherStageDir)" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

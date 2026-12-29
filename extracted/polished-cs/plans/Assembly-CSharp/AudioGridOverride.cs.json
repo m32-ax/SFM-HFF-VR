@@ -1,0 +1,103 @@
+{
+  "renames": [
+    {
+      "type": "AudioGridOverride",
+      "method": "ApplyVolume",
+      "parameterTypes": [
+        "int",
+        "Vector3",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "higherLayerOpacity",
+      "line": 57
+    },
+    {
+      "type": "AudioGridOverride",
+      "method": "ApplyVolume",
+      "parameterTypes": [
+        "int",
+        "Vector3",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "zoneOpacity",
+      "line": 62
+    },
+    {
+      "type": "AudioGridOverride",
+      "method": "GetOpacity",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "localOffset",
+      "line": 81
+    },
+    {
+      "type": "AudioGridOverride",
+      "method": "GetOpacity",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "xFade",
+      "line": 82
+    },
+    {
+      "type": "AudioGridOverride",
+      "method": "GetOpacity",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "yFade",
+      "line": 83
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioGridOverride",
+      "name": "AudioGridOverride",
+      "summary": "Box-shaped layered audio zone that registers in all by layer and returns combined listener coverage to AudioGrid.Update for attenuating its grid sound channels."
+    },
+    {
+      "target": "field",
+      "type": "AudioGridOverride",
+      "name": "layer",
+      "summary": "Sort key for insertion into all (ascending); higher-layer overrides take volume precedence when zones overlap."
+    },
+    {
+      "target": "field",
+      "type": "AudioGridOverride",
+      "name": "innerZoneOffset",
+      "summary": "Inset from each BoxCollider face over which GetOpacity ramps from zero at the boundary to full volume, also drawn as the inner gizmo cube."
+    },
+    {
+      "target": "method",
+      "type": "AudioGridOverride",
+      "method": "ApplyVolume",
+      "parameterTypes": [
+        "int",
+        "Vector3",
+        "bool"
+      ],
+      "summary": "Recursively evaluates higher-layer overrides first, fades this zone's Sound2 toward its remaining share of listener opacity, and returns the combined coverage."
+    },
+    {
+      "target": "method",
+      "type": "AudioGridOverride",
+      "method": "GetOpacity",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Takes the minimum XYZ ramp from the listener's local offset within the BoxCollider so proximity to any face fades the zone out."
+    }
+  ]
+}

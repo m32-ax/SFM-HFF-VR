@@ -1,0 +1,120 @@
+{
+  "renames": [
+    {
+      "type": "MultiplayerMenuOptions",
+      "method": "EOnChatListUpdated",
+      "parameterTypes": [
+        "object",
+        "EventArgs"
+      ],
+      "kind": "parameter",
+      "old": "e",
+      "new": "evt",
+      "line": 101
+    },
+    {
+      "type": "MultiplayerMenuOptions",
+      "method": "EOnChatUserUpdated",
+      "parameterTypes": [
+        "object",
+        "ChatUserEventArgs"
+      ],
+      "kind": "parameter",
+      "old": "e",
+      "new": "evt",
+      "line": 106
+    },
+    {
+      "type": "MultiplayerMenuOptions",
+      "method": "UpdateKickPlayerText",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "kickGlyphText",
+      "line": 278
+    },
+    {
+      "type": "MultiplayerMenuOptions",
+      "method": "UpdateKickPlayerText",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text2",
+      "new": "kickLabelText",
+      "line": 282
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerMenuOptions",
+      "name": "MultiplayerMenuOptions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the mute, view-profile, and hold-to-kick action bar for the focused player slot in multiplayer menus using ChatManager events and UpdatePlayerStatus components."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerMenuOptions",
+      "name": "KickedMsgViewTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Intended seconds to show the post-kick confirmation message before returning to Idle; UpdateKickTimers currently uses a matching hardcoded 2f."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerMenuOptions",
+      "name": "m_fKickDelayDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the secondary kick input must be held before UpdatePlayerStatus.KickUser is invoked."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerMenuOptions",
+      "name": "m_bCanKickThisPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True only when the local player is the server host and the focused slot is not host index 0, gating the kick hold action."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerMenuOptions",
+      "name": null,
+      "method": "EOnChatListUpdated",
+      "parameterTypes": [
+        "object",
+        "EventArgs"
+      ],
+      "summary": "ChatManager.ChatListUpdated handler that refreshes action labels after the chat user list changes."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerMenuOptions",
+      "name": null,
+      "method": "EOnChatUserUpdated",
+      "parameterTypes": [
+        "object",
+        "ChatUserEventArgs"
+      ],
+      "summary": "ChatManager.ChatUserUpdated handler that refreshes action labels when an individual chat user\u0027s state changes."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerMenuOptions",
+      "name": null,
+      "method": "UpdateKickTimers",
+      "parameterTypes": [],
+      "summary": "Advances the hold-to-kick and post-kick cooldown timers, dispatching UpdatePlayerStatus.KickUser once the hold exceeds m_fKickDelayDuration."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerMenuOptions",
+      "name": null,
+      "method": "OnButtonUpdate",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Highlights the newly focused slot\u0027s UpdatePlayerStatus component and updates action visibility and labels for that player."
+    }
+  ]
+}

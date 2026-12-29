@@ -1,0 +1,87 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CurveGameCommon",
+      "name": "CurveGameCommon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared VR game bootstrap extending Curve.Game that bridges save data, achievements, input labels, scene fade transitions, and session-status changes used by Game.Update."
+    },
+    {
+      "target": "field",
+      "type": "CurveGameCommon",
+      "name": "cupsInitialised",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Startup gate set by GoToSplashScreens once splash screens are reached and IA.Confirm/IA.Back labels are mapped."
+    },
+    {
+      "target": "field",
+      "type": "CurveGameCommon",
+      "name": "asyncSceneLoaderWait",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared one-second realtime pause used between scene-load phases in AsyncSceneLoader."
+    },
+    {
+      "target": "method",
+      "type": "CurveGameCommon",
+      "name": null,
+      "method": "GetSaveGameSize",
+      "parameterTypes": [],
+      "summary": "Reserves a 320 KiB (327680-byte) save-game buffer for the Curve save system."
+    },
+    {
+      "target": "method",
+      "type": "CurveGameCommon",
+      "name": null,
+      "method": "AsyncSceneLoader",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Waits for HFFResources to finish loading, then loads sceneName through SwitchAssetBundle or falls back to SceneLoadHelper, deferring activation until progress reaches 0.9 and FadeOut completes."
+    },
+    {
+      "target": "method",
+      "type": "CurveGameCommon",
+      "name": null,
+      "method": "FadeOut",
+      "parameterTypes": [],
+      "summary": "Lerps the spinner and splashScreen from splashScreen\u0027s colour to transparent over 0.5 s, then hides both UI images and clears VRCamera\u0027s culling mask."
+    },
+    {
+      "target": "method",
+      "type": "CurveGameCommon",
+      "name": null,
+      "method": "SetupInputActionLabels",
+      "parameterTypes": [],
+      "summary": "Binds localisation action IDs IA.Confirm and IA.Back to InputAction.Button_1 and InputAction.Button_2."
+    },
+    {
+      "target": "method",
+      "type": "CurveGameCommon",
+      "name": null,
+      "method": "ProcessSavedGameData",
+      "parameterTypes": [],
+      "summary": "Initialises GameSave and Options for both newly created and loaded save games, with exceptions swallowed by the callers."
+    },
+    {
+      "target": "method",
+      "type": "CurveGameCommon",
+      "name": null,
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "summary": "Adds an AchievementManager component and registers its sample achievements and stats with Curve.Game.GetGameEventManager()."
+    },
+    {
+      "target": "method",
+      "type": "CurveGameCommon",
+      "name": null,
+      "method": "PauseGame",
+      "parameterTypes": [],
+      "summary": "Invoked by Game.Update on VR pause: sets session status to InMenus and immediately triggers a save."
+    }
+  ]
+}

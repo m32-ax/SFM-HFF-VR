@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "FriendButton",
+      "method": "SetAvatar",
+      "parameterTypes": [
+        "CSteamID"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "rgbaData",
+      "line": 45
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FriendButton",
+      "name": "FriendButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instantiated by FriendListMenu for each Steam friend to display their persona name and avatar and invite them to the active NetTransportSteam lobby on click."
+    },
+    {
+      "target": "method",
+      "type": "FriendButton",
+      "name": null,
+      "method": "SetAvatar",
+      "parameterTypes": [
+        "CSteamID"
+      ],
+      "summary": "Polls SteamFriends.GetLargeFriendAvatar until the handle is valid, then loads the RGBA bytes into the avatar sprite after flipping the vertically inverted Steam image."
+    },
+    {
+      "target": "method",
+      "type": "FriendButton",
+      "name": null,
+      "method": "OnButtonPress",
+      "parameterTypes": [],
+      "summary": "Invites friendSteamID to the lobby hosted by the current NetTransportSteam transport."
+    }
+  ]
+}

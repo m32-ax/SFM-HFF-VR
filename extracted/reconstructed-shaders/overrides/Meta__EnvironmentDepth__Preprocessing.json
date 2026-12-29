@@ -1,0 +1,10 @@
+{
+  "shaderName": "Meta/EnvironmentDepth/Preprocessing",
+  "slug": "Meta__EnvironmentDepth__Preprocessing",
+  "guid": "c1b194f42082d9b5768a886699870f4b",
+  "assetPath": "Assets/Resources/depthpreprocessing.shader",
+  "sourceSha256": "69c074fa675fc35ae45be4b67870918301e7c3419ae2b5d76057d119dbc415ff",
+  "model": "subagent-manual",
+  "run": "subagent-2026-12-25",
+  "verifiedAt": "2026-12-25T04:25:00.000Z"
+}

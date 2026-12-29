@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeyboardState",
+      "name": "KeyboardState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stored in MenuSystem.keyboardState to identify which UI currently owns keyboard input, suppressing normal menu back/Escape handling while active."
+    },
+    {
+      "target": "field",
+      "type": "KeyboardState",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No UI is capturing keyboard input, so MenuSystem.Update restores menu focus and handles Escape/Action2 as back."
+    },
+    {
+      "target": "field",
+      "type": "KeyboardState",
+      "name": "BindKeyboardKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by KeyBindingButton.OnClick while listening for a rebinding key and cleared by OnBindingFound."
+    },
+    {
+      "target": "field",
+      "type": "KeyboardState",
+      "name": "Dialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by DialogOverlay.Show while a blocking dialog is displayed and cleared by DialogOverlay.Hide."
+    }
+  ]
+}

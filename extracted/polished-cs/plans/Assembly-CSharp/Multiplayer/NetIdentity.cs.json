@@ -1,0 +1,183 @@
+{
+  "renames": [
+    {
+      "type": "NetIdentity",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "behaviorIndex",
+      "line": 31
+    },
+    {
+      "type": "NetIdentity",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 57
+    },
+    {
+      "type": "NetIdentity",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 57
+    },
+    {
+      "type": "NetIdentity",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 73
+    },
+    {
+      "type": "NetIdentity",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 73
+    },
+    {
+      "type": "NetIdentity",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 81
+    },
+    {
+      "type": "NetIdentity",
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "totalBits",
+      "line": 91
+    },
+    {
+      "type": "NetIdentity",
+      "method": "DeliverEvent",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "eventId",
+      "line": 127
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetIdentity",
+      "name": "NetIdentity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dispatches network state, delta, reset, and event operations to its INetBehavior components, addressed by sceneId within the owning NetScope."
+    },
+    {
+      "target": "field",
+      "type": "NetIdentity",
+      "name": "sceneId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stable per-scene identifier that NetScope uses to map incoming event streams to this identity."
+    },
+    {
+      "target": "method",
+      "type": "NetIdentity",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Blends between two captured render frames using mix, as driven by NetScope.RenderState on clients."
+    },
+    {
+      "target": "method",
+      "type": "NetIdentity",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Encodes changes from the receiver\u0027s acknowledged base state to the current master state into the delta stream."
+    },
+    {
+      "target": "method",
+      "type": "NetIdentity",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Reconstructs a full state stream by applying an incoming delta to the acknowledged base state."
+    },
+    {
+      "target": "method",
+      "type": "NetIdentity",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Sums the worst-case delta bit cost of all attached behaviors for packet size budgeting."
+    },
+    {
+      "target": "method",
+      "type": "NetIdentity",
+      "name": null,
+      "method": "RegisterEvent",
+      "parameterTypes": [
+        "Action\u003CNetStream\u003E"
+      ],
+      "summary": "Returns the 1-based event ID that BeginEvent writes and DeliverEvent uses to index subscriptions."
+    },
+    {
+      "target": "method",
+      "type": "NetIdentity",
+      "name": null,
+      "method": "DeliverEvent",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Invokes the subscription matching the stream\u0027s 1-based event ID and returns false when no handler is registered."
+    }
+  ]
+}

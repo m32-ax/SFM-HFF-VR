@@ -1,0 +1,40 @@
+{
+  "renames": [
+    {
+      "type": "JointFriction",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "worldAxis",
+      "line": 27
+    },
+    {
+      "type": "JointFriction",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "frictionTorque",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JointFriction",
+      "name": "JointFriction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies equal-and-opposite friction torque along a HingeJoint\u0027s world-space axis to the attached and connected rigidbodies each physics step."
+    },
+    {
+      "target": "field",
+      "type": "JointFriction",
+      "name": "Friction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplier converting the hinge\u0027s relative angular velocity into the opposing torque applied to both rigidbodies."
+    }
+  ]
+}

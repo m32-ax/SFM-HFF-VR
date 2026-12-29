@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "PopUpBox",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "guiTextComponent",
+      "line": 102
+    },
+    {
+      "type": "PopUpBox",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text2",
+      "new": "uiTextComponent",
+      "line": 118
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PopUpBox",
+      "name": "PopUpBox",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton popup whose message and OK/Retry labels are driven through ShowPopUp and HidePopUp and rendered via whichever of TextMesh, GUI Text, UI Text, or TMP text components exist in the hierarchy."
+    },
+    {
+      "target": "method",
+      "type": "PopUpBox",
+      "name": null,
+      "method": "ShowPopUp",
+      "parameterTypes": [
+        "string",
+        "string",
+        "string",
+        "string",
+        "bool"
+      ],
+      "summary": "Activates the singleton canvas and sets the localised message (prefixed with userName when provided) and OK/Retry button labels."
+    },
+    {
+      "target": "method",
+      "type": "PopUpBox",
+      "name": null,
+      "method": "HidePopUp",
+      "parameterTypes": [],
+      "summary": "Deactivates the singleton canvas and clears mbWaitingOnInput."
+    }
+  ]
+}

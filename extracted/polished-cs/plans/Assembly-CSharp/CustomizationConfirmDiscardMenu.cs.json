@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationConfirmDiscardMenu",
+      "name": "CustomizationConfirmDiscardMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Confirmation dialog pushed by CustomizationPaintMenu.BackClick when paint edits are unsaved: confirming rolls back and returns to CustomizationEditMenu, while backing out resumes painting."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationConfirmDiscardMenu",
+      "name": null,
+      "method": "ConfirmClick",
+      "parameterTypes": [],
+      "summary": "Invokes CustomizationPaintMenu.ConfirmDiscard to roll back and tear down paint state before returning to CustomizationEditMenu."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationConfirmDiscardMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Sets CustomizationPaintMenu.dontReload so OnGotFocus resumes painting without reinitializing the paint tool."
+    }
+  ]
+}

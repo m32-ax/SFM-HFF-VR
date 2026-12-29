@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Stat",
+      "name": "Stat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies Steam-backed player counters that SteamAchievementMap maps to Steam stat API names and StatsAndAchievements reads and writes via SteamUserStats."
+    }
+  ]
+}

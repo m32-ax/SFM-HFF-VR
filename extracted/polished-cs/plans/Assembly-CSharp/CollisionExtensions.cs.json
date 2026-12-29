@@ -1,0 +1,180 @@
+{
+  "renames": [
+    {
+      "type": "CollisionExtensions",
+      "method": "Analyze",
+      "parameterTypes": [
+        "Collision",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "PhysicMaterial",
+        "PhysicMaterial",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "mat1",
+      "new": "thisMaterial",
+      "line": 6
+    },
+    {
+      "type": "CollisionExtensions",
+      "method": "Analyze",
+      "parameterTypes": [
+        "Collision",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "PhysicMaterial",
+        "PhysicMaterial",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "mat2",
+      "new": "otherMaterial",
+      "line": 6
+    },
+    {
+      "type": "CollisionExtensions",
+      "method": "Analyze",
+      "parameterTypes": [
+        "Collision",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "PhysicMaterial",
+        "PhysicMaterial",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "id2",
+      "new": "otherSensorId",
+      "line": 6
+    },
+    {
+      "type": "CollisionExtensions",
+      "method": "Analyze",
+      "parameterTypes": [
+        "Collision",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "PhysicMaterial",
+        "PhysicMaterial",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "contactCount",
+      "line": 16
+    },
+    {
+      "type": "CollisionExtensions",
+      "method": "Analyze",
+      "parameterTypes": [
+        "Collision",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "PhysicMaterial",
+        "PhysicMaterial",
+        "int",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalSpeed",
+      "line": 21
+    },
+    {
+      "type": "CollisionExtensions",
+      "method": "GetNormalTangentVelocitiesAndImpulse",
+      "parameterTypes": [
+        "Collision",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "maxNormalVelocity",
+      "line": 49
+    },
+    {
+      "type": "CollisionExtensions",
+      "method": "GetNormalTangentVelocitiesAndImpulse",
+      "parameterTypes": [
+        "Collision",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "contactCount",
+      "line": 51
+    },
+    {
+      "type": "CollisionExtensions",
+      "method": "GetNormalTangentVelocitiesAndImpulse",
+      "parameterTypes": [
+        "Collision",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "normalVelocity",
+      "line": 56
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionExtensions",
+      "name": "CollisionExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Helpers used by collision audio reporting to extract contact geometry, surface materials, and sensor overrides from a Unity Collision."
+    },
+    {
+      "target": "method",
+      "type": "CollisionExtensions",
+      "name": null,
+      "method": "Analyze",
+      "parameterTypes": [
+        "Collision",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "PhysicMaterial",
+        "PhysicMaterial",
+        "int",
+        "float",
+        "float"
+      ],
+      "summary": "Selects the contact with the highest normal approach speed and reads id/volume/pitch overrides from the other collider\u0027s CollisionAudioSensor, defaulting to int.MaxValue, 1f, and 1f."
+    },
+    {
+      "target": "method",
+      "type": "CollisionExtensions",
+      "name": null,
+      "method": "GetNormalTangentVelocitiesAndImpulse",
+      "parameterTypes": [
+        "Collision",
+        "Rigidbody"
+      ],
+      "summary": "Returns a Vector3 of (max normal approach velocity, tangent speed at that contact, total impulse magnitude)."
+    }
+  ]
+}

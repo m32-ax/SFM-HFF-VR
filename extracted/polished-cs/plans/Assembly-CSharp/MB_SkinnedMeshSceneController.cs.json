@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "MB_SkinnedMeshSceneController",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "parent2",
+      "new": "headAttachPoint",
+      "line": 65
+    },
+    {
+      "type": "MB_SkinnedMeshSceneController",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "parent3",
+      "new": "noseAttachPoint",
+      "line": 88
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_SkinnedMeshSceneController",
+      "name": "MB_SkinnedMeshSceneController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo controller that attaches sword, hat, and glasses prefabs to named bones of targetCharacter and toggles their renderers in the MB3_MeshBaker combined mesh via OnGUI buttons."
+    },
+    {
+      "target": "method",
+      "type": "MB_SkinnedMeshSceneController",
+      "name": null,
+      "method": "SearchHierarchyForBone",
+      "parameterTypes": [
+        "Transform",
+        "string"
+      ],
+      "summary": "Depth-first recursive lookup of a named transform beneath current, returning null when no bone matches."
+    }
+  ]
+}

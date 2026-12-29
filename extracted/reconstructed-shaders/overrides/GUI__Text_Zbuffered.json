@@ -1,0 +1,10 @@
+{
+  "shaderName": "GUI/Text Zbuffered",
+  "slug": "GUI__Text_Zbuffered",
+  "guid": "65e59a86c940a853e56d8df263a3fbc1",
+  "assetPath": "Assets/Shader/GUI_Text Zbuffered.shader",
+  "sourceSha256": "56c757a093cd14f2ef5f5ce1872383b5103e842a02655bc35457ece2aab25a3b",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:13:24.992Z"
+}

@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintText",
+      "name": "HintText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontally expands and collapses a UI hint panel on Show/Hide, driven by HintRemote on grab/release with isVisible replicated over the network."
+    },
+    {
+      "target": "field",
+      "type": "HintText",
+      "name": "transitionPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clamped 0..1 progress whose eased value sets the RectTransform\u0027s X scale, with 0 meaning fully collapsed."
+    },
+    {
+      "target": "field",
+      "type": "HintText",
+      "name": "transitionSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signed phases-per-second rate: Show sets \u002B2f and Hide sets -2f, giving a half-second expand or collapse."
+    },
+    {
+      "target": "field",
+      "type": "HintText",
+      "name": "isVisible",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Logical hint state serialized by HintRemote through NetBoolEncoder, independent of GameObject.activeSelf during the collapse animation."
+    },
+    {
+      "target": "method",
+      "type": "HintText",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Advances transitionPhase by deltaTime * transitionSpeed, applies Ease.easeInOutQuad to the X scale, and deactivates the GameObject when the phase reaches 0."
+    },
+    {
+      "target": "method",
+      "type": "HintText",
+      "name": null,
+      "method": "Show",
+      "parameterTypes": [],
+      "summary": "Activates the panel at zero X scale, starts a half-second expansion, and plays onSound."
+    },
+    {
+      "target": "method",
+      "type": "HintText",
+      "name": null,
+      "method": "Hide",
+      "parameterTypes": [],
+      "summary": "Plays offSound and begins a half-second collapse that deactivates the GameObject once the phase returns to 0."
+    }
+  ]
+}

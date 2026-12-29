@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChannelSelector",
+      "name": "ChannelSelector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clickable channel label instantiated by ChatGui.InstantiateChannelButton that displays its channel name and calls ChatGui.ShowChannel when clicked."
+    }
+  ]
+}

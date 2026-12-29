@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LeftHand",
+      "name": "LeftHand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker component on the left-hand collider; HugAchievementVolume checks for it alongside RightHand and CollisionSensor to detect hugs."
+    }
+  ]
+}

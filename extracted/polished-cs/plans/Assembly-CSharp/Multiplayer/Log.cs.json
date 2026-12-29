@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Log",
+      "name": "Log",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared static entry point exposing the multiplayer DebugFileLog and ScreenLog channels used by the multiplayer networking code."
+    }
+  ]
+}

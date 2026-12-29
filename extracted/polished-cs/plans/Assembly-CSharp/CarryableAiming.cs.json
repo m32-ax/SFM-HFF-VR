@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CarryableAiming",
+      "name": "CarryableAiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which axis HandMuscles.LiftBody aligns toward the player\u0027s lift direction when rotating a grabbed Carryable."
+    },
+    {
+      "target": "field",
+      "type": "CarryableAiming",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Skips rotational alignment of the carried body while still applying lift force."
+    },
+    {
+      "target": "field",
+      "type": "CarryableAiming",
+      "name": "ForwardAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aligns the body\u0027s transform.forward axis with the player\u0027s target lift direction."
+    },
+    {
+      "target": "field",
+      "type": "CarryableAiming",
+      "name": "DirectionToCenter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aligns the vector from the grabbing hand to the body\u0027s world center of mass with the target lift direction."
+    }
+  ]
+}

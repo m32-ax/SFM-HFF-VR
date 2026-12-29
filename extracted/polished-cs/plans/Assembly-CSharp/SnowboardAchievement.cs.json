@@ -1,0 +1,78 @@
+{
+  "renames": [
+    {
+      "type": "SnowboardAchievement",
+      "method": "RegisterAttach",
+      "parameterTypes": [
+        "SnowBoard",
+        "Human"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "snowboardIndex",
+      "line": 33
+    },
+    {
+      "type": "SnowboardAchievement",
+      "method": "RegisterDetach",
+      "parameterTypes": [
+        "SnowBoard",
+        "Human"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "snowboardIndex",
+      "line": 52
+    },
+    {
+      "type": "SnowboardAchievement",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "snowboardIndex",
+      "line": 76
+    },
+    {
+      "type": "SnowboardAchievement",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "parameter",
+      "old": "d",
+      "new": "otherSnowboardData",
+      "line": 95
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SnowboardAchievement",
+      "name": "SnowboardAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks which humans are attached to each level snowboard so it can unlock ACH_ICE_TRICKY when one rider spans two snowboards."
+    },
+    {
+      "target": "type",
+      "type": "SnowboardAchievement.SnowboardData",
+      "name": "SnowboardData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-snowboard rider slots (h0, h1) and first-checkpoint state, stored in parallel with the snowboards array."
+    },
+    {
+      "target": "method",
+      "type": "SnowboardAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Unlocks ACH_ICE_TRICKY when the triggered snowboard has exactly one attached rider who is also attached to a different snowboard."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SleepingBody",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "collectedBodies",
+      "line": 64
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SleepingBody",
+      "name": "SleepingBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collects Rigidbodies from bodyParents or all children, caches their initial transforms and optional SleepingBodyParameterOverride components, and implements IPostReset to sleep them on checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "SleepingBody",
+      "name": "bodyParents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When populated, restricts rigidbody collection to the subtrees of these transforms instead of the entire hierarchy."
+    },
+    {
+      "target": "field",
+      "type": "SleepingBody",
+      "name": "sleepOnAwake",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, PostResetState sleeps every collected body, marks putToSleep, and raises skipFrames to 60."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuSystemState",
+      "name": "MenuSystemState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lifecycle states held in MenuSystem.state and checked by VR controller, camera, and menu-input consumers to distinguish gameplay from menu presentation."
+    },
+    {
+      "target": "field",
+      "type": "MenuSystemState",
+      "name": "Inactive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No menu is shown: gameplay camera tracking and physical headset movement are active, and MenuSystem.CanInvoke is false."
+    },
+    {
+      "target": "field",
+      "type": "MenuSystemState",
+      "name": "Splash",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Startup splash presentation where HumanVRController places the XR camera in front of the menu and raises its far clip plane."
+    },
+    {
+      "target": "field",
+      "type": "MenuSystemState",
+      "name": "FallingToMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transient state set by StartupExperienceController.ReleaseLatch while HumanVRController lerps the XR camera toward the falling human before the main menu."
+    },
+    {
+      "target": "field",
+      "type": "MenuSystemState",
+      "name": "MainMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MenuSystem.Update poses the local human in front of the menu, HumanVRController scales the canvas near the player, and camera wall collision is skipped."
+    },
+    {
+      "target": "field",
+      "type": "MenuSystemState",
+      "name": "PauseMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Entered by MenuSystem.ShowPauseMenu; CameraController3 saves the spring-arm offsets here and restores them when the state returns to Inactive."
+    }
+  ]
+}

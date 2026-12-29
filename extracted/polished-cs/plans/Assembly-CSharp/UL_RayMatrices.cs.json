@@ -1,0 +1,165 @@
+{
+  "renames": [
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateGrid",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "grid",
+      "line": 76
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateGrid",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "cellWidth",
+      "line": 77
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateGrid",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "cellHeight",
+      "line": 78
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateGrid",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "index",
+      "line": 79
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateSphere",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "directions",
+      "line": 92
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateSphere",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "goldenAngle",
+      "line": 93
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateSphere",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "heightStep",
+      "line": 94
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateSphere",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "y",
+      "line": 97
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateSphere",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "ringRadius",
+      "line": 98
+    },
+    {
+      "type": "UL_RayMatrices",
+      "method": "GenerateSphere",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "f",
+      "new": "angle",
+      "line": 99
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_RayMatrices",
+      "name": "UL_RayMatrices",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Precomputes 2D stratified ray offsets and 3D Fibonacci-sphere ray directions indexed by matrix size (2x2 through 15x15) for UL_RayTracedGI."
+    },
+    {
+      "target": "field",
+      "type": "UL_RayMatrices",
+      "name": "GRID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cell-center offsets in [-1, 1]^2 used by directional and spot lights to jitter ray origins and cone directions."
+    },
+    {
+      "target": "field",
+      "type": "UL_RayMatrices",
+      "name": "SPHERE",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Evenly distributed unit direction vectors used by point lights as trace directions."
+    },
+    {
+      "target": "method",
+      "type": "UL_RayMatrices",
+      "name": null,
+      "method": "GenerateGrid",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Produces width * height cell-center offsets mapped from grid coordinates into [-1, 1]^2."
+    },
+    {
+      "target": "method",
+      "type": "UL_RayMatrices",
+      "name": null,
+      "method": "GenerateSphere",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Distributes count unit vectors over a sphere using the golden-angle Fibonacci lattice."
+    }
+  ]
+}

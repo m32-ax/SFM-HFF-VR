@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PipePortExtensions",
+      "name": "PipePortExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines pipe-end compatibility for PipePort, mirroring the opposite-gender pairing used by PipePort.Scan and requiring both ends to be free and connectable before ConnectPipe can attach spring joints."
+    },
+    {
+      "target": "method",
+      "type": "PipePortExtensions",
+      "name": null,
+      "method": "CanConnect",
+      "parameterTypes": [
+        "PipePort",
+        "PipePort"
+      ],
+      "summary": "Returns true only when both ends have no connectedPort, are connectable, and have opposite isMale values; the caller must still invoke PipePort.ConnectPipe to establish the connection."
+    }
+  ]
+}

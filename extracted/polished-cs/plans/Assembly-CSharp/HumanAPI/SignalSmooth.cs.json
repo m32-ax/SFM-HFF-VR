@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalSmooth",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "value2",
+      "new": "easedValue",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSmooth",
+      "name": "SignalSmooth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rate-limits the signal from input to output at maxSpeed per second and optionally reshapes it with an ease-in-out-quad curve."
+    },
+    {
+      "target": "field",
+      "type": "SignalSmooth",
+      "name": "maxSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum change per second allowed when the internal phase moves toward input.value."
+    },
+    {
+      "target": "field",
+      "type": "SignalSmooth",
+      "name": "phase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current smoothed signal position, advanced each Update and initialized or snapped to input.value during resets."
+    },
+    {
+      "target": "method",
+      "type": "SignalSmooth",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Bypasses smoothing and publishes the input immediately while SignalManager.skipTransitions is set during resets."
+    }
+  ]
+}

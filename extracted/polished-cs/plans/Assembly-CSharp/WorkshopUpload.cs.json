@@ -1,0 +1,119 @@
+{
+  "renames": [
+    {
+      "type": "WorkshopUpload",
+      "method": "OnCreateItemResult",
+      "parameterTypes": [
+        "CreateItemResult_t",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "res",
+      "new": "createResult",
+      "line": 83
+    },
+    {
+      "type": "WorkshopUpload",
+      "method": "OnSteamUGCQueryCompleted",
+      "parameterTypes": [
+        "SteamUGCQueryCompleted_t",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "queryResult",
+      "line": 111
+    },
+    {
+      "type": "WorkshopUpload",
+      "method": "PerformUpload",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isRagdollPreset",
+      "line": 141
+    },
+    {
+      "type": "WorkshopUpload",
+      "method": "PerformUpload",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "tags",
+      "line": 149
+    },
+    {
+      "type": "WorkshopUpload",
+      "method": "OnSubmitItemUpdateResult",
+      "parameterTypes": [
+        "SubmitItemUpdateResult_t",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "res",
+      "new": "submitResult",
+      "line": 188
+    },
+    {
+      "type": "WorkshopUpload",
+      "method": "UploadMonitor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "cancelledPendingCalls",
+      "line": 208
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopUpload",
+      "name": "WorkshopUpload",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes a WorkshopItemMetadata folder as a Steam Workshop item, creating the item when workshopId is zero and reporting the final EResult through the supplied callback."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopUpload",
+      "name": "kThemeSeparator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Delimiter used to split WorkshopItemMetadata.themeTags into individual Steam UGC tags."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopUpload",
+      "name": null,
+      "method": "TagStrings",
+      "parameterTypes": [
+        "string",
+        "int",
+        "bool"
+      ],
+      "summary": "Builds a localization key by appending a numeric tag index to baseID, returning either the English term or the active localized string."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopUpload",
+      "name": null,
+      "method": "PerformUpload",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "When preExisting is true, queries the published file details first so a missing item can be recreated before submitting tags, title, preview, content, and update notes."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopUpload",
+      "name": null,
+      "method": "UploadMonitor",
+      "parameterTypes": [],
+      "summary": "Cancels any in-flight Steam UGC call results when the Steam servers disconnect and reports k_EResultCancelled once to the pending callback."
+    }
+  ]
+}

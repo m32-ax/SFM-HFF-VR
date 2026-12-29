@@ -1,0 +1,89 @@
+{
+  "renames": [
+    {
+      "type": "SignalManager",
+      "method": "ProcessQueues",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "remainingIterations",
+      "line": 104
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalManager",
+      "name": "SignalManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drains dirty HumanAPI.Node instances from three NodePriority queues, with Game bracketing level resets via BeginReset and EndReset."
+    },
+    {
+      "target": "field",
+      "type": "SignalManager",
+      "name": "suspendFX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Held true between BeginReset and EndReset so signal propagation during level load or checkpoint restart does not trigger visual or audio effects."
+    },
+    {
+      "target": "field",
+      "type": "SignalManager",
+      "name": "skipTransitions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Held true between BeginReset and EndReset so reset-time signal propagation skips transition animations."
+    },
+    {
+      "target": "field",
+      "type": "SignalManager",
+      "name": "dirtyNodes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One queue of pending Nodes per NodePriority value, drained from the lowest priority index upward."
+    },
+    {
+      "target": "field",
+      "type": "SignalManager",
+      "name": "lowestQueue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lowest priority index that may still contain pending Nodes; incremented past queues that have emptied."
+    },
+    {
+      "target": "field",
+      "type": "SignalManager",
+      "name": "currentQueue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Highest priority index eligible for processing in the active frame callback: Signal in LateUpdate, FixedUpdate in FixedUpdate, Update in Update."
+    },
+    {
+      "target": "method",
+      "type": "SignalManager",
+      "name": null,
+      "method": "AddDirtyNode",
+      "parameterTypes": [
+        "Node"
+      ],
+      "summary": "Enqueues a Node into the queue for its NodePriority and immediately drains all eligible queues."
+    },
+    {
+      "target": "method",
+      "type": "SignalManager",
+      "name": null,
+      "method": "EndReset",
+      "parameterTypes": [],
+      "summary": "Restores all Node outputs and inputs, marks every Node dirty, propagates the resulting signals, then re-enables effects and transitions."
+    },
+    {
+      "target": "method",
+      "type": "SignalManager",
+      "name": null,
+      "method": "ProcessQueues",
+      "parameterTypes": [],
+      "summary": "Processes dirty Nodes lowest-priority-first, throwing after 1000 dequeues to guard against infinite signal chains."
+    }
+  ]
+}

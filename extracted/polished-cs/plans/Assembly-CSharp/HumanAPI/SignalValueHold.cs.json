@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalValueHold",
+      "name": "SignalValueHold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI Node that holds output at 1f while input is positive and returns it to 0f only when Reset() is called."
+    },
+    {
+      "target": "field",
+      "type": "SignalValueHold",
+      "name": "onlyTriggerOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates Process on hasTriggered, a flag that is only ever cleared by Reset() and never set during processing."
+    },
+    {
+      "target": "method",
+      "type": "SignalValueHold",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Clears the trigger flags and drives output to 0f through NodeOutput.SetValue, notifying connected downstream sockets."
+    }
+  ]
+}

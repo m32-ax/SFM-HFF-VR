@@ -1,0 +1,91 @@
+{
+  "renames": [
+    {
+      "type": "NavalCaveVolumeController",
+      "method": "ProcessTrigger",
+      "parameterTypes": [
+        "Vector3",
+        "When"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "insideVolumeMatches",
+      "line": 60
+    },
+    {
+      "type": "NavalCaveVolumeController",
+      "method": "ProcessTrigger",
+      "parameterTypes": [
+        "Vector3",
+        "When"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "outsideVolumeMatches",
+      "line": 61
+    },
+    {
+      "type": "NavalCaveVolumeController",
+      "method": "Blend",
+      "parameterTypes": [
+        "Settings"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "lights",
+      "line": 93
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalCaveVolumeController",
+      "name": "NavalCaveVolumeController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Responds to SoftTrigger enter/exit events by blending sun shadow strength, fill-light intensity, and BuiltinLevel cloud state between insideVolume and outsideVolume."
+    },
+    {
+      "target": "field",
+      "type": "NavalCaveVolumeController.Settings",
+      "name": "when",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which SoftTrigger transition (enter or exit) applies this settings snapshot."
+    },
+    {
+      "target": "field",
+      "type": "NavalCaveVolumeController.Settings",
+      "name": "angleThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum Vector3.Angle in degrees between the configured direction and the SoftTrigger\u0027s volume-to-player direction for this snapshot to apply."
+    },
+    {
+      "target": "field",
+      "type": "NavalCaveVolumeController",
+      "name": "blendTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds over which Blend interpolates shadow strength and fill-light intensity."
+    },
+    {
+      "target": "method",
+      "type": "NavalCaveVolumeController",
+      "name": null,
+      "method": "Blend",
+      "parameterTypes": [
+        "Settings"
+      ],
+      "summary": "Sets level.noClouds from volumeSettings.clouds and lerps sun shadow strength plus every fill light from their starting values to the target settings over blendTime."
+    },
+    {
+      "target": "method",
+      "type": "NavalCaveVolumeController",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Caches the sibling PostProcessVolume and points the sibling SoftTrigger at the scene\u0027s Human transform."
+    }
+  ]
+}

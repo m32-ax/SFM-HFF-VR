@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationPresetEditMenu",
+      "name": "CustomizationPresetEditMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Edits the title and description of the ragdoll preset chosen in CustomizationPresetMenu before saving it to the local workshop and advancing to CustomizationSavedMenu."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetEditMenu",
+      "name": "targetPreset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned by CustomizationPresetMenu.SaveClick; passed as saveOver to CustomizationController.SavePreset so the saved skin inherits this preset\u0027s folder and workshop ID."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPresetEditMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Disables EventSystem navigation events and hides both text-entry areas when this menu receives focus."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPresetEditMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Sets CustomizationPresetMenu.dontReload before transitioning back so the preset list is not reloaded from disk."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPresetEditMenu",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Drives controller and keyboard UI navigation via FindSelectableOnUp/Down and submits the currently selected Button using a BaseEventData payload."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPresetEditMenu",
+      "name": null,
+      "method": "SaveClick",
+      "parameterTypes": [],
+      "summary": "Saves the active customization over targetPreset with empty title/description strings, stores the result in CustomizationSavedMenu.preset, and transitions forward through CustomizationRootMenu."
+    }
+  ]
+}

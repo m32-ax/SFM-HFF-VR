@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetScene",
+      "name": "NetScene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-level NetScope that boots replication on Start via StartNetwork, populating child NetIdentities and assigning master ownership from NetGame.isClient and ReplayRecorder.isPlaying."
+    }
+  ]
+}

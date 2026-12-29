@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionAudioHitMonitor",
+      "name": "CollisionAudioHitMonitor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records the most recent and peak values of each collision-audio playback stage for a surface-pair hit or slide, held by CollisionAudioSurfSurfConfig.hitMonitor or slideMonitor and shared with mirrored configs through monitorConfig."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioHitMonitor",
+      "name": "lastTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time of the latest recorded playback, initialized to -1000f as a sentinel meaning no hit or slide has been monitored yet (likewise for the other last/peak time fields)."
+    }
+  ]
+}

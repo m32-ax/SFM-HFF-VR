@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UPGEN_Lighting_Renderer",
+      "name": "UPGEN_Lighting_Renderer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Post-processing renderer paired with UPGEN_Lighting that applies the custom UPGEN lighting shader using per-camera light data from UL_Renderer."
+    },
+    {
+      "target": "method",
+      "type": "UPGEN_Lighting_Renderer",
+      "name": null,
+      "method": "Render",
+      "parameterTypes": [
+        "PostProcessRenderContext"
+      ],
+      "summary": "Passes the effect\u0027s intensity and UL_Renderer.SetupForCamera light/screen matrices to the lazily located shader, then blits a fullscreen triangle."
+    }
+  ]
+}

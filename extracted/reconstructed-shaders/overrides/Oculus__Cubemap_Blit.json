@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/Cubemap Blit",
+  "slug": "Oculus__Cubemap_Blit",
+  "guid": "10cd31b6bdc9a3cf6d3aaaa5db87e78c",
+  "assetPath": "Assets/Resources/cubemap blit.shader",
+  "sourceSha256": "cf141c9f67b9a2e3c6a396c26f8dd3bc26ebd76782267dbac638e1256a8ec7fd",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:57:32.851Z"
+}

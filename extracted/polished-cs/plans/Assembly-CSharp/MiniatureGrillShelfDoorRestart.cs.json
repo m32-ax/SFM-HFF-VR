@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MiniatureGrillShelfDoorRestart",
+      "name": "MiniatureGrillShelfDoorRestart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IReset implementation that reattaches the miniature grill shelf door by restoring its FixedJoint break force on early checkpoints."
+    },
+    {
+      "target": "field",
+      "type": "MiniatureGrillShelfDoorRestart",
+      "name": "checkpointThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoints below this value restore the shelf door\u0027s joint; later checkpoints leave the door in its broken state."
+    },
+    {
+      "target": "field",
+      "type": "MiniatureGrillShelfDoorRestart",
+      "name": "fixedJointBreakForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Original FixedJoint.breakForce cached in Start so ResetState can restore it after the joint breaks."
+    },
+    {
+      "target": "method",
+      "type": "MiniatureGrillShelfDoorRestart",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Recreates the FixedJoint if missing and restores its cached break force when the checkpoint is below checkpointThreshold."
+    }
+  ]
+}

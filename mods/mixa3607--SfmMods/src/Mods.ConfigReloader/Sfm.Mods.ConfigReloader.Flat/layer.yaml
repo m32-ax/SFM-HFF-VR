@@ -1,0 +1,5 @@
+name: sfm-mods-config-reloader-flat
+root: /mods/mixa3607--SfmMods/src/Mods.ConfigReloader/Sfm.Mods.ConfigReloader.Flat/bin/publish
+operations:
+  - mode: copy
+    path: /

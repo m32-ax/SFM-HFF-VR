@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "NetNotificationQueue",
+      "method": "HandleNotifyQueue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "tasksToDrop",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetNotificationQueue",
+      "name": "NetNotificationQueue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns a worker-drained queue of ref-counted full-state NetStream snapshots that NetGame.NotifyClients enqueues per ready client for delivery through NetScope.NotifyClients."
+    },
+    {
+      "target": "field",
+      "type": "NetNotificationQueue",
+      "name": "threaded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when NetGame.serverThreads is nonzero, so HandleNotifyQueue runs on NotifyWorker instead of synchronously inside NotifyClients."
+    },
+    {
+      "target": "field",
+      "type": "NetNotificationQueue",
+      "name": "frameCapacity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overflow threshold recomputed as clients.Count * NetScope.all.Count on each enqueue; the queue trims to six times this capacity once it exceeds ten times."
+    },
+    {
+      "target": "method",
+      "type": "NetNotificationQueue",
+      "name": null,
+      "method": "HandleNotifyQueue",
+      "parameterTypes": [],
+      "summary": "Drops the oldest queued tasks under overflow, dispatches each remaining task via NetScope.NotifyClients, and releases its full-state stream reference."
+    },
+    {
+      "target": "method",
+      "type": "NetNotificationQueue",
+      "name": null,
+      "method": "NotifyClients",
+      "parameterTypes": [
+        "NetScope",
+        "int",
+        "int",
+        "NetStream"
+      ],
+      "summary": "Adds a ref-counted notification task for every ready client in clients, draining immediately when no worker thread is active."
+    }
+  ]
+}

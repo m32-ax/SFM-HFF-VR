@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCounter",
+      "name": "SignalCounter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that maintains a running signal count from set, increment, decrement, and reset inputs and publishes three comparison outputs against aimedValue."
+    },
+    {
+      "target": "field",
+      "type": "SignalCounter",
+      "name": "originalAimedValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial aimedValue captured in Awake and restored by ResetState so checkpoint resets discard runtime changes made through setAimedValue."
+    },
+    {
+      "target": "method",
+      "type": "SignalCounter",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Applies level-sensitive setValue/setAimedValue changes and rising-edge (\u003E= 0.5f) increment, decrement, and reset pulses, optionally rounding the count before updating the three aimed-value comparison outputs."
+    },
+    {
+      "target": "method",
+      "type": "SignalCounter",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset implementation that zeroes the counter, refreshes the comparison outputs, and restores aimedValue to its Awake value."
+    }
+  ]
+}

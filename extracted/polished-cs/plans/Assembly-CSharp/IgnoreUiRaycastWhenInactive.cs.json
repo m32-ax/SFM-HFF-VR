@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IgnoreUiRaycastWhenInactive",
+      "name": "IgnoreUiRaycastWhenInactive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Allows UI raycasts to pass through this GameObject whenever activeInHierarchy is false, so inactive UI never blocks clicks on objects behind it."
+    }
+  ]
+}

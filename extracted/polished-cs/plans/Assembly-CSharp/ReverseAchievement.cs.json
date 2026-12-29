@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReverseAchievement",
+      "name": "ReverseAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Detects a ship flipped into reverse orientation and unlocks Achievement.ACH_WATER_REVERSE_GEAR through StatsAndAchievements.UnlockAchievement."
+    },
+    {
+      "target": "field",
+      "type": "ReverseAchievement",
+      "name": "ship",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collider of the ship whose up axis is compared against this trigger\u0027s forward axis to detect reverse gear."
+    },
+    {
+      "target": "method",
+      "type": "ReverseAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Unlocks the reverse-gear achievement only when the entering collider is ship and its up direction has a positive dot product with this trigger\u0027s forward direction."
+    }
+  ]
+}

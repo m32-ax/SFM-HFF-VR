@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WallVolumeFace",
+      "name": "WallVolumeFace",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable descriptor for one exposed voxel-grid quad in WallVolume.faces, with integer cell coordinates scaled by WallVolume.gridSize when FillMesh builds the mesh."
+    },
+    {
+      "target": "field",
+      "type": "WallVolumeFace",
+      "name": "orientation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the cube face, normal, and corner offset that WallVolume.FillMesh and IsOpen use for this quad."
+    }
+  ]
+}

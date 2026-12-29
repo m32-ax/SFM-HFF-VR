@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetKinematicChildren",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "childRigidbodies",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetKinematicChildren",
+      "name": "SignalSetKinematicChildren",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal node that toggles isKinematic on all Rigidbodies in its children according to the thresholded input signal."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetKinematicChildren",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Applies input.value \u003E 0.5f as the isKinematic state of every child Rigidbody cached in OnEnable."
+    }
+  ]
+}

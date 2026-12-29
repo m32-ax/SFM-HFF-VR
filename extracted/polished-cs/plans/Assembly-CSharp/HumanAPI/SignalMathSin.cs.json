@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathSin",
+      "name": "SignalMathSin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps a normalized signal value where 0..1 spans one full sine cycle (2*PI radians) to the SignalFunction output."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "eStickDirection",
+      "name": "eStickDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies one of nine discrete analog-stick directions (neutral, four cardinals, four diagonals) passed from Localiser.SetStickActionMapping through Controller.GetStickActionLabel to IInputDevice.GetStickDirLabel when resolving localised control prompts."
+    },
+    {
+      "target": "field",
+      "type": "eStickDirection",
+      "name": "Neutral",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Centred/no-direction state; for button-based sticks Controller combines all four directional button labels for this direction."
+    }
+  ]
+}

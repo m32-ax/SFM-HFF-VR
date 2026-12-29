@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RaftsCollisionAudio",
+      "name": "RaftsCollisionAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Attaches a moving-sound prefab clone as a child of each collided raft object and removes it when the collision ends."
+    },
+    {
+      "target": "field",
+      "type": "RaftsCollisionAudio",
+      "name": "soundMovingPrefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prefab instantiated under a collided object to play its raft movement sound."
+    },
+    {
+      "target": "field",
+      "type": "RaftsCollisionAudio",
+      "name": "rafters",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks collider GameObjects that currently have a moving-sound clone parented to them, avoiding duplicate clones."
+    },
+    {
+      "target": "method",
+      "type": "RaftsCollisionAudio",
+      "name": null,
+      "method": "OnCollisionExit",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Finds the clone using Unity\u0027s \u0027\u003CprefabName\u003E(Clone)\u0027 naming convention, destroys it, and untracks the collider."
+    }
+  ]
+}

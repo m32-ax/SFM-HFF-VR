@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "ButtonGroup",
+      "method": "RebuildLinks",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "selectables",
+      "line": 24
+    },
+    {
+      "type": "ButtonGroup",
+      "method": "RebuildLinks",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "selectable",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ButtonGroup",
+      "name": "ButtonGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arranges child UI Selectables into a cyclic vertical navigation chain, rebuilt on focus by MainMenu and CustomizationRootMenu."
+    },
+    {
+      "target": "method",
+      "type": "ButtonGroup",
+      "name": null,
+      "method": "RebuildLinks",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Links every child Selectable to its vertical neighbours and wraps the last back to the first; makeExplicit also switches each navigation mode to Explicit."
+    }
+  ]
+}

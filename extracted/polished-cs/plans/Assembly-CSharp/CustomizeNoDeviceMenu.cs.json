@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizeNoDeviceMenu",
+      "name": "CustomizeNoDeviceMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Error screen reached from CustomizationWebcamMenu.StartWebCam when no camera is available, returning via CustomizationPaintMenu."
+    },
+    {
+      "target": "field",
+      "type": "CustomizeNoDeviceMenu",
+      "name": "reason",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static failure cause set by CustomizationWebcamMenu before transitioning here; OnGotFocus uses it to decide whether webcamUI is shown."
+    },
+    {
+      "target": "method",
+      "type": "CustomizeNoDeviceMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Sets CustomizationPaintMenu.dontReload before transitioning back so the existing paint canvas is preserved."
+    }
+  ]
+}

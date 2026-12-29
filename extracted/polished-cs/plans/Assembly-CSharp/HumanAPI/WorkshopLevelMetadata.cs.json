@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopLevelMetadata",
+      "name": "WorkshopLevelMetadata",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Metadata for a Steam Workshop level or lobby, deserialized by WorkshopItemMetadata.Load for Levels/Lobbies and adding the path to the level\u0027s data AssetBundle."
+    },
+    {
+      "target": "property",
+      "type": "WorkshopLevelMetadata",
+      "name": "dataPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Points to the \u0027data\u0027 file in folder that FileTools.LoadBundle loads as the level\u0027s AssetBundle."
+    }
+  ]
+}

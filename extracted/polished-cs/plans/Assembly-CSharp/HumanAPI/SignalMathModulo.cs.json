@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathModulo",
+      "name": "SignalMathModulo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal-graph math node that publishes the remainder of input.value divided by the integer modulo divisor through output."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathModulo",
+      "name": "modulo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Integer divisor used by Process and shown in Title; defaults to 1 and should be nonzero to avoid a divide-by-zero remainder."
+    }
+  ]
+}

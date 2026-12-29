@@ -1,0 +1,16 @@
+classPolish:
+  model: opencode-go/deepseek-v4.1-flash#low
+  assembly: Assembly-CSharp
+  concurrency: 8
+  verifyConcurrency: 4
+  steps: 14
+  timeoutMinutes: 15
+  project: null
+  agentDir: tools/deno/class-polish/agents/polish
+  output: tools/deno/class-polish/runs
+  renameObfuscatedPrivateMembers: false
+  maxIncomingNeighbors: 20
+  all: false
+  files: []
+  includePrefixes: []
+  excludePrefixes: []

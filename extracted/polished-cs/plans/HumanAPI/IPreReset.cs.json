@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPreReset",
+      "name": "IPreReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by child components that Level.Reset notifies before any IReset or IPostReset components when restoring a checkpoint."
+    },
+    {
+      "target": "method",
+      "type": "IPreReset",
+      "name": null,
+      "method": "PreResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Receives the checkpoint index being restored so the component can prepare state before IReset.ResetState runs."
+    }
+  ]
+}

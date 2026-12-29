@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalAngularVelocity",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedSignal",
+      "line": 52
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalAngularVelocity",
+      "name": "SignalAngularVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that turns a Rigidbody\u0027s angular velocity about axis (optionally relative to relativeTo) into a normalized signal on the value NodeOutput."
+    },
+    {
+      "target": "field",
+      "type": "SignalAngularVelocity",
+      "name": "parentAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "axis transformed to world space in OnEnable, then into relativeTo\u0027s local space when relativeTo is assigned."
+    },
+    {
+      "target": "field",
+      "type": "SignalAngularVelocity",
+      "name": "velocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Degrees-per-second rotation change since the previous FixedUpdate, exposed as a read-only inspector value."
+    },
+    {
+      "target": "method",
+      "type": "SignalAngularVelocity",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Measures the rotation delta over fixedDeltaTime and inverse-lerps it across the from/to dead-band and full-scale velocities before publishing via value.SetValue."
+    }
+  ]
+}

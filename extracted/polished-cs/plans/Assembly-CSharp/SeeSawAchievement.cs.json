@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "SeeSawAchievement",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "human",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SeeSawAchievement",
+      "name": "SeeSawAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlocks ACH_ICE_NO_ICE_BABY when a human enters the seesaw trigger without any melting ice object having touched it."
+    },
+    {
+      "target": "field",
+      "type": "SeeSawAchievement",
+      "name": "failed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by SeeSawIceChecker.Fail when a MeltingObject collides with the seesaw, disqualifying the no-ice achievement."
+    },
+    {
+      "target": "method",
+      "type": "SeeSawAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Unlocks ACH_ICE_NO_ICE_BABY if the entering collider belongs to a Human in Human.all and the attempt has not failed."
+    }
+  ]
+}

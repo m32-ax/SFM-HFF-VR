@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SceneLoadHelper",
+      "name": "SceneLoadHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central static facade over UnityEngine.SceneManagement.SceneManager through which SwitchAssetBundle, CurveGameCommon, Game, Multiplayer.App, and InControl.Utility perform all scene loads."
+    }
+  ]
+}

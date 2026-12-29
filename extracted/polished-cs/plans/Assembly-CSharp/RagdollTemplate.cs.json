@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "RagdollTemplate",
+      "method": "PaintWeights",
+      "parameterTypes": [
+        "Vector3",
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "remainingOpacity",
+      "line": 36
+    },
+    {
+      "type": "RagdollTemplate",
+      "method": "PaintWeights",
+      "parameterTypes": [
+        "Vector3",
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "volumeIndex",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollTemplate",
+      "name": "RagdollTemplate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton IDependency that builds RigVolumes and bindposes from a Ragdoll\u0027s bones and maps world-space vertex positions to BoneWeights for skinned mesh reskinning."
+    },
+    {
+      "target": "field",
+      "type": "RagdollTemplate",
+      "name": "bindposes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bone world-to-local matrices multiplied by the ragdoll\u0027s local-to-world matrix, consumed by RagdollModelSkinnedMesh.Reskin2 to build skinned mesh bindposes."
+    },
+    {
+      "target": "method",
+      "type": "RagdollTemplate",
+      "name": null,
+      "method": "PaintWeights",
+      "parameterTypes": [
+        "Vector3",
+        "float[]"
+      ],
+      "summary": "Accumulates bone weights from rigVolumes in reverse priority order, attenuating later volumes by the unpainted fraction and applying mirrored volumes when present."
+    }
+  ]
+}

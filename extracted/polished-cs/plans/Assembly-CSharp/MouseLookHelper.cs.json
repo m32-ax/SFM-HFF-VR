@@ -1,0 +1,71 @@
+{
+  "renames": [
+    {
+      "type": "MouseLookHelper",
+      "method": "LookRotation",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "pitchDelta",
+      "line": 35
+    },
+    {
+      "type": "MouseLookHelper",
+      "method": "ClampRotationAroundXAxis",
+      "parameterTypes": [
+        "Quaternion"
+      ],
+      "kind": "parameter",
+      "old": "q",
+      "new": "targetRotation",
+      "line": 54
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MouseLookHelper",
+      "name": "MouseLookHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable mouse-look configuration used by FirstPersonController to accumulate CrossPlatformInputManager mouse axes into character yaw and camera pitch rotations."
+    },
+    {
+      "target": "field",
+      "type": "MouseLookHelper",
+      "name": "MinimumX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower pitch bound in degrees applied to the camera\u0027s X-axis rotation when clampVerticalRotation is enabled."
+    },
+    {
+      "target": "field",
+      "type": "MouseLookHelper",
+      "name": "MaximumX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper pitch bound in degrees applied to the camera\u0027s X-axis rotation when clampVerticalRotation is enabled."
+    },
+    {
+      "target": "field",
+      "type": "MouseLookHelper",
+      "name": "smoothTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Slerp rate multiplied by Time.deltaTime to blend toward the accumulated target rotations when smooth is enabled."
+    },
+    {
+      "target": "method",
+      "type": "MouseLookHelper",
+      "name": null,
+      "method": "ClampRotationAroundXAxis",
+      "parameterTypes": [
+        "Quaternion"
+      ],
+      "summary": "Converts the target quaternion\u0027s X tilt to degrees, clamps it to [MinimumX, MaximumX], and rebuilds the quaternion from the clamped tangent."
+    }
+  ]
+}

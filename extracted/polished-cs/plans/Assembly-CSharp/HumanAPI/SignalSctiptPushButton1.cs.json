@@ -1,0 +1,127 @@
+{
+  "renames": [
+    {
+      "type": "SignalSctiptPushButton1",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "inputActive",
+      "line": 88
+    },
+    {
+      "type": "SignalSctiptPushButton1",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedOffset",
+      "line": 233
+    },
+    {
+      "type": "SignalSctiptPushButton1",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "abovePressThreshold",
+      "line": 234
+    },
+    {
+      "type": "SignalSctiptPushButton1",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "belowReleaseThreshold",
+      "line": 235
+    },
+    {
+      "type": "SignalSctiptPushButton1",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "isGrabbed",
+      "line": 236
+    },
+    {
+      "type": "SignalSctiptPushButton1",
+      "method": "CalculateNormalizedOffset",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "anchorWorldPosition",
+      "line": 285
+    },
+    {
+      "type": "SignalSctiptPushButton1",
+      "method": "CalculateNormalizedOffset",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "connectedAnchorWorldPosition",
+      "line": 286
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSctiptPushButton1",
+      "name": "SignalSctiptPushButton1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node backed by a ConfigurableJoint that turns physical travel, touch input, or grabs into a press state emitted on value."
+    },
+    {
+      "target": "field",
+      "type": "SignalSctiptPushButton1",
+      "name": "buttonForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sets the slide joint\u0027s maximum force, position spring (force / motionRange), and position damper (force / buttonSpeed)."
+    },
+    {
+      "target": "field",
+      "type": "SignalSctiptPushButton1",
+      "name": "activationMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Touch snaps the joint target directly, while Physics and TouchAndPhysics drive press detection from the joint\u0027s physical offset."
+    },
+    {
+      "target": "field",
+      "type": "SignalSctiptPushButton1",
+      "name": "ButtonAction1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hold emits 1 only while pressed, Press latches 1 until ResetButton, and Toggle alternates 1/0 on release."
+    },
+    {
+      "target": "method",
+      "type": "SignalSctiptPushButton1",
+      "name": null,
+      "method": "Snap",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "In Touch mode drives targetPosition to -motionRange or \u002BmotionRange, wakes the rigidbody, and applies the target immediately when SignalManager.skipTransitions is true."
+    },
+    {
+      "target": "method",
+      "type": "SignalSctiptPushButton1",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Uses 0.5/0.25 offset hysteresis or a grab to trigger OnPress/OnRelease and boosts spring force by 2000 while grabbed outside Physics mode."
+    },
+    {
+      "target": "method",
+      "type": "SignalSctiptPushButton1",
+      "name": null,
+      "method": "CalculateNormalizedOffset",
+      "parameterTypes": [],
+      "summary": "Projects the anchor-to-connected-anchor vector onto the joint axis, divides by motionRange, and adds 0.5 so the rest position maps to 0.5."
+    }
+  ]
+}

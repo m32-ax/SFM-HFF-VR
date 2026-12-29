@@ -1,0 +1,209 @@
+{
+  "renames": [
+    {
+      "type": "GearboxAudio",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 141
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 141
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "grabbed",
+      "line": 150
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "gear",
+      "line": 151
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 169
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 169
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "previousLeverGrabbed",
+      "line": 171
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousGearCode",
+      "line": 172
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "targetLeverGrabbed",
+      "line": 173
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "targetGear",
+      "line": 174
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 187
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "v",
+      "new": "leverGrabbed",
+      "line": 189
+    },
+    {
+      "type": "GearboxAudio",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "gear",
+      "line": 190
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GearboxAudio",
+      "name": "GearboxAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replicates Gearbox gear and lever-grab state through INetBehavior and drives engine, gear-shift, and reverse-beep audio from local or network state."
+    },
+    {
+      "target": "method",
+      "type": "GearboxAudio",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes leverGrabbed in 1 bit and currentGear \u002B 1 in 2 bits, so gears -1..2 encode as 0..3."
+    },
+    {
+      "target": "method",
+      "type": "GearboxAudio",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Discards previousState and ignores mix, applying targetState directly because gear and grab state are discrete."
+    },
+    {
+      "target": "method",
+      "type": "GearboxAudio",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Reserves 4 bits: 1 change flag plus 3 bits for the updated grab flag and gear value."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameEventManager",
+      "name": "GameEventManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base class created by Game.Awake() as PlatformGameEventManager and ticked by Game.Update(); gates achievement, stat, and session-status operations to non-editor builds and forwards them to virtual On* hooks."
+    },
+    {
+      "target": "field",
+      "type": "GameEventManager",
+      "name": "m_bInitializeSessionStatus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, the next non-editor Update() clears this flag and transitions SessionStatus to eSessionStatus.InMenus."
+    },
+    {
+      "target": "field",
+      "type": "GameEventManager",
+      "name": "m_bLogAllHeroStatsEvents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Configuration flag exposed via SetLogAllHeroStatsEvents for platform subclasses to control logging of all hero stat events."
+    },
+    {
+      "target": "method",
+      "type": "GameEventManager",
+      "name": null,
+      "method": "UnlockAchievement",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "summary": "Derives the achievement ID from the first digit sequence in achievementName and dispatches the constructed Achievement to OnUnlockAchievement without the editor guard used by the other overloads."
+    },
+    {
+      "target": "method",
+      "type": "GameEventManager",
+      "name": null,
+      "method": "UnlockAchievement",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Looks up the registered Achievement with the matching ID and unlocks it for localPlayerIndex only in non-editor builds."
+    }
+  ]
+}

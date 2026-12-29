@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "PartsExplode",
+      "method": "Explode",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "partsToExplode",
+      "line": 11
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PartsExplode",
+      "name": "PartsExplode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scatters a prop\u0027s configured rigidbodies when its parts are blown apart."
+    },
+    {
+      "target": "method",
+      "type": "PartsExplode",
+      "name": null,
+      "method": "Explode",
+      "parameterTypes": [],
+      "summary": "Makes each configured rigidbody non-kinematic and applies a small impulse (0, 0.05, -0.05) at its world position."
+    }
+  ]
+}

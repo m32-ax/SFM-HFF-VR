@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TearPlank",
+      "name": "TearPlank",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Coordinates two Flame-ended plank halves, swapping between burning particle effects and intact plank GameObjects as heat changes."
+    },
+    {
+      "target": "field",
+      "type": "TearPlank",
+      "name": "particles1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Child particle effect under TearPlankEnd1 activated when that end ignites and hidden on respawn."
+    },
+    {
+      "target": "field",
+      "type": "TearPlank",
+      "name": "particles2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Child particle effect under TearPlankEnd2 activated when that end ignites and hidden on respawn."
+    },
+    {
+      "target": "method",
+      "type": "TearPlank",
+      "name": null,
+      "method": "OnHotChange",
+      "parameterTypes": [
+        "Flame"
+      ],
+      "summary": "Shows the ignited end\u0027s particle effect and deactivates the opposite end\u0027s plank GameObject."
+    },
+    {
+      "target": "method",
+      "type": "TearPlank",
+      "name": null,
+      "method": "RespawnExtra",
+      "parameterTypes": null,
+      "summary": "Extinguishes both Flame nodes, hides both particle effects, and restores both plank GameObjects."
+    }
+  ]
+}

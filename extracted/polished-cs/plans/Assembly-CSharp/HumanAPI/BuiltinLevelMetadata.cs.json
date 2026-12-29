@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BuiltinLevelMetadata",
+      "name": "BuiltinLevelMetadata",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "WorkshopLevelMetadata for packaged built-in levels, editor picks, built-in lobbies, and Steam UGC thumbnail-only results created by WorkshopRepository and LevelRepository."
+    },
+    {
+      "target": "field",
+      "type": "BuiltinLevelMetadata",
+      "name": "_thumbPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resource path such as \u0022res:LevelImages/Train\u0022 or \u0022res:LobbyImages/WorkshopLobby\u0022 used instead of the base folder/thumbnail.png path."
+    },
+    {
+      "target": "field",
+      "type": "BuiltinLevelMetadata",
+      "name": "internalName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlocalized level or lobby name used as the suffix of \u0022LEVEL/\u0022 and \u0022LOBBY/\u0022 ScriptLocalization keys."
+    }
+  ]
+}

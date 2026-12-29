@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DepenetrationSpeed",
+      "name": "DepenetrationSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caps the owning Rigidbody\u0027s maxDepenetrationVelocity on enable so overlap resolution does not launch the body."
+    },
+    {
+      "target": "field",
+      "type": "DepenetrationSpeed",
+      "name": "max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum separation speed in units per second applied to the Rigidbody when this component is enabled."
+    }
+  ]
+}

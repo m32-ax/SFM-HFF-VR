@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "ICircuitComponent",
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "inputCurrent",
+      "line": 13
+    },
+    {
+      "type": "ICircuitComponent",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "inputCurrent",
+      "line": 15
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ICircuitComponent",
+      "name": "ICircuitComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for circuit elements linked through CircuitConnector pairs, driven by the circuit solver via CalculateVoltage and RunCurrent."
+    },
+    {
+      "target": "method",
+      "type": "ICircuitComponent",
+      "name": null,
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Returns this element\u0027s voltage contribution (drop or source voltage) for the supplied circuit current."
+    },
+    {
+      "target": "method",
+      "type": "ICircuitComponent",
+      "name": null,
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies the resolved circuit current to this element, updating its current state and any connected signal output."
+    }
+  ]
+}

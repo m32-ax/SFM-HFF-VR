@@ -1,0 +1,163 @@
+{
+  "renames": [
+    {
+      "type": "HexConverter",
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "red",
+      "line": 44
+    },
+    {
+      "type": "HexConverter",
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "green",
+      "line": 45
+    },
+    {
+      "type": "HexConverter",
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "blue",
+      "line": 46
+    },
+    {
+      "type": "HexConverter",
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "alpha",
+      "line": 51
+    },
+    {
+      "type": "HexConverter",
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "red",
+      "line": 52
+    },
+    {
+      "type": "HexConverter",
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "green",
+      "line": 53
+    },
+    {
+      "type": "HexConverter",
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "blue",
+      "line": 54
+    },
+    {
+      "type": "HexConverter",
+      "method": "ParseChar",
+      "parameterTypes": [
+        "char"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "hexDigit",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HexConverter",
+      "name": "HexConverter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts between Color32 values, packed 0xAARRGGBB integers, and RRGGBB/AARRGGBB hex strings stored in PlayerPrefs, chat color tags, and ragdoll preset metadata."
+    },
+    {
+      "target": "method",
+      "type": "HexConverter",
+      "name": null,
+      "method": "ColorToInt",
+      "parameterTypes": [
+        "UnityEngine.Color32"
+      ],
+      "summary": "Packs a Color32 into a 0xAARRGGBB integer with alpha in the most significant byte."
+    },
+    {
+      "target": "method",
+      "type": "HexConverter",
+      "name": null,
+      "method": "IntToColor",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Unpacks a 0xAARRGGBB integer into Color32 channels from least to most significant byte."
+    },
+    {
+      "target": "method",
+      "type": "HexConverter",
+      "name": null,
+      "method": "ColorToHex",
+      "parameterTypes": [
+        "UnityEngine.Color32"
+      ],
+      "summary": "Emits six RRGGBB digits when alpha is 255, otherwise eight AARRGGBB digits so transparency survives round-trips."
+    },
+    {
+      "target": "method",
+      "type": "HexConverter",
+      "name": null,
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string",
+        "UnityEngine.Color"
+      ],
+      "summary": "Returns defaultColor when the hex string is null, empty, or neither six nor eight characters long."
+    },
+    {
+      "target": "method",
+      "type": "HexConverter",
+      "name": null,
+      "method": "HexToColor",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses six-digit RRGGBB as fully opaque or eight-digit AARRGGBB into Color32, returning the default value for other lengths."
+    },
+    {
+      "target": "method",
+      "type": "HexConverter",
+      "name": null,
+      "method": "ParseChar",
+      "parameterTypes": [
+        "char"
+      ],
+      "summary": "Decodes a hex digit (\u00270\u0027-\u00279\u0027, \u0027A\u0027-\u0027F\u0027, \u0027a\u0027-\u0027f\u0027) into 0-15, with any other character falling back to its code point minus \u00270\u0027."
+    }
+  ]
+}

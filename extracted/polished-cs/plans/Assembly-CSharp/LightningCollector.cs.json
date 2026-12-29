@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "LightningCollector",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "f",
+      "new": "terminal",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightningCollector",
+      "name": "LightningCollector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Energizes its PowerOutlet at voltage only while input.value exceeds 0.5 and every linked LightningTerminal is active, refreshing the HumanAPI circuit on state changes."
+    },
+    {
+      "target": "field",
+      "type": "LightningCollector",
+      "name": "active",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the outlet\u0027s energized state so Circuit.Refresh runs only on on/off transitions."
+    }
+  ]
+}

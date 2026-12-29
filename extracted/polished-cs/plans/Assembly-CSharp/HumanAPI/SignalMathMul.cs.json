@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathMul",
+      "name": "SignalMathMul",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal graph node whose Process publishes the product of in1 and in2 via output.SetValue, notifying downstream connected NodeInputs."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LocalizeEvent",
+      "name": "LocalizeEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable UnityEvent\u003Cstring\u003E carrying a localized display string, invoked by LocalizeOnAwake with ScriptLocalization.Get(term)."
+    }
+  ]
+}

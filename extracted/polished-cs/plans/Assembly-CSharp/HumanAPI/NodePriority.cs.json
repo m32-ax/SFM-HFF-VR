@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodePriority",
+      "name": "NodePriority",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Indexes the three dirty-node queues in SignalManager, gating when a Node\u0027s Process runs relative to Unity\u0027s FixedUpdate and Update phases."
+    },
+    {
+      "target": "field",
+      "type": "NodePriority",
+      "name": "Signal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Queue 0: propagates immediately during the current signal chain, independent of the Unity update phase."
+    },
+    {
+      "target": "field",
+      "type": "NodePriority",
+      "name": "FixedUpdate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Queue 1: defers processing until SignalManager.FixedUpdate, aligning nodes with the physics step."
+    },
+    {
+      "target": "field",
+      "type": "NodePriority",
+      "name": "Update",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Queue 2: defers processing until SignalManager.Update, for nodes evaluated once per rendered frame."
+    }
+  ]
+}

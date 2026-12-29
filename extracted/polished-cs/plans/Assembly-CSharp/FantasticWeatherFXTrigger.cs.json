@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FantasticWeatherFXTrigger",
+      "name": "FantasticWeatherFXTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume whose serialized weather parameters are read by FantasticWeatherFX.OnTriggerEnter to override particle emission, noise strength, and wind force."
+    },
+    {
+      "target": "field",
+      "type": "FantasticWeatherFXTrigger",
+      "name": "emit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emission rate assigned to FantasticWeatherFX.maxEmit while the player\u0027s particle system is inside this trigger."
+    }
+  ]
+}

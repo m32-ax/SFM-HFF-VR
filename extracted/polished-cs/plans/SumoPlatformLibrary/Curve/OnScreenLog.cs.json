@@ -1,0 +1,37 @@
+{
+  "renames": [
+    {
+      "type": "OnScreenLog",
+      "method": "Printlog",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "str",
+      "new": "message",
+      "line": 74
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OnScreenLog",
+      "name": "OnScreenLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static diagnostic log that routes messages through eFilter categories for subsystems such as Localiser, SaveGameManager, and GameEventManager, optionally surfacing them on screen."
+    },
+    {
+      "target": "method",
+      "type": "OnScreenLog",
+      "name": null,
+      "method": "Printlog",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "summary": "Records a diagnostic message from gameplay subsystems; callers pass DisplayOnScreen: false for warnings that should stay out of the on-screen view."
+    }
+  ]
+}

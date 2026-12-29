@@ -1,0 +1,97 @@
+{
+  "renames": [
+    {
+      "type": "FlammableScriptHeatSource1",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "heatColourChange",
+      "line": 62
+    },
+    {
+      "type": "FlammableScriptHeatSource1",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component3",
+      "new": "flammable",
+      "line": 68
+    },
+    {
+      "type": "FlammableScriptHeatSource1",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component4",
+      "new": "flame",
+      "line": 74
+    },
+    {
+      "type": "FlammableScriptHeatSource1",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "flammable",
+      "line": 91
+    },
+    {
+      "type": "FlammableScriptHeatSource1",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component3",
+      "new": "flame",
+      "line": 97
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FlammableScriptHeatSource1",
+      "name": "FlammableScriptHeatSource1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI trigger node that ignites overlapping heat sources, glowing coal, Flammable objects, and Flame nodes while ignited, and extinguishes them on trigger exit."
+    },
+    {
+      "target": "field",
+      "type": "FlammableScriptHeatSource1",
+      "name": "isAlwaysHot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps the node ignited and prevents Extinguish from clearing isHot."
+    },
+    {
+      "target": "method",
+      "type": "FlammableScriptHeatSource1",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Chains ignition to a nested heat source, colour-change coal only when this node is ignited, Flammable heat (1), and Flame nodes."
+    },
+    {
+      "target": "method",
+      "type": "FlammableScriptHeatSource1",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Extinguishes colour-change coal, resets Flammable heat to 0, and extinguishes Flame nodes."
+    }
+  ]
+}

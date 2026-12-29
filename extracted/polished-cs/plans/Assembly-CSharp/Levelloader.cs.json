@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Levelloader",
+      "name": "Levelloader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IMGUI menu whose nine sky-preset buttons call Application.LoadLevel with build indices 0 through 8."
+    }
+  ]
+}

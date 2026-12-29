@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "BounceLightManager",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "arg1",
+      "new": "unloadedScene",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BounceLightManager",
+      "name": "BounceLightManager",
+      "summary": "Singleton that registers LightPoints, drains their queued brightness updates one per LateUpdate, and clears its registry when a scene unloads."
+    },
+    {
+      "target": "field",
+      "type": "BounceLightManager",
+      "name": "dirtyLights",
+      "summary": "Queue of LightPoints awaiting SetBrightness; AddDirtyLight is called from LightPoint.SetTargetBrightness."
+    },
+    {
+      "target": "field",
+      "type": "BounceLightManager",
+      "name": "lightsInScene",
+      "summary": "Registry of LightPoints registered in Start, emptied by the sceneUnloaded callback."
+    }
+  ]
+}

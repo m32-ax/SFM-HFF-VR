@@ -1,0 +1,134 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dotnet:
+    name: Sfm.Tools (.NET)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            10.0.x
+            11.0.x
+
+      - name: Prepare vendor .NET dependencies
+        run: |
+          ./vendor/asset-ripper/fetch.sh
+          git submodule update --init --depth 1 vendor/cpp2il/sources
+
+      - name: Build .NET solution
+        run: dotnet build tools/dotnet/Sfm.slnx -c Release
+
+      - name: Run .NET tests (excluding WSL interop)
+        working-directory: tools/dotnet
+        # WslInterop tests exercise live WSL2 <-> Windows interop
+        # (wslpath + powershell.exe / UnityShaderCompiler / D3D11 WARP),
+        # which is unavailable on Linux runners; run locally from WSL2.
+        run: |
+          dotnet test Sfm.Tools.Tests/Sfm.Tools.Tests.csproj -c Release --no-build -- --filter-not-trait Category=WslInterop
+          dotnet test Sfm.ShaderVerifier.Tests/Sfm.ShaderVerifier.Tests.csproj -c Release --no-build -- --filter-not-trait Category=WslInterop
+
+      - name: Install ReSharper CLI
+        run: |
+          dotnet tool install --global JetBrains.ReSharper.GlobalTools --version 2026.3.0
+          echo "$HOME/.dotnet/tools" >> "$GITHUB_PATH"
+
+      - name: Run ReSharper inspection (SWEA, warnings & errors)
+        run: |
+          report="$(mktemp --suffix=.sarif)"
+          jb inspectcode \
+            --no-build \
+            --no-updates \
+            --properties=Configuration=Release \
+            --severity=WARNING \
+            --project="Sfm.*" \
+            --format=Sarif \
+            --output="$report" \
+            tools/dotnet/Sfm.slnx
+          python3 - "$report" <<'PY'
+          import json, pathlib, sys
+          data = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
+          results = [r for run in data.get("runs", []) for r in run.get("results", [])]
+          for r in results:
+              locs = r.get("locations") or [{}]
+              phys = locs[0].get("physicalLocation", {})
+              uri = phys.get("artifactLocation", {}).get("uri", "").replace("\\", "/")
+              line = phys.get("region", {}).get("startLine", 1)
+              rule = r.get("ruleId", "InspectCode")
+              msg = r.get("message", {}).get("text", "")
+              file_path = f"tools/dotnet/{uri}" if uri and not uri.startswith("tools/dotnet/") else uri
+              print(f"::error file={file_path},line={line}::[{rule}] {msg}")
+          print(f"ReSharper InspectCode findings (WARNING+): {len(results)}")
+          sys.exit(1 if results else 0)
+          PY
+
+  deno:
+    name: Deno tools & docs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: "2.9.x"
+
+      - name: Install ripgrep
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ripgrep
+
+      - name: Build Sfm.Tools CLI for Deno config tests
+        run: dotnet build tools/dotnet/Sfm.Tools/Sfm.Tools.csproj -c Release
+
+      - name: Check, lint, format, test, verify docs, and audit
+        working-directory: tools/deno
+        run: |
+          deno task check
+          deno task lint
+          deno task fmt:check
+          deno task test
+          deno task docs-check
+          deno task audit
+
+  scripts:
+    name: Shell & Python checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check Bash syntax and ShellCheck
+        run: |
+          mapfile -t all_sh < <(git ls-files '*.sh')
+          for sh in "${all_sh[@]}"; do
+            bash -n "$sh"
+          done
+          mapfile -t entry_sh < <(git ls-files '*.sh' ':!tools/doctor/*.sh')
+          shellcheck -a -x -P tools "${entry_sh[@]}"
+
+      - name: Check Python syntax
+        run: |
+          mapfile -t all_py < <(git ls-files '*.py')
+          python3 -c '
+          import ast, pathlib, sys
+          for file in sys.argv[1:]:
+              ast.parse(pathlib.Path(file).read_text(encoding="utf-8"), filename=file)
+          ' "${all_py[@]}"

@@ -1,0 +1,100 @@
+{
+  "renames": [
+    {
+      "type": "Telescope",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isBeamObstructed",
+      "line": 28
+    },
+    {
+      "type": "Telescope",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isSunObstructed",
+      "line": 29
+    },
+    {
+      "type": "Telescope",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "sunAlignment",
+      "line": 30
+    },
+    {
+      "type": "Telescope",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "alignedIntensity",
+      "line": 31
+    },
+    {
+      "type": "Telescope",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "lightIntensityFactor",
+      "line": 32
+    },
+    {
+      "type": "Telescope",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "normalizedFocus",
+      "line": 46
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Telescope",
+      "name": "Telescope",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node-controlled telescope effect that scales a ray spotlight and its bounce light by sun alignment, raycast obstructions, and the focus input."
+    },
+    {
+      "target": "field",
+      "type": "Telescope",
+      "name": "intensityPower",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent applied to sun alignment before obstructions and focus falloff determine the final light intensity."
+    },
+    {
+      "target": "field",
+      "type": "Telescope",
+      "name": "focus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeInput whose [-1, 1] value is normalized to control focus sharpness and the ray light\u0027s spot angle."
+    },
+    {
+      "target": "field",
+      "type": "Telescope",
+      "name": "rayLightintensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base ray light intensity captured in Awake and multiplied by the per-frame intensity factor."
+    },
+    {
+      "target": "field",
+      "type": "Telescope",
+      "name": "bounceLightintensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base bounce light intensity captured in Awake and multiplied by the per-frame intensity factor."
+    }
+  ]
+}

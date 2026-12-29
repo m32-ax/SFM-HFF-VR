@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SoundCheckpoints",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "checkpointTransform",
+      "line": 19
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundCheckpoints",
+      "name": "SoundCheckpoints",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collects child transforms of root as ordered sound checkpoints and teleports the player\u0027s Ball transform to the previous or next one."
+    },
+    {
+      "target": "field",
+      "type": "SoundCheckpoints",
+      "name": "root",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent whose child transforms define the ordered checkpoint positions and rotations."
+    },
+    {
+      "target": "field",
+      "type": "SoundCheckpoints",
+      "name": "currentCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the active checkpoint in soundCheckpoints; -1 means none selected yet, so the first forward step goes to index 0."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "renames": [
+    {
+      "type": "MagneticPoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "pointPosition",
+      "line": 32
+    },
+    {
+      "type": "MagneticPoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "nearbyPointPosition",
+      "line": 44
+    },
+    {
+      "type": "MagneticPoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "forceVector",
+      "line": 45
+    },
+    {
+      "type": "MagneticPoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "samePolarity",
+      "line": 56
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MagneticPoint",
+      "name": "MagneticPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies distance- and cone-limited attraction or repulsion forces to nearby MagneticPoint instances belonging to other MagneticBody objects."
+    },
+    {
+      "target": "field",
+      "type": "MagneticPoint",
+      "name": "magnetism",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signed magnet strength whose sign sets polarity (matching signs repel, opposite signs attract) and whose magnitude scales the combined force."
+    },
+    {
+      "target": "field",
+      "type": "MagneticPoint",
+      "name": "angle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Full engagement cone angle in degrees around transform.forward; 360 removes the directional restriction."
+    },
+    {
+      "target": "field",
+      "type": "MagneticPoint",
+      "name": "magnetActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-physics-step flag set when this point engages at least one eligible nearby magnet within range and angle."
+    },
+    {
+      "target": "method",
+      "type": "MagneticPoint",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Skips simulation during replay, on clients, or without an owning MagneticBody, then applies linearly distance-faded forces to nearby points on other bodies."
+    }
+  ]
+}

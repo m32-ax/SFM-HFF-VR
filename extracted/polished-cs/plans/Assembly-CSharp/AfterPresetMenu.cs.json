@@ -1,0 +1,38 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AfterPresetMenu",
+      "name": "AfterPresetMenu",
+      "summary": "First-launch step after PresetSelectionMenu that records the comfort-preset prompt as shown and lets the player either accept the chosen preset or open ComfortMenu to tweak it."
+    },
+    {
+      "target": "field",
+      "type": "AfterPresetMenu",
+      "name": "presetSelected",
+      "summary": "Consumed by ComfortMenu.OnGotFocus: true makes ComfortMenu immediately return to MainMenu, while false leaves it open for manual comfort adjustments."
+    },
+    {
+      "target": "method",
+      "type": "AfterPresetMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Invalidates AutoNavigation and sets Options.comfortPresetShown so the install-specific first-launch preset prompt is not shown again."
+    },
+    {
+      "target": "method",
+      "type": "AfterPresetMenu",
+      "method": "ContinueClick",
+      "parameterTypes": [],
+      "summary": "Marks the chosen preset as accepted and forwards to ComfortMenu, which bounces straight back to MainMenu."
+    },
+    {
+      "target": "method",
+      "type": "AfterPresetMenu",
+      "method": "EditClick",
+      "parameterTypes": [],
+      "summary": "Clears presetSelected and forwards to ComfortMenu so the player can adjust individual comfort settings."
+    }
+  ]
+}

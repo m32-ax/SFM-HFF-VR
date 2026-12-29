@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCheckpoint",
+      "name": "SignalCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that publishes the active checkpoint index through its lastCheckpoint NodeOutput for signal graphs."
+    },
+    {
+      "target": "method",
+      "type": "SignalCheckpoint",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "Int32",
+        "Int32"
+      ],
+      "summary": "Records the checkpoint index supplied by the IReset system on level reset; subObjectives is intentionally ignored."
+    }
+  ]
+}

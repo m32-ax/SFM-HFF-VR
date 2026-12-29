@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SharkState",
+      "name": "SharkState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SharkBehaviour picks Water when WaterSensor.waterBody is non-null (running SwimState) and Ground otherwise (running FlopState)."
+    }
+  ]
+}

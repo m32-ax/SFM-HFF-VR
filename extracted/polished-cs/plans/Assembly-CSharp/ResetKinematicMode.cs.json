@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetKinematicMode",
+      "name": "ResetKinematicMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Passes its input value through to output and latches usedReset when triggered, which ResetRigidbody consumes to briefly toggle Rigidbody.isKinematic off and back on."
+    },
+    {
+      "target": "field",
+      "type": "ResetKinematicMode",
+      "name": "usedReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cleared on Start and set once when input is nonzero; ResetRigidbody polls this flag in Update to schedule the kinematic reset."
+    },
+    {
+      "target": "method",
+      "type": "ResetKinematicMode",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Latches usedReset on a nonzero input value and forwards the input value unchanged to output."
+    }
+  ]
+}

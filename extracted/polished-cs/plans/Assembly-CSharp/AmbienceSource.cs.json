@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AmbienceSource",
+      "name": "AmbienceSource",
+      "summary": "Drives an AudioSource's volume for the zone-based ambient mixes coordinated by AmbienceManager and AmbienceMix."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceSource",
+      "name": "originalVolume",
+      "summary": "AudioSource volume captured on enable and used as the full-scale reference for FadeVolume's multiplier."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceSource",
+      "name": "transitionSpeed",
+      "summary": "Inverse of the fade duration; defaults to near-instant so the source stays silent until a mix fades it in."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceSource",
+      "name": "transitionPhase",
+      "summary": "Normalized 0..1 progress of the current volume fade advanced by Update."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceSource",
+      "method": "FadeVolume",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Starts a sqrt-eased fade from the current volume to volume times originalVolume over duration, which must be nonzero."
+    }
+  ]
+}

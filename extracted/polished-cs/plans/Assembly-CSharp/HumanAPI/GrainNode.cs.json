@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrainNode",
+      "name": "GrainNode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node adapter that drives the sibling Grain component\u0027s intensity from its intensity input, controlling grain emission rate, volume, pitch, and start/stop one-shot sounds."
+    },
+    {
+      "target": "method",
+      "type": "GrainNode",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Assigns the absolute value of the intensity input to Grain.intensity so negative signal values still drive grain playback."
+    }
+  ]
+}

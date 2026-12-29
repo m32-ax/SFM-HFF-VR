@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfirmExitMenu",
+      "name": "ConfirmExitMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exit confirmation screen opened from PauseMenu.ExitClick that either abandons the level through App.PauseLeave or transitions back to the PauseMenu."
+    },
+    {
+      "target": "method",
+      "type": "ConfirmExitMenu",
+      "name": null,
+      "method": "ConfirmClick",
+      "parameterTypes": [],
+      "summary": "Forces single-player mode via PlayerManager.SetSingle before App.PauseLeave unloads the level and routes to the main, rating, or lobby menu."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "RagdollBoneEnvelope",
+      "method": "get_innerRadius",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "computedInnerRadius",
+      "line": 36
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollBoneEnvelope",
+      "name": "RagdollBoneEnvelope",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Describes a ragdoll bone\u0027s sphere or capsule influence envelope, deriving start, direction, height, and radius from the attached Collider."
+    },
+    {
+      "target": "field",
+      "type": "RagdollBoneEnvelope",
+      "name": "lengthMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional scale applied to the capsule\u0027s cylindrical height after subtracting its two hemispherical end radii."
+    },
+    {
+      "target": "method",
+      "type": "RagdollBoneEnvelope",
+      "name": null,
+      "method": "ReadCollider",
+      "parameterTypes": [],
+      "summary": "Populates start, direction, height, and radius from the attached SphereCollider or CapsuleCollider, applying centerOffset and lengthMultiplier where configured."
+    },
+    {
+      "target": "property",
+      "type": "RagdollBoneEnvelope",
+      "name": "innerRadius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Returns radius minus innerThickness (defaulting to 0.125 when unset), clamped to zero."
+    },
+    {
+      "target": "property",
+      "type": "RagdollBoneEnvelope",
+      "name": "outerRadius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Returns radius plus outerThickness, defaulting to 0.125 when outerThickness is unset."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "renames": [
+    {
+      "type": "MenuSystem",
+      "method": "ShowPauseMenu",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "showCredits",
+      "line": 248
+    },
+    {
+      "type": "MenuSystem",
+      "method": "ShowMainMenu",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "comfortPresetAlreadyShown",
+      "line": 271
+    },
+    {
+      "type": "MenuSystem",
+      "method": "BindCursor",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "controllerHasInput",
+      "line": 381
+    },
+    {
+      "type": "MenuSystem",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "targetMenuPos",
+      "line": 455
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuSystem",
+      "name": "MenuSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central menu coordinator that owns MenuSystemState, fades MenuTransition pages in and out, switches menu/cursor input mode, and dispatches InputDeviceChange."
+    },
+    {
+      "target": "method",
+      "type": "MenuSystem",
+      "name": null,
+      "method": "ShowPauseMenu",
+      "parameterTypes": [],
+      "summary": "Releases the local human\u0027s grab and opens the credits menu on the final level, otherwise the pause menu, using multiplayer variants when not in a local game."
+    },
+    {
+      "target": "method",
+      "type": "MenuSystem",
+      "name": null,
+      "method": "ShowMainMenu",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "summary": "Skips straight to MainMenu when Options.comfortPresetShown indicates the comfort preset was already presented for this install."
+    },
+    {
+      "target": "method",
+      "type": "MenuSystem",
+      "name": null,
+      "method": "BindCursor",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Reconciles mouseMode and controllerLastInput from active bindings, axes, and keyboard look input, then locks or frees the cursor and toggles mouseBlocker and hover focus."
+    },
+    {
+      "target": "method",
+      "type": "MenuSystem",
+      "name": null,
+      "method": "CustomCanInvoke",
+      "parameterTypes": [
+        "bool",
+        "bool",
+        "bool"
+      ],
+      "summary": "Gates menu UI actions on active state, network transport inhibition, and a 0.1-second timeSinceLast cooldown, consuming the cooldown on success."
+    }
+  ]
+}

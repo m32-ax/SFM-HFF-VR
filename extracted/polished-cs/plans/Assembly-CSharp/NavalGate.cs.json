@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "NavalGate",
+      "method": "scale",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "oldRange",
+      "line": 25
+    },
+    {
+      "type": "NavalGate",
+      "method": "scale",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "newRange",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalGate",
+      "name": "NavalGate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the water animator\u0027s \u0027gateHeight\u0027 float from the gate\u0027s local Y position, remapping the low/high range to -1..1."
+    },
+    {
+      "target": "field",
+      "type": "NavalGate",
+      "name": "animatorAttributeId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached Animator parameter ID for the \u0027gateHeight\u0027 float consumed by the water animation."
+    },
+    {
+      "target": "method",
+      "type": "NavalGate",
+      "name": null,
+      "method": "scale",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Linearly remaps OldValue from [OldMin, OldMax] into [NewMin, NewMax] to convert gate height into the animator parameter range."
+    }
+  ]
+}

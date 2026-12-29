@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "OfflineShatter",
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "shardImpulseMagnitude",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OfflineShatter",
+      "name": "OfflineShatter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ShatterBase implementation that reveals a pre-built shard hierarchy and blows its rigidbodies apart locally without networked shard simulation."
+    },
+    {
+      "target": "field",
+      "type": "OfflineShatter",
+      "name": "shardRoot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent of the shard rigidbodies, enabled in Shatter and hidden again by ResetState."
+    },
+    {
+      "target": "field",
+      "type": "OfflineShatter",
+      "name": "minExplodeImpulse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower clamp on the adjusted impulse magnitude before it is scaled into per-shard impulses."
+    },
+    {
+      "target": "field",
+      "type": "OfflineShatter",
+      "name": "maxExplodeImpulse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper clamp on the adjusted impulse magnitude before it is scaled into per-shard impulses."
+    },
+    {
+      "target": "field",
+      "type": "OfflineShatter",
+      "name": "perShardImpulseFraction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fraction of the clamped impact impulse applied to each shard rigidbody."
+    },
+    {
+      "target": "field",
+      "type": "OfflineShatter",
+      "name": "maxShardVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speed cap converted into a per-shard impulse limit by multiplying with each shard\u0027s mass."
+    },
+    {
+      "target": "method",
+      "type": "OfflineShatter",
+      "name": null,
+      "method": "Shatter",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "uint",
+        "uint"
+      ],
+      "summary": "Activates the shards and applies a backward impulse along the adjusted impact direction at a point three-quarters toward the contact point, guarded by SafeForces."
+    }
+  ]
+}

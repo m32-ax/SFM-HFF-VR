@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "NetTransport.LobbyDisplayInfo",
+      "method": "Compare",
+      "parameterTypes": [
+        "LobbyDisplayInfo",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "changedFieldsMask",
+      "line": 79
+    },
+    {
+      "type": "NetTransport",
+      "method": "DestroyPlayFabObject",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "playFabObject",
+      "line": 370
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetTransport",
+      "name": "NetTransport",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract MonoBehaviour defining the platform-agnostic multiplayer contract for hosting, joining, packet delivery, lobby listings, and chat state."
+    },
+    {
+      "target": "method",
+      "type": "NetTransport.LobbyDisplayInfo",
+      "name": null,
+      "method": "Compare",
+      "parameterTypes": [
+        "LobbyDisplayInfo",
+        "bool"
+      ],
+      "summary": "Returns a bitmask of changed LobbyInfoAttrs fields plus XOR differences of Flags and, when includeFeatures is true, FeaturesMask."
+    },
+    {
+      "target": "method",
+      "type": "NetTransport",
+      "name": null,
+      "method": "DestroyPlayFabObject",
+      "parameterTypes": [
+        "object"
+      ],
+      "summary": "Optional hook for releasing the platform-specific PlayFab object created by CreatePlayFabObject."
+    }
+  ]
+}

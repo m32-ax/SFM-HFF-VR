@@ -1,0 +1,114 @@
+{
+  "renames": [
+    {
+      "type": "MusicManager",
+      "method": "OnShuffle",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "shuffleSetting",
+      "line": 52
+    },
+    {
+      "type": "MusicManager",
+      "method": "PlayRandom",
+      "parameterTypes": [
+        "IList\u003Cstring\u003E",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "eligibleSongs",
+      "line": 157
+    },
+    {
+      "type": "MusicManager",
+      "method": "PlayRandom",
+      "parameterTypes": [
+        "IList\u003Cstring\u003E",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "selectedSong",
+      "line": 166
+    },
+    {
+      "type": "MusicManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "inMenuOrCredits",
+      "line": 187
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MusicManager",
+      "name": "MusicManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central soundtrack controller that crossfades built-in music tracks, drives ProceduralDroneMix menu drones, and serves level-triggered playback for HumanAPI.Music."
+    },
+    {
+      "target": "field",
+      "type": "MusicManager",
+      "name": "droneMinTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum elapsed intro-drone time before background music is allowed to start."
+    },
+    {
+      "target": "field",
+      "type": "MusicManager",
+      "name": "recentSongs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks recently played from a selection, evicted back into oldSongs once their block count is exceeded."
+    },
+    {
+      "target": "field",
+      "type": "MusicManager",
+      "name": "oldSongs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pool of songs eligible for the next random pick; chosen songs are removed and tracked in recentSongs."
+    },
+    {
+      "target": "field",
+      "type": "MusicManager",
+      "name": "pause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown in seconds before the next menu or shuffled soundtrack selection."
+    },
+    {
+      "target": "method",
+      "type": "MusicManager",
+      "name": null,
+      "method": "OnShuffle",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Handles the shell \u0027shuffle \u003Con|off\u003E\u0027 command by updating Options.audioShuffle and printing the resulting mode."
+    },
+    {
+      "target": "method",
+      "type": "MusicManager",
+      "name": null,
+      "method": "PlayRandom",
+      "parameterTypes": [
+        "IList\u003Cstring\u003E",
+        "int",
+        "bool"
+      ],
+      "summary": "Picks a random song from the selection\u0027s eligible pool, keeping at most blockCount recent songs out of rotation."
+    }
+  ]
+}

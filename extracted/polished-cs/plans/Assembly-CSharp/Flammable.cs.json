@@ -1,0 +1,100 @@
+{
+  "renames": [
+    {
+      "type": "Flammable",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "targetHeat",
+      "line": 64
+    },
+    {
+      "type": "Flammable",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "f",
+      "new": "flame",
+      "line": 68
+    },
+    {
+      "type": "Flammable",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "f",
+      "new": "flame",
+      "line": 75
+    },
+    {
+      "type": "Flammable",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "f",
+      "new": "neighborFlammable",
+      "line": 76
+    },
+    {
+      "type": "Flammable",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "totalCooling",
+      "line": 78
+    },
+    {
+      "type": "Flammable",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "e",
+      "new": "extinguisher",
+      "line": 78
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Flammable",
+      "name": "Flammable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Heat-propagating HumanAPI Node whose overlap lists are populated by FlammableCollider and whose current heat is published on output for consumers such as HeatToSignal."
+    },
+    {
+      "target": "field",
+      "type": "Flammable",
+      "name": "ignitionPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Threshold above which heat is driven toward maximumHeat and every overlapping Flame is ignited."
+    },
+    {
+      "target": "field",
+      "type": "Flammable",
+      "name": "initialHeat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Heat captured in Awake and restored by ResetState when the checkpoint system resets this node."
+    },
+    {
+      "target": "field",
+      "type": "Flammable",
+      "name": "extinguisherList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overlapping extinguishers whose cooling values are summed each frame to offset incoming heat."
+    },
+    {
+      "target": "method",
+      "type": "Flammable",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Derives target heat from touching flames and neighboring flammables minus extinguisher cooling, ignites flames above ignitionPoint, then approaches the target at heatUpSpeed and publishes it."
+    }
+  ]
+}

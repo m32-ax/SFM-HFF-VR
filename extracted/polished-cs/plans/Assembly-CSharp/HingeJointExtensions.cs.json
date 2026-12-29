@@ -1,0 +1,35 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HingeJointExtensions",
+      "name": "HingeJointExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Change-guarded extension methods for applying JointSpring and JointLimits to a HingeJoint without redundant physics-joint writes."
+    },
+    {
+      "target": "method",
+      "type": "HingeJointExtensions",
+      "name": null,
+      "method": "SetSpring",
+      "parameterTypes": [
+        "HingeJoint",
+        "JointSpring"
+      ],
+      "summary": "Writes joint.spring only when damper, spring, or targetPosition differs from the current spring, avoiding unnecessary joint reconfiguration."
+    },
+    {
+      "target": "method",
+      "type": "HingeJointExtensions",
+      "name": null,
+      "method": "SetLimits",
+      "parameterTypes": [
+        "HingeJoint",
+        "JointLimits"
+      ],
+      "summary": "Writes joint.limits only when min or max differs from the current limits, leaving other JointLimits fields untouched."
+    }
+  ]
+}

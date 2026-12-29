@@ -1,0 +1,44 @@
+{
+  "renames": [
+    {
+      "type": "FlammableScriptBoilerCollider1",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "flame",
+      "line": 23
+    },
+    {
+      "type": "FlammableScriptBoilerCollider1",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "flame",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FlammableScriptBoilerCollider1",
+      "name": "FlammableScriptBoilerCollider1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards Flammable fuel and Flame sources entering or leaving its trigger volume to the parent FlammableSourceBoiler1, which tracks them to drive its heat output and ignition state."
+    },
+    {
+      "target": "field",
+      "type": "FlammableScriptBoilerCollider1",
+      "name": "boiler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent boiler resolved via GetComponentInParent\u003CFlammableSourceBoiler1\u003E() on enable and notified of every trigger enter/exit."
+    }
+  ]
+}

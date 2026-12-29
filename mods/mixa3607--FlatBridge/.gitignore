@@ -1,0 +1,15 @@
+# Disposable build/release outputs
+output/
+
+# Auto-generated from sibling SFM-HFF-Flat repo via tools/sync-flat-compat.ts
+tools/CompatScripts/generated/
+tools/shader-builder/Assets/FlatCompatShaders/Generated/
+tools/shader-builder/Assets/FlatCompatShaders/Materials/
+tools/shader-builder/Library/
+tools/shader-builder/Temp/
+tools/shader-builder/Logs/
+tools/shader-builder/obj/
+
+# Override root .gitignore's `**/[Pp]ackages/*` rule so the Unity builder manifest stays tracked.
+!tools/shader-builder/Packages/
+!tools/shader-builder/Packages/manifest.json

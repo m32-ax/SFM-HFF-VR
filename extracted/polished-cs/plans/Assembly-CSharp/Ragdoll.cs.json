@@ -1,0 +1,143 @@
+{
+  "renames": [
+    {
+      "type": "Ragdoll",
+      "method": "CollectSegments",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "dictionary",
+      "new": "transformsByName",
+      "line": 62
+    },
+    {
+      "type": "Ragdoll",
+      "method": "AllowHandBallRotation",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "rightHandJoint",
+      "line": 229
+    },
+    {
+      "type": "Ragdoll",
+      "method": "ToggleHeavyArms",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "heavyArmMass",
+      "line": 250
+    },
+    {
+      "type": "Ragdoll",
+      "method": "ToggleHeavyArms",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "heavyArmMass",
+      "line": 258
+    },
+    {
+      "type": "Ragdoll",
+      "method": "ReleaseHeavyArms",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalArmMass",
+      "line": 268
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Ragdoll",
+      "name": "Ragdoll",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds the named HumanSegment rig of a player character, wiring colliders, collision sensors, anti-stretch joints, and the ball spring on Awake."
+    },
+    {
+      "target": "field",
+      "type": "Ragdoll",
+      "name": "handLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper-arm-to-hand reach measured at Awake and used by HandMuscles to place VR hand targets."
+    },
+    {
+      "target": "method",
+      "type": "Ragdoll",
+      "name": null,
+      "method": "AddAntistretch",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment"
+      ],
+      "summary": "Caps limb stretch with a limited ConfigurableJoint whose linear limit equals the initial distance between the two segments."
+    },
+    {
+      "target": "method",
+      "type": "Ragdoll",
+      "name": null,
+      "method": "BindBall",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Binds partBall and anchors its SpringJoint to the hips at the ball radius plus spring maxDistance above the ragdoll origin."
+    },
+    {
+      "target": "method",
+      "type": "Ragdoll",
+      "name": null,
+      "method": "SetupHeadComponents",
+      "parameterTypes": [
+        "HumanSegment"
+      ],
+      "summary": "Attaches collision and audio sensors to the head with a knockdown value of 2f, double the body segments\u0027 1f."
+    },
+    {
+      "target": "method",
+      "type": "Ragdoll",
+      "name": null,
+      "method": "SetupFootComponents",
+      "parameterTypes": [
+        "HumanSegment"
+      ],
+      "summary": "Enables ground checking on foot sensors and installs FootCollisionAudioSensor for footstep audio."
+    },
+    {
+      "target": "method",
+      "type": "Ragdoll",
+      "name": null,
+      "method": "SetupColliders",
+      "parameterTypes": [],
+      "summary": "Suppresses self-collision between adjacent torso, limb, and extremity colliders."
+    },
+    {
+      "target": "method",
+      "type": "Ragdoll",
+      "name": null,
+      "method": "ToggleHeavyArms",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "summary": "Raises the upper arm, forearm, and hand masses of the selected arms to 20f."
+    },
+    {
+      "target": "method",
+      "type": "Ragdoll",
+      "name": null,
+      "method": "ReleaseHeavyArms",
+      "parameterTypes": [],
+      "summary": "Restores the upper arm, forearm, and hand masses of both arms to the default 5f."
+    }
+  ]
+}

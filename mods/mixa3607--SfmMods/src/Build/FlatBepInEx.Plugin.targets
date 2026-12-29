@@ -1,0 +1,32 @@
+<Project>
+  <PropertyGroup Condition="'$(IsFlatBepInExTarget)' == 'true'">
+    <TargetFramework>net46</TargetFramework>
+    <DefineConstants>$(DefineConstants);SFM_MONO;HFF_FLAT</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(IsFlatBepInExTarget)' == 'true'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net46" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="$(FlatGameRefsPackageId)"
+                      Version="$(FlatGameRefsPackageVersion)"
+                      PrivateAssets="all"
+                      GeneratePathProperty="true" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(IsFlatBepInExTarget)' == 'true' And '$(PkgSfm_GameRefs_HumanFallFlat)' != ''">
+    <Reference Include="$(PkgSfm_GameRefs_HumanFallFlat)/ref/netstandard2.1/*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="ValidateFlatGameRefsConfigured"
+          BeforeTargets="BeforeBuild"
+          Condition="'$(IsFlatBepInExTarget)' == 'true' And '$(DesignTimeBuild)' != 'true'">
+    <Error Condition="'$(FlatGameRefsPackageId)' == '' Or '$(FlatGameRefsPackageVersion)' == ''"
+           Text="Flat game reference package is not configured (missing Build/FlatGame.props)." />
+    <Error Condition="'$(PkgSfm_GameRefs_HumanFallFlat)' == ''"
+           Text="NuGet restore did not populate PkgSfm_GameRefs_HumanFallFlat for '$(FlatGameRefsPackageId)'." />
+  </Target>
+
+  <Import Project="$(MSBuildThisFileDirectory)BepInEx.Plugin.targets"
+          Condition="'$(_SfmBepInExPluginTargetsImported)' != 'true'" />
+</Project>

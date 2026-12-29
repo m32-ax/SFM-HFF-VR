@@ -1,0 +1,93 @@
+{
+  "renames": [
+    {
+      "type": "ConfigurableJointExtensions",
+      "method": "SetXMotionAnchorsAndLimits",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "worldAnchorPosition",
+      "line": 12
+    },
+    {
+      "type": "ConfigurableJointExtensions",
+      "method": "ApplyXMotionTarget",
+      "parameterTypes": [
+        "ConfigurableJoint"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "connectedAnchorWorldPosition",
+      "line": 25
+    },
+    {
+      "type": "ConfigurableJointExtensions",
+      "method": "ApplyXMotionTarget",
+      "parameterTypes": [
+        "ConfigurableJoint"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "xTargetOffset",
+      "line": 27
+    },
+    {
+      "type": "ConfigurableJointExtensions",
+      "method": "ApplyXMotionTarget",
+      "parameterTypes": [
+        "ConfigurableJoint"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "jointAnchorWorldPosition",
+      "line": 33
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfigurableJointExtensions",
+      "name": "ConfigurableJointExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Helpers for driving a ConfigurableJoint\u0027s X-axis linear and angular motion between local anchor offsets and world-space positions."
+    },
+    {
+      "target": "method",
+      "type": "ConfigurableJointExtensions",
+      "name": null,
+      "method": "SetXMotionAnchorsAndLimits",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "float",
+        "float"
+      ],
+      "summary": "Sets a symmetric linear limit of actionRange / 2 and positions the connected anchor at the joint\u0027s anchor plus joint.axis scaled by centerOffset."
+    },
+    {
+      "target": "method",
+      "type": "ConfigurableJointExtensions",
+      "name": null,
+      "method": "ApplyXMotionTarget",
+      "parameterTypes": [
+        "ConfigurableJoint"
+      ],
+      "summary": "Snaps the joint\u0027s transform to the targetPosition.x offset clamped to the linear limit and zeroes the rigidbody\u0027s linear and angular velocity."
+    },
+    {
+      "target": "method",
+      "type": "ConfigurableJointExtensions",
+      "name": null,
+      "method": "GetXAngle",
+      "parameterTypes": [
+        "Joint",
+        "Quaternion"
+      ],
+      "summary": "Returns the signed rotation angle about joint.axis relative to invInitialLocalRotation, negated when the angle axis opposes joint.axis."
+    }
+  ]
+}

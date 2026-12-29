@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RockTutorial",
+      "name": "RockTutorial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TutorialBlock that detects whether the player rocks a grounded rigidbody by rotating it around its Z axis from its initial pose."
+    },
+    {
+      "target": "field",
+      "type": "RockTutorial",
+      "name": "angleDistanceSuccess",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum absolute Z-axis rotation in degrees from bodyStartRot that triggers instant tutorial success."
+    },
+    {
+      "target": "field",
+      "type": "RockTutorial",
+      "name": "bodyStartRot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotation captured when the block is enabled, serving as the reference pose for CheckInstantSuccess."
+    },
+    {
+      "target": "method",
+      "type": "RockTutorial",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Records the body\u0027s starting rotation before any player rocking is measured."
+    },
+    {
+      "target": "method",
+      "type": "RockTutorial",
+      "name": null,
+      "method": "IsPlayerActivityMakingSense",
+      "parameterTypes": [],
+      "summary": "Treats player activity as meaningful only while GroundManager reports the body standing on ground and its angular velocity exceeds 0.1."
+    },
+    {
+      "target": "method",
+      "type": "RockTutorial",
+      "name": null,
+      "method": "CheckInstantSuccess",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Succeeds immediately when the normalized Z-axis rotation from bodyStartRot exceeds angleDistanceSuccess degrees in either direction."
+    }
+  ]
+}

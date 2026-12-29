@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GenericMappings",
+      "name": "GenericMappings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines controller-agnostic axis and button input IDs turned into ActionMappings by DebugMenu.GetDebugMappings and registered with Controller."
+    }
+  ]
+}

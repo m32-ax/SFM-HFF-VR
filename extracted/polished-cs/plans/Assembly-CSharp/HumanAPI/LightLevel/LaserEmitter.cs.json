@@ -1,0 +1,41 @@
+{
+  "renames": [
+    {
+      "type": "LaserEmitter",
+      "method": "Hit",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hitValue",
+      "line": 19
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LaserEmitter",
+      "name": "LaserEmitter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Light source that spawns a pooled LaserBeam and reports beam-target changes as a 0/1 signal on its hit NodeOutput."
+    },
+    {
+      "target": "field",
+      "type": "LaserEmitter",
+      "name": "hit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set to 1 by LaserBeam.Update when the beam strikes a collider other than its calibrated target, and 0 otherwise."
+    },
+    {
+      "target": "method",
+      "type": "LaserEmitter",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Recalibrates the emitted LaserBeam so its current hit collider becomes the new target baseline."
+    }
+  ]
+}

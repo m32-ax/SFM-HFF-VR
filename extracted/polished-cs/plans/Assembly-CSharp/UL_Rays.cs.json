@@ -1,0 +1,140 @@
+{
+  "renames": [
+    {
+      "type": "UL_Rays.Ray",
+      "method": "Trace",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "Color",
+        "int"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "previousHit",
+      "line": 41
+    },
+    {
+      "type": "UL_Rays.Ray",
+      "method": "Trace",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "Color",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceFalloff",
+      "line": 64
+    },
+    {
+      "type": "UL_Rays.Ray",
+      "method": "GetRayHitColor",
+      "parameterTypes": [
+        "Renderer"
+      ],
+      "kind": "parameter",
+      "old": "r",
+      "new": "renderer",
+      "line": 79
+    },
+    {
+      "type": "UL_Rays",
+      "method": "GenerateRays",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "rays",
+      "line": 131
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_Rays",
+      "name": "UL_Rays",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supplies reusable bounce-ray samples and a shared empty sentinel for UL_RayTracedGI\u0027s per-light ray-traced GI evaluation."
+    },
+    {
+      "target": "field",
+      "type": "UL_Rays",
+      "name": "EMPTY_RAYS",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared zero-length sentinel assigned by UL_RayTracedGI when a light type has no ray matrix."
+    },
+    {
+      "target": "field",
+      "type": "UL_Rays.Ray",
+      "name": "HIT_OFFSET",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback distance pushed along the surface normal or ray direction when secondary occlusion probes miss."
+    },
+    {
+      "target": "field",
+      "type": "UL_Rays.Ray",
+      "name": "HIT_OFFSET_MAX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum distance for the secondary raycasts that move a hit point clear of surrounding geometry."
+    },
+    {
+      "target": "field",
+      "type": "UL_Rays.Ray",
+      "name": "interpolatedPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Temporally smoothed position lerped toward position by UL_RayTracedGI before being passed to UL_Renderer.Add."
+    },
+    {
+      "target": "field",
+      "type": "UL_Rays.Ray",
+      "name": "interpolatedColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Temporally smoothed bounce color lerped toward color or black by UL_RayTracedGI before being passed to UL_Renderer.Add."
+    },
+    {
+      "target": "method",
+      "type": "UL_Rays.Ray",
+      "name": null,
+      "method": "Trace",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "Color",
+        "int"
+      ],
+      "summary": "Raycasts within range on layersToHit, offsets the hit point off geometry, and stores the hit color attenuated by lightColor and squared distance falloff."
+    },
+    {
+      "target": "method",
+      "type": "UL_Rays.Ray",
+      "name": null,
+      "method": "GetRayHitColor",
+      "parameterTypes": [
+        "Renderer"
+      ],
+      "summary": "Caches and returns the hit renderer\u0027s _Color multiplied by a 1x1 blit of _MainTex, defaulting to white when absent."
+    },
+    {
+      "target": "method",
+      "type": "UL_Rays",
+      "name": null,
+      "method": "GenerateRays",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Allocates count fresh Ray instances to match a light\u0027s 2D grid or 3D sphere ray matrix."
+    }
+  ]
+}

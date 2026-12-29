@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "StringJoint",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "anchorWorldPosition",
+      "line": 19
+    },
+    {
+      "type": "StringJoint",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "connectedAnchorWorldPosition",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringJoint",
+      "name": "StringJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replaces itself at Awake with a ConfigurableJoint that limits linear separation to stringLength while leaving angular motion free, modelling a slack string between two rigidbodies."
+    },
+    {
+      "target": "field",
+      "type": "StringJoint",
+      "name": "autoconfigureStringLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, Awake derives stringLength from the initial world-space distance between the two anchors."
+    },
+    {
+      "target": "field",
+      "type": "StringJoint",
+      "name": "stringLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum allowed anchor separation, applied as the generated ConfigurableJoint\u0027s linear limit."
+    }
+  ]
+}

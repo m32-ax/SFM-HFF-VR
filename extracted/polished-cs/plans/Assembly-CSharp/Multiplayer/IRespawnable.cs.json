@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IRespawnable",
+      "name": "IRespawnable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by components that restore their initial state when respawned, dispatched across a hierarchy by RespawnRoot.Respawn or HumanAPI.ResetOnSignal."
+    },
+    {
+      "target": "method",
+      "type": "IRespawnable",
+      "name": null,
+      "method": "Respawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "offset is added to the recorded start position by implementers such as NetBody, typically Vector3.up times respawnHeight or Vector3.zero on checkpoint reset."
+    }
+  ]
+}

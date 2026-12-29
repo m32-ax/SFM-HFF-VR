@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "SignalBase",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "sourceValue",
+      "line": 52
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalBase",
+      "name": "SignalBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base node of the HumanAPI signal graph that exposes a 0-1 value, relays changes through onValueChanged, and can forward to an upstream sourceSignal."
+    },
+    {
+      "target": "field",
+      "type": "SignalBase",
+      "name": "originalValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value captured on enable and restored by ResetState when this node has no sourceSignal."
+    },
+    {
+      "target": "field",
+      "type": "SignalBase",
+      "name": "sourceSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upstream signal whose onValueChanged events are subscribed in OnEnable and whose SetValue receives writes made to this node."
+    },
+    {
+      "target": "method",
+      "type": "SignalBase",
+      "name": null,
+      "method": "InternalSetValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Assigns value and notifies onValueChanged only when the incoming value differs from the current one."
+    }
+  ]
+}

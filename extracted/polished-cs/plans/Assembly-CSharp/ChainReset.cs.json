@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChainReset",
+      "name": "ChainReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implements IPostReset to rebuild a chain link\u0027s ConfigurableJoint after a checkpoint reset, preserving its connected body, anchor, and angular Z limit."
+    },
+    {
+      "target": "field",
+      "type": "ChainReset",
+      "name": "connectedTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody reattached as the recreated joint\u0027s connected body when the chain is reset."
+    },
+    {
+      "target": "field",
+      "type": "ChainReset",
+      "name": "originalAnchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Connected anchor captured in Awake because the joint is destroyed and recreated on reset."
+    },
+    {
+      "target": "field",
+      "type": "ChainReset",
+      "name": "originalZLimit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Angular Z limit captured in Awake and restored to the replacement joint on reset."
+    },
+    {
+      "target": "method",
+      "type": "ChainReset",
+      "name": null,
+      "method": "HumanAPI.IPostReset.PostResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Replaces the existing joint with one that locks linear motion and X/Y rotation, limits Z rotation, and restores the saved anchor, Z limit, and connected body."
+    }
+  ]
+}

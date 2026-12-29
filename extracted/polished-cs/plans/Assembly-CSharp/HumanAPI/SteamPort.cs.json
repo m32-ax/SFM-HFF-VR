@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamPort",
+      "name": "SteamPort",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract connection endpoint on a SteamNode whose connected-port graph is traversed by SteamSystem.Recalculate to propagate steam pressure."
+    },
+    {
+      "target": "field",
+      "type": "SteamPort",
+      "name": "node",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owning SteamNode, assigned by SteamNode.OnEnable when it discovers child SteamPort components."
+    },
+    {
+      "target": "method",
+      "type": "SteamPort",
+      "name": null,
+      "method": "ApplySystemState",
+      "parameterTypes": [
+        "bool",
+        "float"
+      ],
+      "summary": "Called by SteamSystem.Recalculate with whether the connected network has an open boundary port and the summed pressure from its sources and open ports."
+    },
+    {
+      "target": "method",
+      "type": "SteamPort",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Registers this port with its SteamNode\u0027s port list and retriggers SteamSystem.Recalculate when newly attached."
+    }
+  ]
+}

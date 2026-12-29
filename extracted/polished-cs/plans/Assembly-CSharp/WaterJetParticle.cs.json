@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterJetParticle",
+      "name": "WaterJetParticle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the active lifetime of a pooled water-jet rigidbody; WaterHose resets it on emission and disables the body once it exceeds particleLifespan."
+    },
+    {
+      "target": "field",
+      "type": "WaterJetParticle",
+      "name": "particleAge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runtime-only elapsed seconds since WaterHose emitted this particle, cleared to zero in WaterHose.Update on each emit."
+    }
+  ]
+}

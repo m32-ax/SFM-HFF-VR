@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalResetNodeGraph",
+      "name": "SignalResetNodeGraph",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node graph that resets all IReset and IPostReset components on itself and its inactive children to Game.instance\u0027s current checkpoint when its input signal exceeds 0.5."
+    },
+    {
+      "target": "method",
+      "type": "SignalResetNodeGraph",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "On an input signal above 0.5, invokes ResetState with the current checkpoint number and sub-objectives before invoking PostResetState with the checkpoint number."
+    }
+  ]
+}

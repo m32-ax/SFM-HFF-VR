@@ -1,0 +1,176 @@
+{
+  "renames": [
+    {
+      "type": "SubtitleManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasSubtitle",
+      "line": 63
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "hasInstruction",
+      "line": 64
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "hasBreakReminder",
+      "line": 65
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag4",
+      "new": "hasProgress",
+      "line": 66
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "SetSubtitle",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "subtitle",
+      "line": 73
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "SetSubtitle",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "subtitle",
+      "line": 79
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "SetInstruction",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "instruction",
+      "line": 94
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "SetInstruction",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "instruction",
+      "line": 99
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "SetProgress",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "progressMessage",
+      "line": 148
+    },
+    {
+      "type": "SubtitleManager",
+      "method": "SetProgress",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "progressMessage",
+      "line": 156
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SubtitleManager",
+      "name": "SubtitleManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton HUD manager that shows localized subtitles, tutorial instructions, VR break reminders and loading progress with timed auto-dismissal."
+    },
+    {
+      "target": "field",
+      "type": "SubtitleManager",
+      "name": "subtitleDismiss",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining seconds before the subtitle clears; 2.1474836E\u002B09f acts as the \u0027never dismiss\u0027 sentinel shared by all dismiss timers."
+    },
+    {
+      "target": "field",
+      "type": "SubtitleManager",
+      "name": "subtitlesEnabled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Options-controlled flag applied by Show() to keep tutorial instructions visible while suppressing subtitle text."
+    },
+    {
+      "target": "method",
+      "type": "SubtitleManager",
+      "name": null,
+      "method": "ClearInstruction",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Schedules delayed instruction removal rather than clearing immediately; TutorialBlock uses it for graceful dismissal after leaving a tutorial zone."
+    },
+    {
+      "target": "method",
+      "type": "SubtitleManager",
+      "name": null,
+      "method": "SetBreak",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Displays the localized BREAKREMINDER/Reminder text requested by HFF.VR.VRBreakReminder on an unscaled-time countdown."
+    },
+    {
+      "target": "method",
+      "type": "SubtitleManager",
+      "name": null,
+      "method": "SetProgress",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float"
+      ],
+      "summary": "Shows progress text and spinner; dismissTime clears the text while ringTime independently hides the spinner."
+    },
+    {
+      "target": "method",
+      "type": "SubtitleManager",
+      "name": null,
+      "method": "DismissCoroutine",
+      "parameterTypes": [],
+      "summary": "Ticks all active dismiss timers until none remain; the break reminder counts unscaled time while other overlays use scaled deltaTime."
+    }
+  ]
+}

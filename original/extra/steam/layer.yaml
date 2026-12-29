@@ -1,0 +1,5 @@
+name: steam-appid
+root: /original/extra/steam
+operations:
+  - mode: copy
+    path: /steam_appid.txt

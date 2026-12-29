@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AppSate",
+      "name": "AppSate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "[Flags] state values held in App.state under App.stateLock, separating local screens from server and client multiplayer session phases."
+    },
+    {
+      "target": "field",
+      "type": "AppSate",
+      "name": "OnlineState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bitmask of in-session server/client states tested by App.InOnlineState; deliberately excludes ClientJoin, the initial connection handshake."
+    },
+    {
+      "target": "field",
+      "type": "AppSate",
+      "name": "LoadState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bitmask of lobby/level loading transitions (0x5280 = ServerLoadLobby | ServerLoadLevel | ClientLoadLobby | ClientLoadLevel) tested by App.InLoadingState."
+    },
+    {
+      "target": "field",
+      "type": "AppSate",
+      "name": "ClientJoin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial client connection phase before entering a lobby, handled by App.JoinGame and App.OnConnectFail."
+    },
+    {
+      "target": "field",
+      "type": "AppSate",
+      "name": "ClientWaitServerLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Client has finished loading the level and waits for the host\u0027s serverLoadedLevel and hash before entering ClientPlayLevel or disconnecting."
+    }
+  ]
+}

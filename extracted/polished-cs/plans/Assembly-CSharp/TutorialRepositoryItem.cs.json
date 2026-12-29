@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "TutorialRepositoryItem",
+      "method": "GetText",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "useControllerTerm",
+      "line": 33
+    },
+    {
+      "type": "TutorialRepositoryItem",
+      "method": "GetText",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "localizedText",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TutorialRepositoryItem",
+      "name": "TutorialRepositoryItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single tutorial/tip entry collected by TutorialRepository that chooses a localized controller or keyboard term from the active players\u0027 mouseControl state and substitutes input-action glyphs through IconSwapManager."
+    },
+    {
+      "target": "field",
+      "type": "TutorialRepositoryItem",
+      "name": "actions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input action references whose device-specific glyph strings are passed as format arguments by IconSwapManager.GetUpdatedText."
+    },
+    {
+      "target": "field",
+      "type": "TutorialRepositoryItem",
+      "name": "term",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptLocalization term used when at least one player in NetGame.instance.players has mouseControl disabled."
+    },
+    {
+      "target": "field",
+      "type": "TutorialRepositoryItem",
+      "name": "keyboardTerm",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptLocalization term used only when every connected player uses mouse control."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterSmash",
+      "name": "EasterSmash",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays the attached AudioSource once every VoronoiShatter glass in the group has shattered, then re-arms when the group is restored."
+    },
+    {
+      "target": "field",
+      "type": "EasterSmash",
+      "name": "glasses",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Breakable glasses checked for shattering; index 0 doubles as the reset sentinel for detecting a restored checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "EasterSmash",
+      "name": "completed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latch that prevents the completion sound from replaying until glasses[0] becomes intact again."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTrigger",
+      "name": "SignalTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI Node that drives a NodeOutput socket from Unity trigger-volume collisions with the player."
+    },
+    {
+      "target": "method",
+      "type": "SignalTrigger",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Sets output to 1f only when the entering collider is tagged \u0022Player\u0022, ignoring all other colliders."
+    }
+  ]
+}

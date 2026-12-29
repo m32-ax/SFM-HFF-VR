@@ -1,0 +1,10 @@
+{
+  "shaderName": "Console/SwitchBrightness",
+  "slug": "Console__SwitchBrightness",
+  "guid": "0ed45624e1ed39c0a78447ecc7ae2957",
+  "assetPath": "Assets/Shader/Console_SwitchBrightness.shader",
+  "sourceSha256": "6762875cd9f09305ee92f69b1d076a9b4bf852607e1c4d299f5eaaae9cfd40a1",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:38:36.923Z"
+}

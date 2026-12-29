@@ -1,0 +1,41 @@
+{
+  "renames": [
+    {
+      "type": "SnowManReset",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "childRigidbody",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SnowManReset",
+      "name": "SnowManReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshots each snowman child\u0027s FixedJoint settings, local scale, and Rigidbody mass on Awake and restores them through IPostEndReset after a checkpoint reset."
+    },
+    {
+      "target": "type",
+      "type": "SnowManReset.JointStoreData",
+      "name": "JointStoreData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-child snapshot of the values needed to rebuild a detached FixedJoint and restore the snowman segment\u0027s scale and mass."
+    },
+    {
+      "target": "method",
+      "type": "SnowManReset",
+      "name": null,
+      "method": "HumanAPI.IPostEndReset.PostEndResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Re-adds missing FixedJoints and reapplies the recorded scale and mass to every child after a checkpoint reset."
+    }
+  ]
+}

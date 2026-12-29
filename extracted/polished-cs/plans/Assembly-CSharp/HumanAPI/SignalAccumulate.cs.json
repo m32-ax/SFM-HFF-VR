@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalAccumulate",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "accumulatedValue",
+      "line": 40
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalAccumulate",
+      "name": "SignalAccumulate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Integrates input.value over each fixed physics step into output.value with optional min/max clamping and checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "SignalAccumulate",
+      "name": "countPerSecond",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rate multiplier applied to input.value before scaling by Time.fixedDeltaTime."
+    },
+    {
+      "target": "field",
+      "type": "SignalAccumulate",
+      "name": "reset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controls whether ResetState restores output.value to the value captured at Start."
+    },
+    {
+      "target": "field",
+      "type": "SignalAccumulate",
+      "name": "initialValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Output value captured in Start and restored by ResetState when reset is enabled."
+    }
+  ]
+}

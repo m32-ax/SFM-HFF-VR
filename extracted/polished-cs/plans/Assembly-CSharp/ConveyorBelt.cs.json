@@ -1,0 +1,356 @@
+{
+  "renames": [
+    {
+      "type": "ConveyorBelt.Part",
+      "method": "IsOutside",
+      "parameterTypes": [
+        "Vector3",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "offset",
+      "line": 29
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "InitializeArrays",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "linearSegmentCount",
+      "line": 183
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "InitializeArrays",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "radialSegmentCount",
+      "line": 184
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "AdvanceArrays",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "nearestHumanDistance",
+      "line": 232
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "AdvanceArrays",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "radialOffset",
+      "line": 245
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "pre",
+      "line": 278
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "pre2",
+      "line": 292
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "pre3",
+      "line": 305
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "pre4",
+      "line": 319
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "topMeshFilter",
+      "line": 329
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component3",
+      "new": "bottomCollider",
+      "line": 330
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "mesh3",
+      "new": "bottomMesh",
+      "line": 332
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component4",
+      "new": "startCollider",
+      "line": 335
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component5",
+      "new": "startMeshFilter",
+      "line": 336
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component6",
+      "new": "endCollider",
+      "line": 337
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "WrapParts",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "Part",
+        "Part",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "candidateAnchor",
+      "line": 360
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "combinedVertices",
+      "line": 382
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "combinedUv",
+      "line": 383
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array3",
+      "new": "combinedNormals",
+      "line": 384
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array4",
+      "new": "combinedTriangles",
+      "line": 385
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "vertexIndex",
+      "line": 386
+    },
+    {
+      "type": "ConveyorBelt",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "triangleIndex",
+      "line": 387
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConveyorBelt",
+      "name": "ConveyorBelt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Closed-loop conveyor driven by SignalTweenBase power that moves four kinematic track segments and re-anchors players\u0027 grab joints as segments wrap around."
+    },
+    {
+      "target": "field",
+      "type": "ConveyorBelt",
+      "name": "segmentSpacing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc length between consecutive belt segments, computed as totalLength divided by segmentCount."
+    },
+    {
+      "target": "field",
+      "type": "ConveyorBelt",
+      "name": "radialLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc length of one 180-degree end turn (PI * radius), used to convert between linear offset and rotation angle."
+    },
+    {
+      "target": "field",
+      "type": "ConveyorBelt",
+      "name": "frac",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Leftover straight-run length after fitting whole segments, which fixes the end-cap rotation and wrap threshold."
+    },
+    {
+      "target": "field",
+      "type": "ConveyorBelt",
+      "name": "linearIsLong",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggles on each Wrap call to select between the long and short tiled meshes for the straight and radial tracks."
+    },
+    {
+      "target": "method",
+      "type": "ConveyorBelt",
+      "name": null,
+      "method": "AdvanceArrays",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Skips belt motion when no human is within 40 units, otherwise advances the belt offset and moves all four track rigidbodies."
+    },
+    {
+      "target": "method",
+      "type": "ConveyorBelt",
+      "name": null,
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Crosses a segment boundary by flipping linearIsLong, swapping track meshes/colliders, and handing off grab joints via WrapParts."
+    },
+    {
+      "target": "method",
+      "type": "ConveyorBelt",
+      "name": null,
+      "method": "WrapParts",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "Part",
+        "Part",
+        "float",
+        "float",
+        "bool"
+      ],
+      "summary": "Transfers a hand\u0027s CollisionSensor grab joint to the adjoining track part when its anchor moves past the current part\u0027s bound."
+    },
+    {
+      "target": "method",
+      "type": "ConveyorBelt",
+      "name": null,
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "summary": "Tiles a source mesh count times by composing initial with delta between copies and offsetting triangle indices for each copy."
+    }
+  ]
+}

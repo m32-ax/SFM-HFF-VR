@@ -1,0 +1,6 @@
+mcpReconstruct:
+  assembly: Assembly-CSharp
+  sourceRoot: null
+  workRoot: tools/deno/mcp-reconstruct
+  workspaceRoot: null
+  tasks: null

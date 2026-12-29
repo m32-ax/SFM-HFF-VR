@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "SignalCheat",
+      "method": "AnyCheatsEnabled",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "cheats",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCheat",
+      "name": "SignalCheat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI graph node that forwards its input signal to output while an enabled cheat is active, and reports whether any cheat node is enabled in the scene."
+    },
+    {
+      "target": "method",
+      "type": "SignalCheat",
+      "name": null,
+      "method": "AnyCheatsEnabled",
+      "parameterTypes": [],
+      "summary": "Scans all SignalCheat instances in the scene and returns true if any has enableCheat set."
+    }
+  ]
+}

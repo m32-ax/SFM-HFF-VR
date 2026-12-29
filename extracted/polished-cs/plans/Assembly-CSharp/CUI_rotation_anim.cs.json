@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CUI_rotation_anim",
+      "name": "CUI_rotation_anim",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Continuously spins its transform about its own local up, right, and forward axes at frame-scaled rates."
+    },
+    {
+      "target": "field",
+      "type": "CUI_rotation_anim",
+      "name": "Rotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-axis angular speed in degrees per second, applied in Update as yaw (y), pitch (x), and roll (z) around the transform\u0027s local axes."
+    }
+  ]
+}

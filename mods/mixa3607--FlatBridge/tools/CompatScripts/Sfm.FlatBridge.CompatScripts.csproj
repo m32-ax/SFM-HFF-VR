@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <_RepoRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../../..'))</_RepoRoot>
+    <_VrManagedDir>$(_RepoRoot)/original/files/HumanFallFlatVR_Data/Managed</_VrManagedDir>
+    <AssemblyName>Sfm.FlatBridge.CompatScripts</AssemblyName>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <IsPackable>false</IsPackable>
+    <DebugType>portable</DebugType>
+    <NoWarn>$(NoWarn);CS0108;CS0114;CS0162;CS0168;CS0169;CS0219;CS0414;CS0612;CS0618;CS0649;CS8632</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../script-overrides/**/*.cs" LinkBase="overrides" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Compile against the real (unpublicized) VR Managed DLLs so protected overrides match and private-member bugs fail at compile time. -->
+    <Reference Include="$(_VrManagedDir)/*.dll" Exclude="$(_VrManagedDir)/mscorlib.dll;$(_VrManagedDir)/netstandard.dll;$(_VrManagedDir)/System*.dll;$(_VrManagedDir)/Mono*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

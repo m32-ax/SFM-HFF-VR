@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterSensor",
+      "name": "WaterSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks WaterBody volumes reported by WaterBodyCollider trigger enter/exit callbacks and exposes the earliest still-overlapping body to floating and water-state consumers."
+    },
+    {
+      "target": "field",
+      "type": "WaterSensor",
+      "name": "waterBodies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Currently overlapping water bodies in entry order; element 0 is used as the active waterBody."
+    },
+    {
+      "target": "field",
+      "type": "WaterSensor",
+      "name": "waterBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active WaterBody sampled by FloatingMesh.TransformVertices and checked by SharkBehaviour.FixedUpdate, or null when no body overlaps."
+    }
+  ]
+}

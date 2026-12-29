@@ -1,0 +1,115 @@
+{
+  "renames": [
+    {
+      "type": "INetBehavior",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 9
+    },
+    {
+      "type": "INetBehavior",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 9
+    },
+    {
+      "type": "INetBehavior",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 13
+    },
+    {
+      "type": "INetBehavior",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "masterState",
+      "line": 13
+    },
+    {
+      "type": "INetBehavior",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 15
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "INetBehavior",
+      "name": "INetBehavior",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by components on a NetIdentity to serialize, delta-encode, and render their replicated state under NetScope."
+    },
+    {
+      "target": "method",
+      "type": "INetBehavior",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Called by NetScope.RenderState with two consecutive frame states and a mix strictly between 0 and 1; outside that range ApplyState is used instead."
+    },
+    {
+      "target": "method",
+      "type": "INetBehavior",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Called by NetScope.NotifyClients to write into delta the difference between the client\u0027s acknowledged baseState and the current masterState."
+    },
+    {
+      "target": "method",
+      "type": "INetBehavior",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Called by NetScope.OnReceiveDelta to reconstruct a new full frame state by applying a received delta to the acknowledged baseState."
+    }
+  ]
+}

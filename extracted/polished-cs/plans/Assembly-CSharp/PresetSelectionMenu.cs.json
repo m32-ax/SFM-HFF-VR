@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PresetSelectionMenu",
+      "name": "PresetSelectionMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lets the player choose an Immersive, Moderate, or Comfortable comfort preset, writing both legacy Options values and typed VRSettingsData fields before advancing the menu flow."
+    },
+    {
+      "target": "field",
+      "type": "PresetSelectionMenu",
+      "name": "_settingsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject whose property setters raise onSettingChanged so preset edits take effect live."
+    },
+    {
+      "target": "property",
+      "type": "PresetSelectionMenu",
+      "name": "isFirstLaunch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overridden to false by PresetSelectionOptionsMenu so choosing a preset returns to ComfortMenu rather than the first-launch AfterPresetMenu."
+    },
+    {
+      "target": "method",
+      "type": "PresetSelectionMenu",
+      "name": null,
+      "method": "PresetClicked",
+      "parameterTypes": [
+        "Presets"
+      ],
+      "summary": "Applies the selected comfort preset, refreshes the highlight, and transitions to AfterPresetMenu on first launch or ComfortMenu otherwise, guarded by MenuSystem.CanInvoke."
+    },
+    {
+      "target": "method",
+      "type": "PresetSelectionMenu",
+      "name": null,
+      "method": "UpdateSelectionHighlights",
+      "parameterTypes": [],
+      "summary": "Tints the highlight matching Options.comfortPresetIndicator (1 Immersive, 2 Moderate, 3 Comfortable; 0 clears all three)."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "CollisionScriptDetectPlayer1",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "human",
+      "line": 31
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionScriptDetectPlayer1",
+      "name": "CollisionScriptDetectPlayer1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI trigger node that drives playerEntered to 1 when a human\u0027s body part enters while detection is enabled."
+    },
+    {
+      "target": "field",
+      "type": "CollisionScriptDetectPlayer1",
+      "name": "checkingNow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latched to true once startChecking reaches 0.5 and never cleared by this node."
+    },
+    {
+      "target": "field",
+      "type": "CollisionScriptDetectPlayer1",
+      "name": "alwaysCheck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bypasses the startChecking gate so trigger entries are detected immediately."
+    },
+    {
+      "target": "method",
+      "type": "CollisionScriptDetectPlayer1",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Matches the entering collider against each Human\u0027s root collider in Human.all before signalling a player entry."
+    },
+    {
+      "target": "method",
+      "type": "CollisionScriptDetectPlayer1",
+      "name": null,
+      "method": "SetOuputVar",
+      "parameterTypes": [],
+      "summary": "Publishes 1f on playerEntered to notify downstream HumanAPI nodes that a player entered."
+    }
+  ]
+}

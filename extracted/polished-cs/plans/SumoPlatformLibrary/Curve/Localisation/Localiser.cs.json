@@ -1,0 +1,340 @@
+{
+  "renames": [
+    {
+      "type": "Localiser",
+      "method": "GetString",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "localisedText",
+      "line": 82
+    },
+    {
+      "type": "Localiser",
+      "method": "GetString",
+      "parameterTypes": [
+        "string",
+        "object[]"
+      ],
+      "kind": "local",
+      "old": "key2",
+      "new": "substitutionKey",
+      "line": 102
+    },
+    {
+      "type": "Localiser",
+      "method": "GetString",
+      "parameterTypes": [
+        "string",
+        "object[]"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "substitutionValue",
+      "line": 103
+    },
+    {
+      "type": "Localiser",
+      "method": "SetSubstitutionString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "substitutionValue",
+      "line": 109
+    },
+    {
+      "type": "Localiser",
+      "method": "SubstituteString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "sourceText",
+      "line": 121
+    },
+    {
+      "type": "Localiser",
+      "method": "SubstituteString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "startIndex",
+      "line": 124
+    },
+    {
+      "type": "Localiser",
+      "method": "SubstituteString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "resultText",
+      "line": 129
+    },
+    {
+      "type": "Localiser",
+      "method": "SubstituteString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "segmentStartIndex",
+      "line": 130
+    },
+    {
+      "type": "Localiser",
+      "method": "SubstituteString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "endIndex",
+      "line": 133
+    },
+    {
+      "type": "Localiser",
+      "method": "SubstituteString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "key2",
+      "new": "substitutionKey",
+      "line": 138
+    },
+    {
+      "type": "Localiser",
+      "method": "FindString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "localisedText",
+      "line": 162
+    },
+    {
+      "type": "Localiser",
+      "method": "FindString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "platformKeySuffix",
+      "line": 169
+    },
+    {
+      "type": "Localiser",
+      "method": "FindString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "key2",
+      "new": "platformKey",
+      "line": 171
+    },
+    {
+      "type": "Localiser",
+      "method": "SetAllowedLanguages",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "splitLanguageCodes",
+      "line": 189
+    },
+    {
+      "type": "Localiser",
+      "method": "LoadStringsFromTextAsset",
+      "parameterTypes": [
+        "TextAsset",
+        "string"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "textNode",
+      "line": 241
+    },
+    {
+      "type": "Localiser",
+      "method": "LoadStringsFromTextAsset",
+      "parameterTypes": [
+        "TextAsset",
+        "string"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "translatedText",
+      "line": 259
+    },
+    {
+      "type": "Localiser",
+      "method": "LoadStringsFromTextAsset",
+      "parameterTypes": [
+        "TextAsset",
+        "string"
+      ],
+      "kind": "local",
+      "old": "value3",
+      "new": "missingStringPlaceholder",
+      "line": 273
+    },
+    {
+      "type": "Localiser",
+      "method": "LoadStringsFromTextAsset",
+      "parameterTypes": [
+        "TextAsset",
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "uppercaseText",
+      "line": 303
+    },
+    {
+      "type": "Localiser",
+      "method": "LoadStringsFromTextAsset",
+      "parameterTypes": [
+        "TextAsset",
+        "string"
+      ],
+      "kind": "local",
+      "old": "c",
+      "new": "character",
+      "line": 306
+    },
+    {
+      "type": "Localiser",
+      "method": "IsLocalised",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "localisedText",
+      "line": 403
+    },
+    {
+      "type": "Localiser",
+      "method": "UpdateActionMappings",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "actionLabel",
+      "line": 431
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Localiser",
+      "name": "Localiser",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base localisation table owned by Game, resolving keys, ${...} substitutions, and controller action labels via Game.GetLocaliser()."
+    },
+    {
+      "target": "field",
+      "type": "Localiser",
+      "name": "m_sarPlatformKeys",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Platform-specific key suffixes (such as \u0022_pc\u0022 in PlatformLocaliser) tried before the plain key in FindString."
+    },
+    {
+      "target": "field",
+      "type": "Localiser",
+      "name": "m_sStringNotFound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel inserted for missing keys and unresolved ${...} substitutions."
+    },
+    {
+      "target": "field",
+      "type": "Localiser",
+      "name": "m_bIsActionMappingsDirty",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by RefreshActionMappings so UpdateActionMappings rebuilds action-label substitutions from InputManager on the next GetString."
+    },
+    {
+      "target": "method",
+      "type": "Localiser",
+      "name": null,
+      "method": "SubstituteString",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Replaces ${key} placeholders in localised text with m_SubstitutionMap values, marking unresolved keys with m_sStringNotFound."
+    },
+    {
+      "target": "method",
+      "type": "Localiser",
+      "name": null,
+      "method": "LoadStringsFromTextAsset",
+      "parameterTypes": [
+        "TextAsset",
+        "string"
+      ],
+      "summary": "Parses \u003Ctext key=\u0022...\u0022 lang=\u0022...\u0022\u003E XML nodes into m_LocalisedStrings and, in the editor, accumulates seen characters in m_sCharactersUsed."
+    },
+    {
+      "target": "method",
+      "type": "Localiser",
+      "name": null,
+      "method": "UpdateActionMappings",
+      "parameterTypes": [],
+      "summary": "Refreshes substitution values for registered InputActionLabelMapping keys from Game.GetInputManager() when mappings are dirty."
+    },
+    {
+      "target": "method",
+      "type": "Localiser",
+      "name": null,
+      "method": "AddStringToXML",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Editor-only AddMissingStrings helper that appends a missing key to m_sDebugTextFile and registers it in m_LocalisedStrings."
+    },
+    {
+      "target": "field",
+      "type": "Localiser.eDebugMode",
+      "name": "ShowLongestStrings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps the longest translation seen for each key across languages to help size UI text."
+    },
+    {
+      "target": "field",
+      "type": "Localiser.eDebugMode",
+      "name": "AddMissingStrings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Appends keys missing from the string table to m_sDebugTextFile in the editor via AddStringToXML."
+    }
+  ]
+}

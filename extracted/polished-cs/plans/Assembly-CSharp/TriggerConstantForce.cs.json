@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TriggerConstantForce",
+      "name": "TriggerConstantForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Boosts an umbrella\u0027s vertical ConstantForce while another active umbrella overlaps its trigger, restoring the cached lift on exit."
+    },
+    {
+      "target": "field",
+      "type": "TriggerConstantForce",
+      "name": "originalForceValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the resting vertical ConstantForce so it can be restored when the overlapping umbrella leaves."
+    },
+    {
+      "target": "field",
+      "type": "TriggerConstantForce",
+      "name": "otherUmbrella",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The overlapping umbrella GameObject currently supplying the lift boost."
+    },
+    {
+      "target": "method",
+      "type": "TriggerConstantForce",
+      "name": null,
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Applies ForceValueDouble only when the other object has an enabled ConstantForce whose vertical force exceeds 700, gating the two-umbrella boost."
+    },
+    {
+      "target": "method",
+      "type": "TriggerConstantForce",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Restores the cached vertical force when the umbrella tracked in otherUmbrella exits the trigger."
+    }
+  ]
+}

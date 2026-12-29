@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRSettings",
+      "name": "VRSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour that copies persisted Options values into a shared VRSettingsData asset and initializes the VR visual helpers against the active XROrigin."
+    },
+    {
+      "target": "field",
+      "type": "VRSettings",
+      "name": "_settingsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared ScriptableObject whose properties are read by HumanVRController, GrabRay, and the VR helper components, and whose onSettingChanged event fires when they update."
+    },
+    {
+      "target": "field",
+      "type": "VRSettings",
+      "name": "_xrOrigin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-null check in Start gates all option application and helper Setup calls; when absent, VRSettingsData is left untouched."
+    },
+    {
+      "target": "method",
+      "type": "VRSettings",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Enforces a single VRSettings instance by destroying the previous instance\u0027s GameObject before registering itself."
+    },
+    {
+      "target": "method",
+      "type": "VRSettings",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Translates integer-valued Options toggles and enum indices into VRSettingsData, sets global vibration/camera options, and runs Setup on the nose, ground grid, break reminder, hand highlight, and vignette helpers."
+    }
+  ]
+}

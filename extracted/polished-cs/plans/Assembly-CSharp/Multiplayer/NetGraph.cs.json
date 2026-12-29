@@ -1,0 +1,123 @@
+{
+  "renames": [
+    {
+      "type": "NetGraph",
+      "method": "GetMax",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "maxValue",
+      "line": 23
+    },
+    {
+      "type": "NetGraph",
+      "method": "OnPopulateMesh",
+      "parameterTypes": [
+        "VertexHelper"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "bottomLeftOffset",
+      "line": 43
+    },
+    {
+      "type": "NetGraph",
+      "method": "OnPopulateMesh",
+      "parameterTypes": [
+        "VertexHelper"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "quadVertices",
+      "line": 44
+    },
+    {
+      "type": "NetGraph",
+      "method": "OnPopulateMesh",
+      "parameterTypes": [
+        "VertexHelper"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "leftHeight",
+      "line": 62
+    },
+    {
+      "type": "NetGraph",
+      "method": "OnPopulateMesh",
+      "parameterTypes": [
+        "VertexHelper"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "rightHeight",
+      "line": 63
+    },
+    {
+      "type": "NetGraph",
+      "method": "OnPopulateMesh",
+      "parameterTypes": [
+        "VertexHelper"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "leftX",
+      "line": 64
+    },
+    {
+      "type": "NetGraph",
+      "method": "OnPopulateMesh",
+      "parameterTypes": [
+        "VertexHelper"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "rightX",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetGraph",
+      "name": "NetGraph",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity Graphic that plots a rolling 256-sample circular buffer as a filled area graph, used by NetStats for send, receive, and latency displays."
+    },
+    {
+      "target": "field",
+      "type": "NetGraph",
+      "name": "values",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Circular sample buffer whose oldest entry is at samplePos, wrapped modulo its length."
+    },
+    {
+      "target": "field",
+      "type": "NetGraph",
+      "name": "samplePos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Next slot to overwrite in the values ring, so it also marks the start of the oldest-to-newest sample sequence."
+    },
+    {
+      "target": "field",
+      "type": "NetGraph",
+      "name": "range",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor that normalizes raw sample values into the 0..1 vertical span of the rect."
+    },
+    {
+      "target": "method",
+      "type": "NetGraph",
+      "name": null,
+      "method": "OnPopulateMesh",
+      "parameterTypes": [
+        "VertexHelper"
+      ],
+      "summary": "Emits a translucent background quad followed by one quad per adjacent sample pair, ordered from oldest to newest."
+    }
+  ]
+}

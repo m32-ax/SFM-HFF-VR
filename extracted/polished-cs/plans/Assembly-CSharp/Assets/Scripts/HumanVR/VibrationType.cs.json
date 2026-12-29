@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VibrationType",
+      "name": "VibrationType",
+      "summary": "Keys the per-type haptic impulses in VibrationManager.vibrationDict, whose active left/right strengths are summed each Update and sent to XR controllers scaled by Options.vibrationStrength."
+    },
+    {
+      "target": "field",
+      "type": "VibrationType",
+      "name": "Grab",
+      "summary": "Dispatched by HumanAudio on local hand-grab taps (0.25 on the grabbing side for 0.1s) and by ControllerMenu while previewing the vibration-strength slider (0.5 per side for 0.1s)."
+    },
+    {
+      "target": "field",
+      "type": "VibrationType",
+      "name": "Climb",
+      "summary": "Dispatched by Human.ClimbVibration in HumanState.Climb at 0.1 per side for 0.03s once the pitch-scaled strength reaches 0.3."
+    },
+    {
+      "target": "field",
+      "type": "VibrationType",
+      "name": "UnconsciousStateEntry",
+      "summary": "Dispatched by StatMonitorHuman on entering HumanState.Unconscious while the menu is inactive at 0.1 per side for 0.03s."
+    }
+  ]
+}

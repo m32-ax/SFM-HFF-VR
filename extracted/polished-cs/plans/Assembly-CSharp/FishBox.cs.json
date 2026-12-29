@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FishBox",
+      "name": "FishBox",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether the \u0022FishMesh\u0022 collider is touching this box so SharkBehaviour2 can decide when to break the tank."
+    },
+    {
+      "target": "field",
+      "type": "FishBox",
+      "name": "hasFishOnIt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggled by FishMesh collision enter/stay/exit and read by SharkBehaviour2.FixedUpdate to enter SharkState2.BreakingTank near the first shark target."
+    }
+  ]
+}

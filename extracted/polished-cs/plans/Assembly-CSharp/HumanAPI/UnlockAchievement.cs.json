@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UnlockAchievement",
+      "name": "UnlockAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI logic node that forwards a rising input signal to StatsAndAchievements.UnlockAchievement to grant a configured Steam achievement."
+    },
+    {
+      "target": "field",
+      "type": "UnlockAchievement",
+      "name": "achievementToUnlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Achievement granted when the node fires; ApplyLabAchievements assigns lab achievements to these nodes by node name at Start."
+    },
+    {
+      "target": "method",
+      "type": "UnlockAchievement",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Triggers the unlock only while input.value exceeds 0.5f and silently swallows any exception thrown by StatsAndAchievements.UnlockAchievement."
+    }
+  ]
+}

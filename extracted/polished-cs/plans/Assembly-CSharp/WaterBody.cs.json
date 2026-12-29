@@ -1,0 +1,42 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterBody",
+      "name": "WaterBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract water volume extending WaterBodyCollider that supplies depth sampling and drowning policy to WaterSensor consumers."
+    },
+    {
+      "target": "field",
+      "type": "WaterBody",
+      "name": "canDrown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks this water body as lethal to submerged characters, configurable per concrete body such as WaterPlane or WaterGrid."
+    },
+    {
+      "target": "method",
+      "type": "WaterBody",
+      "name": null,
+      "method": "SampleDepth",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Returns the signed depth beneath the water surface at pos and outputs the world-space flow velocity, as implemented by WaterGrid and WaterPlane."
+    },
+    {
+      "target": "method",
+      "type": "WaterBody",
+      "name": null,
+      "method": "ForceLeaveCollider",
+      "parameterTypes": [
+        "WaterSensor"
+      ],
+      "summary": "Evicts a WaterSensor from this body by dispatching OnTriggerExit with the sensor\u0027s Collider when a physical exit does not occur."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControlsMenu",
+      "name": "ControlsMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Options submenu for camera FOV and smoothing that also branches to keyboard/mouse and controller settings via MenuTransition."
+    },
+    {
+      "target": "field",
+      "type": "ControlsMenu",
+      "name": "fovSlider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Writes Options.cameraFov, which Options.ApplyCameraSettings scales by /20f before calling CameraController3.SetFov."
+    },
+    {
+      "target": "field",
+      "type": "ControlsMenu",
+      "name": "smoothSlider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Writes Options.cameraSmoothing, which Options.ApplyCameraSettings scales by /20f before calling CameraController3.SetSmoothing."
+    },
+    {
+      "target": "method",
+      "type": "ControlsMenu",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Hides the \u0027KeyboardMouseButton\u0027 GameObject on startup so the keyboard/mouse controls entry is unavailable from this menu."
+    },
+    {
+      "target": "method",
+      "type": "ControlsMenu",
+      "name": null,
+      "method": "FovChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Persists the rounded slider value to Options.cameraFov, triggering PlayerPrefs storage and CameraController3.SetFov."
+    },
+    {
+      "target": "method",
+      "type": "ControlsMenu",
+      "name": null,
+      "method": "SmoothChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Persists the rounded slider value to Options.cameraSmoothing, triggering PlayerPrefs storage and CameraController3.SetSmoothing."
+    }
+  ]
+}

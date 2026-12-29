@@ -1,0 +1,74 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopMenuItem",
+      "name": "WorkshopMenuItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ListView row used by LevelSelectMenu2 and DLCMenu to display a WorkshopLevelMetadata title and thumbnail while holding a reference to its cached thumbnail."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopMenuItem",
+      "name": "campaignLevelID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in campaign level index, or -1 when this row has no campaign level mapping."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopMenuItem",
+      "name": "activeMarker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selection indicator toggled together with MenuButton.isOn by SetActive."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopMenuItem",
+      "name": "boundData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Currently displayed WorkshopLevelMetadata whose cached thumbnail reference is released on rebind or destroy; LevelSelectMenu2 also passes it to WorkshopUpload.Upload."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopMenuItem",
+      "name": "labelIsUIText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches whether labelComponent is a legacy Text (true) or TextMeshProUGUI (false), as detected in OnEnable."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopMenuItem",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "int",
+        "object"
+      ],
+      "summary": "Assigns a WorkshopLevelMetadata to the row, updates its title and thumbnail, and releases the previous boundData thumbnail reference before replacing it."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopMenuItem",
+      "name": null,
+      "method": "OnDestroy",
+      "parameterTypes": [],
+      "summary": "Releases the cached thumbnail reference held by boundData so WorkshopItemMetadata can destroy the texture when no references remain."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopMenuItem",
+      "name": null,
+      "method": "SetActive",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Applies the selection state set by LevelSelectMenu2/DLCMenu OnSelect to activeMarker and the row\u0027s MenuButton.isOn."
+    }
+  ]
+}

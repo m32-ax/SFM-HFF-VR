@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChatUserEventArgs",
+      "name": "ChatUserEventArgs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Payload for ChatManager.ChatUserUpdated, carrying the index into ChatManager.GetChatUserList() of the ChatUser whose status changed so PopulatePlayer and MultiplayerMenuOptions can refresh its UI slot."
+    }
+  ]
+}

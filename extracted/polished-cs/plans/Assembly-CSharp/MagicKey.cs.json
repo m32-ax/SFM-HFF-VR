@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MagicKey",
+      "name": "MagicKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Power-up state holder consumed by MagicLock, which magnetically attracts the key and breaks the lock only once isPoweredUp is true."
+    },
+    {
+      "target": "field",
+      "type": "MagicKey",
+      "name": "isPoweredUp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates MagicLock\u0027s magnet attraction and collision-triggered lock break; set by PowerUp()."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "LightBeam",
+      "method": "SetSize",
+      "parameterTypes": [
+        "Bounds"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "bounds",
+      "line": 83
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightBeam",
+      "name": "LightBeam",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled ray-cast light beam whose length follows raycast hit distance, created by LightPool and reflected by MirrorReflection."
+    },
+    {
+      "target": "field",
+      "type": "LightBeam",
+      "name": "maxBeamDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum raycast distance (50f by default) used by Recalculate when no collider is hit."
+    },
+    {
+      "target": "field",
+      "type": "LightBeam",
+      "name": "hitCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collider hit by the last raycast; FixedUpdate calls Recalculate once it stops intersecting the beam\u0027s own collider."
+    },
+    {
+      "target": "method",
+      "type": "LightBeam",
+      "name": null,
+      "method": "SetSize",
+      "parameterTypes": [
+        "Bounds"
+      ],
+      "summary": "Applies the mirror collider bounds supplied by MirrorReflection as the reflected beam\u0027s local scale."
+    }
+  ]
+}

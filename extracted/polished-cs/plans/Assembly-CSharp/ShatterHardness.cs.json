@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShatterHardness",
+      "name": "ShatterHardness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tagging component whose hardness value is looked up by ShatterBase and HumanAPI.Breakable while walking a collided object\u0027s parent chain to scale break impulses."
+    },
+    {
+      "target": "field",
+      "type": "ShatterHardness",
+      "name": "hardness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Impulse multiplier applied by collision handlers in ShatterBase and HumanAPI.Breakable (1f is neutral), overriding humanHardness once found on a parent."
+    }
+  ]
+}

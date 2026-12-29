@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogOverlay",
+      "name": "DialogOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton modal progress overlay driven by Dialogs.Show/HideProgress that sets MenuSystem.keyboardState, suppresses menu input, and refreshes ButtonLegendBar on state changes."
+    },
+    {
+      "target": "field",
+      "type": "DialogOverlay",
+      "name": "hideDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining Update-tick hold on the opaque background after Hide; IsOn() is false while it is positive even though IsOnIncludingDelay() remains true."
+    },
+    {
+      "target": "field",
+      "type": "DialogOverlay",
+      "name": "backHideDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hide delay applied when the back button or cancel input dismisses the dialog; reset to zero on each Show."
+    },
+    {
+      "target": "field",
+      "type": "DialogOverlay",
+      "name": "timeShowing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds accumulated while showing; exceeding 15 seconds makes Update leave the Photon room, kill the game, clear subtitles, and open the unexpected-error menu."
+    },
+    {
+      "target": "method",
+      "type": "DialogOverlay",
+      "name": null,
+      "method": "IsOn",
+      "parameterTypes": [],
+      "summary": "Reports whether an interactive dialog is active, excluding the post-hide background delay; queried by menus, MenuCameraEffects, and ButtonLegendBar."
+    },
+    {
+      "target": "method",
+      "type": "DialogOverlay",
+      "name": null,
+      "method": "Hide",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Clears the cancel callback and keyboard state, then optionally holds an opaque background for withDelay Update ticks before deactivating it."
+    },
+    {
+      "target": "method",
+      "type": "DialogOverlay",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Enforces the 15-second stalled-dialog watchdog, counts down hideDelay, and invokes BackClick on cancel/Action2/Escape when a back callback is registered."
+    }
+  ]
+}

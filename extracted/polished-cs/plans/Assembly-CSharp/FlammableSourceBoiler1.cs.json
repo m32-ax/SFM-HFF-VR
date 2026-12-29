@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "FlammableSourceBoiler1",
+      "method": "SyncAudio",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "fireAudioLevel",
+      "line": 185
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FlammableSourceBoiler1",
+      "name": "FlammableSourceBoiler1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node fed by FlammableScriptBoilerCollider1 that tracks fuel and flames inside a boiler, publishes a fuel-based heat value, and syncs the fire audio."
+    },
+    {
+      "target": "field",
+      "type": "FlammableSourceBoiler1",
+      "name": "initialHot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshot of isHot taken in OnEnable so PostResetState can restore the starting lit state at a checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "FlammableSourceBoiler1",
+      "name": "currentAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last applied 0-5 fire audio intensity, cached so SyncAudio can skip redundant updates."
+    },
+    {
+      "target": "method",
+      "type": "FlammableSourceBoiler1",
+      "name": null,
+      "method": "AddFlame",
+      "parameterTypes": [
+        "Flame"
+      ],
+      "summary": "Registers a flame, igniting the boiler from a hot flame or igniting a cold flame from an already-lit boiler at the 0.5 heat threshold."
+    },
+    {
+      "target": "method",
+      "type": "FlammableSourceBoiler1",
+      "name": null,
+      "method": "Extinguish",
+      "parameterTypes": [],
+      "summary": "Extinguishes the heat-colour-change components on stored fuel only while no flames remain inside the boiler."
+    },
+    {
+      "target": "method",
+      "type": "FlammableSourceBoiler1",
+      "name": null,
+      "method": "UpdateValue",
+      "parameterTypes": [],
+      "summary": "Publishes the fuel-to-capacity ratio clamped to 0-1 on output while lit (0 otherwise), then refreshes the flame audio."
+    },
+    {
+      "target": "method",
+      "type": "FlammableSourceBoiler1",
+      "name": null,
+      "method": "SyncAudio",
+      "parameterTypes": [],
+      "summary": "Derives a 0-5 fire audio intensity from the fuel count while lit, stopping FlameSound when the level falls back to zero."
+    },
+    {
+      "target": "method",
+      "type": "FlammableSourceBoiler1",
+      "name": null,
+      "method": "PostResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Restores isHot from the OnEnable snapshot at a checkpoint and refreshes the output value and audio."
+    }
+  ]
+}

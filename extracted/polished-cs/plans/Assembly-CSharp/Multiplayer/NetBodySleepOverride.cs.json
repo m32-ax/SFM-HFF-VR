@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetBodySleepOverride",
+      "name": "NetBodySleepOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-body tuning overrides copied verbatim by NetBodySleep from a parent component, replacing its mass-scaled defaults for sleep and freeze damping."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleepOverride",
+      "name": "freezeDrag",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Linear drag applied via Mathf.Lerp as a moving Rigidbody\u0027s energy per mass approaches the sleep range."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleepOverride",
+      "name": "freezeDragAngular",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Angular drag applied with squared damping weight as a moving Rigidbody\u0027s energy per mass approaches the sleep range."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleepOverride",
+      "name": "sleepTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned directly to Rigidbody.sleepThreshold by NetBodySleep, bypassing its default mass-based scaling."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleepOverride",
+      "name": "dampFrom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower combined linear/angular energy-per-mass bound at which freeze drag reaches full strength (InverseLerp upper endpoint)."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySleepOverride",
+      "name": "dampTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper combined linear/angular energy-per-mass bound above which original Rigidbody drag is restored (InverseLerp lower endpoint)."
+    }
+  ]
+}

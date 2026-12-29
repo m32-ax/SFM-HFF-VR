@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <IsPublishable Condition="'$(IsTestProject)' == 'true'">false</IsPublishable>
+  </PropertyGroup>
+
+  <Import Project="Build/ModVersion.targets" />
+  <Import Project="Build/BepInEx.Plugin.targets"
+          Condition="'$(_SfmBepInExPluginTargetsImported)' != 'true'" />
+</Project>
+

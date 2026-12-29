@@ -1,0 +1,112 @@
+{
+  "renames": [
+    {
+      "type": "AchievementManager",
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "idOffset",
+      "line": 88
+    },
+    {
+      "type": "AchievementManager",
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "nextAchievementId",
+      "line": 89
+    },
+    {
+      "type": "AchievementManager",
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "achievementName",
+      "line": 92
+    },
+    {
+      "type": "AchievementManager",
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text2",
+      "new": "incrementalAchievementName",
+      "line": 98
+    },
+    {
+      "type": "AchievementManager",
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "eventAchievements",
+      "line": 102
+    },
+    {
+      "type": "AchievementManager",
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "achievementCount",
+      "line": 107
+    },
+    {
+      "type": "AchievementManager",
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "eventAchievement",
+      "line": 108
+    },
+    {
+      "type": "AchievementManager",
+      "method": "BaseLevelAchievementsUnlocked",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "requiredAchievementNames",
+      "line": 140
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AchievementManager",
+      "name": "AchievementManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour created by CurveGameCommon that defines the sample achievements and stats, registers them with GameEventManager, and reports unlock progress."
+    },
+    {
+      "target": "method",
+      "type": "AchievementManager",
+      "name": null,
+      "method": "SetupAchievementsAndStats",
+      "parameterTypes": [],
+      "summary": "Generates 211 sequential sample achievements (200 \u0027Achievement\u0027 plus 11 \u0027IncAchievement\u0027), registers them and nine hero stats with GameEventManager, and disables logging of all hero stat events."
+    },
+    {
+      "target": "method",
+      "type": "AchievementManager",
+      "name": null,
+      "method": "BaseLevelAchievementsUnlocked",
+      "parameterTypes": [],
+      "summary": "Returns true only when all 12 listed core achievements (000-008 and 010-012, excluding 009) are unlocked on the singleton instance."
+    },
+    {
+      "target": "method",
+      "type": "AchievementManager",
+      "name": null,
+      "method": "SetSaveGameChapterUnlocked",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Raises the \u0027stat_ChaptersUnlocked\u0027 PlayerPrefs value only when the given count exceeds the stored value."
+    }
+  ]
+}

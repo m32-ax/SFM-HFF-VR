@@ -1,0 +1,28 @@
+<Project>
+  <PropertyGroup>
+    <_BuildHost Condition="$([MSBuild]::IsOSPlatform('Windows'))">win</_BuildHost>
+    <_BuildHost Condition="$([MSBuild]::IsOSPlatform('Linux'))">linux</_BuildHost>
+    <_BuildHost Condition="$([MSBuild]::IsOSPlatform('OSX'))">osx</_BuildHost>
+
+    <BaseOutputPath>bin/$(_BuildHost)/</BaseOutputPath>
+    <BaseIntermediateOutputPath>obj/$(_BuildHost)/</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
+
+    <_SfmModsSrcDir>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)../../mixa3607--SfmMods/src'))</_SfmModsSrcDir>
+    <GameRefsSourceDir>$([System.IO.Path]::GetFullPath('$(_SfmModsSrcDir)/../refs'))</GameRefsSourceDir>
+    <RestoreAdditionalProjectSources Condition="Exists('$(GameRefsSourceDir)')">$(RestoreAdditionalProjectSources);$(GameRefsSourceDir)</RestoreAdditionalProjectSources>
+
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <Deterministic>true</Deterministic>
+    <IsPackable>false</IsPackable>
+    <DebugType>portable</DebugType>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <Import Project="$(_SfmModsSrcDir)/Build/Game.props"
+          Condition="Exists('$(_SfmModsSrcDir)/Build/Game.props')" />
+  <Import Project="$(_SfmModsSrcDir)/Build/FlatGame.props"
+          Condition="Exists('$(_SfmModsSrcDir)/Build/FlatGame.props')" />
+</Project>

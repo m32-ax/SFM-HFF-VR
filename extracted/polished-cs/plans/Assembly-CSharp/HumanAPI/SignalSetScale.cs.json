@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetScale",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "lerpFactor",
+      "line": 43
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetScale",
+      "name": "SignalSetScale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lerps its Transform\u0027s localScale between the initial scale and targetScale from NodeInput.value in Process() or from triggerSignal.onValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetScale",
+      "name": "targetScale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scale reached when the incoming signal is 1; localScale is interpolated from the scale recorded in Start()."
+    }
+  ]
+}

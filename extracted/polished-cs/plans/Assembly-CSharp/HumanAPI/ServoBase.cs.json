@@ -1,0 +1,146 @@
+{
+  "renames": [
+    {
+      "type": "ServoBase",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "previousPosition",
+      "line": 111
+    },
+    {
+      "type": "ServoBase",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "previousDirection",
+      "line": 112
+    },
+    {
+      "type": "ServoBase",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "targetPosition",
+      "line": 115
+    },
+    {
+      "type": "ServoBase",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "olderState",
+      "line": 221
+    },
+    {
+      "type": "ServoBase",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "newerState",
+      "line": 221
+    },
+    {
+      "type": "ServoBase",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 230
+    },
+    {
+      "type": "ServoBase",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 230
+    },
+    {
+      "type": "ServoBase",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 237
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ServoBase",
+      "name": "ServoBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for joint-driven servos that turn signal inputs into spring-damper motion and synchronize position, motor, and velocity over INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "ServoBase",
+      "name": "encoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes normalized actual position into 12-bit network values with 3/8-bit delta encoding for the [minValue, maxValue] range."
+    },
+    {
+      "target": "field",
+      "type": "ServoBase",
+      "name": "position",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target joint position, seeded with -10000 so the first authoritative FixedUpdate always drives the joint."
+    },
+    {
+      "target": "field",
+      "type": "ServoBase",
+      "name": "disableMotorTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Motor hold-off timer set to reverseDelay whenever the servo changes direction."
+    },
+    {
+      "target": "field",
+      "type": "ServoBase",
+      "name": "reachedEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Speed-mode end-stop latch (-1 at minValue, 1 at maxValue, 0 free) that requires reverse input before moving again."
+    },
+    {
+      "target": "method",
+      "type": "ServoBase",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Advances target position and joint drive only on authoritative machines, skipping replay playback and net clients."
+    }
+  ]
+}

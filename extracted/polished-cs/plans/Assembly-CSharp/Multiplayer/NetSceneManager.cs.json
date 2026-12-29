@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetSceneManager",
+      "name": "NetSceneManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replicates checkpoint progress and level resets from the server to clients through NetIdentity-registered events on the loaded level scene."
+    },
+    {
+      "target": "field",
+      "type": "NetSceneManager",
+      "name": "evtCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "1-based NetIdentity subscription ID for OnEnterCheckpoint; NetIdentity.DeliverEvent dispatches by ID - 1."
+    },
+    {
+      "target": "field",
+      "type": "NetSceneManager",
+      "name": "evtResetLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "1-based NetIdentity subscription ID for OnResetLevel; NetIdentity.DeliverEvent dispatches by ID - 1."
+    },
+    {
+      "target": "method",
+      "type": "NetSceneManager",
+      "name": null,
+      "method": "EnterCheckpoint",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Called by Game.EnterCheckpoint on the server to broadcast the checkpoint index and sub-objective bitmask as two 6-bit values."
+    },
+    {
+      "target": "method",
+      "type": "NetSceneManager",
+      "name": null,
+      "method": "ResetLevel",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Called by Game.RestartCheckpoint and Game.RestartLevel on the server to broadcast the respawn checkpoint and sub-objective bitmask as two 6-bit values."
+    },
+    {
+      "target": "method",
+      "type": "NetSceneManager",
+      "name": null,
+      "method": "OnEnterCheckpoint",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Reads the 6-bit checkpoint and sub-objective bitmask and applies them locally via Game.instance.EnterCheckpoint."
+    },
+    {
+      "target": "method",
+      "type": "NetSceneManager",
+      "name": null,
+      "method": "OnResetLevel",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Resets Game.currentLevel to the received checkpoint and clears Game.instance\u0027s checkpoint number and sub-objective fields afterward."
+    }
+  ]
+}

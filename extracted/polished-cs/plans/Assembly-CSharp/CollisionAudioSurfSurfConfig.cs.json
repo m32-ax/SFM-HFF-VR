@@ -1,0 +1,81 @@
+{
+  "renames": [
+    {
+      "type": "CollisionAudioSurfSurfConfig",
+      "method": "PlayImpact",
+      "parameterTypes": [
+        "CollisionAudioSensor",
+        "AudioChannel",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "slideAmount",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionAudioSurfSurfConfig",
+      "name": "CollisionAudioSurfSurfConfig",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores the hit and slide audio settings for an ordered pair of SurfaceTypes and routes collisions through PlayImpact."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioSurfSurfConfig",
+      "name": "isDefault",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a config as a template whose surface pairs are cloned by CollisionAudioEngine.RebuildMap to fill unset map entries."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioSurfSurfConfig",
+      "name": "link",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Redirects control settings to another config, as used by runtime clones of default surface pairs."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioSurfSurfConfig",
+      "name": "mirror",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "References the reversed surface-pair config created by CollisionAudioEngine so both orders share control settings while keeping separate monitors."
+    },
+    {
+      "target": "field",
+      "type": "CollisionAudioSurfSurfConfig",
+      "name": "slideTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized tangent-velocity fraction above which PlayImpact treats an impact as a slide rather than a hit."
+    },
+    {
+      "target": "method",
+      "type": "CollisionAudioSurfSurfConfig",
+      "name": null,
+      "method": "PlayImpact",
+      "parameterTypes": [
+        "CollisionAudioSensor",
+        "AudioChannel",
+        "Vector3",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Records the normalized tangent share of the collision on monitorConfig and plays the slide sample when it exceeds controlConfig.slideTreshold, otherwise the hit sample."
+    }
+  ]
+}

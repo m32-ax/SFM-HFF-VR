@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "ExtrudeRandomEdges",
+      "method": "ExtrudeEdge",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "boundaryEdges",
+      "line": 33
+    },
+    {
+      "type": "ExtrudeRandomEdges",
+      "method": "ExtrudeEdge",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "extrudeDirection",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExtrudeRandomEdges",
+      "name": "ExtrudeRandomEdges",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ProBuilder demo component that repeatedly extrudes a random open boundary edge of the last extruded face via an OnGUI button."
+    },
+    {
+      "target": "field",
+      "type": "ExtrudeRandomEdges",
+      "name": "pb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The ProBuilder mesh generated as a unit plane in Start and incrementally extruded by ExtrudeEdge."
+    },
+    {
+      "target": "field",
+      "type": "ExtrudeRandomEdges",
+      "name": "lastExtrudedFace",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Face whose open boundary edges supply the candidate edges for the next random extrusion."
+    },
+    {
+      "target": "field",
+      "type": "ExtrudeRandomEdges",
+      "name": "distance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance in mesh units that newly extruded vertices are translated along the normalized outward edge direction."
+    }
+  ]
+}

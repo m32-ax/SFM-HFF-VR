@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RotateAroundNoPhysics",
+      "name": "RotateAroundNoPhysics",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies a per-frame rotational delta to the attached Rigidbody via MoveRotation on each fixed physics step, bypassing torque-based physics rotation."
+    },
+    {
+      "target": "field",
+      "type": "RotateAroundNoPhysics",
+      "name": "velocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Angular velocity in degrees per second, scaled by Time.deltaTime and converted to a quaternion rotation in FixedUpdate."
+    }
+  ]
+}

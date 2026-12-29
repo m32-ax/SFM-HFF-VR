@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollPresetPartMetadata",
+      "name": "RagdollPresetPartMetadata",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable per-part entry of RagdollPresetMetadata (main, head, upperBody, lowerBody) holding the model path, three hex color channels, and transient custom-texture data."
+    },
+    {
+      "target": "field",
+      "type": "RagdollPresetPartMetadata",
+      "name": "modelPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop item folder or builtin: model identifier, matched against RagdollModelMetadata.folder when the customization model menu selects a part."
+    },
+    {
+      "target": "field",
+      "type": "RagdollPresetPartMetadata",
+      "name": "color1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hex-encoded first mask color channel applied by RagdollTexture.ApplyPresetColors together with color2 and color3."
+    },
+    {
+      "target": "field",
+      "type": "RagdollPresetPartMetadata",
+      "name": "suppressCustomTexture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transient flag checked by PresetRepository.CopyPartTexture to skip copying the part\u0027s custom PNG, then cleared once the copy has been handled."
+    },
+    {
+      "target": "field",
+      "type": "RagdollPresetPartMetadata",
+      "name": "bytes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-serialized PNG payload for the part\u0027s custom texture, read from the preset folder or deserialized from a network preset by RagdollPresetMetadata."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPresetPartMetadata",
+      "name": null,
+      "method": "Clone",
+      "parameterTypes": [
+        "RagdollPresetPartMetadata"
+      ],
+      "summary": "Copies only the serialized model path and color channels, deliberately omitting the non-serialized texture bytes and suppression flag."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPresetPartMetadata",
+      "name": null,
+      "method": "IsEmpty",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Treats null/empty paths and the builtin:HumanNoHat, builtin:HumanNoLower, and builtin:HumanNoUpper sentinels as an unequipped part."
+    }
+  ]
+}

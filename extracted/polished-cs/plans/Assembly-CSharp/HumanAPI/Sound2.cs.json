@@ -1,0 +1,109 @@
+{
+  "renames": [
+    {
+      "type": "Sound2",
+      "method": "HandleFadeIn",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "fadeInProgress",
+      "line": 454
+    },
+    {
+      "type": "Sound2",
+      "method": "HandleFadeIn",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "fadeInProgress",
+      "line": 472
+    },
+    {
+      "type": "Sound2",
+      "method": "HandleFadeOut",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "fadeOutProgress",
+      "line": 490
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Sound2",
+      "name": "Sound2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays and crossfades SoundLibrary samples on pooled AudioSources with shared volume/pitch multipliers and distance attenuation; SoundManager groups linked instances into SoundMaster."
+    },
+    {
+      "target": "field",
+      "type": "Sound2",
+      "name": "mute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NonSerialized 0/1 volume multiplier toggled through SoundManager.SoundMaster.Mute and SoloSound."
+    },
+    {
+      "target": "field",
+      "type": "Sound2",
+      "name": "fadeQueued",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a FadeIn clip waiting for fadeInDelay before its AudioSource is activated."
+    },
+    {
+      "target": "field",
+      "type": "Sound2",
+      "name": "pauseVol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "0..1 pause ramp applied to source volume and pitch, driven toward either endpoint by pauseSpeed."
+    },
+    {
+      "target": "field",
+      "type": "Sound2",
+      "name": "lowPass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "AudioLowPassFilter cutoff in Hz; values at or above 22000 leave the pooled source\u0027s filter untouched."
+    },
+    {
+      "target": "method",
+      "type": "Sound2",
+      "name": null,
+      "method": "HandleFadeIn",
+      "parameterTypes": [],
+      "summary": "Advances fadeInTime with unscaledDeltaTime and applies a square-root fade-in volume curve to activeSource."
+    },
+    {
+      "target": "method",
+      "type": "Sound2",
+      "name": null,
+      "method": "HandleFadeOut",
+      "parameterTypes": [],
+      "summary": "Advances fadeOutTime with unscaledDeltaTime and releases inactiveSource once the fade-out completes."
+    },
+    {
+      "target": "method",
+      "type": "Sound2",
+      "name": null,
+      "method": "AcquireAudioSource",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Borrows a SoundSourcePool source, parents it locally when pos is zero, and configures AudioRouting channel, priority, attenuation and low-pass."
+    },
+    {
+      "target": "method",
+      "type": "Sound2",
+      "name": null,
+      "method": "ApplyAttenuation",
+      "parameterTypes": [
+        "AudioSource"
+      ],
+      "summary": "Installs custom rolloff, spread, spatial-blend and low-pass cutoff curves built by CalculateAttenuation from the distance fields."
+    }
+  ]
+}

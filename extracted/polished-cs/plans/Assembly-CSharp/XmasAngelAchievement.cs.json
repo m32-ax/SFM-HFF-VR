@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XmasAngelAchievement",
+      "name": "XmasAngelAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that unlocks Achievement.ACH_XMAS_ANGEL_FALL through StatsAndAchievements when the player collides with the object named \u0022Angel\u0022."
+    },
+    {
+      "target": "field",
+      "type": "XmasAngelAchievement",
+      "name": "achieved",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot guard preventing repeated trigger entries from re-requesting the achievement unlock."
+    }
+  ]
+}

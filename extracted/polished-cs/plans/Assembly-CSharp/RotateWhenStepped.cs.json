@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RotateWhenStepped",
+      "name": "RotateWhenStepped",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Switches a ConfigurableJoint\u0027s target rotation between two Euler presets according to GroundManager.IsStandingAny(gameObject)."
+    },
+    {
+      "target": "field",
+      "type": "RotateWhenStepped",
+      "name": "rotationStepped",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Euler angles in degrees used as the joint\u0027s targetRotation while a player is standing on this object."
+    },
+    {
+      "target": "field",
+      "type": "RotateWhenStepped",
+      "name": "rotationNotStepped",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Euler angles in degrees used as the joint\u0027s targetRotation when no player is standing on this object."
+    }
+  ]
+}

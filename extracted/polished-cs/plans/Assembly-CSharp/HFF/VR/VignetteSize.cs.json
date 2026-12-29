@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VignetteSize",
+      "name": "VignetteSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Comfort-setting vignette strength tiers stored on VRSettingsData and translated by VRVignette.UpdateVignette into default shader aperture sizes."
+    },
+    {
+      "target": "field",
+      "type": "VignetteSize",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No vignette: VRVignette sets the default aperture size to 1.0, leaving the view fully open."
+    },
+    {
+      "target": "field",
+      "type": "VignetteSize",
+      "name": "Weak",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Weak vignette: VRVignette sets the default aperture size to 0.85."
+    },
+    {
+      "target": "field",
+      "type": "VignetteSize",
+      "name": "Medium",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Medium vignette: VRVignette sets the default aperture size to 0.8."
+    },
+    {
+      "target": "field",
+      "type": "VignetteSize",
+      "name": "Strong",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Strong vignette: VRVignette sets the default aperture size to 0.75."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTeleport",
+      "name": "SignalTeleport",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI Node that teleports objectToTeleport and its children from their recorded initial poses to targetTransform when triggerTeleport fires."
+    },
+    {
+      "target": "field",
+      "type": "SignalTeleport",
+      "name": "telePhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Two-step FixedUpdate state: 0 restores the captured initial root and child transforms, 1 applies targetTransform."
+    },
+    {
+      "target": "field",
+      "type": "SignalTeleport",
+      "name": "ChildPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spawn-time child positions captured in Start, paired with ChildRotation, used to reset child rigidbodies in the first teleport phase."
+    },
+    {
+      "target": "method",
+      "type": "SignalTeleport",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Queues a two-phase teleport on a rising edge of triggerTeleport (value crossing 0.5 upward) by comparing against prevValue."
+    },
+    {
+      "target": "method",
+      "type": "SignalTeleport",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "First restores the root and every child to their initial poses, then on the next fixed tick moves the root rigidbody or transform to targetTransform."
+    }
+  ]
+}

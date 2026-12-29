@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MeshSwitch",
+      "name": "MeshSwitch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that cycles active visibility through objectsToSwitch on each Process() pulse, emits output = 1 upon reaching the last object, and rate-limits switches with a four-second cooldown."
+    },
+    {
+      "target": "field",
+      "type": "MeshSwitch",
+      "name": "switchCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the currently active GameObject in objectsToSwitch."
+    },
+    {
+      "target": "field",
+      "type": "MeshSwitch",
+      "name": "firstCall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards the first Process() call so it selects the initial object without advancing the cycle or starting a cooldown."
+    },
+    {
+      "target": "field",
+      "type": "MeshSwitch",
+      "name": "canHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown gate that makes Process() return immediately while the Cooldown coroutine is running."
+    },
+    {
+      "target": "method",
+      "type": "MeshSwitch",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Initializes visibility by deactivating all objects but the first, or pulses output when the next object is the last and advances the active object before starting cooldown."
+    },
+    {
+      "target": "method",
+      "type": "MeshSwitch",
+      "name": null,
+      "method": "Cooldown",
+      "parameterTypes": [],
+      "summary": "Blocks further switches for four seconds between successive Process() pulses."
+    }
+  ]
+}

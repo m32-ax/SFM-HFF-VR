@@ -1,0 +1,10 @@
+{
+  "shaderName": "UI/IDF Prerendered",
+  "slug": "UI__IDF_Prerendered",
+  "guid": "1caa1cabc3537da68e183568e72b451a",
+  "assetPath": "Assets/Resources/shaders/idf_prerendered.shader",
+  "sourceSha256": "1c5be0773eb3465a77eaaa6a6b12879231e230efaeef0c8ad9fd010b541f57c5",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:56:13.043Z"
+}

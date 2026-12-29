@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathNegate",
+      "name": "SignalMathNegate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal graph node whose Process publishes the arithmetic negation of input to output, notifying downstream NodeInput listeners via NodeOutput.onValueChanged."
+    }
+  ]
+}

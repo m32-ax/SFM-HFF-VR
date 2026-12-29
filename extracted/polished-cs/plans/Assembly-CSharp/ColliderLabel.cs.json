@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColliderLabel",
+      "name": "ColliderLabel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tags a collider with a string label that ColliderLabelTriggerVolume.labelsToCheckFor and GolfParAchievement compare against to distinguish trigger and golf-club/hole collisions."
+    },
+    {
+      "target": "field",
+      "type": "ColliderLabel",
+      "name": "Label",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defaults to \u0022Default\u0022, the label expected by ColliderLabelTriggerVolume when no custom labels are configured."
+    }
+  ]
+}

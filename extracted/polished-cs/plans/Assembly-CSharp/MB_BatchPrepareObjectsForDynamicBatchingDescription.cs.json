@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_BatchPrepareObjectsForDynamicBatchingDescription",
+      "name": "MB_BatchPrepareObjectsForDynamicBatchingDescription",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displays an OnGUI help note explaining that this scene combines materials and adjusts mesh UVs for Unity static/dynamic batching via a BatchPrefabBaker on the Mesh and Material Baker."
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "renames": [
+    {
+      "type": "NetBody",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "target2",
+      "new": "rotationTarget",
+      "line": 331
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 352
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 352
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "earlierPosition",
+      "line": 356
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "laterPosition",
+      "line": 357
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "earlierRotation",
+      "line": 367
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "laterRotation",
+      "line": 369
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "target2",
+      "new": "rotationTarget",
+      "line": 370
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "a2",
+      "new": "earlierScale",
+      "line": 386
+    },
+    {
+      "type": "NetBody",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "b2",
+      "new": "laterScale",
+      "line": 387
+    },
+    {
+      "type": "NetBody",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 483
+    },
+    {
+      "type": "NetBody",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 483
+    },
+    {
+      "type": "NetBody",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasTransformDelta",
+      "line": 485
+    },
+    {
+      "type": "NetBody",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 543
+    },
+    {
+      "type": "NetBody",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "delta2",
+      "new": "positionDelta",
+      "line": 552
+    },
+    {
+      "type": "NetBody",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "delta3",
+      "new": "rotationDelta",
+      "line": 558
+    },
+    {
+      "type": "NetBody",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "delta4",
+      "new": "scaleDelta",
+      "line": 583
+    },
+    {
+      "type": "NetBody",
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "maxBits",
+      "line": 595
+    },
+    {
+      "type": "NetBody",
+      "method": "UpdateVisibility",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldBeActive",
+      "line": 624
+    },
+    {
+      "type": "NetBody",
+      "method": "Respawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "respawnPosition",
+      "line": 712
+    },
+    {
+      "type": "NetBody",
+      "method": "Max",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "p",
+      "new": "corner",
+      "line": 755
+    },
+    {
+      "type": "NetBody",
+      "method": "FurthestPointDistance",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "maxDistance",
+      "line": 762
+    },
+    {
+      "type": "NetBody",
+      "method": "CalculatePrecision",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "effectivePosRange",
+      "line": 784
+    },
+    {
+      "type": "NetBody",
+      "method": "CalculatePrecision",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "effectivePosBits",
+      "line": 785
+    },
+    {
+      "type": "NetBody",
+      "method": "CalculatePrecision",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "effectiveRotBits",
+      "line": 786
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetBody",
+      "name": "NetBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replicates a networked Rigidbody/Transform\u0027s position, rotation, and optional local scale through NetScope snapshots and delta messages, and owns respawn/despawn handling."
+    },
+    {
+      "target": "field",
+      "type": "NetBody",
+      "name": "posRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantization range in meters passed to NetVector3; reduced to 10f for Relative/Local sync unless posRangeOverride is set."
+    },
+    {
+      "target": "field",
+      "type": "NetBody",
+      "name": "eulerEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetFloat codec for single-axis Euler rotation (range 180 degrees, 12 full bits plus rotPrecision) when syncRotation is EulerX/Y/Z."
+    },
+    {
+      "target": "field",
+      "type": "NetBody",
+      "name": "despawnHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower Y cutoff below which HandleRespawn respawns the body or UpdateVisibility deactivates it; the optional despawnUpperHeight adds an upper cutoff."
+    },
+    {
+      "target": "method",
+      "type": "NetBody",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Invoked by NetScope.RenderState to blend adjacent server snapshots by mix, snapping to the later position when they differ by more than sqrt(15) meters."
+    },
+    {
+      "target": "method",
+      "type": "NetBody",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Invoked by NetScope.NotifyClients to encode changes from the client-acknowledged baseState (or a zero/identity state when null) into delta."
+    },
+    {
+      "target": "method",
+      "type": "NetBody",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Invoked by NetScope.OnReceiveDelta to reconstruct a full state by applying delta to baseState (or a zero/identity state when null)."
+    },
+    {
+      "target": "method",
+      "type": "NetBody",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Worst-case bits this behavior can add to a NetScope delta message, summed by NetScope for buffer sizing."
+    },
+    {
+      "target": "method",
+      "type": "NetBody",
+      "name": null,
+      "method": "CalculatePrecision",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Reports worst-case quantization error as position meters, rotation degrees, and arc length at the furthest child collider corner."
+    },
+    {
+      "target": "method",
+      "type": "NetBody",
+      "name": null,
+      "method": "Respawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Server-only reset that applies startPos/startRot (and any matching checkpoint RespawningBodyOverride) and schedules five kinematic frames via mJustReset."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SaveSystem",
+      "name": "SaveSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "DontDestroyOnLoad MonoBehaviour that owns the static PlatformSaveManager instance and pumps SaveGameManager.Update each frame."
+    },
+    {
+      "target": "field",
+      "type": "SaveSystem",
+      "name": "s_Manager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached platform-specific save manager shared across scene loads."
+    },
+    {
+      "target": "property",
+      "type": "SaveSystem",
+      "name": "Manager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazily creates and initialises the platform save manager on first access as the global save-game entry point."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Persists the component across scene loads and ensures the platform save manager exists and is initialised."
+    },
+    {
+      "target": "method",
+      "type": "SaveSystem",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Drives the save manager\u0027s queued load/save state transitions every frame."
+    }
+  ]
+}

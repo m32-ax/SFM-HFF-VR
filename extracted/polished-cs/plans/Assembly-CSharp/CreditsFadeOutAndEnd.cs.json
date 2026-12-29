@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsFadeOutAndEnd",
+      "name": "CreditsFadeOutAndEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the end-of-credits fade to black, the Game.GameOver/quit handoff, and the delayed pause-menu display, triggered by CreditsExperience and cancelled if play state ends."
+    },
+    {
+      "target": "field",
+      "type": "CreditsFadeOutAndEnd",
+      "name": "FadeTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds of the MenuCameraEffects.SuperMasterFade-to-black transition started on sequence begin."
+    },
+    {
+      "target": "field",
+      "type": "CreditsFadeOutAndEnd",
+      "name": "Leeway",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra seconds added to the fade timer beyond FadeTime before the handoff (0.1 locally, 1 second when networked)."
+    },
+    {
+      "target": "field",
+      "type": "CreditsFadeOutAndEnd",
+      "name": "StallTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds a network client waits with SubtitleManager\u0027s progress prompt before the pause menu is shown."
+    },
+    {
+      "target": "field",
+      "type": "CreditsFadeOutAndEnd",
+      "name": "QuitTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds a non-client waits after the fade before invoking the about-to-quit callback and Game.GameOver."
+    },
+    {
+      "target": "field",
+      "type": "CreditsFadeOutAndEnd",
+      "name": "ShowingProgress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether this fade owns the SubtitleManager progress prompt that must be cleared on cancellation or timeout."
+    },
+    {
+      "target": "field",
+      "type": "CreditsFadeOutAndEnd",
+      "name": "callback",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "AboutToQuitDelegate invoked after the fade host-side so CreditsExperience can release drag, lock respawn, and hide credits blocks."
+    },
+    {
+      "target": "method",
+      "type": "CreditsFadeOutAndEnd",
+      "name": null,
+      "method": "IsFadeAllowed",
+      "parameterTypes": [],
+      "summary": "Allows the fade only while App.state is a local, server-hosted, or client play level, never during menus or loading."
+    },
+    {
+      "target": "method",
+      "type": "CreditsFadeOutAndEnd",
+      "name": null,
+      "method": "Cancel",
+      "parameterTypes": [],
+      "summary": "Fades SuperMasterFade back to clear, clears any owned SubtitleManager progress prompt, and resets the sequence so it can be triggered again."
+    }
+  ]
+}

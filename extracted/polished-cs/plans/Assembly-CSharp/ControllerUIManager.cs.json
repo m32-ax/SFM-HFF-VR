@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControllerUIManager",
+      "name": "ControllerUIManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton that activates the ControllerBindingSwapManager matching the selected VR controller and forwards RebindActionUI binding-refresh requests to it."
+    },
+    {
+      "target": "field",
+      "type": "ControllerUIManager",
+      "name": "currentController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Currently active per-controller binding UI, chosen from Options.controllerType on enable and from the detected Oculus Touch profile on awake."
+    },
+    {
+      "target": "method",
+      "type": "ControllerUIManager",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Sets the singleton instance and initially activates Quest 3 when an Oculus Touch controller is present, otherwise Index."
+    },
+    {
+      "target": "method",
+      "type": "ControllerUIManager",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Switches the active binding UI according to Options.controllerType: 0 Quest 2, 1 Quest 3, 2 Index, 3 PSVR 2, with any other value defaulting to Quest 2."
+    },
+    {
+      "target": "method",
+      "type": "ControllerUIManager",
+      "name": null,
+      "method": "ChangeControllerBindingUI",
+      "parameterTypes": [
+        "InputActionReference"
+      ],
+      "summary": "Forwards an action reference from RebindActionUI.UpdateBindingDisplay so the active controller UI refreshes its localized binding labels."
+    }
+  ]
+}

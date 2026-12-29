@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_Manager",
+      "name": "UL_Manager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton settings holder for the UPGEN Lighting system; UL_RayTracedGI reads its layer mask when tracing GI rays."
+    },
+    {
+      "target": "field",
+      "type": "UL_Manager",
+      "name": "instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registered singleton set in OnEnable and cleared in OnDisable only if it still points to this component."
+    },
+    {
+      "target": "field",
+      "type": "UL_Manager",
+      "name": "layersToRayTrace",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Physics layer mask used by UL_Rays.Ray.Trace; -5 is the fallback in UL_RayTracedGI when no manager instance exists (all layers except Ignore Raycast)."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StatueHeadAchievement",
+      "name": "StatueHeadAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Awarded through StatsAndAchievements.UnlockAchievement when the player reaches the intro statue\u0027s head trigger."
+    },
+    {
+      "target": "method",
+      "type": "StatueHeadAchievement",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Gated on the \u0022Player\u0022 tag and unlocks Achievement.ACH_INTRO_STATUE_HEAD, letting StatsAndAchievements handle cheat-mode and multiplayer gating."
+    }
+  ]
+}

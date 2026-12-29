@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "ChargeableBattery",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "circuitCurrent",
+      "line": 15
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChargeableBattery",
+      "name": "ChargeableBattery",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A PowerOutlet that gradually recharges its voltage when reverse (charging) current flows, refreshing the circuit after each charge step."
+    },
+    {
+      "target": "field",
+      "type": "ChargeableBattery",
+      "name": "maxVoltage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper voltage limit at which the battery stops accepting charge."
+    },
+    {
+      "target": "field",
+      "type": "ChargeableBattery",
+      "name": "chargePerStep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Voltage increment applied by Mathf.MoveTowards on each charging tick."
+    },
+    {
+      "target": "field",
+      "type": "ChargeableBattery",
+      "name": "currentThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Negative current bound that must be exceeded in the reverse direction for charging to begin."
+    },
+    {
+      "target": "field",
+      "type": "ChargeableBattery",
+      "name": "nextCharge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown timer, reset to 0.5 seconds on RunCurrent and after each charge step, gating the delay between charges."
+    }
+  ]
+}

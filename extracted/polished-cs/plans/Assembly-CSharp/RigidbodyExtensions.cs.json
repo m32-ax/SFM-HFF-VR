@@ -1,0 +1,15 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "method",
+      "type": "RigidbodyExtensions",
+      "name": null,
+      "method": "ResetDynamics",
+      "parameterTypes": [
+        "Rigidbody"
+      ],
+      "summary": "Zeroes both velocity and angularVelocity without altering mass, drag, forces, or kinematic state."
+    }
+  ]
+}

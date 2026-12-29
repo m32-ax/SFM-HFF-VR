@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "SteamPreReset",
+      "method": "IPreReset.PreResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "showOldPipes",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamPreReset",
+      "name": "SteamPreReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implements IPreReset to swap visibility between legacy and replacement steam pipe pairs on checkpoint reset via NetBody.SetVisible."
+    },
+    {
+      "target": "field",
+      "type": "SteamPreReset",
+      "name": "checkpointVisible",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "First checkpoint number at which the replacement pipes become visible instead of the old pipes."
+    }
+  ]
+}

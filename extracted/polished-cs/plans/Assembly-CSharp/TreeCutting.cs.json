@@ -1,0 +1,86 @@
+{
+  "renames": [
+    {
+      "type": "TreeCutting",
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "treeRigidbody",
+      "line": 99
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TreeCutting",
+      "name": "TreeCutting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts forceful axe impacts to fell a tree, spawns pooled cut effects at hit points, replicates hits through NetIdentity, and releases the tree rigidbody when cut; HintTreeChop watches IsCut."
+    },
+    {
+      "target": "type",
+      "type": "TreeCutting",
+      "name": "HitType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Network-replicated classification of an axe impact, transmitted alongside the quantized hit position in the evtHit event."
+    },
+    {
+      "target": "field",
+      "type": "TreeCutting",
+      "name": "cutForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum collision relative velocity for an axe impact to count toward felling the tree."
+    },
+    {
+      "target": "field",
+      "type": "TreeCutting",
+      "name": "cutsRequired",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of qualifying axe impacts before the tree is marked cut and released."
+    },
+    {
+      "target": "field",
+      "type": "TreeCutting",
+      "name": "poolFxItemCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of cut-effect instances preallocated into poolObjects on enable."
+    },
+    {
+      "target": "field",
+      "type": "TreeCutting",
+      "name": "posEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializes hit positions with a 500-unit range and 18-bit quantization for network replication."
+    },
+    {
+      "target": "method",
+      "type": "TreeCutting",
+      "name": null,
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Makes the tree kinematic on stump contact, then counts axe impacts above cutForce or broadcasts a TooWeak hit."
+    },
+    {
+      "target": "method",
+      "type": "TreeCutting",
+      "name": null,
+      "method": "DoHit",
+      "parameterTypes": [
+        "HitType",
+        "Vector3"
+      ],
+      "summary": "Activates the next inactive pooled cut effect at the impact position for both local and replicated hits."
+    }
+  ]
+}

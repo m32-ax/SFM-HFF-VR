@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "LaserBeam",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hitColliderChanged",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LaserBeam",
+      "name": "LaserBeam",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled beam created by LaserEmitter that detects when the ray hits a collider other than its calibrated baseline and reports that state through source.Hit."
+    },
+    {
+      "target": "field",
+      "type": "LaserBeam",
+      "name": "targetCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline collider captured by Callibrate; a differing hitCollider switches the beam to hitColor and signals the emitter\u0027s hit NodeOutput."
+    },
+    {
+      "target": "field",
+      "type": "LaserBeam",
+      "name": "resetColorOnExit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, returning the beam to the calibrated collider restores defaultColor rather than leaving hitColor applied."
+    },
+    {
+      "target": "method",
+      "type": "LaserBeam",
+      "name": "Callibrate",
+      "method": "Callibrate",
+      "parameterTypes": [],
+      "summary": "Re-baselines targetCollider to the current hitCollider and resets the beam color to red; called by LaserEmitter.Process and EnableLight."
+    }
+  ]
+}

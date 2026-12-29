@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "UL_GUI_Utils",
+      "method": "Text",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "label",
+      "line": 5
+    },
+    {
+      "type": "UL_GUI_Utils",
+      "method": "Slider",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "label",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_GUI_Utils",
+      "name": "UL_GUI_Utils",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static IMGUI helpers for boxed labels and labeled horizontal sliders used by UL_GUI_Examples\u0027 debug panel."
+    },
+    {
+      "target": "method",
+      "type": "UL_GUI_Utils",
+      "name": null,
+      "method": "Slider",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Draws a bold label beside a horizontal slider clamped to [min, max] inside a boxed row and returns the resulting value."
+    }
+  ]
+}

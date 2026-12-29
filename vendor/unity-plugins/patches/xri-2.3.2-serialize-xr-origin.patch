@@ -1,0 +1,22 @@
+diff --git a/Runtime/Interaction/Interactors/Visual/XRInteractorLineVisual.cs b/Runtime/Interaction/Interactors/Visual/XRInteractorLineVisual.cs
+--- a/Runtime/Interaction/Interactors/Visual/XRInteractorLineVisual.cs
++++ b/Runtime/Interaction/Interactors/Visual/XRInteractorLineVisual.cs
+@@ -330,6 +330,7 @@ namespace UnityEngine.XR.Interaction.Toolkit
+         // Previously hit collider 
+         Collider m_PreviousCollider;
+ 
++        [SerializeField]
+         XROrigin m_XROrigin;
+ 
+         /// <summary>
+diff --git a/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs b/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs
+--- a/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs
++++ b/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs
+@@ -148,6 +148,7 @@ namespace UnityEngine.XR.Interaction.Toolkit
+         /// </summary>
+         static XROrigin s_XROriginCache;
+ 
++        [SerializeField]
+         XROrigin m_XROrigin;
+         GameObject m_ReticleInstance;
+         XRBaseInteractor m_Interactor;

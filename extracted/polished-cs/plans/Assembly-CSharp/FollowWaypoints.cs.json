@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "FollowWaypoints",
+      "method": "Advance",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "nextPoint",
+      "line": 46
+    },
+    {
+      "type": "FollowWaypoints",
+      "method": "ResetWaypoints",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "startIndex",
+      "line": 68
+    },
+    {
+      "type": "FollowWaypoints",
+      "method": "ResetWaypoints",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "closestDistance",
+      "line": 69
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FollowWaypoints",
+      "name": "FollowWaypoints",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that moves its transform along waypoints while powered and driven by input, and resyncs to the nearest waypoint on checkpoint reset via IPostEndReset."
+    },
+    {
+      "target": "field",
+      "type": "FollowWaypoints",
+      "name": "finished",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeOutput set to 0 when a loop wraps back to the first waypoint or when waypoints are reset."
+    },
+    {
+      "target": "field",
+      "type": "FollowWaypoints",
+      "name": "curPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the last reached waypoint, also watched by SkiLiftAchievement to count waypoint transitions."
+    }
+  ]
+}

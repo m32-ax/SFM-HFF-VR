@@ -1,0 +1,103 @@
+{
+  "renames": [
+    {
+      "type": "CatapultNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isReleaseGrabbed",
+      "line": 54
+    },
+    {
+      "type": "CatapultNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isRatchetGrabbed",
+      "line": 55
+    },
+    {
+      "type": "CatapultNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "humanStandingOnArm",
+      "line": 62
+    },
+    {
+      "type": "CatapultNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag4",
+      "new": "humanGrabbingArm",
+      "line": 63
+    },
+    {
+      "type": "CatapultNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "massScale",
+      "line": 118
+    },
+    {
+      "type": "CatapultNew",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "armRigidbody",
+      "line": 128
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CatapultNew",
+      "name": "CatapultNew",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Physics-driven catapult that winds via a RatchetJoint, launches human passengers with an AngularJoint arm, and syncs normalized ratchet phase plus firing state through INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "CatapultNew",
+      "name": "accelerationAcceleration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cubic term of the firing angle ramp: fireStart \u002B initialAcceleration*t^2/2 \u002B accelerationAcceleration*t^3/3."
+    },
+    {
+      "target": "field",
+      "type": "CatapultNew",
+      "name": "releaseArmIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown in seconds after the arm stops before remaining human grabs on the arm are forcibly released."
+    },
+    {
+      "target": "method",
+      "type": "CatapultNew",
+      "name": null,
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "summary": "Feeds the ratchet crank count to CatapultRope so its wound-rope rendering tracks the arm angle."
+    },
+    {
+      "target": "method",
+      "type": "CatapultNew",
+      "name": null,
+      "method": "Apply",
+      "parameterTypes": [
+        "float",
+        "bool"
+      ],
+      "summary": "Reconstructs catapultAngle from the normalized ratchet phase and handles firing-state transitions for sound, ratchet release, and reset."
+    }
+  ]
+}

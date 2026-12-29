@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SlidingAnchor",
+      "name": "SlidingAnchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Slides a Joint\u0027s anchor and connectedAnchor each physics step according to the distance between this transform and the reference anchor."
+    },
+    {
+      "target": "field",
+      "type": "SlidingAnchor",
+      "name": "anchor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference transform whose world-space distance to this transform determines the joint\u0027s slide distance."
+    },
+    {
+      "target": "field",
+      "type": "SlidingAnchor",
+      "name": "direction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local axis of this transform along which joint.anchor is displaced by the measured slide distance."
+    },
+    {
+      "target": "field",
+      "type": "SlidingAnchor",
+      "name": "connectedDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World up direction expressed in the connected body\u0027s local space, cached in Start for updating joint.connectedAnchor."
+    },
+    {
+      "target": "field",
+      "type": "SlidingAnchor",
+      "name": "offset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base connectedAnchor in the connected body\u0027s local space, offset downward by the initial separation along world up."
+    },
+    {
+      "target": "method",
+      "type": "SlidingAnchor",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Caches the joint and derives the connected body\u0027s local-space base offset and up direction from the initial anchor separation."
+    },
+    {
+      "target": "method",
+      "type": "SlidingAnchor",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Disables connected-anchor auto-configuration and recomputes both joint anchors from the current distance to anchor."
+    }
+  ]
+}

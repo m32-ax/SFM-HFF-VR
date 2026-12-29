@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalToggle",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "signalActive",
+      "line": 35
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalToggle",
+      "name": "SignalToggle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that inverts its output whenever an input crosses the |value| \u003E= 0.5f active threshold from inactive to active."
+    },
+    {
+      "target": "field",
+      "type": "SignalToggle",
+      "name": "oldValues",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores the previous thresholded active state of each input socket so rising edges can be detected."
+    },
+    {
+      "target": "method",
+      "type": "SignalToggle",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Inverts output.value via 1 - output.value on each input\u0027s rising edge, ignoring falling edges and steady levels."
+    }
+  ]
+}

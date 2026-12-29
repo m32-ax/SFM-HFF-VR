@@ -1,0 +1,214 @@
+{
+  "renames": [
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "rect2",
+      "new": "rowRect",
+      "line": 62
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "rect3",
+      "new": "cellRect",
+      "line": 100
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isActiveZone",
+      "line": 101
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isForcedZone",
+      "line": 106
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "sourceIndex",
+      "line": 118
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "v",
+      "new": "newLevel",
+      "line": 125
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "v",
+      "new": "newLevel",
+      "line": 129
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "v",
+      "new": "newLevel",
+      "line": 133
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "v",
+      "new": "newLevel",
+      "line": 137
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "v",
+      "new": "newLevel",
+      "line": 141
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "v",
+      "new": "newLevel",
+      "line": 145
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "v",
+      "new": "newLevel",
+      "line": 149
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "transitionDurationMs",
+      "line": 155
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "FormatNumber",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "num",
+      "new": "number",
+      "line": 165
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "DrawMixer",
+      "parameterTypes": [
+        "AmbienceZone",
+        "Func\u003CAmbienceZone, float\u003E",
+        "Action\u003CAmbienceZone, float\u003E"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "currentLevel",
+      "line": 177
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "DrawMixer",
+      "parameterTypes": [
+        "AmbienceZone",
+        "Func\u003CAmbienceZone, float\u003E",
+        "Action\u003CAmbienceZone, float\u003E"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "newLevel",
+      "line": 178
+    },
+    {
+      "type": "AmbienceOverlay",
+      "method": "DrawSlider",
+      "parameterTypes": [
+        "Rect",
+        "AmbienceZone",
+        "AmbienceSource"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "newVolume",
+      "line": 192
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AmbienceOverlay",
+      "name": "AmbienceOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug IMGUI panel hosted by AudioOverlay\u0027s Ambience tab for editing the active Ambience\u0027s zone mixers, source volumes, and transition durations."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceOverlay",
+      "name": null,
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "summary": "Finds the scene\u0027s Ambience component and caches its child AmbienceSource and AmbienceZone arrays on first use."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceOverlay",
+      "name": null,
+      "method": "DrawMixer",
+      "parameterTypes": [
+        "AmbienceZone",
+        "Func\u003CAmbienceZone, float\u003E",
+        "Action\u003CAmbienceZone, float\u003E"
+      ],
+      "summary": "Draws a -24..24 level slider for one zone mixer bus and retriggers a 0.1 s transition on the active zone when the value changes."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceOverlay",
+      "name": null,
+      "method": "DrawSlider",
+      "parameterTypes": [
+        "Rect",
+        "AmbienceZone",
+        "AmbienceSource"
+      ],
+      "summary": "Updates or removes (when set to zero) a source\u0027s volume entry in a zone and retriggers a 0.1 s transition on the active zone."
+    }
+  ]
+}

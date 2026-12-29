@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MovingAudioSource",
+      "name": "MovingAudioSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives an attached AudioSource\u0027s volume from the transform\u0027s frame-to-frame travel distance so moving objects sound louder the faster they move."
+    },
+    {
+      "target": "field",
+      "type": "MovingAudioSource",
+      "name": "maxVol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper clamp on the movement-derived target volume after frame distance is scaled by 2f."
+    },
+    {
+      "target": "method",
+      "type": "MovingAudioSource",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Randomizes pitch between 0.95 and 1.05 and initial playback time between 0 and 1 second, then seeds lastPositionFrame with the current position."
+    },
+    {
+      "target": "method",
+      "type": "MovingAudioSource",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Applies a 0.1-unit dead zone to per-frame travel, scales larger distances by 2f and clamps to maxVol, then eases audioSource.volume toward the target by 20% per frame."
+    }
+  ]
+}

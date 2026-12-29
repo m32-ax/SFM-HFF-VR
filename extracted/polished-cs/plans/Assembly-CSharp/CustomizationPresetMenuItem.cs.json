@@ -1,0 +1,66 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationPresetMenuItem",
+      "name": "CustomizationPresetMenuItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "List row used by CustomizationPresetMenu to display a RagdollPresetMetadata title and thumbnail, or the empty-slot placeholder when bound to null."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenuItem",
+      "name": "boundData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preset whose thumbnailTexture reference is held by this row and must be released before rebinding or on destruction."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenuItem",
+      "name": "labelIsUIText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when the label child uses legacy UnityEngine.UI.Text instead of TextMeshProUGUI."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenuItem",
+      "name": "newSlotTemplate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Placeholder visual shown when Bind receives null data for an empty preset save slot."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPresetMenuItem",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": null,
+      "summary": "Caches the label\u0027s text component, preferring legacy Text and falling back to TextMeshProUGUI."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPresetMenuItem",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "int",
+        "object"
+      ],
+      "summary": "Populates title and thumbnail from preset metadata, toggles the normal/new-slot templates, wires the MenuButton label, and releases the previously held thumbnail reference."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationPresetMenuItem",
+      "name": null,
+      "method": "SetActive",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Marks the row selected by scaling it to 1.05, toggling activeMarker, and setting MenuButton.isOn."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "LadderReset",
+      "method": "HumanAPI.IPostReset.PostResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "savedJointLists",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LadderReset",
+      "name": "LadderReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records the ladder\u0027s FixedJoint setups on Awake and re-adds any broken ones through IPostReset when a checkpoint reset occurs."
+    },
+    {
+      "target": "type",
+      "type": "LadderReset.JointList",
+      "name": "JointList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshot of a FixedJoint\u0027s host object, connected Rigidbody, and breakForce so the joint can be recreated after a reset."
+    }
+  ]
+}

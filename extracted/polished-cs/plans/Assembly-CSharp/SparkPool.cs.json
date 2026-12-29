@@ -1,0 +1,59 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SparkPool",
+      "name": "SparkPool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour that recycles Spark particles, handing them out through Emit and taking them back through Spark.LateUpdate\u0027s Return call."
+    },
+    {
+      "target": "field",
+      "type": "SparkPool",
+      "name": "instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global pool reference used by Spark and by HumanAPI emitters, plugs, and hose connectors; duplicate pools destroy their GameObject on enable."
+    },
+    {
+      "target": "field",
+      "type": "SparkPool",
+      "name": "minItems",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prewarm target in OnEnable, which instantiates minItems - 1 Spark clones from template and enqueues them."
+    },
+    {
+      "target": "field",
+      "type": "SparkPool",
+      "name": "available",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Queue of inactive Spark GameObjects reused by Emit before instantiating new ones from template."
+    },
+    {
+      "target": "method",
+      "type": "SparkPool",
+      "name": null,
+      "method": "Return",
+      "parameterTypes": [
+        "Spark"
+      ],
+      "summary": "Called by Spark.LateUpdate when a spark\u0027s lifetime expires so its GameObject can be re-emitted later."
+    },
+    {
+      "target": "method",
+      "type": "SparkPool",
+      "name": null,
+      "method": "Emit",
+      "parameterTypes": [
+        "int",
+        "Vector3",
+        "float"
+      ],
+      "summary": "Fires count sparks at position, used for SparkEmitter signal bursts and PowerPlug/HoseConnector plug or short-circuit bursts (speedMult 10f for shorts)."
+    }
+  ]
+}

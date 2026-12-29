@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraMenu",
+      "name": "CameraMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Comfort submenu reached from ComfortMenu that binds VR camera height, distance, collision, controller snap mode, and rotation smoothness between Options and VRSettingsData, and links to CameraClippingSettings."
+    },
+    {
+      "target": "field",
+      "type": "CameraMenu",
+      "name": "_settingsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR settings ScriptableObject whose property setters invoke onSettingChanged to apply comfort changes at runtime."
+    },
+    {
+      "target": "field",
+      "type": "CameraMenu",
+      "name": "onFocus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppresses CameraCollisionChanged while OnGotFocus initializes cameraCollisionSelector.SelectIndex, then clears so the first user selection takes effect."
+    },
+    {
+      "target": "method",
+      "type": "CameraMenu",
+      "name": null,
+      "method": "CameraHeightChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Divides the 10x-scaled slider value into Options.cameraHeight and invokes _settingsData.onSettingChanged to refresh the runtime controller setup."
+    },
+    {
+      "target": "method",
+      "type": "CameraMenu",
+      "name": null,
+      "method": "CameraDistanceChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Divides the 10x-scaled slider value into Options.cameraDistance, which sets CameraController3.farRangeAction."
+    },
+    {
+      "target": "method",
+      "type": "CameraMenu",
+      "name": null,
+      "method": "CameraCollisionChanged",
+      "parameterTypes": [],
+      "summary": "Toggles Options.cameraCollisionEnabled between 0 and 1 and mirrors it to _settingsData.ControlsCollisionEnabled, except during the focus-initialization callback."
+    },
+    {
+      "target": "method",
+      "type": "CameraMenu",
+      "name": null,
+      "method": "SmoothnessModeChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Persists the selected index in Options.cameraSmoothness and mirrors it to _settingsData.CameraSmoothness as a CameraRotationSmoothness value."
+    }
+  ]
+}

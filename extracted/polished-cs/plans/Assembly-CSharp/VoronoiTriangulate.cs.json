@@ -1,0 +1,566 @@
+{
+  "renames": [
+    {
+      "type": "VoronoiTriangulate",
+      "method": "To3D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "point2D",
+      "line": 34
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "To2D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "localPoint",
+      "line": 45
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Deform",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "localImpactPoint",
+      "line": 58
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Deform",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "localDeformOffset",
+      "line": 59
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Deform",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "deformAmount",
+      "line": 62
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "colliderSize2D",
+      "line": 104
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "minX",
+      "line": 105
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxX",
+      "line": 106
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "minY",
+      "line": 107
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "maxY",
+      "line": 108
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "z2",
+      "new": "maxThickness",
+      "line": 110
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "siteCount",
+      "line": 112
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "siteX",
+      "line": 114
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "siteY",
+      "line": 115
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "voronoiEdges",
+      "line": 121
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array3",
+      "new": "cellCorners",
+      "line": 122
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "edgeStart",
+      "line": 131
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "edgeEnd",
+      "line": 132
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "bottomLeftDistance",
+      "line": 153
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num7",
+      "new": "bottomLeftSite",
+      "line": 154
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector4",
+      "new": "bottomLeftCorner",
+      "line": 155
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num8",
+      "new": "topLeftDistance",
+      "line": 156
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num9",
+      "new": "topLeftSite",
+      "line": 157
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector5",
+      "new": "topLeftCorner",
+      "line": 158
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num10",
+      "new": "bottomRightDistance",
+      "line": 159
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num11",
+      "new": "bottomRightSite",
+      "line": 160
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector6",
+      "new": "bottomRightCorner",
+      "line": 161
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num12",
+      "new": "topRightDistance",
+      "line": 162
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num13",
+      "new": "topRightSite",
+      "line": 163
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector7",
+      "new": "topRightCorner",
+      "line": 164
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "siteIndex",
+      "line": 165
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector8",
+      "new": "sitePoint",
+      "line": 167
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list2",
+      "new": "outputVertices",
+      "line": 197
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list3",
+      "new": "triangleIndices",
+      "line": 198
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list4",
+      "new": "sideWallQuads",
+      "line": 199
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list5",
+      "new": "unusedCorners",
+      "line": 200
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list6",
+      "new": "orderedCorners",
+      "line": 201
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list7",
+      "new": "cornerAngles",
+      "line": 202
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "m",
+      "new": "cellIndex",
+      "line": 203
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list8",
+      "new": "polygonCorners",
+      "line": 206
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "count2",
+      "new": "cornerCount",
+      "line": 214
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "n",
+      "new": "cornerIndex",
+      "line": 216
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num14",
+      "new": "sortIndex",
+      "line": 221
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector9",
+      "new": "cornerOffset",
+      "line": 223
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num15",
+      "new": "cornerAngle",
+      "line": 224
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num16",
+      "new": "insertIndex",
+      "line": 225
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "count3",
+      "new": "firstVertexIndex",
+      "line": 232
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "previousOnBorder",
+      "line": 233
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num17",
+      "new": "orderedIndex",
+      "line": 234
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector10",
+      "new": "orderedCorner",
+      "line": 236
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num18",
+      "new": "onBorder",
+      "line": 248
+    },
+    {
+      "type": "VoronoiTriangulate",
+      "method": "Generate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num19",
+      "new": "quadIndex",
+      "line": 258
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VoronoiTriangulate",
+      "name": "VoronoiTriangulate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generates a seeded Voronoi crack-layer mesh covering the BoxCollider that ShatterBase.PlayCrack deforms on impacts and ResetState restores from the initial vertex backup."
+    },
+    {
+      "target": "field",
+      "type": "VoronoiTriangulate",
+      "name": "thicknessLocalAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which local axis is the extrusion thickness when converting between 2D Voronoi cells and local 3D coordinates."
+    },
+    {
+      "target": "field",
+      "type": "VoronoiTriangulate",
+      "name": "depth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum local-space displacement applied by Deform at the impact point, attenuated by squared distance."
+    },
+    {
+      "target": "field",
+      "type": "VoronoiTriangulate",
+      "name": "seed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seed passed to UnityEngine.Random.InitState in Generate so the 100-site Voronoi layout is reproducible."
+    },
+    {
+      "target": "field",
+      "type": "VoronoiTriangulate",
+      "name": "vertexBackup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshot of the generated vertices copied to Start that ResetState restores to undo impact deformation."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiTriangulate",
+      "name": null,
+      "method": "To3D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Maps 2D Voronoi coordinates plus a thickness offset into local 3D space, dividing by the transform lossy scale."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiTriangulate",
+      "name": null,
+      "method": "To2D",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Swizzles a local 3D point onto the Voronoi plane and multiplies by the transform lossy scale."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiTriangulate",
+      "name": null,
+      "method": "Deform",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Called by ShatterBase.PlayCrack with the world impact point and normalized impulse to push nearby vertices along the reversed impulse and refresh the MeshFilter."
+    },
+    {
+      "target": "method",
+      "type": "VoronoiTriangulate",
+      "name": null,
+      "method": "Generate",
+      "parameterTypes": [],
+      "summary": "Builds 100 seeded Voronoi sites within the scaled collider bounds, extrudes their clipped cells along the thickness axis, and writes the resulting vertices and triangles."
+    }
+  ]
+}

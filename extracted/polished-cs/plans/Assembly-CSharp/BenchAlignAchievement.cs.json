@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BenchAlignAchievement",
+      "name": "BenchAlignAchievement",
+      "summary": "Detects when a pushed bench reaches its upright alignment pose and awards Achievement.ACH_PUSH_BENCH_ALIGN once through StatsAndAchievements."
+    },
+    {
+      "target": "field",
+      "type": "BenchAlignAchievement",
+      "name": "awarded",
+      "summary": "One-shot latch preventing repeated unlock calls after the alignment pose has been detected."
+    },
+    {
+      "target": "method",
+      "type": "BenchAlignAchievement",
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Checks each frame that forward points within about 14 degrees of +Y and up within about 14 degrees of -Y before unlocking the alignment achievement."
+    }
+  ]
+}

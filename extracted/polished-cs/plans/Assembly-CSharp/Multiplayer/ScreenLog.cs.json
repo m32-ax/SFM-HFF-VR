@@ -1,0 +1,71 @@
+{
+  "renames": [
+    {
+      "type": "ScreenLog",
+      "method": "Log",
+      "parameterTypes": [
+        "int",
+        "int",
+        "string",
+        "object[]"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "formattedMessage",
+      "line": 33
+    },
+    {
+      "type": "ScreenLog",
+      "method": "Log",
+      "parameterTypes": [
+        "int",
+        "int",
+        "string",
+        "object[]"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "entry",
+      "line": 34
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScreenLog",
+      "name": "ScreenLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collects formatted debug messages together with screen coordinates for on-screen display, exposed globally through Multiplayer.Log.screenLog."
+    },
+    {
+      "target": "field",
+      "type": "ScreenLog.LogEntry",
+      "name": "m_x",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Screen-space x coordinate where the log message should be drawn."
+    },
+    {
+      "target": "field",
+      "type": "ScreenLog.LogEntry",
+      "name": "m_y",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Screen-space y coordinate where the log message should be drawn."
+    },
+    {
+      "target": "method",
+      "type": "ScreenLog",
+      "name": null,
+      "method": "Log",
+      "parameterTypes": [
+        "int",
+        "int",
+        "string",
+        "object[]"
+      ],
+      "summary": "Lazily initializes the buffer and entry list, formats the message using the reusable StringBuilder, and appends a positioned LogEntry."
+    }
+  ]
+}

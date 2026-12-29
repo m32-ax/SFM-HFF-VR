@@ -1,0 +1,40 @@
+{
+  "renames": [
+    {
+      "type": "BakeTexturesAtRuntime",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "coroutineTextureBaker",
+      "line": 31
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BakeTexturesAtRuntime",
+      "name": "BakeTexturesAtRuntime",
+      "summary": "Debug MonoBehaviour whose OnGUI buttons time synchronous versus coroutine texture atlas baking on target and then build the combined mesh with the child MB3_MeshBaker."
+    },
+    {
+      "target": "field",
+      "type": "BakeTexturesAtRuntime",
+      "name": "elapsedTime",
+      "summary": "Seconds taken by the synchronous MB3_TextureBaker.CreateAtlases call, shown in OnGUI."
+    },
+    {
+      "target": "field",
+      "type": "BakeTexturesAtRuntime",
+      "name": "result",
+      "summary": "Coroutine bake status checked by OnBuiltAtlasesSuccess before applying the combined mesh."
+    },
+    {
+      "target": "method",
+      "type": "BakeTexturesAtRuntime",
+      "method": "OnBuiltAtlasesSuccess",
+      "parameterTypes": [],
+      "summary": "MB3_TextureBaker.onBuiltAtlasesSuccess callback that rebuilds the combined mesh only when the coroutine atlas bake finished successfully."
+    }
+  ]
+}

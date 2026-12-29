@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalCycler",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "canIncrement",
+      "line": 40
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCycler",
+      "name": "SignalCycler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Advances a single active high output across its NodeOutput sockets on each qualifying rising input signal, and restores the configured starting output on IReset.ResetState."
+    },
+    {
+      "target": "field",
+      "type": "SignalCycler",
+      "name": "startingValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-based index of the output selected on the first trigger; ResetState sets currentOutput one step before it so the next increment lands on this output, while 0 starts before output 1."
+    },
+    {
+      "target": "method",
+      "type": "SignalCycler",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Increments the active output when input.value exceeds 0.5 and either requireSignalResetToIncrement is disabled or the signal has first fallen back to 0.5 or below."
+    }
+  ]
+}

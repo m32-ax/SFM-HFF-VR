@@ -1,0 +1,18 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioMenu",
+      "name": "AudioMenu",
+      "summary": "Audio settings submenu opened by OptionsMenu.AudioClick() that binds its sliders and selectors to the PlayerPrefs-backed Options.audio* properties, whose setters apply changes immediately."
+    },
+    {
+      "target": "method",
+      "type": "AudioMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Synchronizes every slider and selector with the persisted Options.audio* values when the submenu receives focus."
+    }
+  ]
+}

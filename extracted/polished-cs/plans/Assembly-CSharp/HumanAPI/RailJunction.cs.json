@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RailJunction",
+      "name": "RailJunction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that routes rail cars onto forkA or forkB by rewiring the reverse RailEnd link, unless a RailSnap already occupies one of the forks."
+    },
+    {
+      "target": "field",
+      "type": "RailJunction",
+      "name": "select",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Graph input whose value picks forkA below -0.5 or forkB above 0.5; mid-range values leave the current link unchanged."
+    },
+    {
+      "target": "field",
+      "type": "RailJunction",
+      "name": "junctionLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RailSnap on the junction whose currentRail overrides select so the car\u0027s own fork stays connected."
+    },
+    {
+      "target": "field",
+      "type": "RailJunction",
+      "name": "trackA",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Visual track GameObject deactivated when forkA is selected and activated when forkB is selected."
+    },
+    {
+      "target": "method",
+      "type": "RailJunction",
+      "name": null,
+      "method": "SyncFork",
+      "parameterTypes": [],
+      "summary": "Rewires the active fork\u0027s reverse RailEnd connection and, when driven by select, toggles trackA/trackB visibility."
+    },
+    {
+      "target": "method",
+      "type": "RailJunction",
+      "name": null,
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Re-runs SyncFork while a collider sharing junctionLock\u0027s parent stays inside the trigger, keeping the fork locked under a passing car."
+    }
+  ]
+}

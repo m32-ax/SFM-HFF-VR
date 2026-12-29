@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamExplosion",
+      "name": "SteamExplosion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot Node that releases its kinematic Rigidbody with a force when the source signal reaches threshold, emits explodedSignal, and restores the pre-explosion state through IReset."
+    },
+    {
+      "target": "field",
+      "type": "SteamExplosion",
+      "name": "threshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input signal level at which the explosion triggers."
+    },
+    {
+      "target": "field",
+      "type": "SteamExplosion",
+      "name": "force",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Force passed to Rigidbody.AddForce when the attached body is released."
+    },
+    {
+      "target": "field",
+      "type": "SteamExplosion",
+      "name": "exploded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latches the one-shot trigger so sustained high input cannot re-fire until IReset.ResetState clears it."
+    },
+    {
+      "target": "method",
+      "type": "SteamExplosion",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Fires once when input.value reaches threshold, making the Rigidbody non-kinematic, applying force, and setting explodedSignal to 1."
+    }
+  ]
+}

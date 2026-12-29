@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalCheatKeyCode",
+      "method": "AnyCheatsEnabled",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "signalCheats",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalCheatKeyCode",
+      "name": "SignalCheatKeyCode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI graph node that passes its input signal through by default and emits a one-shot cheatValue when cheatKey is pressed."
+    },
+    {
+      "target": "field",
+      "type": "SignalCheatKeyCode",
+      "name": "cheatKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Key that emits cheatValue on keydown while enableCheat is armed, then disarms the node."
+    },
+    {
+      "target": "method",
+      "type": "SignalCheatKeyCode",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "On a cheatKey keydown, pushes cheatValue to the output socket and clears enableCheat so the trigger fires only once."
+    },
+    {
+      "target": "method",
+      "type": "SignalCheatKeyCode",
+      "name": null,
+      "method": "AnyCheatsEnabled",
+      "parameterTypes": [],
+      "summary": "Returns whether any scene SignalCheat node still has enableCheat set; SignalCheatKeyCode nodes are not inspected."
+    }
+  ]
+}

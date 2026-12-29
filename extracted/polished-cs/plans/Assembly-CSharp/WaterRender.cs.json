@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "WaterRender",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "skinnedRenderer",
+      "line": 17
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterRender",
+      "name": "WaterRender",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the water shader material\u0027s _Scale at Start and its _Time2 animation time every LateUpdate."
+    },
+    {
+      "target": "field",
+      "type": "WaterRender",
+      "name": "scale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial value written to the material\u0027s _Scale shader property on Start."
+    }
+  ]
+}

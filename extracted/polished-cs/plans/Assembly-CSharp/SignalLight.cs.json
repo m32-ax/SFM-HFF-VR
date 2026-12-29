@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "SignalLight",
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lightIntensity",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalLight",
+      "name": "SignalLight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a Unity Light\u0027s intensity from a SignalTweenBase signal value, scaled by the peak intensity field."
+    },
+    {
+      "target": "field",
+      "type": "SignalLight",
+      "name": "intensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum light intensity reached when the (possibly inverted) trigger signal value is 1."
+    },
+    {
+      "target": "method",
+      "type": "SignalLight",
+      "name": null,
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Called by SignalTweenBase on enable and each tween frame; lerps from 0 to intensity and assigns the result to the attached Light."
+    }
+  ]
+}

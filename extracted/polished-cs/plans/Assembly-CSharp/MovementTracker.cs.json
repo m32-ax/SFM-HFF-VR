@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MovementTracker",
+      "name": "MovementTracker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that tracks colliders entering startTrigger, emits 1 on output when a tracked collider reaches endTrigger, and emits 0 via floorTrigger when all tracked colliders hit the floor."
+    },
+    {
+      "target": "field",
+      "type": "MovementTracker",
+      "name": "startTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Volume whose OnEnterCollider registers a collider as making an active attempt."
+    },
+    {
+      "target": "field",
+      "type": "MovementTracker",
+      "name": "floorTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Volume whose OnEnterCollider abandons an attempt, emitting 0 on output once no colliders remain tracked."
+    },
+    {
+      "target": "field",
+      "type": "MovementTracker",
+      "name": "endTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Volume whose OnEnterCollider marks a tracked collider\u0027s attempt successful with output value 1."
+    },
+    {
+      "target": "field",
+      "type": "MovementTracker",
+      "name": "playerColliders",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Colliders of attempts currently active between startTrigger and the floor or finish volumes."
+    },
+    {
+      "target": "method",
+      "type": "MovementTracker",
+      "name": null,
+      "method": "StopTracking",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Untracks a collider that reached the floor and emits 0 when the last active attempt is abandoned."
+    },
+    {
+      "target": "method",
+      "type": "MovementTracker",
+      "name": null,
+      "method": "FinishTracking",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Emits 1 only if the collider was registered by startTrigger, then removes it from tracking regardless."
+    }
+  ]
+}

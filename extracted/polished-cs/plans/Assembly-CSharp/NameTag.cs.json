@@ -1,0 +1,155 @@
+{
+  "renames": [
+    {
+      "type": "NameTag",
+      "method": "CalculateStringWidth",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "displayedName",
+      "line": 63
+    },
+    {
+      "type": "NameTag",
+      "method": "CalculateStringWidth",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "totalWidth",
+      "line": 65
+    },
+    {
+      "type": "NameTag",
+      "method": "TruncateName",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "displayedName",
+      "line": 78
+    },
+    {
+      "type": "NameTag",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "halfWidth",
+      "line": 89
+    },
+    {
+      "type": "NameTag",
+      "method": "BuildMesh",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "halfHeight",
+      "line": 90
+    },
+    {
+      "type": "NameTag",
+      "method": "Align",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceToCamera",
+      "line": 169
+    },
+    {
+      "type": "NameTag",
+      "method": "Align",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "tanHalfFov",
+      "line": 170
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NameTag",
+      "name": "NameTag",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Billboard tag showing a remote NetPlayer\u0027s host name that notifies registered NameTagActivatedCallBack listeners (GameCamera) whenever its renderers toggle."
+    },
+    {
+      "target": "field",
+      "type": "NameTag",
+      "name": "kMaxNameChars",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Character limit (16) applied to player.host.name before appending an ellipsis."
+    },
+    {
+      "target": "field",
+      "type": "NameTag",
+      "name": "kPixelToPolyWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor converting the measured text width in font pixels to the background quad\u0027s half-width."
+    },
+    {
+      "target": "field",
+      "type": "NameTag",
+      "name": "kWaitTimeOnForceShow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the tag stays visible after the ViewPlayerNames controller or keyboard binding is pressed."
+    },
+    {
+      "target": "field",
+      "type": "NameTag",
+      "name": "previousRenderState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last visibility state sent to nameTagCallback so registered listeners are notified only on transitions."
+    },
+    {
+      "target": "method",
+      "type": "NameTag",
+      "name": null,
+      "method": "EnableRenderers",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles both tag renderers and broadcasts any state change to nameTagCallback, which GameCamera uses to disable antialiasing while the tag is shown."
+    },
+    {
+      "target": "method",
+      "type": "NameTag",
+      "name": null,
+      "method": "ShouldDisplay",
+      "parameterTypes": [],
+      "summary": "Remote players\u0027 tags are eligible only while no menu is active; local players\u0027 tags are never eligible."
+    },
+    {
+      "target": "method",
+      "type": "NameTag",
+      "name": null,
+      "method": "TruncateName",
+      "parameterTypes": [],
+      "summary": "Assigns player.host.name to textMesh.text, trimming names longer than 16 characters to 16 characters plus \u0027...\u0027."
+    },
+    {
+      "target": "method",
+      "type": "NameTag",
+      "name": null,
+      "method": "Align",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "While forceShow and ShouldDisplay hold, faces the given camera transform and scales the tag by view distance and the maxScale-to-minScale lerp over maxScaleDistance."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "CaveRender",
+      "method": "OnPreCull",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "waterFogBlend",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CaveRender",
+      "name": "CaveRender",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives RenderSettings fog color, density, and mode each pre-cull from level defaults, credits transition, water submersion, and cave phase, and aligns player nametags to the camera."
+    },
+    {
+      "target": "field",
+      "type": "CaveRender",
+      "name": "fogDensityMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global multiplier on defaultFogDensity that MenuCameraEffects.FadeInPauseMenu resets to 1."
+    },
+    {
+      "target": "method",
+      "type": "CaveRender",
+      "name": null,
+      "method": "OnPreCull",
+      "parameterTypes": [],
+      "summary": "Maps sampled water depth to a fog blend (10x depth minus 0.5), scales density by the player\u0027s cave phase, and hands density control to MenuCameraEffects during credits."
+    }
+  ]
+}

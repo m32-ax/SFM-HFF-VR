@@ -1,0 +1,5 @@
+name: sfm-flat-bridge-flat
+root: /mods/mixa3607--FlatBridge/src/FlatBridge.Flat/bin/publish
+operations:
+  - mode: copy
+    path: /

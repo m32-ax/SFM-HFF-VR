@@ -1,0 +1,221 @@
+{
+  "renames": [
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 32
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 32
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "fromRotation",
+      "line": 34
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "toRotation",
+      "line": 35
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 44
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 44
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "CalculateWorstCaseDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 64
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "CalculateWorstCaseDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 64
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 76
+    },
+    {
+      "type": "NetQuaternionEncoder",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "delta2",
+      "new": "quaternionDelta",
+      "line": 84
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetQuaternionEncoder",
+      "name": "NetQuaternionEncoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Encodes Unity rotations as quantized NetQuaternion bitstreams with tiered delta compression for INetBehavior state synchronization."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternionEncoder",
+      "name": "startRot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline rotation used when the previous state stream is null, such as for a newly spawned or despawned object."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternionEncoder",
+      "name": "fullBits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit width for each of the three quantized components of a full NetQuaternion (2 selector bits plus 3 x fullBits)."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternionEncoder",
+      "name": "deltaSmall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower-tier component width used by NetQuaternionDelta when each relative component difference fits in 1 \u003C\u003C (deltaSmall - 1)."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternionEncoder",
+      "name": "deltaLarge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper-tier component width and relative-delta range limit; differences outside [-1 \u003C\u003C (deltaLarge - 1), 1 \u003C\u003C (deltaLarge - 1)) fall back to a full-precision delta."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternionEncoder",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "summary": "Writes a changed flag and, when the quantized rotations differ, a NetQuaternionDelta that is relative only if all component differences fit within deltaLarge."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternionEncoder",
+      "name": null,
+      "method": "CalculateWorstCaseDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "summary": "Always emits a changed flag and a non-relative worst-case NetQuaternionDelta for deterministic maximum bit-size budgeting."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternionEncoder",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "summary": "Reconstructs the next rotation stream from the baseline state, copying it unchanged when delta is null or the changed flag is false."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "OptimisationVolume",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "playerObjects",
+      "line": 49
+    },
+    {
+      "type": "OptimisationVolume",
+      "method": "SetRenderersVisible",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "rendererRoots",
+      "line": 110
+    },
+    {
+      "type": "OptimisationVolume",
+      "method": "SetRenderersVisible",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "lightsToToggle",
+      "line": 130
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OptimisationVolume",
+      "name": "OptimisationVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "BoxCollider zone that hides configured renderers and lights while no local NetPlayer is inside its bounds."
+    },
+    {
+      "target": "field",
+      "type": "OptimisationVolume",
+      "name": "exemptRenderers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached renderers under exemptObjects that stay enabled even while this volume is inactive."
+    },
+    {
+      "target": "method",
+      "type": "OptimisationVolume",
+      "name": null,
+      "method": "SetRenderersVisible",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Applies visible to non-exempt renderers under deactivateRenderers and toggles the GameObjects of deactivateLights via SetActive."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NarrowSpaceTrigger",
+      "name": "NarrowSpaceTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks players inside a cramped ceiling or wall volume and updates CameraController3 narrowSpaceCounter/narrowSpaceLastUpdate to smoothly lower camera height or shorten far-camera range."
+    },
+    {
+      "target": "type",
+      "type": "NarrowSpaceTrigger.NarrowSpaceType",
+      "name": "NarrowSpaceType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dictionary keys into CameraController3.narrowSpaceCounter and narrowSpaceLastUpdate: Ceiling lowers camera height to 0.6, Walls caps far-camera range at 0.5."
+    },
+    {
+      "target": "field",
+      "type": "NarrowSpaceTrigger",
+      "name": "narrowSpaceType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects which CameraController3 narrow-space counter and timestamp this trigger drives; defaults to Ceiling."
+    },
+    {
+      "target": "field",
+      "type": "NarrowSpaceTrigger",
+      "name": "cameraControllers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records each entered player\u0027s camera controller so OnDestroy can zero its counter if the trigger is destroyed while overlapped."
+    },
+    {
+      "target": "field",
+      "type": "NarrowSpaceTrigger",
+      "name": "triggered",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether this trigger currently contributes a count, so OnTriggerExit still decrements it when camera collision is disabled."
+    },
+    {
+      "target": "method",
+      "type": "NarrowSpaceTrigger",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Increments the player\u0027s narrow-space count and stamps Time.unscaledTime when its count leaves zero, starting CameraController3\u0027s 0.5 s camera transition."
+    },
+    {
+      "target": "method",
+      "type": "NarrowSpaceTrigger",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Decrements the player\u0027s narrow-space count and stamps Time.unscaledTime when it reaches zero, starting the camera\u0027s return transition."
+    },
+    {
+      "target": "method",
+      "type": "NarrowSpaceTrigger",
+      "name": null,
+      "method": "OnDestroy",
+      "parameterTypes": [],
+      "summary": "Zeroes the narrow-space count of every recorded camera controller to prevent stuck camera restrictions on level teardown."
+    }
+  ]
+}

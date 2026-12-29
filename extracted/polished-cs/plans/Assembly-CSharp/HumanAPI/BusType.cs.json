@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BusType",
+      "name": "BusType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Audio bus routing selector whose numeric ranges encode effects (1-3), ambience (11-13) by close/medium/far distance tier, and 100 for custom buses."
+    },
+    {
+      "target": "field",
+      "type": "BusType",
+      "name": "Custom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reserved numeric slot (100) for user-defined buses outside the built-in effect and ambience distance tiers."
+    }
+  ]
+}

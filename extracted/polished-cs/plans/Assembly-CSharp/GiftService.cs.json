@@ -1,0 +1,66 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GiftService",
+      "name": "GiftService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Server-side Christmas gift campaign client that polls hff.terahard.org for XmasStatus, caches it in status, broadcasts statusUpdated to GiftProgress and ProgressScriptMaterialChange1, and reports gifts collected by GiftHole."
+    },
+    {
+      "target": "field",
+      "type": "GiftService",
+      "name": "activeCalls",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of in-flight UnityWebRequest coroutines; RefreshStatus uses it to avoid overlapping status polls."
+    },
+    {
+      "target": "field",
+      "type": "GiftService",
+      "name": "status",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last successfully parsed XmasStatus; consumers poll this static field until non-null before subscribing to statusUpdated."
+    },
+    {
+      "target": "method",
+      "type": "GiftService",
+      "name": null,
+      "method": "SetStatus",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Deserializes XmasStatus JSON and publishes it through statusUpdated, silently ignoring malformed responses."
+    },
+    {
+      "target": "method",
+      "type": "GiftService",
+      "name": null,
+      "method": "RefreshStatus",
+      "parameterTypes": [],
+      "summary": "Starts the get-status request only when no other web request is active, deduplicating periodic polls from GiftProgress and ProgressScriptMaterialChange1."
+    },
+    {
+      "target": "method",
+      "type": "GiftService",
+      "name": null,
+      "method": "DeliverGift",
+      "parameterTypes": [
+        "ulong",
+        "uint"
+      ],
+      "summary": "Reports a GiftHole-collected userId and giftId to deliver-gift.php and updates status from the response."
+    },
+    {
+      "target": "method",
+      "type": "GiftService",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [],
+      "summary": "IDependency entry point that triggers the initial status fetch."
+    }
+  ]
+}

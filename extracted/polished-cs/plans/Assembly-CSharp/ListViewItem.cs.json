@@ -1,0 +1,78 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ListViewItem",
+      "name": "ListViewItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base component for entries instantiated by ListView.Bind that forwards pointer, selection, submit, and scroll events to the parent ListView."
+    },
+    {
+      "target": "field",
+      "type": "ListViewItem",
+      "name": "index",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Slot position in the ListView\u0027s instantiated button list, offset past the source list when carousel wrap items are present."
+    },
+    {
+      "target": "field",
+      "type": "ListViewItem",
+      "name": "data",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source list entry passed by ListView.Bind and downcast by derived item classes such as WorkshopMenuItem."
+    },
+    {
+      "target": "field",
+      "type": "ListViewItem",
+      "name": "type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop source category (built-in, editor pick, subscription, or local) classifying the bound item."
+    },
+    {
+      "target": "method",
+      "type": "ListViewItem",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "int",
+        "object"
+      ],
+      "summary": "Called by ListView.Bind with the instantiated slot position and source entry; subclasses override it to populate their UI."
+    },
+    {
+      "target": "method",
+      "type": "ListViewItem",
+      "name": null,
+      "method": "OnPointerEnter",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Triggers parent selection on hover only when MenuSystem reports Mouse input, avoiding duplicate selection from controller focus."
+    },
+    {
+      "target": "method",
+      "type": "ListViewItem",
+      "name": null,
+      "method": "OnSelect",
+      "parameterTypes": [
+        "BaseEventData"
+      ],
+      "summary": "Triggers parent selection for non-mouse input devices; mouse hover is handled by OnPointerEnter instead."
+    },
+    {
+      "target": "method",
+      "type": "ListViewItem",
+      "name": null,
+      "method": "OnDeselect",
+      "parameterTypes": [
+        "BaseEventData"
+      ],
+      "summary": "Guards against teardown ordering by forwarding deselect only when both this item and its parent ListView still exist."
+    }
+  ]
+}

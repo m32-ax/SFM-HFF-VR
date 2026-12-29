@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RailTrack",
+      "name": "RailTrack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Disables m_centralRail when the mine cart loses track contact for longer than m_derailedTime, and restores it via OnCartRespawn."
+    },
+    {
+      "target": "field",
+      "type": "RailTrack",
+      "name": "m_derailedTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grace period in seconds of below-minimum cart contact before the central rail collider is switched off."
+    },
+    {
+      "target": "field",
+      "type": "RailTrack",
+      "name": "m_minimumContacts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum simultaneous collision contacts from children of m_mineCart needed to keep the cart on this rail."
+    },
+    {
+      "target": "field",
+      "type": "RailTrack",
+      "name": "m_centralRail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collider turned off on derailment to let the cart leave the track, and re-enabled by ResetState."
+    },
+    {
+      "target": "field",
+      "type": "RailTrack",
+      "name": "m_hasHadContact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards against derailing before the cart has ever touched this track segment."
+    },
+    {
+      "target": "field",
+      "type": "RailTrack",
+      "name": "m_derailTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds accumulated while cart contact is below m_minimumContacts; cleared as soon as contact is restored."
+    },
+    {
+      "target": "method",
+      "type": "RailTrack",
+      "name": null,
+      "method": "OnCartRespawn",
+      "parameterTypes": [],
+      "summary": "External respawn hook that re-enables the central rail and clears the derail contact state."
+    }
+  ]
+}

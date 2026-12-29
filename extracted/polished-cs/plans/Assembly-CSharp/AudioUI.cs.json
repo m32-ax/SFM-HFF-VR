@@ -1,0 +1,130 @@
+{
+  "renames": [
+    {
+      "type": "AudioUI",
+      "method": "FormatNumber",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "num",
+      "new": "value",
+      "line": 28
+    },
+    {
+      "type": "AudioUI",
+      "method": "DrawHorizontalSlider",
+      "parameterTypes": [
+        "Rect",
+        "float",
+        "float",
+        "float",
+        "float",
+        "AudioSliderType"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isResetClick",
+      "line": 75
+    },
+    {
+      "type": "AudioUI",
+      "method": "DrawHorizontalSlider",
+      "parameterTypes": [
+        "Rect",
+        "float",
+        "float",
+        "float",
+        "float",
+        "AudioSliderType"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "scaledValue",
+      "line": 80
+    },
+    {
+      "type": "AudioUI",
+      "method": "DrawHorizontalSlider",
+      "parameterTypes": [
+        "Rect",
+        "float",
+        "float",
+        "float",
+        "float",
+        "AudioSliderType"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "resultValue",
+      "line": 108
+    },
+    {
+      "type": "AudioUI",
+      "method": "DrawHorizontalSlider",
+      "parameterTypes": [
+        "Rect",
+        "float",
+        "float",
+        "float",
+        "float",
+        "AudioSliderType"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "displayValue",
+      "line": 112
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioUI",
+      "name": "AudioUI",
+      "summary": "IMGUI helpers shared by the HumanAPI audio debug overlays for colored rects, scaled sliders, and numeric labels."
+    },
+    {
+      "target": "method",
+      "type": "AudioUI",
+      "method": "FormatNumber",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "summary": "Formats values to one decimal place, returning \"-Inf\" for infinite dB or ratio readings."
+    },
+    {
+      "target": "method",
+      "type": "AudioUI",
+      "method": "DBtoFader",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Maps -48..0 dB linearly onto the upper half of the fader and steeper negative dB exponentially onto the lower half."
+    },
+    {
+      "target": "method",
+      "type": "AudioUI",
+      "method": "FaderToDB",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Inverse of DBtoFader converting a 0..1 fader position back into decibels."
+    },
+    {
+      "target": "method",
+      "type": "AudioUI",
+      "method": "DrawHorizontalSlider",
+      "parameterTypes": [
+        "Rect",
+        "float",
+        "float",
+        "float",
+        "float",
+        "AudioSliderType"
+      ],
+      "summary": "Draws a slider whose range and label use AudioSliderType scaling, returning the value in the original domain; right-clicking resets it to def."
+    }
+  ]
+}

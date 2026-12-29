@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DLCSystem",
+      "name": "DLCSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No-DLC implementation of DLC instantiated by WorkshopRepository: treats all bundles as built-in and active, reports no DLC support, and loads no DLC files."
+    }
+  ]
+}

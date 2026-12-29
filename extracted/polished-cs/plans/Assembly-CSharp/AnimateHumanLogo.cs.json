@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AnimateHumanLogo",
+      "name": "AnimateHumanLogo",
+      "summary": "Slides a human logo into view by animating its local Z position from -1500 to 0 when DropAnimation is run as a coroutine."
+    },
+    {
+      "target": "field",
+      "type": "AnimateHumanLogo",
+      "name": "animationTime",
+      "summary": "Duration in seconds over which DropAnimation interpolates the logo's local Z position from -1500 to 0."
+    },
+    {
+      "target": "method",
+      "type": "AnimateHumanLogo",
+      "method": "DropAnimation",
+      "parameterTypes": [],
+      "summary": "Coroutine that lerps transform.localPosition.z from -1500 to 0 across animationTime, then pins the final Z value."
+    }
+  ]
+}

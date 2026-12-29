@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "CameraCtrl",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "rotationReferenceDist",
+      "line": 49
+    },
+    {
+      "type": "CameraCtrl",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "orbitDegreesPerAxis",
+      "line": 54
+    },
+    {
+      "type": "CameraCtrl",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "worldUnitsPerPixel",
+      "line": 68
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraCtrl",
+      "name": "CameraCtrl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Orbits a planet-view camera with scroll-wheel zoom, mapping Fire1 to camera rotation, Fire2 to light rotation, and Fire3 to off-center panning."
+    },
+    {
+      "target": "field",
+      "type": "CameraCtrl",
+      "name": "targetOffCenter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Desired pan offset in screen pixels, converted through the camera frustum into the world-space offCenter vector."
+    },
+    {
+      "target": "field",
+      "type": "CameraCtrl",
+      "name": "offCenter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space camera translation along the camera\u0027s right and up axes, derived from targetOffCenter."
+    }
+  ]
+}

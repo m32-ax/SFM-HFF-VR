@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CUI_ShowParentCoordinates",
+      "name": "CUI_ShowParentCoordinates",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On Start, writes the parent RectTransform\u0027s anchoredPosition into the attached UI Text for coordinate debugging."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "eSessionStatus",
+      "name": "eSessionStatus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Session lifecycle states held by GameEventManager.SessionStatus, which notifies platform backends through OnSetSessionStatus on changes outside the Unity editor."
+    }
+  ]
+}

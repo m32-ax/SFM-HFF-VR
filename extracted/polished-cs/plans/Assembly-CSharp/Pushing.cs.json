@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "Pushing",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "directionalForce",
+      "line": 40
+    },
+    {
+      "type": "Pushing",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "negativeSpeedFalloff",
+      "line": 67
+    },
+    {
+      "type": "Pushing",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "positiveSpeedFalloff",
+      "line": 72
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Pushing",
+      "name": "Pushing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Detects opposing collision impulses along direction and applies clamped compensating forces at the recorded contact points of two rigidbodies."
+    },
+    {
+      "target": "field",
+      "type": "Pushing",
+      "name": "multiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the recorded collision force before it is clamped to maxForce in FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "Pushing",
+      "name": "tresholdLow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum opposing negative and positive force magnitudes required before FixedUpdate applies balancing forces."
+    },
+    {
+      "target": "field",
+      "type": "Pushing",
+      "name": "maxForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on the magnitude of force applied to either rigidbody."
+    },
+    {
+      "target": "method",
+      "type": "Pushing",
+      "name": null,
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Records the strongest negative and positive directional forces from layer-0 contacts, weighting impulse alignment with direction over 0.4\u20130.7."
+    },
+    {
+      "target": "method",
+      "type": "Pushing",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Applies balancing forces at the recorded contact points when both opposing forces exceed tresholdLow, scaled down as body speed approaches 2, then clears the force accumulators."
+    }
+  ]
+}

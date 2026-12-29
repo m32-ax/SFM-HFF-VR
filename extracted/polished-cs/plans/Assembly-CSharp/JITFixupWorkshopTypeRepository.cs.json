@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JITFixupWorkshopTypeRepository",
+      "name": "JITFixupWorkshopTypeRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds metadata lookup tables for workshop levels, ragdoll models, and ragdoll presets keyed by WorkshopItemSource, used to force JIT type resolution of those collections."
+    },
+    {
+      "target": "field",
+      "type": "JITFixupWorkshopTypeRepository",
+      "name": "j",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "WorkshopLevelMetadata entries grouped by WorkshopItemSource (BuiltIn, EditorPick, Subscription, LocalWorkshop, and lobbies)."
+    },
+    {
+      "target": "field",
+      "type": "JITFixupWorkshopTypeRepository",
+      "name": "k",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RagdollModelMetadata entries grouped by WorkshopItemSource."
+    },
+    {
+      "target": "field",
+      "type": "JITFixupWorkshopTypeRepository",
+      "name": "l",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RagdollPresetMetadata entries grouped by WorkshopItemSource."
+    },
+    {
+      "target": "method",
+      "type": "JITFixupWorkshopTypeRepository",
+      "name": null,
+      "method": "VoodooDoNotCall",
+      "parameterTypes": [],
+      "summary": "Factory that constructs the repository so its workshop metadata dictionary types are materialized during JIT fixup rather than at normal gameplay call sites."
+    }
+  ]
+}

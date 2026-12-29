@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "LinearJoint",
+      "method": "CreateMainJoint",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "primaryAxis",
+      "line": 33
+    },
+    {
+      "type": "LinearJoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "positionSpring",
+      "line": 73
+    },
+    {
+      "type": "LinearJoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "positionDamper",
+      "line": 74
+    },
+    {
+      "type": "LinearJoint",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "targetPosition",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LinearJoint",
+      "name": "LinearJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "JointImplementation that constrains a body to a single configurable translation axis and drives it toward JointBase.target with a spring or tension-derived JointDrive."
+    },
+    {
+      "target": "field",
+      "type": "LinearJoint",
+      "name": "connectedCenter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference position of the joint center in anchorTransform space (or world space when no anchorTransform exists), used by GetValue and SetValue."
+    },
+    {
+      "target": "method",
+      "type": "LinearJoint",
+      "name": null,
+      "method": "CreateMainJoint",
+      "parameterTypes": [],
+      "summary": "For non-kinematic bodies, creates a ConfigurableJoint whose free/limited x axis aligns with axis.forward in body space and centers limits at (maxValue \u002B minValue) / 2."
+    },
+    {
+      "target": "method",
+      "type": "LinearJoint",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Applies spring or tension-derived drive stiffness/damping along x and wakes the rigidbody whenever the drive parameters or target position change."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Flame",
+      "name": "Flame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node representing a heat source whose binary output is summed by Flammable, Boiler, and HumanAPI.HeatToSignal."
+    },
+    {
+      "target": "field",
+      "type": "Flame",
+      "name": "isHot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starts at 1 so a newly created flame is lit until Extinguish is called; 0 means extinguished."
+    }
+  ]
+}

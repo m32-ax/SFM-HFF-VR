@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetStats",
+      "name": "NetStats",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the network statistics overlay (send/receive/latency NetGraphs and labels), hidden at startup and toggled through the Shell \u0022netstats\u0022 command."
+    },
+    {
+      "target": "method",
+      "type": "NetStats",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Registers the \u0022netstats\u0022 console command with Shell and initially hides the parent overlay GameObject."
+    },
+    {
+      "target": "method",
+      "type": "NetStats",
+      "name": null,
+      "method": "OnNetStats",
+      "parameterTypes": [],
+      "summary": "Toggles the parent overlay GameObject and prints the resulting \u0022netstats on\u0022 or \u0022netstats off\u0022 state to the Shell console."
+    }
+  ]
+}

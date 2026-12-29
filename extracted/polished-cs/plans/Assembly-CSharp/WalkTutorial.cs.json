@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WalkTutorial",
+      "name": "WalkTutorial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TutorialBlock that treats any human in HumanState.Walk as meaningful player activity, so TutorialBlock.Update advances meaningfulTimer toward OnSucceed rather than nonsenseTimer toward OnFail."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AdvancedVideoMenu",
+      "name": "AdvancedVideoMenu",
+      "summary": "Advanced graphics options screen opened by VideoMenu.AdvancedClick that stages preset and quality-control edits until ApplyClick commits them via Options.ApplyAdvancedVideo, or routes through ConfirmDiscardVideoMenu on back."
+    },
+    {
+      "target": "field",
+      "type": "AdvancedVideoMenu",
+      "name": "allButtons",
+      "summary": "Layout elements (paired with their initial preferred heights in allButtonHeights) cached on first focus from the children preceding the trailing controls of applyButton's parent."
+    },
+    {
+      "target": "field",
+      "type": "AdvancedVideoMenu",
+      "name": "hasUnappliedChanges",
+      "summary": "Static pending-edit flag read by ConfirmDiscardVideoMenu.ConfirmClick to clear staged state when discarding navigation back to Options or AdvancedVideo."
+    },
+    {
+      "target": "method",
+      "type": "AdvancedVideoMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Caches layout elements once, then hides the apply button and restores every control from Options.advancedVideo* while no unapplied changes are pending, hiding the non-preset selectors."
+    },
+    {
+      "target": "method",
+      "type": "AdvancedVideoMenu",
+      "method": "PresetChanged",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Index 0 represents custom settings; any other index populates all controls from OptionsVideoPreset.Create(value) and reveals the apply button."
+    },
+    {
+      "target": "method",
+      "type": "AdvancedVideoMenu",
+      "method": "ApplyClick",
+      "parameterTypes": [],
+      "summary": "Commits staged slider and selector values to the Options.advancedVideo* PlayerPrefs properties and calls Options.ApplyAdvancedVideo to update QualitySettings, CloudSystem, and MenuCameraEffects."
+    },
+    {
+      "target": "method",
+      "type": "AdvancedVideoMenu",
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Shows ConfirmDiscardVideoMenu with confirmTarget Options and backTarget AdvancedVideo when edits are pending; otherwise transitions back to OptionsMenu."
+    },
+    {
+      "target": "method",
+      "type": "AdvancedVideoMenu",
+      "method": "ShowApply",
+      "parameterTypes": [],
+      "summary": "Flags pending edits, reveals applyButton, and invalidates the parent AutoNavigation so the newly shown button participates in focus navigation."
+    }
+  ]
+}

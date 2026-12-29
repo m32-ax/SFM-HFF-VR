@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "SignalScriptTriggerSound1",
+      "method": "BroadcastImpact",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "encodedImpactDb",
+      "line": 59
+    },
+    {
+      "type": "SignalScriptTriggerSound1",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "impactVolume",
+      "line": 86
+    },
+    {
+      "type": "SignalScriptTriggerSound1",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isAcceptedCollider",
+      "line": 105
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalScriptTriggerSound1",
+      "name": "SignalScriptTriggerSound1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger-volume sound player that maps collider speed or angular speed to volume and replicates impacts through a NetIdentity event."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptTriggerSound1",
+      "name": "evtImpact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event ID registered in Start for broadcasting impact volumes to remote clients."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptTriggerSound1",
+      "name": null,
+      "method": "BroadcastImpact",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Shifts impact decibels by \u002B32 dB to fit 6-bit NetFloat quantization over a 64-unit range, skipping sounds quieter than -64 dB."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptTriggerSound1",
+      "name": null,
+      "method": "OnImpact",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Decodes a replicated impact from NetStream by undoing the \u002B32 dB bias and converts it back to a volume before playing."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptTriggerSound1",
+      "name": null,
+      "method": "PlayImpact",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Sets the AudioSource volume to the impact value and plays it only when minDelay has elapsed since lastSoundTime."
+    }
+  ]
+}

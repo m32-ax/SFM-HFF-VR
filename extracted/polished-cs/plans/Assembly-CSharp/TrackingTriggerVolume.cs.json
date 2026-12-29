@@ -1,0 +1,159 @@
+{
+  "renames": [
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isValidCollider",
+      "line": 98
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "human",
+      "line": 107
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "additionalColliderObjects",
+      "line": 124
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "SetEnterObjectState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "objectsToActivate",
+      "line": 150
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "SetExitObjectState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "objectsToDeactivate",
+      "line": 171
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 203
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 203
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 208
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 208
+    },
+    {
+      "type": "TrackingTriggerVolume",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 213
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TrackingTriggerVolume",
+      "name": "TrackingTriggerVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that turns overlapping Human colliders into a NodeOutput value, toggles assigned GameObjects on enter/exit, and replicates its active flag via INetBehavior."
+    },
+    {
+      "target": "method",
+      "type": "TrackingTriggerVolume",
+      "name": null,
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider",
+        "bool"
+      ],
+      "summary": "Matches the collider against Human bodies or the colliderToCheckFor/additionalColliders filters and reports whether it is the local player."
+    },
+    {
+      "target": "method",
+      "type": "TrackingTriggerVolume",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "On checkpoint reset, restores the outside output value and clears the tracked collider count."
+    }
+  ]
+}

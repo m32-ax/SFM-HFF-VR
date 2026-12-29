@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "LerpEmission",
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "targetMaterial",
+      "line": 42
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpEmission",
+      "name": "LerpEmission",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Driven by LerpBase\u0027s input value, lerps a MeshRenderer\u0027s emission color between from and to and refreshes its DynamicGI emissive contribution."
+    },
+    {
+      "target": "field",
+      "type": "LerpEmission",
+      "name": "elementNumber",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index into MeshRenderer.materials selected when useMaterialElementNumber is true, rather than modifying the shared primary material."
+    },
+    {
+      "target": "method",
+      "type": "LerpEmission",
+      "name": null,
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Uses unclamped Color.LerpUnclamped so input values outside 0..1 produce HDR emission, then enables the _EMISSION keyword and calls DynamicGI.SetEmissive."
+    }
+  ]
+}

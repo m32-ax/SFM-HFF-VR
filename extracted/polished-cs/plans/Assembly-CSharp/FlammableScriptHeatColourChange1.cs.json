@@ -1,0 +1,142 @@
+{
+  "renames": [
+    {
+      "type": "FlammableScriptHeatColourChange1",
+      "method": "UpdateInternal",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "emissionIntensity",
+      "line": 94
+    },
+    {
+      "type": "FlammableScriptHeatColourChange1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 128
+    },
+    {
+      "type": "FlammableScriptHeatColourChange1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 128
+    },
+    {
+      "type": "FlammableScriptHeatColourChange1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 140
+    },
+    {
+      "type": "FlammableScriptHeatColourChange1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 140
+    },
+    {
+      "type": "FlammableScriptHeatColourChange1",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 146
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FlammableScriptHeatColourChange1",
+      "name": "FlammableScriptHeatColourChange1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Animates a coal material\u0027s emissive colour and forwards heat to the attached Flammable, with ignition state replicated as a single NetBoolEncoder bit."
+    },
+    {
+      "target": "field",
+      "type": "FlammableScriptHeatColourChange1",
+      "name": "heat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current normalized heat level driven toward targetHeat by the global ProcessUpdates coroutine and published to Flammable.heat."
+    },
+    {
+      "target": "field",
+      "type": "FlammableScriptHeatColourChange1",
+      "name": "glowFrequency",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Randomized 8-25 second period chosen in Awake for the sinusoidal emission-intensity flicker."
+    },
+    {
+      "target": "field",
+      "type": "FlammableScriptHeatColourChange1",
+      "name": "colorFrequency",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Randomized 5-10 second period chosen in Awake for the sinusoidal cold-to-hot colour oscillation."
+    },
+    {
+      "target": "method",
+      "type": "FlammableScriptHeatColourChange1",
+      "name": null,
+      "method": "UpdateInternal",
+      "parameterTypes": [],
+      "summary": "Moves heat toward targetHeat using heatUpTime or coolDownTime and updates _EmissionColor, material.color, and Flammable.heat."
+    },
+    {
+      "target": "method",
+      "type": "FlammableScriptHeatColourChange1",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Replicates only the ignited bit (targetHeat \u003E 0), not the continuous heat ramp."
+    },
+    {
+      "target": "method",
+      "type": "FlammableScriptHeatColourChange1",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Ignores mix and snaps targetHeat to 0.9 or 0 from the latest state\u0027s ignited bit."
+    }
+  ]
+}

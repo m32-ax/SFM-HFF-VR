@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MetalGrate",
+      "name": "MetalGrate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hinged Rigidbody grate opened by MetalGratesController.OpenGrates when all rock quotas are met and restored by ResetGrate on checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "MetalGrate",
+      "name": "impulsePosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space point where OpenGrate applies the upward opening impulse."
+    },
+    {
+      "target": "field",
+      "type": "MetalGrate",
+      "name": "openingForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upward impulse magnitude applied at impulsePosition to pry the grate open."
+    },
+    {
+      "target": "field",
+      "type": "MetalGrate",
+      "name": "massAfterOpening",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reduced Rigidbody mass in the open state so rocks can continue pushing the grate."
+    },
+    {
+      "target": "field",
+      "type": "MetalGrate",
+      "name": "limitAfterOpening",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum hinge angle limit in the open state; the joint\u0027s maximum and bounce settings are kept."
+    },
+    {
+      "target": "field",
+      "type": "MetalGrate",
+      "name": "massWhenClosed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody mass restored on checkpoint reset so the grate resists rocks until the controller opens it."
+    },
+    {
+      "target": "field",
+      "type": "MetalGrate",
+      "name": "limitWhenClosed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum hinge angle limit restored on checkpoint reset while retaining the existing maximum and bounce settings."
+    },
+    {
+      "target": "method",
+      "type": "MetalGrate",
+      "name": null,
+      "method": "OpenGrate",
+      "parameterTypes": [],
+      "summary": "Applies an upward impulse at impulsePosition, then lowers mass and sets the open-state minimum hinge limit."
+    },
+    {
+      "target": "method",
+      "type": "MetalGrate",
+      "name": null,
+      "method": "ResetGrate",
+      "parameterTypes": [],
+      "summary": "Restores the closed-state mass and minimum hinge limit for checkpoint resets."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "BridgeChain",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "heightRange",
+      "line": 40
+    },
+    {
+      "type": "BridgeChain",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "remainingHeight",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BridgeChain",
+      "name": "BridgeChain",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instantiates a chain of prefab links anchored at origin and facing target, activating a height-dependent number of links between lowerHeight and topHeight."
+    },
+    {
+      "target": "field",
+      "type": "BridgeChain",
+      "name": "minCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum number of chain links kept active regardless of the current height."
+    },
+    {
+      "target": "method",
+      "type": "BridgeChain",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Scales the active link count with the remaining height to topHeight, capped at length, and toggles each instantiated link accordingly."
+    }
+  ]
+}

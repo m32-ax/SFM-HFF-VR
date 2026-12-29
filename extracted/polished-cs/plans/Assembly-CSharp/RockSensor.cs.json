@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "RockSensor",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "fillRatio",
+      "line": 45
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RockSensor",
+      "name": "RockSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger sensor that counts rocks of a configured Rock.RockType toward the MetalGratesController quota, drives the gauge node graph and hinge limit, and stops CartController when that type\u0027s quota is full."
+    },
+    {
+      "target": "field",
+      "type": "RockSensor",
+      "name": "rockTypeIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero-based index of rockType derived from the first letter of its enum name, used to index MetalGratesController.rockCounter and rockTypeMax."
+    },
+    {
+      "target": "field",
+      "type": "RockSensor",
+      "name": "hingeRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Span between the hinge joint\u0027s maximum and minimum limits, used to scale the upper limit by the quota fill ratio."
+    },
+    {
+      "target": "method",
+      "type": "RockSensor",
+      "name": null,
+      "method": "CalcHingeLimitFromPower",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Maps the 0-1 quota fill ratio to a hinge limit whose maximum is hingeRange times powerPerc above the joint\u0027s minimum limit."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "GameSaveSampleLogic",
+      "method": "OnGameSaveLoaded",
+      "parameterTypes": [
+        "object",
+        "byte[]"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "deserializedSaveData",
+      "line": 50
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameSaveSampleLogic",
+      "name": "GameSaveSampleLogic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sample MonoBehaviour that binary-serializes PlayerSaveData to gamesave.bin and XboxSdk.Helpers, then restores it from the OnGameSaveLoaded event."
+    },
+    {
+      "target": "method",
+      "type": "GameSaveSampleLogic",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Subscribes OnGameSaveLoaded to XboxSdk.Helpers before calling LoadSaveData so the dispatched byte payload is deserialized into playerSaveData."
+    }
+  ]
+}

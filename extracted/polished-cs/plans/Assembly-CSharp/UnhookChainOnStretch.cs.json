@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "UnhookChainOnStretch",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "chainOffset",
+      "line": 11
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UnhookChainOnStretch",
+      "name": "UnhookChainOnStretch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps this transform tethered to chainRoot by stepping it 0.2 units toward chainRoot whenever their separation exceeds maxLength."
+    },
+    {
+      "target": "field",
+      "type": "UnhookChainOnStretch",
+      "name": "maxLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum permitted distance from chainRoot, compared in squared form to avoid a square root each frame."
+    }
+  ]
+}

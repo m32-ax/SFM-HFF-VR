@@ -1,0 +1,28 @@
+{
+  "renames": [
+    {
+      "type": "ApplyLabAchievements",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "unlockers",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ApplyLabAchievements",
+      "name": "ApplyLabAchievements",
+      "summary": "Assigns the appropriate Achievement enum value to each configured HumanAPI.UnlockAchievement node in the Lab level based on its GameObject name."
+    },
+    {
+      "target": "method",
+      "type": "ApplyLabAchievements",
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Maps Lab trigger node names such as LavaEnd, LevelPassTrigger, and StageCompleteSystem_C3 to their ACH_LAB_* achievement values before those nodes process input."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "BounceLightSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "overlappingColliders",
+      "line": 76
+    },
+    {
+      "type": "BounceLightSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "lightInRadius",
+      "line": 87
+    },
+    {
+      "type": "BounceLightSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceToSource",
+      "line": 105
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BounceLightSource",
+      "name": "BounceLightSource",
+      "summary": "Singleton light source that picks the nearest line-of-sight LightPoint each frame and publishes it through closestToSource and closestLightDistance to seed bounce brightness propagation."
+    },
+    {
+      "target": "field",
+      "type": "BounceLightSource",
+      "name": "closestToSource",
+      "summary": "Nearest unobstructed LightPoint consumed by LightPoint.SetTargetBrightness to compute distance-to-source and neighbour brightness."
+    },
+    {
+      "target": "field",
+      "type": "BounceLightSource",
+      "name": "maxIntensityChangeThisFrame",
+      "summary": "Per-frame brightness step (intensityChangeSpeed * Time.deltaTime) read by LightPoint.SetBrightness when moving toward target intensity."
+    },
+    {
+      "target": "field",
+      "type": "BounceLightSource",
+      "name": "rayMask",
+      "summary": "Layer mask used by both the overlap sphere gather and the line-of-sight raycasts that filter lightsInRadius down to reachableLights."
+    },
+    {
+      "target": "method",
+      "type": "BounceLightSource",
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Rebuilds lightsInRadius from physics overlaps on clients, raycasts each candidate to collect reachableLights, and selects the closest one before calling SetTargetBrightness."
+    }
+  ]
+}

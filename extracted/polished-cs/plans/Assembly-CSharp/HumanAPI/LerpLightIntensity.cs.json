@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpLightIntensity",
+      "name": "LerpLightIntensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the sibling Light component\u0027s intensity from LerpBase\u0027s input.value, interpolating between from and to on Process and ResetState."
+    },
+    {
+      "target": "field",
+      "type": "LerpLightIntensity",
+      "name": "from",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Light intensity when LerpBase input.value is 0."
+    },
+    {
+      "target": "field",
+      "type": "LerpLightIntensity",
+      "name": "to",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Light intensity when LerpBase input.value is 1, defaulting to full intensity (1f)."
+    }
+  ]
+}

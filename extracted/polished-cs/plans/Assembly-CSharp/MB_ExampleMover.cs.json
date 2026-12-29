@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_ExampleMover",
+      "name": "MB_ExampleMover",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo MonoBehaviour that sets transform.position to (5, 5, 5) with the component selected by axis scaled by Mathf.Sin(Time.time)."
+    },
+    {
+      "target": "field",
+      "type": "MB_ExampleMover",
+      "name": "axis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vector3 index (0 = x, 1 = y, 2 = z) of the single coordinate modulated by the sine wave in Update."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "SafetyFirstAchievement",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "activeHooks",
+      "line": 35
+    },
+    {
+      "type": "SafetyFirstAchievement",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "otherHookIndex",
+      "line": 38
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SafetyFirstAchievement",
+      "name": "SafetyFirstAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI logic node that signals when one player carries two active zipline hooks at once, provided at least two hooks are being used correctly."
+    },
+    {
+      "target": "field",
+      "type": "SafetyFirstAchievement",
+      "name": "hooksBeingUsedCorrectly",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gate input whose value must reach at least 2 before Process evaluates hook carriers."
+    },
+    {
+      "target": "field",
+      "type": "SafetyFirstAchievement",
+      "name": "inputs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-zipline activation inputs named \u0027Zipline i\u0027, matched by index to ziplineHooks."
+    },
+    {
+      "target": "field",
+      "type": "SafetyFirstAchievement",
+      "name": "ziplineHooks",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Carryable zipline hooks paired by index with the activation values in inputs."
+    },
+    {
+      "target": "method",
+      "type": "SafetyFirstAchievement",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Sets output to 1 if two hooks with a non-zero zipline input share the same GrabManager carrier, otherwise sets it to 0."
+    }
+  ]
+}

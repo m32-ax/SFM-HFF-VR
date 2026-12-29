@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "VRGroundGrid",
+      "method": "GridFade",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "targetAlpha",
+      "line": 96
+    },
+    {
+      "type": "VRGroundGrid",
+      "method": "GridFade",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "t",
+      "new": "fadeStep",
+      "line": 101
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRGroundGrid",
+      "name": "VRGroundGrid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VR floor grid parented to the XROrigin that follows the camera floor offset and fades according to VRSettingsData grid settings and the human\u0027s state."
+    },
+    {
+      "target": "field",
+      "type": "VRGroundGrid",
+      "name": "_shaderAlpha",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smoothed value written to the material\u0027s _Fade property; the renderer is turned off once it falls to 0.01f or below."
+    },
+    {
+      "target": "method",
+      "type": "VRGroundGrid",
+      "name": null,
+      "method": "SetGridSize",
+      "parameterTypes": [
+        "GridSize"
+      ],
+      "summary": "Maps GridSize to the _GraduationScale shader value and grid local scale, disabling the renderer for GridSize.None."
+    },
+    {
+      "target": "method",
+      "type": "VRGroundGrid",
+      "name": null,
+      "method": "GridFade",
+      "parameterTypes": [],
+      "summary": "Lerps _shaderAlpha toward the configured visible alpha using a ten times faster fade step while a menu is active, and hides the grid when Falling activation is selected outside falling/spawning states."
+    }
+  ]
+}

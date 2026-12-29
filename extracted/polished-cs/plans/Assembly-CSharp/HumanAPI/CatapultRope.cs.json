@@ -1,0 +1,269 @@
+{
+  "renames": [
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedWindAngle",
+      "line": 85
+    },
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "targetXY",
+      "line": 99
+    },
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "tangentAngle",
+      "line": 100
+    },
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "exitWindXY",
+      "line": 101
+    },
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "exitTurnFraction",
+      "line": 102
+    },
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "fullWindTurns",
+      "line": 103
+    },
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "totalWindTurns",
+      "line": 104
+    },
+    {
+      "type": "CatapultRope",
+      "method": "ReadData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "woundRopeLength",
+      "line": 110
+    },
+    {
+      "type": "CatapultRope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "helixAngle",
+      "line": 126
+    },
+    {
+      "type": "CatapultRope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "sinAngle",
+      "line": 127
+    },
+    {
+      "type": "CatapultRope",
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "straightFraction",
+      "line": 135
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "exitWindWorldPos",
+      "line": 149
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "straightWorldDir",
+      "line": 150
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "pullAlignment",
+      "line": 151
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "pullDistanceAlongRope",
+      "line": 152
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "wheelCircumference",
+      "line": 155
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "wheelRotationDegrees",
+      "line": 156
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "exitWindWorldPos",
+      "line": 166
+    },
+    {
+      "type": "CatapultRope",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector4",
+      "new": "targetWorldPos",
+      "line": 167
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CatapultRope",
+      "name": "CatapultRope",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RopeRender specialization that meshes a catapult rope as a helical wind around the drum plus a straight run to target, driven by catapultWindCount and able to turn the wheel or pull attachedBody."
+    },
+    {
+      "target": "field",
+      "type": "CatapultRope",
+      "name": "windThickness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Axial advance of the helical wind per full turn along local z."
+    },
+    {
+      "target": "field",
+      "type": "CatapultRope",
+      "name": "windRadius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Radius of the helix around the drum, equal to windCoreRadius plus the rope radius."
+    },
+    {
+      "target": "field",
+      "type": "CatapultRope",
+      "name": "straightT",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized rope parameter at which the helical wind ends and the straight segment toward target begins."
+    },
+    {
+      "target": "field",
+      "type": "CatapultRope",
+      "name": "catapultWindCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wind count in turns written each LateUpdate by Catapult, CatapultNew, or MechScriptCatapult1 from ratchet or windlass rotation."
+    },
+    {
+      "target": "field",
+      "type": "CatapultRope",
+      "name": "lengthChange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous minus current wound rope length; negative values pull attachedBody toward the drum in LateUpdate."
+    },
+    {
+      "target": "method",
+      "type": "CatapultRope",
+      "name": null,
+      "method": "ReadData",
+      "parameterTypes": [],
+      "summary": "Rebuilds the helix and straight-exit geometry from catapultWindCount and target.position, adjusting totalLen when autoWind is set."
+    },
+    {
+      "target": "method",
+      "type": "CatapultRope",
+      "name": null,
+      "method": "GetPoint",
+      "parameterTypes": [
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Samples the rope at normalized parameter dist, returning helix frame values before straightT and straight-run frame values after it."
+    },
+    {
+      "target": "method",
+      "type": "CatapultRope",
+      "name": null,
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "summary": "Updates wheel rotation from attachedBody movement along the rope and moves attachedBody when the wound rope shortens."
+    }
+  ]
+}

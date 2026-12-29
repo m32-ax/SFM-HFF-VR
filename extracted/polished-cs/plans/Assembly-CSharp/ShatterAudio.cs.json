@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "ShatterAudio",
+      "method": "Shatter",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "shatterVolume",
+      "line": 44
+    },
+    {
+      "type": "ShatterAudio",
+      "method": "Crack",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "crackVolume",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShatterAudio",
+      "name": "ShatterAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays shatter and crack sounds for ShatterBase impacts, scaling Sound2 one-shot volume by impact magnitude and pulsing a SignalScriptNode1 output on cracks."
+    },
+    {
+      "target": "field",
+      "type": "ShatterAudio",
+      "name": "compressTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized impact threshold (impact divided by unityImpact) above which playback volume is compressed."
+    },
+    {
+      "target": "field",
+      "type": "ShatterAudio",
+      "name": "limitTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum volume floor applied to the compressed shatter one-shot volume."
+    },
+    {
+      "target": "field",
+      "type": "ShatterAudio",
+      "name": "compressRatio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor that attenuates shatter/crack volume above compressTreshold."
+    },
+    {
+      "target": "method",
+      "type": "ShatterAudio",
+      "name": null,
+      "method": "Shatter",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "summary": "Invoked by ShatterBase.Shatter with the impact magnitude and contact point to play the shatter Sound2 at compressed, floored volume and the legacy AudioSource."
+    },
+    {
+      "target": "method",
+      "type": "ShatterAudio",
+      "name": null,
+      "method": "Crack",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "summary": "Invoked by ShatterBase.PlayCrack to play the crack Sound2 at compressed volume and, when audioCrack is assigned, set the linked SignalScriptNode1 output to 1."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SetRigidRotation",
+      "name": "SetRigidRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Waits one frame after Start, then applies euler as a world rotation to the attached Rigidbody via MoveRotation."
+    },
+    {
+      "target": "field",
+      "type": "SetRigidRotation",
+      "name": "euler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Euler angles in degrees converted to a quaternion for the Rigidbody\u0027s initial rotation."
+    }
+  ]
+}

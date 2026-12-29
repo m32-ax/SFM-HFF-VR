@@ -1,0 +1,119 @@
+{
+  "renames": [
+    {
+      "type": "LightningRenderer",
+      "method": "GetAlpha",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "alpha",
+      "line": 54
+    },
+    {
+      "type": "LightningRenderer",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "previousOffsetX",
+      "line": 93
+    },
+    {
+      "type": "LightningRenderer",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "previousOffsetY",
+      "line": 94
+    },
+    {
+      "type": "LightningRenderer",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "previousOffsetZ",
+      "line": 95
+    },
+    {
+      "type": "LightningRenderer",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "offsetX",
+      "line": 98
+    },
+    {
+      "type": "LightningRenderer",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "offsetY",
+      "line": 99
+    },
+    {
+      "type": "LightningRenderer",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "offsetZ",
+      "line": 100
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightningRenderer",
+      "name": "LightningRenderer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders a flickering, Perlin-noise-distorted lightning bolt along a LineRenderer, with child tendrils attached along its length."
+    },
+    {
+      "target": "field",
+      "type": "LightningRenderer",
+      "name": "widthMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the LineRenderer\u0027s initial width because Update overwrites widthMultiplier with GetAlpha every frame."
+    },
+    {
+      "target": "field",
+      "type": "LightningRenderer",
+      "name": "currentSkip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds of the current flicker cycle, sampled from randomSkipMin to randomSkipMax."
+    },
+    {
+      "target": "method",
+      "type": "LightningRenderer",
+      "name": null,
+      "method": "GetAlpha",
+      "parameterTypes": [],
+      "summary": "Fades the line width linearly to zero over the current flicker cycle and multiplies by parentLightning.GetAlpha so child tendrils dim with their parent."
+    },
+    {
+      "target": "method",
+      "type": "LightningRenderer",
+      "name": null,
+      "method": "SkipAhead",
+      "parameterTypes": [],
+      "summary": "Reseeds the Perlin noise and flicker timer, deactivates the GameObject after disableAfterSkips skips, and re-randomises child tendrils."
+    },
+    {
+      "target": "method",
+      "type": "LightningRenderer",
+      "name": null,
+      "method": "RandomiseTendrils",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Picks each child\u0027s attachment point within tendrilStart..tendrilEnd of the bolt, randomises its rotation within tendrilAngleRange, and sets parentLightning for alpha inheritance."
+    }
+  ]
+}

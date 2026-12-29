@@ -1,0 +1,167 @@
+{
+  "renames": [
+    {
+      "type": "HumanHead",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasDrownableWater",
+      "line": 30
+    },
+    {
+      "type": "HumanHead",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "waterDepth",
+      "line": 38
+    },
+    {
+      "type": "HumanHead",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 129
+    },
+    {
+      "type": "HumanHead",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 129
+    },
+    {
+      "type": "HumanHead",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 185
+    },
+    {
+      "type": "HumanHead",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 185
+    },
+    {
+      "type": "HumanHead",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 192
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanHead",
+      "name": "HumanHead",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks head submersion, drowning, and underwater audio for a Human, replicating its two-bit underwater state through INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "HumanHead",
+      "name": "drownTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulated dive-time threshold at which Game.Drown is called on the parent Human and the head is forced out of the water."
+    },
+    {
+      "target": "field",
+      "type": "HumanHead",
+      "name": "drownDepth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Depth beyond which diveTime accumulates faster, adding Time.deltaTime multiplied by the sampled water depth."
+    },
+    {
+      "target": "field",
+      "type": "HumanHead",
+      "name": "diveTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Weighted time spent submerged, compared against nextBubble for bubble sounds and drownTime for drowning, and reset by ExitWater."
+    },
+    {
+      "target": "field",
+      "type": "HumanHead",
+      "name": "nextBubble",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Next diveTime threshold for a bubble sound, starting at 1 second and advancing in 0.5-second steps while submerged."
+    },
+    {
+      "target": "field",
+      "type": "HumanHead",
+      "name": "underwaterState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replicated two-bit state: 0 = out of water, 1 = submerged, 2 = drowned; serialized by CollectState and the delta methods."
+    },
+    {
+      "target": "field",
+      "type": "HumanHead",
+      "name": "evtBubble",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event id registered for OnBubble to broadcast the bubble drown phase via NetSignal.encoder."
+    },
+    {
+      "target": "method",
+      "type": "HumanHead",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Discards the earlier state and applies the later state directly, since the two-bit underwater state is discrete rather than interpolated."
+    },
+    {
+      "target": "method",
+      "type": "HumanHead",
+      "name": null,
+      "method": "ExitWater",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Unlocks ACH_WATER_ALMOST_DROWN when diveTime is within 5% of drownTime, then resets dive timers and applies the exit or drowned state."
+    }
+  ]
+}

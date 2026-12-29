@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetMsgId",
+      "name": "NetMsgId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "4-bit wire message tags (1-15) read with NetStream.ReadMsgId and dispatched by NetGame.OnServerReceive/OnClientReceive, where aliases reuse one numeric ID for direction-specific request, acknowledgement, or sub-message roles."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "ClientHelo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of Helo for the client\u0027s handshake reply; NetGame.OnData distinguishes initial server greeting from reply by whether the connection has a NetHost yet."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "RequestAddPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of AddPlayer used by clients requesting player creation; the same ID carries the server\u0027s player-add message back to clients."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "MoveAck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of Move dispatched as player input on the server and as NetPlayer.ReceiveMoveAck on the client."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "DeltaAck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of Delta used by NetScope.OnReceiveDelta to send the acknowledged scope state frame ID back to the server."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "EventAck",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of Event used by NetScope.OnReceiveEvents to send the last received event frame ID back to the server."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "RequestRespawn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of Kick; on the server it triggers Game.RespawnAllPlayers for the sender, while clients interpret Kick as a server disconnect."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "HumanState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of Achievement; a 2-bit subtype in NetGame.OnClientReceive selects achievement unlock (1) or HumanState broadcast (0)."
+    },
+    {
+      "target": "field",
+      "type": "NetMsgId",
+      "name": "VoiceChat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alias of Chat carrying Steam voice packets alongside text chat, with a 2-bit subtype distinguishing the payloads."
+    }
+  ]
+}

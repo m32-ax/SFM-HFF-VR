@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SimulatedLobbyEntry",
+      "name": "SimulatedLobbyEntry",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Represents a fake lobby listed by LobbyingSimulated for offline browsing, inheriting display and join-state fields from LobbyEntryBase."
+    },
+    {
+      "target": "field",
+      "type": "SimulatedLobbyEntry",
+      "name": "m_lobbyId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Synthetic lobby identifier assigned from the generation index in LobbyingSimulated.GenerateSimulatedLobby, defaulting to -1 until assigned."
+    },
+    {
+      "target": "method",
+      "type": "SimulatedLobbyEntry",
+      "name": null,
+      "method": "isSameLobbyID",
+      "parameterTypes": [
+        "object"
+      ],
+      "summary": "Matches only another SimulatedLobbyEntry with the same m_lobbyId, since LobbyEntryBase.lobbyId returns the entry instance itself."
+    }
+  ]
+}

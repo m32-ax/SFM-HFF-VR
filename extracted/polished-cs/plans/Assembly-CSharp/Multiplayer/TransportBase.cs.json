@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransportBase",
+      "name": "TransportBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract backend contract for hosting, joining, and messaging NetHost peers, implemented by platform-specific adapters such as TransportImplPhoton."
+    },
+    {
+      "target": "method",
+      "type": "TransportBase",
+      "name": null,
+      "method": "StartServer_State",
+      "parameterTypes": [],
+      "summary": "Polls the asynchronous StartServer request for completion and reports a MultiplayerError.Code when hosting fails."
+    },
+    {
+      "target": "method",
+      "type": "TransportBase",
+      "name": null,
+      "method": "JoinGame_State",
+      "parameterTypes": [],
+      "summary": "Polls the asynchronous JoinGame request for completion, failure code, and the server player identifier."
+    },
+    {
+      "target": "field",
+      "type": "TransportBase.JoinGameData",
+      "name": "m_networkAddress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Host address used to join a session; LobbyingPhoton populates it with the lobby title from LobbyEntryBase.m_displayInfo."
+    }
+  ]
+}

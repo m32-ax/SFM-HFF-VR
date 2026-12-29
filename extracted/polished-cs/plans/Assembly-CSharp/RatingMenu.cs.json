@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RatingMenu",
+      "name": "RatingMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop-level rating prompt that Multiplayer.App shows between levels via ShowRatingMenu() and configures with SetDestination() before display."
+    },
+    {
+      "target": "field",
+      "type": "RatingMenu",
+      "name": "kSecondsOfPlayToTriggerRating",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Three-minute play-time threshold that gates when a workshop level becomes eligible for a rating prompt."
+    },
+    {
+      "target": "field",
+      "type": "RatingMenu",
+      "name": "kLegendBarName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene object name of the button-legend bar that OnGotFocus() hides and OnLostFocus() restores."
+    },
+    {
+      "target": "field",
+      "type": "RatingMenu",
+      "name": "mCurrentWorkshopLevelRated",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defaults to true so Update() immediately calls NextMenu() unless the current workshop level still awaits a rating."
+    },
+    {
+      "target": "field",
+      "type": "RatingMenu",
+      "name": "mNeedToShowRatingMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prompt-eligibility flag queried by Multiplayer.App before showing this menu and cleared by LoadInit() or LevelOver()."
+    },
+    {
+      "target": "field",
+      "type": "RatingMenu",
+      "name": "mDestination",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Follow-up screen chosen by NextMenu() after rating, set by Multiplayer.App via SetDestination()."
+    },
+    {
+      "target": "method",
+      "type": "RatingMenu",
+      "name": null,
+      "method": "Vote",
+      "parameterTypes": [
+        "bool",
+        "bool",
+        "bool"
+      ],
+      "summary": "No-op stub in this build; the uprate, downrate, and skip buttons invoke it before calling NextMenu()."
+    }
+  ]
+}

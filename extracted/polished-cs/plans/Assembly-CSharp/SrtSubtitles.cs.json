@@ -1,0 +1,162 @@
+{
+  "renames": [
+    {
+      "type": "SrtSubtitles",
+      "method": "Load",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "srtLines",
+      "line": 33
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "Load",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "timeTokens",
+      "line": 48
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "Load",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "time2",
+      "new": "endTime",
+      "line": 49
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "Load",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "subtitleText",
+      "line": 51
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "TryParseTime",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "str",
+      "new": "srtTimestamp",
+      "line": 68
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "TryParseTime",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "timeFields",
+      "line": 71
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "TryParseTime",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "local",
+      "old": "result2",
+      "new": "minutes",
+      "line": 76
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "TryParseTime",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "local",
+      "old": "result3",
+      "new": "seconds",
+      "line": 76
+    },
+    {
+      "type": "SrtSubtitles",
+      "method": "TryParseTime",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "kind": "local",
+      "old": "result4",
+      "new": "milliseconds",
+      "line": 76
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SrtSubtitles",
+      "name": "SrtSubtitles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parses SRT subtitle files into timed SrtLine entries used by TutorialScreen and VideoLogMenu to drive localized subtitles."
+    },
+    {
+      "target": "field",
+      "type": "SrtSubtitles.SrtLine",
+      "name": "key",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localization key built as \u0027\u003CvideoNamePrefix\u003E_\u003Cindex\u003E\u0027 and looked up by consumers under \u0027SUBTITLES/\u0027 \u002B key."
+    },
+    {
+      "target": "method",
+      "type": "SrtSubtitles.SrtLine",
+      "name": null,
+      "method": "ShouldShow",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Returns true only when playback time is strictly between start and end."
+    },
+    {
+      "target": "method",
+      "type": "SrtSubtitles",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Clears previously loaded lines and truncates name at \u0027Tutorial\u0027 before building each line\u0027s localization key."
+    },
+    {
+      "target": "method",
+      "type": "SrtSubtitles",
+      "name": null,
+      "method": "TryParseTime",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "summary": "Converts an SRT \u0027HH:MM:SS,mmm\u0027 timestamp into seconds, returning false if any field is not an integer."
+    }
+  ]
+}

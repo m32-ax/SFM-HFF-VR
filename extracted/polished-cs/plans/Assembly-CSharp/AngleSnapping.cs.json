@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "AngleSnapping",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "yawRemainder",
+      "line": 14
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AngleSnapping",
+      "name": "AngleSnapping",
+      "summary": "IGrabbable MonoBehaviour that eases a grabbed object's yaw toward 90-degree increments while held."
+    },
+    {
+      "target": "field",
+      "type": "AngleSnapping",
+      "name": "strength",
+      "summary": "Multiplies Time.deltaTime in Quaternion.Slerp, controlling how quickly the yaw snaps toward the right-angle target."
+    },
+    {
+      "target": "method",
+      "type": "AngleSnapping",
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Snaps yaw to the nearest 90-degree multiple only when Abs(yaw % 90) falls in (1, 30) or (65, 89), leaving other angles untouched."
+    }
+  ]
+}

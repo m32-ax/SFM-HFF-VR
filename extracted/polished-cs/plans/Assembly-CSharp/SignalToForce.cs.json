@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalToForce",
+      "name": "SignalToForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that applies forceToApply at forcePosition on a Rigidbody while its NodeInput signal reaches the activation threshold, subject to one-shot latching."
+    },
+    {
+      "target": "field",
+      "type": "SignalToForce",
+      "name": "oneShot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the force fires only on the first qualifying signal until ResetState clears the latch; when false it fires every qualifying frame."
+    },
+    {
+      "target": "field",
+      "type": "SignalToForce",
+      "name": "appliedForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-shot latch set after the first force application and cleared by ResetState."
+    },
+    {
+      "target": "method",
+      "type": "SignalToForce",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Applies forceToApply through Rigidbody.AddForceAtPosition whenever input.value has absolute magnitude of at least 0.5 and the one-shot latch permits it."
+    },
+    {
+      "target": "method",
+      "type": "SignalToForce",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset callback that clears the one-shot latch so the node can apply its force again after a checkpoint reset."
+    }
+  ]
+}

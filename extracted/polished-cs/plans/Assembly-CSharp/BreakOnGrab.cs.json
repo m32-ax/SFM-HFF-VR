@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakOnGrab",
+      "name": "BreakOnGrab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implements IGrabbable by destroying the object\u0027s FixedJoint on grab so it breaks free of its joint constraint, with OnRelease as a no-op."
+    }
+  ]
+}

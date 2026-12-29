@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalHitRotLimit",
+      "name": "SignalHitRotLimit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that pulses limitReached for 0.1 seconds when the transform\u0027s selected local Euler axis enters a tolerance band around rotationTarget, optionally stepping the target for repeated checks."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitRotLimit",
+      "name": "checkSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates Update() until beginChecking exceeds 0.5 or alwaysCheck is enabled."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitRotLimit",
+      "name": "currentRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute local Euler angle of the last enabled axis sampled by CalcEulerSetting()."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitRotLimit",
+      "name": "repeatedRotationTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial rotationTarget saved in Start() and used as the angular step between repeated triggers."
+    },
+    {
+      "target": "field",
+      "type": "SignalHitRotLimit",
+      "name": "currentTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute angular distance from currentRotation to rotationTarget during repeated checks; its value in Start() selects the initial step direction."
+    },
+    {
+      "target": "method",
+      "type": "SignalHitRotLimit",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Called by SignalManager when beginChecking changes to toggle rotation checking on or off."
+    },
+    {
+      "target": "method",
+      "type": "SignalHitRotLimit",
+      "name": null,
+      "method": "FireoffSignal",
+      "parameterTypes": [],
+      "summary": "Sets limitReached to 1 and starts the coroutine that resets it after 0.1 seconds."
+    },
+    {
+      "target": "method",
+      "type": "SignalHitRotLimit",
+      "name": null,
+      "method": "ResetLimiReached",
+      "parameterTypes": [],
+      "summary": "Clears the limitReached output back to 0 after a 0.1-second pulse."
+    }
+  ]
+}

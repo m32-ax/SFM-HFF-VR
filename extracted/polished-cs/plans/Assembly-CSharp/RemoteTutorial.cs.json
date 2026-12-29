@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RemoteTutorial",
+      "name": "RemoteTutorial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TutorialBlock for remote-control hints that accepts any networked player\u0027s grab as meaningful activity and completes once the linked tutorial video has played past 2 seconds."
+    },
+    {
+      "target": "field",
+      "type": "RemoteTutorial",
+      "name": "screen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TutorialScreen whose playback time is used by CheckInstantSuccess to mark this block complete."
+    },
+    {
+      "target": "method",
+      "type": "RemoteTutorial",
+      "name": null,
+      "method": "IsPlayerActivityMakingSense",
+      "parameterTypes": [],
+      "summary": "Returns true when any player in NetGame.instance.players has leftGrab or rightGrab held, so the remote hint is dismissed once someone grabs."
+    },
+    {
+      "target": "method",
+      "type": "RemoteTutorial",
+      "name": null,
+      "method": "CheckInstantSuccess",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Succeeds immediately once screen.time exceeds 2 seconds of tutorial video playback, ignoring whether the local player is inside the trigger."
+    }
+  ]
+}

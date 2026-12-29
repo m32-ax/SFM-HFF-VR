@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CatapultKeepKinematic",
+      "name": "CatapultKeepKinematic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forces the attached Rigidbody to stay kinematic every LateUpdate, overriding any physics-driven changes made earlier in the frame."
+    }
+  ]
+}

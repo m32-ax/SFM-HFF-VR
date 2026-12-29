@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StealBatteryAchievement",
+      "name": "StealBatteryAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlocks Achievement.ACH_POWER_STATUE_BATTERY via StatsAndAchievements when the Power-level statue battery collider enters this trigger, marking the battery as stolen."
+    },
+    {
+      "target": "field",
+      "type": "StealBatteryAchievement",
+      "name": "battery",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collider assigned in the scene to the battery taken from the statue, used as the exact-match trigger condition."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "FPS",
+      "method": "MemUsed",
+      "parameterTypes": [
+        "long"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "suffixIndex",
+      "line": 40
+    },
+    {
+      "type": "FPS",
+      "method": "MemUsed",
+      "parameterTypes": [
+        "long"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "scaledBytes",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FPS",
+      "name": "FPS",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inert stats-overlay MonoBehaviour stub: Start destroys its GameObject, while Update and ToggleDisplay are empty."
+    },
+    {
+      "target": "field",
+      "type": "FPS",
+      "name": "suffixes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unit labels indexed by the number of 1024 divisions applied by MemUsed, from Bytes through PB."
+    },
+    {
+      "target": "method",
+      "type": "FPS",
+      "name": null,
+      "method": "MemUsed",
+      "parameterTypes": [
+        "long"
+      ],
+      "summary": "Formats a raw byte count to two decimals, scaling down by 1024 until below 1 KB and appending the matching suffix from suffixes."
+    }
+  ]
+}

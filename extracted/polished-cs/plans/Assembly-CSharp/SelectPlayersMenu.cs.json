@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SelectPlayersMenu",
+      "name": "SelectPlayersMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu shown after SelectionPreMainMenu picks a VR hand mode, dispatching to single-player, local co-op, friends, or online lobby flows."
+    },
+    {
+      "target": "method",
+      "type": "SelectPlayersMenu",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Hides the FriendsButton/Alpha and OnlineButton/Alpha overlay objects when the menu is enabled."
+    },
+    {
+      "target": "method",
+      "type": "SelectPlayersMenu",
+      "name": null,
+      "method": "SingleClick",
+      "parameterTypes": [],
+      "summary": "Polls DLC availability before advancing to PlayMenu so level-availability checks use fresh data."
+    },
+    {
+      "target": "method",
+      "type": "SelectPlayersMenu",
+      "name": null,
+      "method": "FriendsClick",
+      "parameterTypes": [],
+      "summary": "Sets NetGame.friendly so MultiplayerSelectLobbyMenu lists friend lobbies instead of public ones."
+    },
+    {
+      "target": "method",
+      "type": "SelectPlayersMenu",
+      "name": null,
+      "method": "OnlineClick",
+      "parameterTypes": [],
+      "summary": "Shows the platform multiplayer restriction UI instead of the lobby list when PlatformSupport reports restrictions."
+    }
+  ]
+}

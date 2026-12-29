@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightningOrb",
+      "name": "LightningOrb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker component placed on lightning orbs so LightningTerminal trigger colliders can detect orb contact and toggle their active state."
+    }
+  ]
+}

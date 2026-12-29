@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "SteamValve2",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldBeOn",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamValve2",
+      "name": "SteamValve2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that opens a timed steam burst when its input exceeds threshold, driving whistle/hiss audio and particle emission."
+    },
+    {
+      "target": "field",
+      "type": "SteamValve2",
+      "name": "threshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input level above which the valve switches on and starts the burst."
+    },
+    {
+      "target": "field",
+      "type": "SteamValve2",
+      "name": "burstDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds of particle emission granted when the valve opens; the countdown only advances while the input stays above threshold."
+    },
+    {
+      "target": "field",
+      "type": "SteamValve2",
+      "name": "rate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of particles emitted per second while the burst is active."
+    },
+    {
+      "target": "method",
+      "type": "SteamValve2",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Detects input threshold crossings to arm the burst, fire the one-shot whistle, and start or stop the looping hiss."
+    }
+  ]
+}

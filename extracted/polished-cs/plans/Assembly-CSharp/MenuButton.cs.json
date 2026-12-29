@@ -1,0 +1,45 @@
+{
+  "renames": [
+    {
+      "type": "MenuButton",
+      "method": "DoStateTransition",
+      "parameterTypes": [
+        "SelectionState",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "color2",
+      "new": "labelColor",
+      "line": 58
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuButton",
+      "name": "MenuButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity UI Button subclass whose isOn flag is set by menu items (e.g. CustomizationPresetMenuItem, CustomizationWebcamMenu) to select a pressed/inverted visual state."
+    },
+    {
+      "target": "field",
+      "type": "MenuButton",
+      "name": "frameUpdated",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last rendered frame whose color transition ran; repeating a transition in the same frame forces an instant color change with no fade."
+    },
+    {
+      "target": "method",
+      "type": "MenuButton",
+      "name": null,
+      "method": "DoStateTransition",
+      "parameterTypes": [
+        "SelectionState",
+        "bool"
+      ],
+      "summary": "Cross-fades targetGraphic to the state background color and the TextMeshProUGUI or Text[] label to its paired contrasting label color."
+    }
+  ]
+}

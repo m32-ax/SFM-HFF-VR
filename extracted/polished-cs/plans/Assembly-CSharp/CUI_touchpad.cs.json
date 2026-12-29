@@ -1,0 +1,26 @@
+{
+  "renames": [
+    {
+      "type": "CUI_touchpad",
+      "method": "MoveDotOnTouchpadAxisChanged",
+      "parameterTypes": [
+        "object",
+        "ViveInputArgs"
+      ],
+      "kind": "parameter",
+      "old": "o",
+      "new": "sender",
+      "line": 16
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CUI_touchpad",
+      "name": "CUI_touchpad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Positions a serialized dot inside its RectTransform container from CurvedUI.ViveInputArgs.touchpadAxis for Vive touchpad UI feedback."
+    }
+  ]
+}

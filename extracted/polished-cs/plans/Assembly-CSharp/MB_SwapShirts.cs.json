@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "type": "MB_SwapShirts",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "bareTorsoObjects",
+      "line": 16
+    },
+    {
+      "type": "MB_SwapShirts",
+      "method": "ChangeOutfit",
+      "parameterTypes": [
+        "Renderer[]"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "objectsToDelete",
+      "line": 44
+    },
+    {
+      "type": "MB_SwapShirts",
+      "method": "ChangeOutfit",
+      "parameterTypes": [
+        "Renderer[]"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "combinedObject",
+      "line": 45
+    },
+    {
+      "type": "MB_SwapShirts",
+      "method": "ChangeOutfit",
+      "parameterTypes": [
+        "Renderer[]"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isInOutfit",
+      "line": 48
+    },
+    {
+      "type": "MB_SwapShirts",
+      "method": "ChangeOutfit",
+      "parameterTypes": [
+        "Renderer[]"
+      ],
+      "kind": "local",
+      "old": "list2",
+      "new": "objectsToAdd",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_SwapShirts",
+      "name": "MB_SwapShirts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replaces the character\u0027s combined torso/clothing meshes inside MB3_MeshBaker using an OnGUI outfit selector."
+    },
+    {
+      "target": "method",
+      "type": "MB_SwapShirts",
+      "name": null,
+      "method": "ChangeOutfit",
+      "parameterTypes": [
+        "Renderer[]"
+      ],
+      "summary": "Rebuilds the combined mesh by adding outfit renderers missing from it and deleting currently combined renderers outside the outfit."
+    }
+  ]
+}

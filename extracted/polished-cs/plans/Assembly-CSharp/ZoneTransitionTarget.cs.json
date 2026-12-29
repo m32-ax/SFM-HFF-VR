@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ZoneTransitionTarget",
+      "name": "ZoneTransitionTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that reports reaching the zone\u0027s goal to ZoneTransitionTutorial, which only accepts it if the player was present within maxTimeToTarget seconds."
+    },
+    {
+      "target": "method",
+      "type": "ZoneTransitionTarget",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Forwards entry to tutorial.OnTargetReached only for colliders tagged \u0022Player\u0022."
+    }
+  ]
+}

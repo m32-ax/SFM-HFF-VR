@@ -1,0 +1,484 @@
+{
+  "renames": [
+    {
+      "type": "NetTransportSteam.FriendInfo",
+      "method": "setDisplayInfo",
+      "parameterTypes": [
+        "LobbyDisplayInfo"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "newPlayersCurrent",
+      "line": 114
+    },
+    {
+      "type": "NetTransportSteam.FriendInfo",
+      "method": "setDisplayInfo",
+      "parameterTypes": [
+        "LobbyDisplayInfo"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "supportedFlagMask",
+      "line": 115
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "ReadPackets",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bufferTier",
+      "line": 332
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "ReadPackets",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "packetBuffer",
+      "line": 333
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "ReadPackets",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "remainingParts",
+      "line": 339
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "ReadPackets",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "chunkPayloadSize",
+      "line": 342
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnGameLobbyJoinRequested",
+      "parameterTypes": [
+        "GameLobbyJoinRequested_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "joinRequest",
+      "line": 434
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "DestroyPreviousLobby",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "savedLobbyIdText",
+      "line": 515
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "UpdateServerLevel",
+      "parameterTypes": [
+        "ulong",
+        "WorkshopItemSource"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "levelTypeValue",
+      "line": 547
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "BuildLobbyFlagsFromOptions",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "lobbyFlags",
+      "line": 564
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "UpdateOptionsLobbyData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "lobbyFlags",
+      "line": 586
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyCreated",
+      "parameterTypes": [
+        "LobbyCreated_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "createResult",
+      "line": 594
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "CheckForClientBecomingHost",
+      "parameterTypes": [
+        "LobbyChatUpdate_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "chatUpdate",
+      "line": 627
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyChatUpdate",
+      "parameterTypes": [
+        "LobbyChatUpdate_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "chatUpdate",
+      "line": 671
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnSessionRequest",
+      "parameterTypes": [
+        "P2PSessionRequest_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "sessionRequest",
+      "line": 699
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyEnter",
+      "parameterTypes": [
+        "LobbyEnter_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "lobbyEnter",
+      "line": 745
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "SendReliable",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "singlePacketCapacity",
+      "line": 826
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "SendReliable",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "dataOffset",
+      "line": 832
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "SendReliable",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "chunkPayloadSize",
+      "line": 833
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "SendReliable",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "chunkCount",
+      "line": 834
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "SendReliable",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "chunkBuffer",
+      "line": 839
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "SendReliable",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "remainingChunks",
+      "line": 842
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnSessionConnectFail",
+      "parameterTypes": [
+        "P2PSessionConnectFail_t"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "connectFailure",
+      "line": 871
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "ListLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "friendLobbies",
+      "line": 925
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "ListLobbies",
+      "parameterTypes": [
+        "Action\u003CList\u003CILobbyEntry\u003E\u003E"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "friendLobby",
+      "line": 932
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "GetNewLobbyData",
+      "parameterTypes": [
+        "CSteamID",
+        "FriendInfo"
+      ],
+      "kind": "local",
+      "old": "result2",
+      "new": "parsedPlayersCurrent",
+      "line": 960
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "GetNewLobbyData",
+      "parameterTypes": [
+        "CSteamID",
+        "FriendInfo"
+      ],
+      "kind": "local",
+      "old": "result3",
+      "new": "parsedLevelID",
+      "line": 962
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "GetNewLobbyData",
+      "parameterTypes": [
+        "CSteamID",
+        "FriendInfo"
+      ],
+      "kind": "local",
+      "old": "result4",
+      "new": "parsedLevelTypeValue",
+      "line": 965
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "GetNewLobbyData",
+      "parameterTypes": [
+        "CSteamID",
+        "FriendInfo"
+      ],
+      "kind": "local",
+      "old": "result5",
+      "new": "parsedFlags",
+      "line": 968
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyList",
+      "parameterTypes": [
+        "LobbyMatchList_t",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "param",
+      "new": "lobbyMatchList",
+      "line": 978
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyList",
+      "parameterTypes": [
+        "LobbyMatchList_t",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "matchingLobbies",
+      "line": 984
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyDataUpdate",
+      "parameterTypes": [
+        "LobbyDataUpdate_t"
+      ],
+      "kind": "local",
+      "old": "result2",
+      "new": "parsedPlayersCurrent",
+      "line": 1069
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyDataUpdate",
+      "parameterTypes": [
+        "LobbyDataUpdate_t"
+      ],
+      "kind": "local",
+      "old": "result3",
+      "new": "parsedLevelID",
+      "line": 1070
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyDataUpdate",
+      "parameterTypes": [
+        "LobbyDataUpdate_t"
+      ],
+      "kind": "local",
+      "old": "result4",
+      "new": "parsedFlags",
+      "line": 1073
+    },
+    {
+      "type": "NetTransportSteam",
+      "method": "OnLobbyDataUpdate",
+      "parameterTypes": [
+        "LobbyDataUpdate_t"
+      ],
+      "kind": "local",
+      "old": "result5",
+      "new": "parsedLevelTypeValue",
+      "line": 1084
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetTransportSteam",
+      "name": "NetTransportSteam",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Steamworks NetTransport implementation that uses Steam lobbies for matchmaking and lobby metadata and Steam P2P networking for game traffic."
+    },
+    {
+      "target": "field",
+      "type": "NetTransportSteam.FriendInfo",
+      "name": "kLobbyDataNet",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Steam lobby metadata key holding the netcode value used by OnLobbyList to filter out incompatible lobbies."
+    },
+    {
+      "target": "field",
+      "type": "NetTransportSteam.FriendInfo",
+      "name": "SupportedAttrs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LobbyDisplayInfo feature-field mask (NetTransport.LobbyInfoAttrs.kAllFields) advertised alongside the low five flag bits by GetSupportedLobbyData."
+    },
+    {
+      "target": "field",
+      "type": "NetTransportSteam.FriendInfo",
+      "name": "SupportedFlags",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Low five LobbyFlags bits persisted in the Steam \u0027fl\u0027 lobby data key and mapped from Options in BuildLobbyFlagsFromOptions."
+    },
+    {
+      "target": "field",
+      "type": "NetTransportSteam",
+      "name": "kPlayerLeftFlags",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LobbyChatUpdate_t state-change bits for members leaving or disconnecting that trigger CheckForClientBecomingHost."
+    },
+    {
+      "target": "method",
+      "type": "NetTransportSteam",
+      "name": null,
+      "method": "ReadPackets",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Reassembles zero-prefixed multipart packets before dispatch and queues reliable-channel packets for HandleReliableQueue when running on the worker thread."
+    },
+    {
+      "target": "method",
+      "type": "NetTransportSteam",
+      "name": null,
+      "method": "SendReliable",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "summary": "Splits payloads larger than the 1024-byte tier-0 buffer into chunks of at most 1020 bytes with a 4-byte header holding the remaining chunk count."
+    },
+    {
+      "target": "method",
+      "type": "NetTransportSteam",
+      "name": null,
+      "method": "BuildLobbyFlagsFromOptions",
+      "parameterTypes": [],
+      "summary": "Maps Options lobby settings and lobbyStatus onto the low five FriendInfo.LobbyFlags bits published under the \u0027fl\u0027 lobby data key."
+    },
+    {
+      "target": "method",
+      "type": "NetTransportSteam",
+      "name": null,
+      "method": "OnLobbyDataUpdate",
+      "parameterTypes": [
+        "LobbyDataUpdate_t"
+      ],
+      "summary": "Parses the \u0027mp\u0027, \u0027cp\u0027, \u0027li\u0027, \u0027lt\u0027, \u0027fl\u0027, and \u0027ll\u0027 Steam lobby data keys and forwards them to lobbyDataCallback, flagging failed updates with error."
+    }
+  ]
+}

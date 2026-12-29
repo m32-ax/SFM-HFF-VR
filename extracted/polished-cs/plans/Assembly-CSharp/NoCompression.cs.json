@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoCompression",
+      "name": "NoCompression",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pass-through Compress/Decompress implementation that copies len_src bytes verbatim, so output length always equals input length."
+    }
+  ]
+}

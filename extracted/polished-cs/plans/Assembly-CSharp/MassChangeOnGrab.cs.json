@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MassChangeOnGrab",
+      "name": "MassChangeOnGrab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IGrabbable implementation that scales rigid (and optionally child Rigidbody) mass while grabbed and restores the cached masses on release, only on the server/host side (skipped when NetGame.isClient)."
+    },
+    {
+      "target": "field",
+      "type": "MassChangeOnGrab",
+      "name": "mass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline mass of rigid captured in OnEnable and restored by OnRelease."
+    },
+    {
+      "target": "field",
+      "type": "MassChangeOnGrab",
+      "name": "childRigidMass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline masses of all child Rigidbodies cached when affectChildren is enabled, used to restore them on release."
+    }
+  ]
+}

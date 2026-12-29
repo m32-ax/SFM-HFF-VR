@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CaveLighting",
+      "name": "CaveLighting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registers active cave lighting setups and tracks per-player cave phase reported by CaveTrigger for CaveRender\u0027s fog blending."
+    },
+    {
+      "target": "field",
+      "type": "CaveLighting",
+      "name": "phases",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps each player inside this cave to a 0-1 depth phase from CaveTrigger; a non-positive phase removes the player."
+    },
+    {
+      "target": "field",
+      "type": "CaveLighting",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static list of enabled CaveLighting components searched by GetCaveForPlayer."
+    },
+    {
+      "target": "method",
+      "type": "CaveLighting",
+      "name": null,
+      "method": "SetPhase",
+      "parameterTypes": [
+        "NetPlayer",
+        "float"
+      ],
+      "summary": "Updates a player\u0027s cave phase, or clears their entry when the phase is non-positive so they are no longer considered inside the cave."
+    },
+    {
+      "target": "method",
+      "type": "CaveLighting",
+      "name": null,
+      "method": "GetCaveForPlayer",
+      "parameterTypes": [
+        "NetPlayer"
+      ],
+      "summary": "Returns the enabled cave whose phases contain the player, or null if the player is not in any cave."
+    },
+    {
+      "target": "method",
+      "type": "CaveLighting",
+      "name": null,
+      "method": "GetPlaseForPlayer",
+      "parameterTypes": [
+        "NetPlayer"
+      ],
+      "summary": "Returns the player\u0027s cave phase (0 when absent), which CaveRender uses to reduce fog density toward 0.1."
+    },
+    {
+      "target": "method",
+      "type": "CaveLighting",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears all player cave phases on a level checkpoint reset."
+    }
+  ]
+}

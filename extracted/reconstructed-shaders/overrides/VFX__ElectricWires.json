@@ -1,0 +1,10 @@
+{
+  "shaderName": "VFX/ElectricWires",
+  "slug": "VFX__ElectricWires",
+  "guid": "1e8ee8461fc1cdf065fdbba0590f32d3",
+  "assetPath": "Assets/Shader/VFX_ElectricWires.shader",
+  "sourceSha256": "90a9a000740a498547b1bb93404a5f98a2d4cc1e0e6bc72e539e3c194bdd954e",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:19:12.665Z"
+}

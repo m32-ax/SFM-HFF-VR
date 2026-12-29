@@ -1,0 +1,253 @@
+{
+  "renames": [
+    {
+      "type": "ShatterBase",
+      "method": "OnCrack",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "contactPoint",
+      "line": 169
+    },
+    {
+      "type": "ShatterBase",
+      "method": "OnCrack",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "adjustedImpulse",
+      "line": 170
+    },
+    {
+      "type": "ShatterBase",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "impulse",
+      "line": 180
+    },
+    {
+      "type": "ShatterBase",
+      "method": "HandleCollision",
+      "parameterTypes": [
+        "Collision",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "hardnessScale",
+      "line": 186
+    },
+    {
+      "type": "ShatterBase",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 255
+    },
+    {
+      "type": "ShatterBase",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 255
+    },
+    {
+      "type": "ShatterBase",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 280
+    },
+    {
+      "type": "ShatterBase",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 280
+    },
+    {
+      "type": "ShatterBase",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "wasShattered",
+      "line": 282
+    },
+    {
+      "type": "ShatterBase",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isShattered",
+      "line": 283
+    },
+    {
+      "type": "ShatterBase",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 301
+    },
+    {
+      "type": "ShatterBase",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "wasShattered",
+      "line": 303
+    },
+    {
+      "type": "ShatterBase",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isShattered",
+      "line": 305
+    },
+    {
+      "type": "ShatterBase",
+      "method": "ShatterLocal",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "shatterSeed",
+      "line": 325
+    },
+    {
+      "type": "ShatterBase",
+      "method": "DequantizePos",
+      "parameterTypes": [
+        "NetVector3"
+      ],
+      "kind": "parameter",
+      "old": "vec",
+      "new": "quantizedPos",
+      "line": 357
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShatterBase",
+      "name": "ShatterBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base INetBehavior for breakable objects that accumulates collision impulses, replicates crack/shatter state, and delegates shard creation to OfflineShatter or VoronoiShatter subclasses."
+    },
+    {
+      "target": "field",
+      "type": "ShatterBase.NetState",
+      "name": "shatterPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shatter contact point encoded relative to the collider center so it survives level transforms over the network."
+    },
+    {
+      "target": "field",
+      "type": "ShatterBase",
+      "name": "impulseTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum single-collision impulse magnitude before a hit contributes to break buildup."
+    },
+    {
+      "target": "field",
+      "type": "ShatterBase",
+      "name": "breakTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single-frame impulse magnitude threshold for immediate shattering, also used to scale crack impulses sent over the network."
+    },
+    {
+      "target": "field",
+      "type": "ShatterBase",
+      "name": "accumulatedBreakTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cumulative impulse magnitude across frames that triggers shattering even when no individual hit is strong enough."
+    },
+    {
+      "target": "method",
+      "type": "ShatterBase",
+      "name": null,
+      "method": "SendCrack",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Broadcasts the quantized local crack position and impulse divided by breakTreshold through the evtCrack network event."
+    },
+    {
+      "target": "method",
+      "type": "ShatterBase",
+      "name": null,
+      "method": "QuantizePos",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Encodes a world-space impact point relative to the BoxCollider center (or bounds center) and half extents for 10-bit network transmission."
+    }
+  ]
+}

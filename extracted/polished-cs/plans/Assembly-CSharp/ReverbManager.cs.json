@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "ReverbManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "totalWeight",
+      "line": 42
+    },
+    {
+      "type": "ReverbManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "weightedLevelSum",
+      "line": 43
+    },
+    {
+      "type": "ReverbManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "weightedDelaySum",
+      "line": 44
+    },
+    {
+      "type": "ReverbManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "weightedDiffusionSum",
+      "line": 45
+    },
+    {
+      "type": "ReverbManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "weightedLogLowPassSum",
+      "line": 46
+    },
+    {
+      "type": "ReverbManager",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "weightedLogHighPassSum",
+      "line": 47
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReverbManager",
+      "name": "ReverbManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Blends active HumanAPI.ReverbZone parameters at every Listener ear into GameAudio and mainMixer, and is also queried by ReverbOverlay to highlight active zones."
+    },
+    {
+      "target": "field",
+      "type": "ReverbManager",
+      "name": "zones",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Currently entered ReverbZone triggers, updated by ZoneEntered/ZoneLeft and cleared by ResetState on checkpoint reset."
+    },
+    {
+      "target": "method",
+      "type": "ReverbManager",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Averages zone level, delay, diffusion and log10 low/high-pass cutoffs by GetWeight over all ears, then applies them to GameAudio.SetReverbLevel and the Reverb* mixer parameters."
+    }
+  ]
+}

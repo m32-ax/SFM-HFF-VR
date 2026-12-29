@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterMixerTrigger",
+      "name": "EasterMixerTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ducks the master mixer\u0027s MusicVolume and EffectsVolume while a player\u0027s HumanHead is inside an Easter-egg trigger, progressively ramping them down, holding, and restoring them."
+    },
+    {
+      "target": "field",
+      "type": "EasterMixerTrigger",
+      "name": "duckTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the mixer stays at maximum ducking before the volume ramp back up begins."
+    },
+    {
+      "target": "method",
+      "type": "EasterMixerTrigger",
+      "name": null,
+      "method": "GetCurrentVolumes",
+      "parameterTypes": [],
+      "summary": "Reads the current MusicVolume and EffectsVolume parameters from masterMixer to establish the baseline for subsequent duck offsets."
+    },
+    {
+      "target": "method",
+      "type": "EasterMixerTrigger",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Restores the original mixer volumes when IReset is dispatched mid-duck so checkpoint resets do not leave audio attenuated."
+    }
+  ]
+}

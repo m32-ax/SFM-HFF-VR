@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsLetter",
+      "name": "CreditsLetter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled 3D glyph prefab managed by CreditsText and instantiated into CreditsBlock lines, whose Rigidbody starts kinematic and is released on collision."
+    },
+    {
+      "target": "field",
+      "type": "CreditsLetter",
+      "name": "width",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal advance queried via CreditsText.GetLetterWidth when CreditsBlock.Initialize lays out characters along a line."
+    },
+    {
+      "target": "field",
+      "type": "CreditsLetter",
+      "name": "character",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Glyph key used by CreditsText.masters and repository to pool and look up letter instances."
+    },
+    {
+      "target": "method",
+      "type": "CreditsLetter",
+      "name": null,
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Turns off Rigidbody.isKinematic on impact so the credit letter can tumble under physics."
+    },
+    {
+      "target": "method",
+      "type": "CreditsLetter",
+      "name": null,
+      "method": "Attach",
+      "parameterTypes": [
+        "CreditsBlock",
+        "Vector3"
+      ],
+      "summary": "Called by CreditsBlock.SpawnLetter to offset the letter by the block\u0027s center offset, orient it upright, and activate it."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FallTrigger",
+      "name": "FallTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Level trigger volume that reports a player falling out of the level to IGame.Fall when the parent Level is active."
+    },
+    {
+      "target": "method",
+      "type": "FallTrigger",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Resolves HumanBase from the entering collider\u0027s parent chain and dispatches IGame.Fall only while the LevelObject.active guard holds."
+    }
+  ]
+}

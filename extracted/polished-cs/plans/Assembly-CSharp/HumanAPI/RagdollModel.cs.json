@@ -1,0 +1,86 @@
+{
+  "renames": [
+    {
+      "type": "RagdollModel",
+      "method": "BindToRagdoll",
+      "parameterTypes": [
+        "Ragdoll"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "skinnedMeshIndex",
+      "line": 153
+    },
+    {
+      "type": "RagdollModel",
+      "method": "BindToRagdoll",
+      "parameterTypes": [
+        "Ragdoll"
+      ],
+      "kind": "local",
+      "old": "m",
+      "new": "rendererIndex",
+      "line": 155
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollModel",
+      "name": "RagdollModel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Workshop ragdoll skin instantiated by RagdollCustomization that binds its renderers, color mask channels, and bone transforms to a Ragdoll."
+    },
+    {
+      "target": "field",
+      "type": "RagdollModel",
+      "name": "texturedRenderers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached child renderers whose materials receive custom textures, mask flags, and mask-preview shaders."
+    },
+    {
+      "target": "method",
+      "type": "RagdollModel",
+      "name": null,
+      "method": "BindToRagdoll",
+      "parameterTypes": [
+        "Ragdoll"
+      ],
+      "summary": "Parents the model to the ragdoll, auto-adds RagdollModelSkinnedMesh binders for AutoRig, reskins cached renderers, maps all 16 bone transforms, and attaches RagdollTexture."
+    },
+    {
+      "target": "method",
+      "type": "RagdollModel",
+      "name": null,
+      "method": "BindBone",
+      "parameterTypes": [
+        "HumanSegment",
+        "Transform"
+      ],
+      "summary": "Reparents a model bone under the ragdoll segment and converts segment.bindPose into the bone\u0027s local transform."
+    },
+    {
+      "target": "method",
+      "type": "RagdollModel",
+      "name": null,
+      "method": "UnbindBone",
+      "parameterTypes": [
+        "HumanSegment",
+        "Transform"
+      ],
+      "summary": "Reparents a model bone back under the model root; the segment argument is unused."
+    },
+    {
+      "target": "method",
+      "type": "RagdollModel",
+      "name": null,
+      "method": "SetMask",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Sets the _Mask1/_Mask2/_Mask3 shader flags from the low three bits of mask, matching the color-channel bits used by RagdollTexture.PaintStep."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GemsAchievement",
+      "name": "GemsAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Watches the gem Transforms under gemsParent and unlocks Achievement.ACH_CLIMB_GEMS through StatsAndAchievements when the gems are clustered together."
+    },
+    {
+      "target": "field",
+      "type": "GemsAchievement",
+      "name": "limit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum world-space diagonal length of the bounding box enclosing all gem positions (5 units) for the gems to count as stacked."
+    },
+    {
+      "target": "field",
+      "type": "GemsAchievement",
+      "name": "currentlyStacked",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Edge-detection flag that ensures ACH_CLIMB_GEMS is only unlocked on the frame the gems enter the stacked state."
+    }
+  ]
+}

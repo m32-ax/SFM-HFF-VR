@@ -1,0 +1,49 @@
+{
+  "renames": [
+    {
+      "type": "SignalTweenPosition",
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "targetLocalPos",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTweenPosition",
+      "name": "SignalTweenPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a transform\u0027s local position, or a Rigidbody via MovePosition, by lerping between offPos and onPos from SignalTweenBase\u0027s signal-driven value."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenPosition",
+      "name": "relative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, offPos and onPos are offsets added to the position captured in OnEnable instead of absolute local positions."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenPosition",
+      "name": "initialPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform.localPosition recorded on enable, used as the base offset when relative is true."
+    },
+    {
+      "target": "field",
+      "type": "SignalTweenPosition",
+      "name": "body",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional Rigidbody that, when present, receives MovePosition calls in parent-transformed world space instead of writing transform.localPosition."
+    }
+  ]
+}

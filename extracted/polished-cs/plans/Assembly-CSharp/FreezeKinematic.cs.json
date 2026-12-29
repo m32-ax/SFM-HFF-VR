@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FreezeKinematic",
+      "name": "FreezeKinematic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Restores the local position and rotation recorded in Start on every FixedUpdate while the attached Rigidbody is kinematic, pinning the object in place."
+    }
+  ]
+}

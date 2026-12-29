@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RespawnRigidsCheckpoint",
+      "name": "RespawnRigidsCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint that restores assigned rigid bodies and network-synced bodies to their initial transforms with a zero respawn offset."
+    },
+    {
+      "target": "field",
+      "type": "RespawnRigidsCheckpoint",
+      "name": "restartList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RestartableRigid entries whose recorded rigid-body and joint state is restored through Reset on respawn."
+    },
+    {
+      "target": "field",
+      "type": "RespawnRigidsCheckpoint",
+      "name": "bodies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetBody entries reset through their enclosing RespawnRoot group when one exists, or individually otherwise."
+    },
+    {
+      "target": "method",
+      "type": "RespawnRigidsCheckpoint",
+      "name": null,
+      "method": "RespawnHere",
+      "parameterTypes": [],
+      "summary": "Invokes base checkpoint respawn, then resets restartList and each NetBody (via its parent RespawnRoot when present) with Vector3.zero offset."
+    }
+  ]
+}

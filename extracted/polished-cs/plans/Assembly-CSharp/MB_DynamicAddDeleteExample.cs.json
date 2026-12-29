@@ -1,0 +1,109 @@
+{
+  "renames": [
+    {
+      "type": "MB_DynamicAddDeleteExample",
+      "method": "GaussianValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "uniformX",
+      "line": 17
+    },
+    {
+      "type": "MB_DynamicAddDeleteExample",
+      "method": "GaussianValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "radiusSquared",
+      "line": 18
+    },
+    {
+      "type": "MB_DynamicAddDeleteExample",
+      "method": "GaussianValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "uniformY",
+      "line": 22
+    },
+    {
+      "type": "MB_DynamicAddDeleteExample",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "gridSize",
+      "line": 33
+    },
+    {
+      "type": "MB_DynamicAddDeleteExample",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "allMeshObjects",
+      "line": 34
+    },
+    {
+      "type": "MB_DynamicAddDeleteExample",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "jitterX",
+      "line": 41
+    },
+    {
+      "type": "MB_DynamicAddDeleteExample",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "jitterZ",
+      "line": 42
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_DynamicAddDeleteExample",
+      "name": "MB_DynamicAddDeleteExample",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo MonoBehaviour that instantiates a 10x10 grid of prefabs and repeatedly toggles a subset in the child MB3_MultiMeshBaker combined mesh."
+    },
+    {
+      "target": "field",
+      "type": "MB_DynamicAddDeleteExample",
+      "name": "objsInCombined",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collects every third generated mesh object as the subset used for dynamic add/delete demonstrations."
+    },
+    {
+      "target": "field",
+      "type": "MB_DynamicAddDeleteExample",
+      "name": "objs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshot of objsInCombined passed to MB3_MultiMeshBaker as the delete-then-add payload in largeNumber."
+    },
+    {
+      "target": "method",
+      "type": "MB_DynamicAddDeleteExample",
+      "name": null,
+      "method": "GaussianValue",
+      "parameterTypes": [],
+      "summary": "Box-Muller transform for scale jitter, reusing radiusSquared as the radial scale multiplier after rejection sampling."
+    },
+    {
+      "target": "method",
+      "type": "MB_DynamicAddDeleteExample",
+      "name": null,
+      "method": "largeNumber",
+      "parameterTypes": [],
+      "summary": "Every 1.5 seconds alternates deleting and re-adding the objs subset to the combined mesh via MB3_MultiMeshBaker."
+    }
+  ]
+}

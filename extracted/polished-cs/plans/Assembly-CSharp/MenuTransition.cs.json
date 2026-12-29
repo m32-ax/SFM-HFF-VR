@@ -1,0 +1,80 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuTransition",
+      "name": "MenuTransition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base component for VR menu pages that animates slide depth, Y rotation, and CanvasGroup alpha while MenuSystem coordinates forward/back navigation and focus."
+    },
+    {
+      "target": "field",
+      "type": "MenuTransition",
+      "name": "lastFocusedElement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Updated by MenuSystem.Update with the currently selected child so returning to this menu can restore focus."
+    },
+    {
+      "target": "field",
+      "type": "MenuTransition",
+      "name": "current",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signed slide position (0 centered, -1/\u002B1 off-screen) that Apply maps to alpha, z offset, and Y rotation."
+    },
+    {
+      "target": "field",
+      "type": "MenuTransition",
+      "name": "target",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signed slide destination set by MenuSystem: -1 fades out forward, \u002B1 fades out back, and 0 slides into view."
+    },
+    {
+      "target": "field",
+      "type": "MenuTransition",
+      "name": "phase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized 0..1 easing progress for the active transition; 1 indicates the menu is settled."
+    },
+    {
+      "target": "method",
+      "type": "MenuTransition",
+      "name": null,
+      "method": "Transition",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Sets the destination slide value and duration, snapping to it and applying the transform immediately when duration is zero."
+    },
+    {
+      "target": "method",
+      "type": "MenuTransition",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Advances easing with unscaled time so transitions run while paused, and notifies MenuSystem.MenuTransitionedIn when a fade-in reaches zero."
+    },
+    {
+      "target": "method",
+      "type": "MenuTransition",
+      "name": null,
+      "method": "Apply",
+      "parameterTypes": [],
+      "summary": "Maps current to CanvasGroup alpha (fully transparent by |current| \u003E= 1/7), local z offset (current * 2000), and Y rotation (-current * 60 degrees)."
+    },
+    {
+      "target": "method",
+      "type": "MenuTransition",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Selects lastFocusedElement or the defaultElement fallback in EventSystem and triggers VR headset recalibration."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "renames": [
+    {
+      "type": "BlurRenderer",
+      "method": "Init",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "idIndex",
+      "line": 13
+    },
+    {
+      "type": "BlurRenderer",
+      "method": "Render",
+      "parameterTypes": [
+        "PostProcessRenderContext"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "downsampleScale",
+      "line": 27
+    },
+    {
+      "type": "BlurRenderer",
+      "method": "Render",
+      "parameterTypes": [
+        "PostProcessRenderContext"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "rtIndex",
+      "line": 31
+    },
+    {
+      "type": "BlurRenderer",
+      "method": "Render",
+      "parameterTypes": [
+        "PostProcessRenderContext"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "iterationOffset",
+      "line": 36
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BlurRenderer",
+      "name": "BlurRenderer",
+      "summary": "Post-process renderer for the Blur effect that runs downsampled separable blur passes with the Hidden/Custom/Blur shader."
+    },
+    {
+      "target": "field",
+      "type": "BlurRenderer",
+      "name": "ids",
+      "summary": "Shader property IDs for the temporary RT chain: _RT plus _RT1i and _RT2i for each blur iteration."
+    },
+    {
+      "target": "method",
+      "type": "BlurRenderer",
+      "method": "Render",
+      "parameterTypes": [
+        "PostProcessRenderContext"
+      ],
+      "summary": "Blits the source through two temporary targets per iteration, releasing each previous target and finally drawing the last one to the destination."
+    }
+  ]
+}

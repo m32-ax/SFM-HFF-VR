@@ -1,0 +1,10 @@
+{
+  "shaderName": "Hidden/FastBlur",
+  "slug": "Hidden__FastBlur",
+  "guid": "eccd45a303fe8736af3da86d9ee2a875",
+  "assetPath": "Assets/Shader/Hidden_FastBlur.shader",
+  "sourceSha256": "1640fcb1896d21496482de8b8f2c11a4a9f90f2bf1b340ed471057c3b671781a",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T18-20-59-590Z-4444ba08",
+  "verifiedAt": "2026-12-25T18:24:11.556Z"
+}

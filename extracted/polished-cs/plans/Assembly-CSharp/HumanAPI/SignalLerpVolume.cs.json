@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalLerpVolume",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "scaledInput",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalLerpVolume",
+      "name": "SignalLerpVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that converts a scaled input signal into an AudioSource volume, gating sub-threshold signals to silence and easing the volume toward the desired level in Update."
+    },
+    {
+      "target": "field",
+      "type": "SignalLerpVolume",
+      "name": "minThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signals below this level are forced to zero volume rather than scaled linearly."
+    },
+    {
+      "target": "field",
+      "type": "SignalLerpVolume",
+      "name": "maxVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper clamp applied to the scaled signal before it becomes the desired AudioSource volume."
+    }
+  ]
+}

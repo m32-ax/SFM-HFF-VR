@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WallVolumeOrientaion",
+      "name": "WallVolumeOrientaion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies the outward-facing direction of a grid-aligned quad in WallVolumeFace; WallVolume uses it to choose vertex offsets and normals in FillMesh and to pair opposite faces in IsOpen, AddVoxel, and RemoveVoxel."
+    }
+  ]
+}

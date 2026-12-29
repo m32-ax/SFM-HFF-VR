@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ButtonAction",
+      "name": "ButtonAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Configures how HumanAPI.Button maps press and release events onto its NodeOutput value: Pulse (Press), hold-while-down (Hold), or latched on/off (Toggle)."
+    }
+  ]
+}

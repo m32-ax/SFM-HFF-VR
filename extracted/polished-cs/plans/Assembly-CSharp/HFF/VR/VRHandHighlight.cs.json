@@ -1,0 +1,37 @@
+{
+  "renames": [
+    {
+      "type": "VRHandHighlight",
+      "method": "UpdateHighlight",
+      "parameterTypes": [
+        "bool",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "handSphere",
+      "line": 33
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRHandHighlight",
+      "name": "VRHandHighlight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies VRSettingsData hand-highlight settings to human.ragdoll.handSpheres, subscribed to onSettingChanged by VRSettings.Start and unsubscribed in OnDisable."
+    },
+    {
+      "target": "method",
+      "type": "VRHandHighlight",
+      "name": null,
+      "method": "UpdateHighlight",
+      "parameterTypes": [
+        "bool",
+        "Color"
+      ],
+      "summary": "Toggles each hand sphere\u0027s MeshRenderer and writes the highlight tint to its material\u0027s \u0027_OccludedColor\u0027 shader property."
+    }
+  ]
+}

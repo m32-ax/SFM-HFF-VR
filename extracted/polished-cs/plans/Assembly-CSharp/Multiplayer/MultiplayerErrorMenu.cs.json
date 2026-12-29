@@ -1,0 +1,35 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerErrorMenu",
+      "name": "MultiplayerErrorMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu shown by Dialogs\u0027 multiplayer/workshop failure helpers to display a localized title, description, and back label with a caller-supplied dismiss callback."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerErrorMenu",
+      "name": "onBack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dismiss callback supplied by the Dialogs failure helper and invoked by BackClick only when MenuSystem.CanInvoke permits menu input."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerErrorMenu",
+      "name": null,
+      "method": "Show",
+      "parameterTypes": [
+        "string",
+        "string",
+        "string",
+        "Action",
+        "bool"
+      ],
+      "summary": "Dismisses the DialogOverlay progress dialog, fills in the error text and back callback, then fades the menu in; a fully opaque overlay (alpha \u003E= 0.99f) forces hideOldMenu so the previous menu is not left visible underneath."
+    }
+  ]
+}

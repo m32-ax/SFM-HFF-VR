@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "ControlJointLimit",
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "normalizedValue",
+      "line": 19
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControlJointLimit",
+      "name": "ControlJointLimit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Adapts the IControllable 0..1 input to a ConfigurableJoint linearLimit between min and max, waking the attached Rigidbody first."
+    },
+    {
+      "target": "method",
+      "type": "ControlJointLimit",
+      "name": null,
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Wakes a sleeping Rigidbody before updating the joint limit so the new constraint takes effect immediately."
+    }
+  ]
+}

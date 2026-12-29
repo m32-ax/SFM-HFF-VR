@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalVelocity",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "outputValue",
+      "line": 52
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalVelocity",
+      "name": "SignalVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that publishes a Rigidbody\u0027s speed as a value normalized between toDeadVelocity and toVelocity, or as a selected directional axis component."
+    },
+    {
+      "target": "field",
+      "type": "SignalVelocity",
+      "name": "directionalVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the body\u0027s velocity vector for directional axis output; only refreshed in the world-relative branch when relativeBody is null."
+    },
+    {
+      "target": "field",
+      "type": "SignalVelocity",
+      "name": "toVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound of the InverseLerp range that maps body speed to the 0..1 signal when directional output is disabled."
+    }
+  ]
+}

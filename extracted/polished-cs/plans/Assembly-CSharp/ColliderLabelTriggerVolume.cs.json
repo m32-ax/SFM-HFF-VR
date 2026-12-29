@@ -1,0 +1,80 @@
+{
+  "renames": [
+    {
+      "type": "ColliderLabelTriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "checkedLabels",
+      "line": 110
+    },
+    {
+      "type": "ColliderLabelTriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "label",
+      "line": 111
+    },
+    {
+      "type": "ColliderLabelTriggerVolume",
+      "method": "SetEnterObjectState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "objectsToActivate",
+      "line": 136
+    },
+    {
+      "type": "ColliderLabelTriggerVolume",
+      "method": "SetExitObjectState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "objectsToDeactivate",
+      "line": 153
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColliderLabelTriggerVolume",
+      "name": "ColliderLabelTriggerVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity trigger volume that filters colliders by ColliderLabel, drives a HumanAPI.NodeOutput and activation lists, and replicates its active state through INetBehavior/NetBoolEncoder."
+    },
+    {
+      "target": "field",
+      "type": "ColliderLabelTriggerVolume",
+      "name": "runExitLogicAtStartup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, Start executes SetExitObjectState so the configured exit objects start deactivated."
+    },
+    {
+      "target": "field",
+      "type": "ColliderLabelTriggerVolume",
+      "name": "isActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized volume occupancy flag that CollectState writes and ApplyState restores over the network."
+    },
+    {
+      "target": "method",
+      "type": "ColliderLabelTriggerVolume",
+      "name": null,
+      "method": "ApplyState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Applies a replicated active-state change; both branches currently call SetEnterObjectState()."
+    }
+  ]
+}

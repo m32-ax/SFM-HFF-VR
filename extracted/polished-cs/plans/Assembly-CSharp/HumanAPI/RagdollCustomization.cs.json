@@ -1,0 +1,172 @@
+{
+  "renames": [
+    {
+      "type": "RagdollCustomization",
+      "method": "GetClipVolumes",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "clipVolumes",
+      "line": 106
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "ApplyPreset",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "mainFolderChanged",
+      "line": 138
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "ApplyPreset",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "currentMainFolder",
+      "line": 141
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "ApplyPreset",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "text2",
+      "new": "presetMainModelPath",
+      "line": 142
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "ApplyPreset",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "mainRebound",
+      "line": 145
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "ApplyPreset",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "clipVolumesChanged",
+      "line": 152
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "RebindMain",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "modelMeta",
+      "line": 195
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "RebindHead",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "modelMeta",
+      "line": 215
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "RebindUpper",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "modelMeta",
+      "line": 235
+    },
+    {
+      "type": "RagdollCustomization",
+      "method": "RebindLower",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "modelMeta",
+      "line": 255
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollCustomization",
+      "name": "RagdollCustomization",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the four RagdollModel parts bound to a Ragdoll, applying a RagdollPresetMetadata\u0027s models, colors, and clipping volumes for CustomizationController."
+    },
+    {
+      "target": "field",
+      "type": "RagdollCustomization",
+      "name": "cachedClipVolumes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last applied RigClipVolume set, compared against the current volume list to decide when skinned meshes need re-clipping."
+    },
+    {
+      "target": "method",
+      "type": "RagdollCustomization",
+      "name": null,
+      "method": "BindToSkin",
+      "parameterTypes": [
+        "WorkshopItemMetadata"
+      ],
+      "summary": "Instantiates a RagdollModel from the metadata\u0027s prefab or Workshop AssetBundle, binds it to the ragdoll, and loads preset colors."
+    },
+    {
+      "target": "method",
+      "type": "RagdollCustomization",
+      "name": null,
+      "method": "GetClipVolumes",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Gathers RigClipVolumes from parts with clipInCustomize enabled, plus all parts when forceClip is set, honoring the main model\u0027s clipInCustomize for sub-parts."
+    },
+    {
+      "target": "method",
+      "type": "RagdollCustomization",
+      "name": null,
+      "method": "ApplyPreset",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool"
+      ],
+      "summary": "Rebinds out-of-date model parts and re-clips RagdollModelSkinnedMesh instances when the preset folder or active RigClipVolume set changes."
+    }
+  ]
+}

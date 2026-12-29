@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "ControlRotation",
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "normalizedInput",
+      "line": 18
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControlRotation",
+      "name": "ControlRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IControllable implementation that drives a Rigidbody\u0027s rotation around a configured axis by lerping between two angle limits relative to its parent."
+    },
+    {
+      "target": "field",
+      "type": "ControlRotation",
+      "name": "axis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotation axis passed to Quaternion.AngleAxis in the parent\u0027s coordinate space."
+    },
+    {
+      "target": "field",
+      "type": "ControlRotation",
+      "name": "min",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower angle bound in degrees used as the Lerp start when the control input is zero."
+    },
+    {
+      "target": "field",
+      "type": "ControlRotation",
+      "name": "max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper angle bound in degrees used as the Lerp end when the control input is one."
+    },
+    {
+      "target": "method",
+      "type": "ControlRotation",
+      "name": null,
+      "method": "SetControlValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies the normalized IControllable input as a parent-relative angle via Rigidbody.MoveRotation."
+    }
+  ]
+}

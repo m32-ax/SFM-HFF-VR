@@ -1,0 +1,153 @@
+{
+  "renames": [
+    {
+      "type": "JointImplementation",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 145
+    },
+    {
+      "type": "JointImplementation",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 145
+    },
+    {
+      "type": "JointImplementation",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "referenceState",
+      "line": 154
+    },
+    {
+      "type": "JointImplementation",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 154
+    },
+    {
+      "type": "JointImplementation",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "referenceState",
+      "line": 162
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JointImplementation",
+      "name": "JointImplementation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "INetBehavior base for servo joints that encodes the joint value through a NetFloat when syncNetBody and useLimits are enabled."
+    },
+    {
+      "target": "field",
+      "type": "JointImplementation",
+      "name": "encoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit-packed NetFloat codec created in StartNetwork with fullBits 12\u002Bprecision, deltaSmall 3\u002Bprecision, and deltaLarge 8\u002Bprecision."
+    },
+    {
+      "target": "method",
+      "type": "JointImplementation",
+      "name": null,
+      "method": "StartNetwork",
+      "parameterTypes": [
+        "NetIdentity"
+      ],
+      "summary": "Initializes the NetFloat codec from precision, widening both full and delta bit budgets as precision increases."
+    },
+    {
+      "target": "method",
+      "type": "JointImplementation",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes the joint value normalized from [minValue, maxValue] to [0, 1] for network transmission."
+    },
+    {
+      "target": "method",
+      "type": "JointImplementation",
+      "name": null,
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Decodes the normalized [0, 1] state back into [minValue, maxValue] and applies it with SetValue."
+    },
+    {
+      "target": "method",
+      "type": "JointImplementation",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Blends two snapshot streams by mix before mapping the decoded value into the joint range; AngularJoint overrides it to refresh its limit joint."
+    },
+    {
+      "target": "method",
+      "type": "JointImplementation",
+      "name": null,
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Encodes the difference from the client-acknowledged reference state to the current full state into the outgoing delta stream."
+    },
+    {
+      "target": "method",
+      "type": "JointImplementation",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Reconstructs the full state stream by applying the incoming delta to the client-acknowledged reference state."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChatUser",
+      "name": "ChatUser",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-player voice-chat state snapshot keyed by NetPlayer.skinUserId, created and polled by ChatManager and consumed by OverheadNameTag.UpdateNameTag."
+    },
+    {
+      "target": "field",
+      "type": "ChatUser",
+      "name": "updateOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unused legacy refresh flag; voice-chat state is now repolled on every UpdateStatus call."
+    },
+    {
+      "target": "property",
+      "type": "ChatUser",
+      "name": "XboxUserId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stores NetPlayer.skinUserId (a Steam ID string), used by ChatManager to resolve the player\u0027s NetHost and current chat state."
+    },
+    {
+      "target": "method",
+      "type": "ChatUser",
+      "name": null,
+      "method": "UpdateStatus",
+      "parameterTypes": [],
+      "summary": "Syncs IsMuted, IsTalking, and NoMic from ChatManager.GetCurrentChatState(XboxUserId); returning true makes ChatManager.Update dispatch ChatUserUpdated and refresh the overhead name tag."
+    }
+  ]
+}

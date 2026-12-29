@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakableLockSensor",
+      "name": "BreakableLockSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards Unity collision callbacks to the assigned BreakableLock so its impact-break logic runs on a separate sensor collider."
+    }
+  ]
+}

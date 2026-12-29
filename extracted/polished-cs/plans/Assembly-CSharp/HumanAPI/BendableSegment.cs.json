@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "BendableSegment",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "clampedImpact",
+      "line": 50
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BendableSegment",
+      "name": "BendableSegment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-bone collision impact accumulator added by Bendable.OnEnable that calls Bendable.ReportBend when the rolling impact total exceeds treshold."
+    },
+    {
+      "target": "field",
+      "type": "BendableSegment",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rolling-impact total required to trigger a bend report; initialized from Bendable.treshold in Bendable.OnEnable."
+    },
+    {
+      "target": "field",
+      "type": "BendableSegment",
+      "name": "clampImpact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound applied to each physics step\u0027s impact contribution before it is added to the rolling total."
+    },
+    {
+      "target": "field",
+      "type": "BendableSegment",
+      "name": "windowFrames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Intended number of physics steps in the rolling impact window; FixedUpdate currently uses a hardcoded limit of 20."
+    },
+    {
+      "target": "field",
+      "type": "BendableSegment",
+      "name": "lastImpact",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous step\u0027s clamped impact, min\u0027d with the current frame\u0027s peak to damp single-frame impulse spikes."
+    },
+    {
+      "target": "field",
+      "type": "BendableSegment",
+      "name": "maxImpactVector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Strongest scaled collision impulse of the current frame, forwarded as the bend direction to Bendable.ReportBend and drawn by the selection gizmo."
+    }
+  ]
+}

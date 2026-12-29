@@ -1,0 +1,215 @@
+{
+  "renames": [
+    {
+      "type": "Circuit",
+      "method": "CalculateU",
+      "parameterTypes": [
+        "CircuitConnector",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "current",
+      "line": 26
+    },
+    {
+      "type": "Circuit",
+      "method": "CalculateU",
+      "parameterTypes": [
+        "CircuitConnector",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "totalVoltage",
+      "line": 28
+    },
+    {
+      "type": "Circuit",
+      "method": "CalculateI",
+      "parameterTypes": [
+        "CircuitConnector"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "currentStep",
+      "line": 49
+    },
+    {
+      "type": "Circuit",
+      "method": "CalculateI",
+      "parameterTypes": [
+        "CircuitConnector"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "current",
+      "line": 50
+    },
+    {
+      "type": "Circuit",
+      "method": "CalculateI",
+      "parameterTypes": [
+        "CircuitConnector"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "totalVoltage",
+      "line": 51
+    },
+    {
+      "type": "Circuit",
+      "method": "CalculateI",
+      "parameterTypes": [
+        "CircuitConnector"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "voltageDelta",
+      "line": 58
+    },
+    {
+      "type": "Circuit",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "CircuitConnector",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "current",
+      "line": 66
+    },
+    {
+      "type": "Circuit",
+      "method": "Refresh",
+      "parameterTypes": [
+        "PowerOutlet"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "current",
+      "line": 112
+    },
+    {
+      "type": "Circuit",
+      "method": "Connect",
+      "parameterTypes": [
+        "CircuitConnector",
+        "CircuitConnector"
+      ],
+      "kind": "parameter",
+      "old": "c1",
+      "new": "firstConnector",
+      "line": 135
+    },
+    {
+      "type": "Circuit",
+      "method": "Connect",
+      "parameterTypes": [
+        "CircuitConnector",
+        "CircuitConnector"
+      ],
+      "kind": "parameter",
+      "old": "c2",
+      "new": "secondConnector",
+      "line": 135
+    },
+    {
+      "type": "Circuit",
+      "method": "Connect",
+      "parameterTypes": [
+        "CircuitConnector",
+        "CircuitConnector"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "current",
+      "line": 151
+    },
+    {
+      "type": "Circuit",
+      "method": "Disconnect",
+      "parameterTypes": [
+        "CircuitConnector"
+      ],
+      "kind": "parameter",
+      "old": "c1",
+      "new": "connector",
+      "line": 175
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Circuit",
+      "name": "Circuit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves closed loops of ICircuitComponent connectors, solves and applies loop current, and unlocks ACH_POWER_SHORT_CIRCUIT when the magnitude exceeds 100."
+    },
+    {
+      "target": "method",
+      "type": "Circuit",
+      "name": null,
+      "method": "CalculateU",
+      "parameterTypes": [
+        "CircuitConnector",
+        "float"
+      ],
+      "summary": "Sums signed CalculateVoltage contributions around the loop for a trial current, producing the residual voltage that CalculateI drives to zero."
+    },
+    {
+      "target": "method",
+      "type": "Circuit",
+      "name": null,
+      "method": "CalculateI",
+      "parameterTypes": [
+        "CircuitConnector"
+      ],
+      "summary": "Binary-searches the steady loop current over 16 iterations with an initial step of 128 and a 1024-scaled probe offset."
+    },
+    {
+      "target": "method",
+      "type": "Circuit",
+      "name": null,
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "CircuitConnector",
+        "float"
+      ],
+      "summary": "Propagates signed current around the loop, negating it when stepping through reverse-facing connectors."
+    },
+    {
+      "target": "method",
+      "type": "Circuit",
+      "name": null,
+      "method": "Refresh",
+      "parameterTypes": [
+        "PowerOutlet"
+      ],
+      "summary": "Re-evaluates the loop powered by a PowerOutlet and stops current while unlocking the short-circuit achievement if |I| exceeds 100."
+    },
+    {
+      "target": "method",
+      "type": "Circuit",
+      "name": null,
+      "method": "Connect",
+      "parameterTypes": [
+        "CircuitConnector",
+        "CircuitConnector"
+      ],
+      "summary": "Links two free connectors and rejects the connection when the resulting loop would exceed |I| \u003E 100, unlocking the short-circuit achievement."
+    },
+    {
+      "target": "method",
+      "type": "Circuit",
+      "name": null,
+      "method": "Disconnect",
+      "parameterTypes": [
+        "CircuitConnector"
+      ],
+      "summary": "Stops current on the loop and clears the paired connection on both connectors."
+    }
+  ]
+}

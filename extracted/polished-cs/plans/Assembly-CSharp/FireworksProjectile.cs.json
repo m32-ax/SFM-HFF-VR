@@ -1,0 +1,203 @@
+{
+  "renames": [
+    {
+      "type": "FireworksProjectile",
+      "method": "Explode",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "overlappedColliders",
+      "line": 103
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "Apply",
+      "parameterTypes": [
+        "FireworkState",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lightRange",
+      "line": 156
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 182
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 182
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isShot",
+      "line": 184
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isExploded",
+      "line": 185
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isShot",
+      "line": 201
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isExploded",
+      "line": 202
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 216
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 216
+    },
+    {
+      "type": "FireworksProjectile",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 223
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FireworksProjectile",
+      "name": "FireworksProjectile",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled networked firework rocket owned by Fireworks; the host drives its flight and explosion while clients receive state through INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "FireworksProjectile",
+      "name": "life",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized 0..1 progress within the current FireworkState, advanced in FixedUpdate and replicated via NetSignal.encoder."
+    },
+    {
+      "target": "field",
+      "type": "FireworksProjectile",
+      "name": "explodeIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Nominal flight time in seconds before detonation, represented by life advancing at fixedDeltaTime / explodeIn."
+    },
+    {
+      "target": "field",
+      "type": "FireworksProjectile",
+      "name": "terminateIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Nominal post-explosion lifetime in seconds before recycling, represented by life advancing at fixedDeltaTime / terminateIn."
+    },
+    {
+      "target": "method",
+      "type": "FireworksProjectile",
+      "name": null,
+      "method": "Explode",
+      "parameterTypes": [],
+      "summary": "Pushes nearby non-kinematic rigidbodies away and knocks out any Human in the 2-unit overlap radius, then enters the Exploded state."
+    },
+    {
+      "target": "method",
+      "type": "FireworksProjectile",
+      "name": null,
+      "method": "Apply",
+      "parameterTypes": [
+        "FireworkState",
+        "float",
+        "bool"
+      ],
+      "summary": "On state transitions toggles visuals, trail emission, and sounds; during Exploded fades the light range from 50 to 0 over the first tenth of the phase."
+    },
+    {
+      "target": "method",
+      "type": "FireworksProjectile",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes the Shot flag, Exploded flag, and normalized phase in the order read by ApplyState and ApplyLerpedState."
+    }
+  ]
+}

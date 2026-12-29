@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathDiv",
+      "name": "SignalMathDiv",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI signal node that divides the in1 input by the in2 input and publishes the quotient through output when driven by SignalManager."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathDiv",
+      "name": "in2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor input; a zero value suppresses the division so output keeps its previous value instead of becoming infinite or NaN."
+    },
+    {
+      "target": "method",
+      "type": "SignalMathDiv",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Sets output to in1.value / in2.value only when the divisor is nonzero, avoiding division-by-zero output updates."
+    }
+  ]
+}

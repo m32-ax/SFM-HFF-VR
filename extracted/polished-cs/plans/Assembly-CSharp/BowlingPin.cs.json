@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BowlingPin",
+      "name": "BowlingPin",
+      "summary": "Tracks whether one bowling pin is standing and controls its networked visibility; HumanAPI.BowlingAlley queries IsInPlace for pin-down outputs and calls Show/Hide during setup, spare tidying, and strike cleanup."
+    },
+    {
+      "target": "field",
+      "type": "BowlingPin",
+      "name": "uprightSensor",
+      "summary": "Reference volume at the upright pin pose; IsInPlace considers the pin standing while uprightCollider's bounds overlap it."
+    },
+    {
+      "target": "field",
+      "type": "BowlingPin",
+      "name": "respawning",
+      "summary": "True while the pin is held kinematic during the post-reset grace period."
+    },
+    {
+      "target": "field",
+      "type": "BowlingPin",
+      "name": "respawnDuration",
+      "summary": "Seconds the pin remains kinematic after ResetPosition before dynamic physics resumes."
+    },
+    {
+      "target": "method",
+      "type": "BowlingPin",
+      "method": "IsInPlace",
+      "parameterTypes": [],
+      "summary": "Reports standing state from the overlap of uprightCollider and uprightSensor bounds, which BowlingAlley uses to drive its per-pin outputs and knocked-pin count."
+    },
+    {
+      "target": "method",
+      "type": "BowlingPin",
+      "method": "ResetPosition",
+      "parameterTypes": [],
+      "summary": "Places the pin upright at spawnPosition, holds it kinematic for the respawn delay, and restarts respawningTimer."
+    },
+    {
+      "target": "method",
+      "type": "BowlingPin",
+      "method": "Hide",
+      "parameterTypes": [],
+      "summary": "Uses NetBody.SetVisible(false) to deactivate the pin across the network when BowlingAlley clears knocked or strike pins."
+    },
+    {
+      "target": "method",
+      "type": "BowlingPin",
+      "method": "Show",
+      "parameterTypes": [],
+      "summary": "Restores networked visibility via NetBody and resets the pin upright at spawnPosition for BowlingAlley's setup and spare-mode resets."
+    }
+  ]
+}

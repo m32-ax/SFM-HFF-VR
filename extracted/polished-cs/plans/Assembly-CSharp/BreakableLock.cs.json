@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BreakableLock",
+      "name": "BreakableLock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Breakable door lock whose shatter state is synchronized over the network through its required NetIdentity, with collisions forwarded by BreakableLockSensor and its hint gated by HintLock on the inherited shattered flag."
+    }
+  ]
+}

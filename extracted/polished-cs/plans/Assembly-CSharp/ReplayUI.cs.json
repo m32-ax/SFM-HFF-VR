@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "ReplayUI",
+      "method": "SyncCameras",
+      "parameterTypes": [
+        "CameraKeyFrame[]"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "indicator",
+      "line": 63
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReplayUI",
+      "name": "ReplayUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Replay overlay driven by ReplayRecorder that renders the playback scrub bar and the nine FreeRoamCam keyframe markers, fading out after inactivity."
+    },
+    {
+      "target": "field",
+      "type": "ReplayUI",
+      "name": "cameraIndicators",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Nine progress-bar markers corresponding to the nine slots in FreeRoamCam\u0027s keyframe array."
+    },
+    {
+      "target": "field",
+      "type": "ReplayUI",
+      "name": "lastActivity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time of the last progress or keyframe change; Update uses the elapsed time to fade group.alpha from 1 to 0 between 0.5s and 1s."
+    },
+    {
+      "target": "method",
+      "type": "ReplayUI",
+      "name": null,
+      "method": "SyncCameras",
+      "parameterTypes": [
+        "CameraKeyFrame[]"
+      ],
+      "summary": "Anchors each active keyframe indicator at its frame fraction of totalFrames and labels it with its slot number plus \u0027h\u0027 for human-relative or \u0027t\u0027 for target-focused cameras."
+    }
+  ]
+}

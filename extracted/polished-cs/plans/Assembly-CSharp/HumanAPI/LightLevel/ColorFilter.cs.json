@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorFilter",
+      "name": "ColorFilter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LightFilter applied by LightConsume that caps each output beam\u0027s RGB channels by both the incoming light color and the configured tint."
+    },
+    {
+      "target": "field",
+      "type": "ColorFilter",
+      "name": "color",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-channel upper bound on transmitted light rather than a multiplicative tint, so darker source or filter channels win."
+    },
+    {
+      "target": "method",
+      "type": "ColorFilter",
+      "name": null,
+      "method": "ApplyFilter",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "summary": "Assigns the component-wise minimum of info.source.color and this filter\u0027s color to every LightBase in info.outputs."
+    }
+  ]
+}

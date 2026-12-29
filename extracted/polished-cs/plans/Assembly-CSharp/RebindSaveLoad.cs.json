@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "RebindSaveLoad",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "savedRebindsJson",
+      "line": 14
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RebindSaveLoad",
+      "name": "RebindSaveLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persists InputActionAsset binding overrides to the PlayerPrefs key \u0022rebinds\u0022 and restores them on enable."
+    },
+    {
+      "target": "method",
+      "type": "RebindSaveLoad",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Restores saved binding overrides, falling back to mapping pause to the left XRController secondaryButton when no rebinds are stored."
+    }
+  ]
+}

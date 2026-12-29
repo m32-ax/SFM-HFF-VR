@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LanguageMenuButton",
+      "name": "LanguageMenuButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instantiated by LanguageMenuAutoLayout for each supported language and forwards button clicks to LanguageMenu.SetLanguage."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuButton",
+      "name": "m_backToOptionsOnLanguageSelect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Passed as the backToOptions argument to LanguageMenu.SetLanguage to control whether selecting a language transitions back to OptionsMenu."
+    }
+  ]
+}

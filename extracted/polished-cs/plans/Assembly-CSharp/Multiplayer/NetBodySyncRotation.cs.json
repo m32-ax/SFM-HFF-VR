@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetBodySyncRotation",
+      "name": "NetBodySyncRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controls how NetBody encodes rotation into NetStream (full quaternion, initial-orientation delta, relative frame, or one Euler axis) and reconstructs it on receipt."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Skips rotation reads and writes in CollectState/ApplyState, leaving the body\u0027s rotation unsynchronized."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "Absolute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sends the full world-space rotation with no baseRot offset; assigned by NetPlayer.RegisterBody to root ragdoll parts without a relativeTo parent."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "World",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sends the world-space rotation delta from the orientation captured at Start and multiplies it by that initial rotation when applying."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "Local",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sends the delta from the initial localRotation and applies it to transform.localRotation so child orientation is synced in the parent frame."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "EulerX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transmits only the signed X-axis local Euler angle via eulerEncoder instead of a quantized NetQuaternion, as used for constrained hinge-like joints."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "EulerY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transmits only the signed Y-axis local Euler angle via eulerEncoder instead of a quantized NetQuaternion."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "EulerZ",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transmits only the signed Z-axis local Euler angle via eulerEncoder instead of a quantized NetQuaternion."
+    },
+    {
+      "target": "field",
+      "type": "NetBodySyncRotation",
+      "name": "Relative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sends rotation relative to NetBody.relativeTo by removing relativeTo.rotation and the initial offset; used by NetPlayer for child ragdoll segments."
+    }
+  ]
+}

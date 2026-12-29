@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetAngularVelocity",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "signalValue",
+      "line": 77
+    },
+    {
+      "type": "SignalSetAngularVelocity",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "motorForce",
+      "line": 81
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetAngularVelocity",
+      "name": "SignalSetAngularVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a HingeJoint motor from a graph NodeInput or a SignalBase trigger, optionally overriding Rigidbody angular velocity directly in FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetAngularVelocity",
+      "name": "maxVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the incoming signal into the motor\u0027s targetVelocity and the infiniteTorque angular velocity, which is converted from degrees to radians per second."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetAngularVelocity",
+      "name": "freeSpin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, scales motor force by the absolute signal value and skips the infiniteTorque override at zero so the joint can coast freely."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetAngularVelocity",
+      "name": "triggerSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional SignalBase whose onValueChanged event drives the motor directly instead of the graph node input."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetAngularVelocity",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Enables the hinge motor when the computed force is positive and sets its force and maxVelocity-scaled targetVelocity from the incoming signal."
+    }
+  ]
+}

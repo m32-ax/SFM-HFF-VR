@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalOnce",
+      "name": "SignalOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node graph one-shot gate that emits 1 on output when input reaches the 0.5 threshold, rearmed by the reset socket or checkpoint restore."
+    },
+    {
+      "target": "field",
+      "type": "SignalOnce",
+      "name": "latch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, output stays high after the trigger fires until reset instead of returning to 0."
+    },
+    {
+      "target": "field",
+      "type": "SignalOnce",
+      "name": "dontReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, ResetState preserves sentSignal so the one-shot trigger is not rearmed on checkpoint restore."
+    },
+    {
+      "target": "field",
+      "type": "SignalOnce",
+      "name": "sentSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records whether the 0.5 input threshold has fired since the last reset, preventing duplicate 1 outputs."
+    },
+    {
+      "target": "method",
+      "type": "SignalOnce",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Rearms the one-shot trigger on checkpoint restore unless dontReset is set."
+    }
+  ]
+}

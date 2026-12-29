@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InputAction",
+      "name": "InputAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies controller axes, buttons, and menu actions passed to Curve.InputSystem.Controller; PlayersManager gates axis queries on names containing \u0022Axis_\u0022 and button-down queries on \u0022Button_\u0022."
+    },
+    {
+      "target": "field",
+      "type": "InputAction",
+      "name": "Button_1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mapped to the localized \u0022IA.Confirm\u0022 action by CurveGameCommon.SetupInputActionLabels and used as PlayersManager.JOIN_PLAYER_ACTION to add players."
+    },
+    {
+      "target": "field",
+      "type": "InputAction",
+      "name": "Button_2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mapped to the localized \u0022IA.Back\u0022 action by CurveGameCommon.SetupInputActionLabels."
+    },
+    {
+      "target": "field",
+      "type": "InputAction",
+      "name": "Button_4",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Queried by MultiplayerMenuOptions.OnUpdate to view the selected player\u0027s profile."
+    }
+  ]
+}

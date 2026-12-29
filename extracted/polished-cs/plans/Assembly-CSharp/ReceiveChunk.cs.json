@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReceiveChunk",
+      "name": "ReceiveChunk",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One indexed byte slice of a skin texture payload, accumulated by SkinTextureChunker.ReceiveChunks into a SkinChunk and concatenated by StitchChunks in descending Index order."
+    }
+  ]
+}

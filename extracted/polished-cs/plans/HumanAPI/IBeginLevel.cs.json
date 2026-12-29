@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IBeginLevel",
+      "name": "IBeginLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by components on HumanBase that Level.BeginLevel() invokes when the level becomes active."
+    }
+  ]
+}

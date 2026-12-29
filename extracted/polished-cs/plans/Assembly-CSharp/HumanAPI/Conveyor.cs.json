@@ -1,0 +1,411 @@
+{
+  "renames": [
+    {
+      "type": "Conveyor.Part",
+      "method": "IsOutside",
+      "parameterTypes": [
+        "Vector3",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "offset",
+      "line": 37
+    },
+    {
+      "type": "Conveyor",
+      "method": "InitializeArrays",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "linearSegmentCount",
+      "line": 225
+    },
+    {
+      "type": "Conveyor",
+      "method": "InitializeArrays",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "radialSegmentCount",
+      "line": 226
+    },
+    {
+      "type": "Conveyor",
+      "method": "AdvanceArrays",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "nearestHumanDistance",
+      "line": 294
+    },
+    {
+      "type": "Conveyor",
+      "method": "AdvanceArrays",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "radialOffset",
+      "line": 313
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lowerOvershoot",
+      "line": 353
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "upperOvershoot",
+      "line": 367
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "segmentUpperOvershoot",
+      "line": 380
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "segmentLowerOvershoot",
+      "line": 394
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "topFilter",
+      "line": 404
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component3",
+      "new": "bottomCollider",
+      "line": 405
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "mesh3",
+      "new": "colliderMesh",
+      "line": 407
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component4",
+      "new": "startCollider",
+      "line": 410
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component5",
+      "new": "startFilter",
+      "line": 411
+    },
+    {
+      "type": "Conveyor",
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "component6",
+      "new": "endCollider",
+      "line": 412
+    },
+    {
+      "type": "Conveyor",
+      "method": "WrapParts",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "Part",
+        "Part",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "movedAnchor",
+      "line": 435
+    },
+    {
+      "type": "Conveyor",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "mergedVertices",
+      "line": 457
+    },
+    {
+      "type": "Conveyor",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "mergedUv",
+      "line": 458
+    },
+    {
+      "type": "Conveyor",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array3",
+      "new": "mergedNormals",
+      "line": 459
+    },
+    {
+      "type": "Conveyor",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array4",
+      "new": "mergedTriangles",
+      "line": 460
+    },
+    {
+      "type": "Conveyor",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "vertexOffset",
+      "line": 461
+    },
+    {
+      "type": "Conveyor",
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "triangleIndex",
+      "line": 462
+    },
+    {
+      "type": "Conveyor",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "fromState",
+      "line": 498
+    },
+    {
+      "type": "Conveyor",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "toState",
+      "line": 498
+    },
+    {
+      "type": "Conveyor",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 512
+    },
+    {
+      "type": "Conveyor",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 512
+    },
+    {
+      "type": "Conveyor",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 517
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Conveyor",
+      "name": "Conveyor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Networked Node belt whose four kinematic Rigidbody tracks (linear top/bottom runs and radial start/end caps) cycle segments to convey grabbed bodies at input.value * speed, syncing currentOffset through a NetFloat."
+    },
+    {
+      "target": "field",
+      "type": "Conveyor",
+      "name": "frac",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remainder of the straight run length beyond a whole number of segmentSpacing steps, used to rotate the radial end caps."
+    },
+    {
+      "target": "field",
+      "type": "Conveyor",
+      "name": "linearIsLong",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the long or short linear segment mesh variant and flips on every Wrap, determining which parts and bounds the next transition crosses."
+    },
+    {
+      "target": "field",
+      "type": "Conveyor",
+      "name": "encoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetFloat with segmentSpacing range and 8/3/5 bit widths for delta-compressed networking of currentOffset."
+    },
+    {
+      "target": "method",
+      "type": "Conveyor",
+      "name": null,
+      "method": "InitializeArrays",
+      "parameterTypes": [],
+      "summary": "Builds the four kinematic track bodies and their merged linear/radial meshes, applies NoGrab tags and layers where disabled, and creates the linear and radial bound parts."
+    },
+    {
+      "target": "method",
+      "type": "Conveyor",
+      "name": null,
+      "method": "Wrap",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Swaps segment meshes and track offsets when currentOffset crosses a segment boundary, and rebinds grabbed hand joints to the adjacent Part."
+    },
+    {
+      "target": "method",
+      "type": "Conveyor",
+      "name": null,
+      "method": "WrapParts",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "Part",
+        "Part",
+        "float",
+        "float",
+        "bool"
+      ],
+      "summary": "Re-anchors a hand grab joint onto the next Part when its projected connectedAnchor passes the current part\u0027s low or upper bound."
+    },
+    {
+      "target": "method",
+      "type": "Conveyor",
+      "name": null,
+      "method": "CreateMeshArray",
+      "parameterTypes": [
+        "Mesh",
+        "int",
+        "Matrix4x4",
+        "Matrix4x4"
+      ],
+      "summary": "Replicates a source mesh count times by repeatedly applying delta to initial, merging vertices, UVs, normals and offset triangle indices into one Mesh."
+    }
+  ]
+}

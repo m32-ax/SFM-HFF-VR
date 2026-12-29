@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "Charger",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "currentAmps",
+      "line": 21
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Charger",
+      "name": "Charger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PowerOutlet that exposes the circuit\u0027s measured current as ampers, charging, and charged NodeOutput signals for the node graph."
+    },
+    {
+      "target": "field",
+      "type": "Charger",
+      "name": "cutoffCurrent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current threshold that splits the charging (\u003E cutoffCurrent) and charged (\u003C cutoffCurrent) boolean outputs; at equality neither signal is asserted."
+    }
+  ]
+}

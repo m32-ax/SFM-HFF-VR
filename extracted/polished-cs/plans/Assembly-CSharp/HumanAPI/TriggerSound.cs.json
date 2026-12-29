@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "type": "TriggerSound",
+      "method": "BroadcastImpact",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "impactDB",
+      "line": 59
+    },
+    {
+      "type": "TriggerSound",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "impactVolume",
+      "line": 90
+    },
+    {
+      "type": "TriggerSound",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isAcceptedCollider",
+      "line": 109
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TriggerSound",
+      "name": "TriggerSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Detects player or accepted-collider trigger impacts, maps speed to a volume, and broadcasts/plays an impact sound via Sound2 or a fallback AudioSource."
+    },
+    {
+      "target": "method",
+      "type": "TriggerSound",
+      "name": null,
+      "method": "BroadcastImpact",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Sends the impact volume as a 32 dB-biased decibel value quantized to 6 bits over the parent NetIdentity event for OnImpact to decode."
+    },
+    {
+      "target": "method",
+      "type": "TriggerSound",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Derives impact volume from linear/angular speed when above minVolume, then broadcasts it on the server or during replay recording and plays it locally."
+    },
+    {
+      "target": "method",
+      "type": "TriggerSound",
+      "name": null,
+      "method": "PlayImpact",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Rate-limits impact sounds by minDelay and updates lastSoundTime after triggering Sound2 or unitySound."
+    }
+  ]
+}

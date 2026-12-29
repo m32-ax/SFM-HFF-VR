@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalAnimate",
+      "name": "SignalAnimate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subscribes to triggerSignal.onValueChanged and plays animationName on the attached Animator when the signal\u0027s boolValue turns on."
+    },
+    {
+      "target": "field",
+      "type": "SignalAnimate",
+      "name": "isOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached triggerSignal.boolValue used to fire the animation only on the rising edge."
+    }
+  ]
+}

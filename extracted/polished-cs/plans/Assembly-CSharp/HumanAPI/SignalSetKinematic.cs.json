@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetKinematic",
+      "name": "SignalSetKinematic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal graph node that drives a Rigidbody\u0027s kinematic mode from an upstream NodeInput signal, processed by SignalManager when the node becomes dirty."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetKinematic",
+      "name": "body",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target Rigidbody whose isKinematic flag is driven; if unassigned, OnEnable falls back to the Rigidbody on this GameObject."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetKinematic",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Sets body.isKinematic to true when input.value exceeds the 0.5 threshold and to false at or below it."
+    }
+  ]
+}

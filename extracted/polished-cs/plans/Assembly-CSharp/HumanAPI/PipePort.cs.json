@@ -1,0 +1,145 @@
+{
+  "renames": [
+    {
+      "type": "PipePort",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "oppositePipes",
+      "line": 97
+    },
+    {
+      "type": "PipePort",
+      "method": "Scan",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "a",
+      "new": "maxScanDistance",
+      "line": 120
+    },
+    {
+      "type": "PipePort",
+      "method": "Scan",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "a2",
+      "new": "minFacingDot",
+      "line": 121
+    },
+    {
+      "type": "PipePort",
+      "method": "Scan",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "bestScore",
+      "line": 125
+    },
+    {
+      "type": "PipePort",
+      "method": "Scan",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "oppositePipes",
+      "line": 126
+    },
+    {
+      "type": "PipePort",
+      "method": "Scan",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "proximityScore",
+      "line": 130
+    },
+    {
+      "type": "PipePort",
+      "method": "Scan",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "alignmentScore",
+      "line": 131
+    },
+    {
+      "type": "PipePort",
+      "method": "Scan",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "matchScore",
+      "line": 132
+    },
+    {
+      "type": "PipePort",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isParentGrabbed",
+      "line": 161
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PipePort",
+      "name": "PipePort",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SteamPort that joins opposite-gender pipe endpoints with spring joints, recalculates the SteamSystem on connect/disconnect, and outputs pressure to leak when open."
+    },
+    {
+      "target": "field",
+      "type": "PipePort",
+      "name": "ignoreClearDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance the port must move from lastBrokenConnectionPosition before it may reconnect to the same pipe it just broke from."
+    },
+    {
+      "target": "field",
+      "type": "PipePort",
+      "name": "breakDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grace period after ConnectPipe during which the joint cannot break from excessive separation."
+    },
+    {
+      "target": "field",
+      "type": "PipePort",
+      "name": "breakTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum gap between connected port positions before FixedUpdate breaks the pipe joint."
+    },
+    {
+      "target": "field",
+      "type": "PipePort",
+      "name": "tensionPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "0..1 blend advanced by ApplyJointForce from loose to taut spring stiffness."
+    },
+    {
+      "target": "method",
+      "type": "PipePort",
+      "name": null,
+      "method": "Scan",
+      "parameterTypes": [],
+      "summary": "Picks the best-scoring opposite-gender port within maxScanDistance whose forward opposes this port\u0027s forward, requiring a score above 0.1."
+    },
+    {
+      "target": "method",
+      "type": "PipePort",
+      "name": null,
+      "method": "PostEndResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Restores the initial startPipe connection after a reset unless saveCheckpoint was already reached."
+    }
+  ]
+}

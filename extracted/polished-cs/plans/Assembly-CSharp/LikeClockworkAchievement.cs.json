@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LikeClockworkAchievement",
+      "name": "LikeClockworkAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Halloween clockwork path achievement that awards ACH_HALLOWEEN_LIKE_CLOCKWORK when the tracked player reaches passCollider within maxTime seconds of entryCollider."
+    },
+    {
+      "target": "field",
+      "type": "LikeClockworkAchievement",
+      "name": "maxTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time limit in seconds from OnEntry within which the player must reach passCollider before IsValid stops tracking them."
+    },
+    {
+      "target": "method",
+      "type": "LikeClockworkAchievement",
+      "name": null,
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Called by PathAchievementBase.PlayerStay to refresh currentTime and invalidate tracking once maxTime seconds have elapsed."
+    }
+  ]
+}

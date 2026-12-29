@@ -1,0 +1,72 @@
+{
+  "renames": [
+    {
+      "type": "Joystick",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "activeAxes",
+      "line": 29
+    },
+    {
+      "type": "Joystick",
+      "method": "AngleToValue",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "NodeOutput"
+      ],
+      "kind": "local",
+      "old": "f",
+      "new": "projectionSum",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Joystick",
+      "name": "Joystick",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts a ConfigurableJoint\u0027s angular deflection into signed -1/0/1 horizontal and vertical NodeOutput values for the HumanAPI node graph."
+    },
+    {
+      "target": "field",
+      "type": "Joystick",
+      "name": "verticalAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Direction whose projection of the joint\u0027s rotation axis drives vertical, and whose non-zero components select limited angular axes in Awake."
+    },
+    {
+      "target": "field",
+      "type": "Joystick",
+      "name": "horizontalAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Direction whose projection of the joint\u0027s rotation axis drives horizontal, and whose non-zero components select limited angular axes in Awake."
+    },
+    {
+      "target": "method",
+      "type": "Joystick",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Computes the rotation relative to initialLocalRotation and suppresses both outputs with a 25-degree deadzone before projecting onto the configured axes."
+    },
+    {
+      "target": "method",
+      "type": "Joystick",
+      "name": null,
+      "method": "AngleToValue",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "NodeOutput"
+      ],
+      "summary": "Scales the target axis by the joint\u0027s rotation axis and emits its sign only when the component sum exceeds 0.5, otherwise zero."
+    }
+  ]
+}

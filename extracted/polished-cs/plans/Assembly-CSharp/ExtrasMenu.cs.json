@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExtrasMenu",
+      "name": "ExtrasMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Submenu opened from MainMenu.ExtrasClick that links to TutorialLogMenu and VideoLogMenu and returns to MainMenu."
+    },
+    {
+      "target": "field",
+      "type": "ExtrasMenu",
+      "name": "videoButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active only when VideoRepository.HasAvailableItems() finds progress-unlocked videos; otherwise vertical navigation skips straight from logButton to backButton."
+    },
+    {
+      "target": "method",
+      "type": "ExtrasMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Rebuilds the button\u0027s up/down navigation links to account for videoButton being hidden when no videos are unlocked."
+    }
+  ]
+}

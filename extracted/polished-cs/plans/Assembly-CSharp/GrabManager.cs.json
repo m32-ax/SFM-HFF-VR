@@ -1,0 +1,165 @@
+{
+  "renames": [
+    {
+      "type": "GrabManager",
+      "method": "ObjectGrabbed",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isFirstGrabber",
+      "line": 37
+    },
+    {
+      "type": "GrabManager",
+      "method": "CheckCarryEnd",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isNoLongerGrabbed",
+      "line": 58
+    },
+    {
+      "type": "GrabManager",
+      "method": "Release",
+      "parameterTypes": [
+        "GameObject",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "grabObject",
+      "line": 94
+    },
+    {
+      "type": "GrabManager",
+      "method": "IsGrabbedAny",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "grabObject",
+      "line": 102
+    },
+    {
+      "type": "GrabManager",
+      "method": "GrabbedBy",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "grabObject",
+      "line": 114
+    },
+    {
+      "type": "GrabManager",
+      "method": "IsGrabbed",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "grabObject",
+      "line": 126
+    },
+    {
+      "type": "GrabManager",
+      "method": "IsGrabbed",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "i",
+      "line": 128
+    },
+    {
+      "type": "GrabManager",
+      "method": "Reset",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "grabbedSnapshot",
+      "line": 161
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrabManager",
+      "name": "GrabManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-Human grab tracker whose static registry of active managers coordinates grab/release callbacks, carry-distance stats, and force distribution across players."
+    },
+    {
+      "target": "field",
+      "type": "GrabManager",
+      "name": "grabStartPositions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records each object\u0027s world position on its first grab so CheckCarryEnd can credit the 2D carry distance to StatsAndAchievements."
+    },
+    {
+      "target": "field",
+      "type": "GrabManager",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static registry of active GrabManager instances used to determine whether any player still holds an object."
+    },
+    {
+      "target": "method",
+      "type": "GrabManager",
+      "name": null,
+      "method": "ObjectGrabbed",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Registers the grab and fires IGrabbable/IGrabbableWithInfo callbacks plus Human.grabbedByHuman assignment only when no other manager already holds the object."
+    },
+    {
+      "target": "method",
+      "type": "GrabManager",
+      "name": null,
+      "method": "CheckCarryEnd",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Once no manager holds the object, fires release callbacks, credits horizontal carry distance above 0.1 m to StatsAndAchievements, and clears Human.grabbedByHuman unless CheatCodes.throwCheat is set."
+    },
+    {
+      "target": "method",
+      "type": "GrabManager",
+      "name": null,
+      "method": "GrabbedBy",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Returns the Human whose GrabManager holds the object or one of its descendants, or null if no player holds it."
+    },
+    {
+      "target": "method",
+      "type": "GrabManager",
+      "name": null,
+      "method": "DistributeForce",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Applies an equal share of the force to the Rigidbody of every currently grabbed object."
+    },
+    {
+      "target": "method",
+      "type": "GrabManager",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Clears grabbedObjects and runs release/carry-distance finalization on each previously grabbed object when Human.Reset is called."
+    }
+  ]
+}

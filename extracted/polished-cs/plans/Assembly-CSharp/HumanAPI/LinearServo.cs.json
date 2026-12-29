@@ -1,0 +1,105 @@
+{
+  "renames": [
+    {
+      "type": "LinearServo",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "actionRange",
+      "line": 29
+    },
+    {
+      "type": "LinearServo",
+      "method": "SetStatic",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "localParentPosition",
+      "line": 60
+    },
+    {
+      "type": "LinearServo",
+      "method": "SetStatic",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "targetLocalAnchor",
+      "line": 61
+    },
+    {
+      "type": "LinearServo",
+      "method": "SetStatic",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "worldDisplacement",
+      "line": 62
+    },
+    {
+      "type": "LinearServo",
+      "method": "SetStatic",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "targetBodyPosition",
+      "line": 63
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LinearServo",
+      "name": "LinearServo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a ConfigurableJoint or kinematic Rigidbody along one linear axis for ServoBase, measuring travel relative to the connected body\u0027s initial anchor."
+    },
+    {
+      "target": "field",
+      "type": "LinearServo",
+      "name": "initialConnectedBodyPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Connected anchor position in body-local space captured at Awake, serving as the zero reference for GetActualPosition and SetStatic."
+    },
+    {
+      "target": "method",
+      "type": "LinearServo",
+      "name": null,
+      "method": "GetConnectedAnchorPos",
+      "parameterTypes": [],
+      "summary": "Returns the parent position for kinematic bodies or the connected body\u0027s position in body-local space, refreshing axis from joint.axis for dynamic bodies."
+    },
+    {
+      "target": "method",
+      "type": "LinearServo",
+      "name": null,
+      "method": "SetStatic",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Moves a kinematic Rigidbody so the parent anchor aligns with initialConnectedBodyPos shifted by pos along axis."
+    },
+    {
+      "target": "method",
+      "type": "LinearServo",
+      "name": null,
+      "method": "SetJoint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Sets the joint\u0027s X target and spring/damper drive, snapping the body immediately via ApplyXMotionTarget when SignalManager.skipTransitions is set."
+    }
+  ]
+}

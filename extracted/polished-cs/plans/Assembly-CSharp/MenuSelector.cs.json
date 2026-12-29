@@ -1,0 +1,69 @@
+{
+  "renames": [
+    {
+      "type": "MenuSelector",
+      "method": "GetPointPlacement",
+      "parameterTypes": [
+        "Vector2",
+        "Camera"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedX",
+      "line": 114
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MenuSelector",
+      "name": "MenuSelector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Button subclass that cycles a discrete selectedIndex through arrow clicks, submit, or left/right navigation and broadcasts the new index via onValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "MenuSelector",
+      "name": "options",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When non-empty these strings are shown in valueLabel; otherwise RebindValue toggles optionLabels game objects to display the active option."
+    },
+    {
+      "target": "field",
+      "type": "MenuSelector",
+      "name": "cachedEventData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Retains the last pointer enter data so Update can query enterEventCamera while hovering to highlight the arrow under the mouse."
+    },
+    {
+      "target": "field",
+      "type": "MenuSelector",
+      "name": "currentArrow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last hover zone applied by SetActiveArrow, used to skip redundant cross-fades of the arrow images."
+    },
+    {
+      "target": "field",
+      "type": "MenuSelector",
+      "name": "onValueChanged",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Receives the new selectedIndex from SelectIndex, NextValue, and PrevValue so menus such as AdvancedVideoMenu can apply option changes."
+    },
+    {
+      "target": "method",
+      "type": "MenuSelector",
+      "name": null,
+      "method": "GetPointPlacement",
+      "parameterTypes": [
+        "Vector2",
+        "Camera"
+      ],
+      "summary": "Classifies a screen point as Button, Left, or Right using its horizontal position normalized against the parent rect, with 0.5 as the arrow split."
+    }
+  ]
+}

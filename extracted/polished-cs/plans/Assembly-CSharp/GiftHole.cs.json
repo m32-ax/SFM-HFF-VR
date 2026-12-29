@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GiftHole",
+      "name": "GiftHole",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Authority-only trigger that collects gifts, reports them to GiftService.DeliverGift with the grabber\u0027s Steam ID, and celebrates with fireworks."
+    },
+    {
+      "target": "method",
+      "type": "GiftHole",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Skips clients and replay playback, resolves GiftBase from a tall child CapsuleCollider if needed, then delivers the gift and fires either a burst or a single firework."
+    },
+    {
+      "target": "method",
+      "type": "GiftHole",
+      "name": null,
+      "method": "BigGiftChutes",
+      "parameterTypes": [],
+      "summary": "Fires ten celebratory fireworks spaced by a random 0.05\u20131 second delay for BigGift deliveries."
+    }
+  ]
+}

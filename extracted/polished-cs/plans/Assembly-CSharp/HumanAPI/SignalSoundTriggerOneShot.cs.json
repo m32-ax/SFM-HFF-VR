@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundTriggerOneShot",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "inputActive",
+      "line": 27
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundTriggerOneShot",
+      "name": "SignalSoundTriggerOneShot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a one-shot Sound2 on the rising edge of its input signal (value \u003E= 0.5), suppressing triggers while SignalManager.skipTransitions is set during signal resets."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundTriggerOneShot",
+      "name": "soundGameObjectName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene GameObject name looked up at trigger time to locate the Sound2 component to play."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundTriggerOneShot",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previously observed active state of the input, used to fire only on the inactive-to-active transition."
+    }
+  ]
+}

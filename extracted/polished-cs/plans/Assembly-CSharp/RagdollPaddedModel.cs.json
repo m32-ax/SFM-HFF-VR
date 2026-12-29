@@ -1,0 +1,59 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollPaddedModel",
+      "name": "RagdollPaddedModel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds UV-padded duplicates of a RagdollModel\u0027s renderers for PaintTool\u0027s layer-31 unprojection pass so brush strokes reach beyond UV island edges."
+    },
+    {
+      "target": "field",
+      "type": "RagdollPaddedModel",
+      "name": "renderers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Disabled \u0022UnwrapMesh\u0022 child renderers that PaintTool toggles during each unprojection render."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPaddedModel",
+      "name": null,
+      "method": "CreatePaddedMesh",
+      "parameterTypes": [
+        "Renderer[]"
+      ],
+      "summary": "Bakes skinned meshes or reads MeshFilter.sharedMesh, expands UVs by 1/256 via BuildPaddedMesh.GeneratePadded, and attaches a disabled layer-31 MeshRenderer under each source renderer."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPaddedModel",
+      "name": null,
+      "method": "Enable",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Shows or hides the padded child renderers for PaintTool\u0027s layer-31 unprojection camera."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPaddedModel",
+      "name": null,
+      "method": "SetMaterial",
+      "parameterTypes": [
+        "Material"
+      ],
+      "summary": "Applies PaintTool\u0027s unprojection shader material to all padded renderers before they are rendered."
+    },
+    {
+      "target": "method",
+      "type": "RagdollPaddedModel",
+      "name": null,
+      "method": "Teardown",
+      "parameterTypes": [],
+      "summary": "Destroys the generated \u0022UnwrapMesh\u0022 child objects and clears the cached renderer array."
+    }
+  ]
+}

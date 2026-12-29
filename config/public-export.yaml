@@ -1,0 +1,7 @@
+# Public repository export configuration (--tool public-export).
+# Set machine-local targetDir and targetRepo in gitignored config/public-export.local.yaml.
+publicExport:
+  excludeGlobs:
+    - "original/files/**"
+    - "research/**"
+    - "extracted/bepinex-libs/output.tar"

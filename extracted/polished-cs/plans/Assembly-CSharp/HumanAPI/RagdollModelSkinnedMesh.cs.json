@@ -1,0 +1,154 @@
+{
+  "renames": [
+    {
+      "type": "RagdollModelSkinnedMesh",
+      "method": "Reskin2",
+      "parameterTypes": [
+        "Ragdoll"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "meshRenderer",
+      "line": 36
+    },
+    {
+      "type": "RagdollModelSkinnedMesh",
+      "method": "Reskin2",
+      "parameterTypes": [
+        "Ragdoll"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "boneWeights",
+      "line": 62
+    },
+    {
+      "type": "RagdollModelSkinnedMesh",
+      "method": "Override",
+      "parameterTypes": [
+        "Ragdoll",
+        "Vector3[]",
+        "BoneWeight[]",
+        "Transform[]",
+        "Matrix4x4[]",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "originalBoneCount",
+      "line": 87
+    },
+    {
+      "type": "RagdollModelSkinnedMesh",
+      "method": "Override",
+      "parameterTypes": [
+        "Ragdoll",
+        "Vector3[]",
+        "BoneWeight[]",
+        "Transform[]",
+        "Matrix4x4[]",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "overrideWeights",
+      "line": 96
+    },
+    {
+      "type": "RagdollModelSkinnedMesh",
+      "method": "Override",
+      "parameterTypes": [
+        "Ragdoll",
+        "Vector3[]",
+        "BoneWeight[]",
+        "Transform[]",
+        "Matrix4x4[]",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "totalOverrideWeight",
+      "line": 99
+    },
+    {
+      "type": "RagdollModelSkinnedMesh",
+      "method": "Override",
+      "parameterTypes": [
+        "Ragdoll",
+        "Vector3[]",
+        "BoneWeight[]",
+        "Transform[]",
+        "Matrix4x4[]",
+        "Matrix4x4"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "overrideBoneWeight",
+      "line": 108
+    },
+    {
+      "type": "RagdollModelSkinnedMesh",
+      "method": "Clip",
+      "parameterTypes": [
+        "RigClipVolume[]"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "canClipVertices",
+      "line": 138
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollModelSkinnedMesh",
+      "name": "RagdollModelSkinnedMesh",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Auto-rigs a character\u0027s mesh part to a Ragdoll by replacing its renderer with a SkinnedMeshRenderer weighted via RagdollTemplate.Map and SkinOverrideVolume blends."
+    },
+    {
+      "target": "field",
+      "type": "RagdollModelSkinnedMesh",
+      "name": "meshToDestroy",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baked or copied temporary Mesh owned by this component and released in OnDestroy."
+    },
+    {
+      "target": "method",
+      "type": "RagdollModelSkinnedMesh",
+      "name": null,
+      "method": "Reskin2",
+      "parameterTypes": [
+        "Ragdoll"
+      ],
+      "summary": "Called by RagdollModel.BindToRagdoll to map world-space vertices to template bone weights and assign bindposes and bones to the reskinned renderer."
+    },
+    {
+      "target": "method",
+      "type": "RagdollModelSkinnedMesh",
+      "name": null,
+      "method": "Override",
+      "parameterTypes": [
+        "Ragdoll",
+        "Vector3[]",
+        "BoneWeight[]",
+        "Transform[]",
+        "Matrix4x4[]",
+        "Matrix4x4"
+      ],
+      "summary": "Appends SkinOverrideVolume bone transforms and blends their weights into targetWeights outside the Customize app state."
+    },
+    {
+      "target": "method",
+      "type": "RagdollModelSkinnedMesh",
+      "name": null,
+      "method": "Clip",
+      "parameterTypes": [
+        "RigClipVolume[]"
+      ],
+      "summary": "Degenerates mesh triangles whose three vertices are all inside the supplied RigClipVolume clips."
+    }
+  ]
+}

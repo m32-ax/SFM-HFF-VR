@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraRotationSmoothness",
+      "name": "CameraRotationSmoothness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera rotation smoothing level stored in VRSettingsData.CameraSmoothness and kept in sync with Options.cameraSmoothness by CameraMenu and the comfort presets."
+    },
+    {
+      "target": "field",
+      "type": "CameraRotationSmoothness",
+      "name": "Disabled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No rotational smoothing (Options.cameraSmoothness = 0), used by the Immersive comfort preset."
+    },
+    {
+      "target": "field",
+      "type": "CameraRotationSmoothness",
+      "name": "Smooth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Standard rotational smoothing (Options.cameraSmoothness = 1), used by the Moderate comfort preset."
+    },
+    {
+      "target": "field",
+      "type": "CameraRotationSmoothness",
+      "name": "VerySmooth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Strongest rotational smoothing (Options.cameraSmoothness = 2), used by the Comfortable comfort preset."
+    }
+  ]
+}

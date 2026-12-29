@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetSetActive",
+      "name": "NetSetActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "INetBehavior wrapper that replicates this GameObject\u0027s activeSelf flag over the network via NetBoolEncoder and restores its initial state on checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "NetSetActive",
+      "name": "initialActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "activeSelf captured in StartNetwork and reapplied by ResetState when a checkpoint resets the level."
+    },
+    {
+      "target": "method",
+      "type": "NetSetActive",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Delegates to NetBoolEncoder, which ignores mix and applies the newer state1 snapshot because activeSelf is a discrete boolean."
+    }
+  ]
+}

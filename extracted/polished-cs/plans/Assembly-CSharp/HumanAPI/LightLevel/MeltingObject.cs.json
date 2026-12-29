@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "MeltingObject",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "localUp",
+      "line": 53
+    },
+    {
+      "type": "MeltingObject",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "localScaleDelta",
+      "line": 54
+    },
+    {
+      "type": "MeltingObject",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "relativeScale",
+      "line": 62
+    },
+    {
+      "type": "MeltingObject",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "smallestScaleRatio",
+      "line": 64
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MeltingObject",
+      "name": "MeltingObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Server-driven light-reactive object that shrinks under lightIntensity, scales its rigidbody mass, reports melt progress through output, and respawns via NetBody."
+    },
+    {
+      "target": "field",
+      "type": "MeltingObject",
+      "name": "startingHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial transform.localScale captured in Awake and used as the denominator when computing melt ratios and restoring scale."
+    },
+    {
+      "target": "field",
+      "type": "MeltingObject",
+      "name": "translateDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical distance translateObject shifts per unit of lost Z scale in DoTranslate."
+    },
+    {
+      "target": "method",
+      "type": "MeltingObject",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "On the server, melts once lightIntensity reaches 0.5 by shrinking each axis proportionally to world up, then triggers Melted when output reaches 0.99 and refreshes LightConsume hits."
+    },
+    {
+      "target": "method",
+      "type": "MeltingObject",
+      "name": null,
+      "method": "AdjustHandAnchors",
+      "parameterTypes": [
+        "ConfigurableJoint",
+        "Vector3"
+      ],
+      "summary": "Shifts connected anchors of player hand grab joints attached to this rigidbody so they follow the world-space scale delta."
+    }
+  ]
+}

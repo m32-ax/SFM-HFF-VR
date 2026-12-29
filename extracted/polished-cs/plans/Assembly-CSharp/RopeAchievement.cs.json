@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RopeAchievement",
+      "name": "RopeAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unlocks Achievement.ACH_CLIMB_ROPE through StatsAndAchievements when PathAchievementBase sees the same player enter entryCollider and reach passCollider without leaving zoneCollider."
+    }
+  ]
+}

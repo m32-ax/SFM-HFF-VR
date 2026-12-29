@@ -1,0 +1,41 @@
+{
+  "renames": [
+    {
+      "type": "VersionDisplay",
+      "method": "makeGameBuildString",
+      "parameterTypes": [
+        "TextMeshProUGUI"
+      ],
+      "kind": "parameter",
+      "old": "text",
+      "new": "versionLabel",
+      "line": 56
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VersionDisplay",
+      "name": "VersionDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides version and network-protocol constants used by the on-screen label, Steam lobby metadata, and multiplayer compatibility checks."
+    },
+    {
+      "target": "field",
+      "type": "VersionDisplay",
+      "name": "netCode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Network protocol version published as Steam lobby \u0027net\u0027 data; NetTransportSteam discards lobbies whose netcode differs."
+    },
+    {
+      "target": "method",
+      "type": "VersionDisplay",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Deserializes the Curve/build_version_number XML resource into an 8-character version string and writes it to the attached TextMeshProUGUI label."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "CompressedPacketBuffer",
+      "method": "ProcessAllIncomming",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "pendingIncomingPacket",
+      "line": 77
+    },
+    {
+      "type": "CompressedPacketBuffer",
+      "method": "ProcessAllOutgoing",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "pendingOutgoingPacket",
+      "line": 113
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CompressedPacketBuffer",
+      "name": "CompressedPacketBuffer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Thread-safe staging queues whose worker loops decompress cached incoming packets via Packet_Incoming.Decompress and compress cached outgoing packets via Packet_Outgoing.Compress."
+    }
+  ]
+}

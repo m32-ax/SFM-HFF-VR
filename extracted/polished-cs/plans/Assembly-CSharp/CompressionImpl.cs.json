@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CompressionImpl",
+      "name": "CompressionImpl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Internal static facade that delegates raw DEFLATE compression and decompression of the first len_src bytes of buffer_src to DeflateCompress, as used by Packet_Outgoing."
+    }
+  ]
+}

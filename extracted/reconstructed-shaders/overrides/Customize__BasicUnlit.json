@@ -1,0 +1,10 @@
+{
+  "shaderName": "Customize/BasicUnlit",
+  "slug": "Customize__BasicUnlit",
+  "guid": "cd008f59a52275ed3a2cf854ba1f1e63",
+  "assetPath": "Assets/Shader/Customize_BasicUnlit.shader",
+  "sourceSha256": "16b6c604797f581324b583d22c04541e3d198e6a178a9adfb01e88bdc9555e21",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:46:36.654Z"
+}

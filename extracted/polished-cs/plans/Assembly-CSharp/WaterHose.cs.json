@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "WaterHose",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "particleIndex",
+      "line": 98
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaterHose",
+      "name": "WaterHose",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node-driven water jet that recycles a pool of Rigidbody bodies on a ring buffer while activate is at least 0.5 and renders their trail with a LineRenderer."
+    },
+    {
+      "target": "field",
+      "type": "WaterHose",
+      "name": "particleLifespan",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Age threshold in seconds past which a WaterJetParticle is deactivated during LateUpdate."
+    },
+    {
+      "target": "field",
+      "type": "WaterHose",
+      "name": "nextEmitIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ring-buffer cursor selecting the next pooled water body to emit, wrapping to 0 after the last slot."
+    },
+    {
+      "target": "method",
+      "type": "WaterHose",
+      "name": null,
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "summary": "Rebuilds the LineRenderer from the nozzle through active water bodies ordered newest-first, expiring those older than particleLifespan."
+    }
+  ]
+}

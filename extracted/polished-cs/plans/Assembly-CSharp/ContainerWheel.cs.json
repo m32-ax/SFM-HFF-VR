@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "ContainerWheel",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "activeFriction",
+      "line": 35
+    },
+    {
+      "type": "ContainerWheel",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "a",
+      "new": "stoppingForce",
+      "line": 36
+    },
+    {
+      "type": "ContainerWheel",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "localTangentialVelocity",
+      "line": 46
+    },
+    {
+      "type": "ContainerWheel",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "targetRotation",
+      "line": 48
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ContainerWheel",
+      "name": "ContainerWheel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies point-velocity friction damping to the parent Rigidbody and turns the wheel mesh toward its rolling direction."
+    },
+    {
+      "target": "field",
+      "type": "ContainerWheel",
+      "name": "connectedMass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Effective mass carried by this wheel, scaling both the friction cap and the force needed to stop it in one fixed step."
+    },
+    {
+      "target": "field",
+      "type": "ContainerWheel",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Point-speed cutoff above which rollingFriction replaces staticFriction in FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "ContainerWheel",
+      "name": "forwardAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mesh-local direction aligned with the tangential wheel velocity to orient the visual mesh in LateUpdate."
+    }
+  ]
+}

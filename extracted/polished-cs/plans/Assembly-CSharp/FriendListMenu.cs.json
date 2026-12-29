@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FriendListMenu",
+      "name": "FriendListMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shown by NetTransportSteam.SendInvite to list immediate Steam friends whose FriendButton instances invite the chosen player to the active lobby."
+    },
+    {
+      "target": "field",
+      "type": "FriendListMenu",
+      "name": "friendButtons",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks instantiated FriendButton prefabs so ClearFriendsList can destroy them before repopulating on focus."
+    },
+    {
+      "target": "method",
+      "type": "FriendListMenu",
+      "name": null,
+      "method": "LoadFriendsList",
+      "parameterTypes": [],
+      "summary": "Repopulates friendsListParent from SteamFriends friends with k_EFriendFlagImmediate, passing each CSteamID and persona name to FriendButton.Initialize."
+    },
+    {
+      "target": "method",
+      "type": "FriendListMenu",
+      "name": null,
+      "method": "ClearFriendsList",
+      "parameterTypes": [],
+      "summary": "Destroys all tracked FriendButton GameObjects and clears the tracking list."
+    },
+    {
+      "target": "method",
+      "type": "FriendListMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "When MenuSystem.CanInvoke, returns to MultiplayerPauseMenu if opened during a session, otherwise to MultiplayerLobbyMenu."
+    }
+  ]
+}

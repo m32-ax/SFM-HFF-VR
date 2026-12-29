@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTreshold",
+      "name": "SignalTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts a source SignalBase into a boolean threshold output, with optional inversion and latching once on."
+    },
+    {
+      "target": "field",
+      "type": "SignalTreshold",
+      "name": "staysOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, a true output is latched and subsequent source signal changes no longer update it."
+    },
+    {
+      "target": "field",
+      "type": "SignalTreshold",
+      "name": "treshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Comparison boundary applied to source.value to determine the boolean output."
+    },
+    {
+      "target": "field",
+      "type": "SignalTreshold",
+      "name": "invert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, outputs on for source.value below treshold instead of above it."
+    },
+    {
+      "target": "method",
+      "type": "SignalTreshold",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Subscribed to source.onValueChanged; ignores the event payload and compares source.value against treshold."
+    }
+  ]
+}

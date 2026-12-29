@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "LinearServoJoint",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "centerPosition",
+      "line": 39
+    },
+    {
+      "type": "LinearServoJoint",
+      "method": "Awake",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "degreesToRadians",
+      "line": 57
+    },
+    {
+      "type": "LinearServoJoint",
+      "method": "SetPosition",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "worldTargetPosition",
+      "line": 81
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LinearServoJoint",
+      "name": "LinearServoJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Linear servo that drives a Rigidbody along one ConfigurableJoint axis between ServoBase.minValue and maxValue, using a spring drive when non-kinematic."
+    },
+    {
+      "target": "method",
+      "type": "LinearServoJoint",
+      "name": null,
+      "method": "SetPosition",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Moves body to the world-space point at pos along connectedAxis, writing the transform directly when the body is non-kinematic."
+    },
+    {
+      "target": "method",
+      "type": "LinearServoJoint",
+      "name": null,
+      "method": "SetJoint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Sets the joint\u0027s x-drive spring/damper and target offset from the range midpoint, snapping immediately via ApplyXMotionTarget when SignalManager.skipTransitions is set."
+    }
+  ]
+}

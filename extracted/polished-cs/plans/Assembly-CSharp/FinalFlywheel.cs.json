@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FinalFlywheel",
+      "name": "FinalFlywheel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that drives a ConfigurableJoint\u0027s Rigidbody angular velocity from an input value and frees the joint\u0027s linear axes once the target velocity exceeds disconnectForce."
+    },
+    {
+      "target": "field",
+      "type": "FinalFlywheel",
+      "name": "disconnectForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target-velocity threshold above which DisconnectJoint releases the joint\u0027s linear motion axes, despite the name suggesting a force."
+    },
+    {
+      "target": "field",
+      "type": "FinalFlywheel",
+      "name": "accMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scaling factor on Time.fixedDeltaTime used when lerping targetVelocity toward input.value while connected."
+    },
+    {
+      "target": "field",
+      "type": "FinalFlywheel",
+      "name": "deAccMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scaling factor on Time.fixedDeltaTime used when lerping targetVelocity toward zero after disconnection."
+    },
+    {
+      "target": "field",
+      "type": "FinalFlywheel",
+      "name": "disconnected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Output flag set to 1 on disconnection and also read by FixedUpdate to select the deceleration ramp."
+    },
+    {
+      "target": "field",
+      "type": "FinalFlywheel",
+      "name": "rotateDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Axis vector multiplied by targetVelocity to set the Rigidbody\u0027s angularVelocity."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis.CSharp;
+using Microsoft.CodeAnalysis.CSharp.Syntax;
+using Sfm.Tools.Services.Mono;
+using Sfm.Tools.Services.Reconstruction.Analysis;
+using Sfm.Tools.Services.Roslyn;
+
+namespace Sfm.Tools.Services.Reconstruction.Verification;
+
+internal sealed class MonoFactsVerifier
+{
+    public (List<string> Mismatches, List<string> Warnings) Verify(
+        MonoTypeFacts facts,
+        CSharpCompilation compilation,
+        SyntaxTree syntaxTree,
+        string assembly = "Assembly-CSharp")
+    {
+        var mismatches = new List<string>();
+        var warnings = new List<string>();
+        var model = compilation.GetSemanticModel(syntaxTree);
+        var root = syntaxTree.GetRoot();
+        var targetSymbol = compilation.Assembly.GetTypeByMetadataName(TypeNameHelper.ToMetadataName(facts.FullType));
+        if (targetSymbol is null)
+            return (mismatches, warnings);
+
+        var strippedFullType = TypeNameHelper.StripGenericArgs(facts.FullType);
+
+        var referencedCallees = new HashSet<string>(StringComparer.Ordinal);
+        var stringLiterals = new HashSet<string>(StringComparer.Ordinal);
+        CandidateCalleeCollector.Collect(
+            root,
+            model,
+            strippedFullType,
+            referencedCallees,
+            stringLiterals,
+            walkAllOverridesAndInterfaces: true);
+
+        // Build candidate type tree and auto-property / event lookup index
+        var ownTypeTree = new Dictionary<string, INamedTypeSymbol>(StringComparer.Ordinal);
+        RoslynSymbolHelper.CollectTypeTree(targetSymbol, ownTypeTree);
+        var memberAccessors = OwnMemberAccessorIndex.Build(ownTypeTree);
+
+        // Class-wide C# facts via CSharpFactExtractor
+        var classWideCs = new CSharpFactsBag();
+        CSharpFactExtractor.CollectFromNode(
+            root, model, compilation, classWideCs, null,
+            includeUnityKnownConstants: false);
+
+        // Per-method C# facts cache with BFS inlining (depth 3) and constructor field/property initializers
+        var methodFactsCache = new PerMethodCSharpFactsCache(
+            compilation, syntaxTree, model, includeUnityKnownConstants: false);
+
+        var checkedCallees = new HashSet<string>(StringComparer.Ordinal);
+        var checkedStrings = new HashSet<string>(StringComparer.Ordinal);
+        var reportedMismatches = new HashSet<string>(StringComparer.Ordinal);
+        var reportedWarnings = new HashSet<string>(StringComparer.Ordinal);
+        var matchedCandidateSymbols = new HashSet<IMethodSymbol>(SymbolEqualityComparer.Default);
+        var unmatchedObfuscatedFieldReads = new HashSet<(string DeclaringTypeFull, string LogicalName)>();
+        var hasUnmatchedObfuscatedMethods = false;
+
+        foreach (var method in facts.Methods)
+        {
+            var methodLabel = $"{method.DeclaringFullType}.{method.MethodName}";
+
+            // 1. Callees (class-wide, matching NativeFactsVerifier semantics)
+            SemanticFactVerifier.CheckCallees(
+                method.Callees
+                    .Where(c => !c.IsPrivateScopeOrObfuscatedHelper)
+                    .Select(c => CalleeNormalizer.TryNormalize(c.TypeFull, c.MethodName, requireValidCSharpNames: true))
+                    .OfType<NormalizedCallee>(),
+                checkedCallees,
+                referencedCallees,
+                isExempt: normalized => RoslynSymbolHelper.IsInaccessibleExternalCall(
+                    compilation, targetSymbol, strippedFullType,
+                    normalized.TypePart, normalized.MethodPart, assembly),
+                evidenceKind: "CIL",
+                methodLabel: methodLabel,
+                mismatches);
+
+            // 2. String literals (class-wide)
+            SemanticFactVerifier.CheckStrings(
+                method.Strings,
+                checkedStrings,
+                stringLiterals,
+                inlinedStrings: null,
+                shouldSkip: null,
+                evidenceKind: "CIL",
+                methodLabel: methodLabel,
+                mismatches);
+
+            // 3. Own-type field writes (hard gate) and reads (warning, plus hard gate for obfuscated helpers)
+            CSharpFactsBag? perMethodCs = null;
+            if (!method.IsCompilerGeneratedOwner &&
+                !method.IsCompilerGeneratedMethod &&
+                ownTypeTree.TryGetValue(method.DeclaringFullType, out var declSym))
+            {
+                perMethodCs = methodFactsCache.GetMethodWithInlining(
+                    declSym,
+                    method.MethodName,
+                    method.ParamCount,
+                    out var matchedSymbols,
+                    allowOverloadFallback: false);
+                foreach (var sym in matchedSymbols)
+                    matchedCandidateSymbols.Add(sym);
+            }
+
+            var isUnmatchedObfuscatedMethod = perMethodCs is null &&
+                                              !method.IsCompilerGeneratedOwner &&
+                                              !method.IsCompilerGeneratedMethod &&
+                                              !TypeNameHelper.IsValidCSharpMethodName(method.MethodName);
+            if (isUnmatchedObfuscatedMethod)
+                hasUnmatchedObfuscatedMethods = true;
+
+            foreach (var fa in method.FieldAccesses)
+            {
+                if (!ownTypeTree.ContainsKey(fa.DeclaringTypeFull))
+                    continue;
+
+                if (fa.IsWrite)
+                {
+                    SemanticFactVerifier.CheckOwnFieldWrite(
+                        memberAccessors,
+                        classWideCs,
+                        perMethodCs,
+                        method.DeclaringFullType,
+                        method.MethodName,
+                        fa.DeclaringTypeFull,
+                        fa.DeclaringTypeFull,
+                        fa.LogicalName,
+                        fa.IsBackingField,
+                        isInlined: false,
+                        evidenceKind: "CIL",
+                        detailNote: null,
+                        methodLabel: methodLabel,
+                        reportedMismatches,
+                        mismatches);
+                }
+
+                if (fa.IsRead && isUnmatchedObfuscatedMethod &&
+                    !fa.IsBackingField &&
+                    TypeNameHelper.IsValidCSharpIdentifier(fa.LogicalName))
+                {
+                    unmatchedObfuscatedFieldReads.Add((fa.DeclaringTypeFull, fa.LogicalName));
+                }
+
+                if (fa.IsRead && perMethodCs is not null)
+                {
+                    SemanticFactVerifier.CheckOwnFieldRead(
+                        memberAccessors,
+                        perMethodCs,
+                        method.DeclaringFullType,
+                        method.MethodName,
+                        fa.DeclaringTypeFull,
+                        fa.DeclaringTypeFull,
+                        fa.LogicalName,
+                        fa.IsBackingField,
+                        isInlined: false,
+                        evidenceKindCapitalized: "CIL",
+                        offsetNote: null,
+                        reportedWarnings,
+                        warnings);
+                }
+            }
+
+            // 4. Float/double constants (class-wide, exact same tolerances as SemanticFactVerifier)
+            SemanticFactVerifier.CheckFloatConstants(
+                method.FloatConstants.Select(fc => (fc.Value, fc.NBytes, (string?)null)),
+                classWideCs,
+                inlinedFloats: [],
+                reportedMismatches,
+                evidenceKind: "CIL",
+                methodLabel: methodLabel,
+                mismatches);
+
+            // 5. Catch handler parity
+            SemanticFactVerifier.CheckCatchParity(
+                method.CatchCount,
+                inlinedHasCatch: false,
+                perMethodCs,
+                classWideCs,
+                method.DeclaringFullType,
+                method.MethodName,
+                fallbackKey: $"catch:token:{method.MetadataToken}",
+                evidenceKindCapitalized: "CIL",
+                observedSuffix: null,
+                reportedMismatches,
+                mismatches);
+        }
+
+        if (hasUnmatchedObfuscatedMethods)
+        {
+            VerifyUnmatchedObfuscatedHelpers(
+                root,
+                model,
+                ownTypeTree,
+                methodFactsCache,
+                matchedCandidateSymbols,
+                classWideCs,
+                unmatchedObfuscatedFieldReads,
+                reportedMismatches,
+                mismatches);
+        }
+
+        return (mismatches, warnings);
+    }
+
+    private static void VerifyUnmatchedObfuscatedHelpers(
+        SyntaxNode root,
+        SemanticModel model,
+        Dictionary<string, INamedTypeSymbol> ownTypeTree,
+        PerMethodCSharpFactsCache methodFactsCache,
+        HashSet<IMethodSymbol> matchedCandidateSymbols,
+        CSharpFactsBag classWideCs,
+        HashSet<(string DeclaringTypeFull, string LogicalName)> unmatchedObfuscatedFieldReads,
+        HashSet<string> reportedMismatches,
+        List<string> mismatches)
+    {
+        var ownSymbols = new HashSet<INamedTypeSymbol>(ownTypeTree.Values, SymbolEqualityComparer.Default);
+        var unmatchedCandidateReads = new HashSet<(string DeclaringTypeFull, string LogicalName)>();
+        var unmatchedMethodDecls = new List<(MethodDeclarationSyntax Decl, IMethodSymbol Symbol)>();
+
+        foreach (var methodDecl in root.DescendantNodes().OfType<MethodDeclarationSyntax>())
+        {
+            if (methodDecl.Body is null && methodDecl.ExpressionBody is null)
+                continue;
+            if (model.GetDeclaredSymbol(methodDecl) is not { } methodSym)
+                continue;
+            if (!ownSymbols.Contains(methodSym.ContainingType))
+                continue;
+
+            var orig = methodSym.OriginalDefinition;
+            if (matchedCandidateSymbols.Contains(orig))
+                continue;
+
+            unmatchedMethodDecls.Add((methodDecl, methodSym));
+            unmatchedCandidateReads.UnionWith(methodFactsCache.GetSingleMethodFacts(orig).FieldReads);
+        }
+
+        var effectiveReads = unmatchedMethodDecls.Count > 0 ? unmatchedCandidateReads : classWideCs.FieldReads;
+        foreach (var (declType, fieldName) in unmatchedObfuscatedFieldReads)
+        {
+            if (effectiveReads.Contains((declType, fieldName)))
+                continue;
+
+            var mismatchKey = $"obf-read:{declType}.{fieldName}";
+            if (reportedMismatches.Add(mismatchKey))
+            {
+                mismatches.Add(
+                    $"Missing CIL field read of '{declType}.{fieldName}' in reconstructed obfuscated helper method(s) " +
+                    $"(original CIL reads '{fieldName}' inside an obfuscated helper; verify no dropped guard/branch such as 'if ({fieldName})').");
+            }
+        }
+
+        foreach (var (methodDecl, methodSym) in unmatchedMethodDecls)
+        {
+            if (methodSym.DeclaredAccessibility != Accessibility.Private)
+                continue;
+
+            var declFull = RoslynSymbolHelper.FormatDotFullName(methodSym.ContainingType);
+            var bodyRoot = (SyntaxNode?)methodDecl.Body ?? methodDecl.ExpressionBody!;
+            var usedParams = new HashSet<IParameterSymbol>(SymbolEqualityComparer.Default);
+            foreach (var id in bodyRoot.DescendantNodes().OfType<IdentifierNameSyntax>())
+            {
+                if (model.GetSymbolInfo(id).Symbol is IParameterSymbol usedParam)
+                    usedParams.Add(usedParam);
+            }
+
+            foreach (var param in methodSym.Parameters)
+            {
+                if (param.RefKind == RefKind.Out || param.Name == "_")
+                    continue;
+                if (usedParams.Contains(param))
+                    continue;
+
+                var unusedKey = $"obf-unused-param:{declFull}.{methodSym.Name}:{param.Name}";
+                if (reportedMismatches.Add(unusedKey))
+                {
+                    mismatches.Add(
+                        $"Unused parameter '{param.Name}' in reconstructed private helper '{methodSym.Name}' " +
+                        "(likely a dropped conditional branch during control-flow unflattening).");
+                }
+            }
+        }
+    }
+}

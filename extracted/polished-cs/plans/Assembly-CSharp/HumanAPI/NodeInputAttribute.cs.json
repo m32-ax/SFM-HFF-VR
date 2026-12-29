@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeInputAttribute",
+      "name": "NodeInputAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Metadata attribute that associates a Type with a node input, mirroring NodeOutputAttribute for node socket declarations."
+    }
+  ]
+}

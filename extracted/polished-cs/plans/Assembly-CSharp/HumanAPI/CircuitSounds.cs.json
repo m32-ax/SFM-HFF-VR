@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CircuitSounds",
+      "name": "CircuitSounds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton one-shot sound dispatcher whose five static helpers are called by PowerPlug.PlayPlug and HoseConnector.PlayPlug from their networked PlugEventType transitions (plug/unplug with or without current, and short circuit)."
+    },
+    {
+      "target": "field",
+      "type": "CircuitSounds",
+      "name": "instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active singleton assigned in OnEnable; PowerPlug.Start instantiates its instanceofCircuitSounds prefab when this is null."
+    }
+  ]
+}

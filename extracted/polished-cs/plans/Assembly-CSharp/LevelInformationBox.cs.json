@@ -1,0 +1,89 @@
+{
+  "renames": [
+    {
+      "type": "LevelInformationBox",
+      "method": "MakeFlag",
+      "parameterTypes": [
+        "uint",
+        "uint",
+        "uint",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "enabledStringIndex",
+      "line": 106
+    },
+    {
+      "type": "LevelInformationBox",
+      "method": "UpdateDisplay",
+      "parameterTypes": [
+        "LobbyDisplayInfo"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "changedFieldsMask",
+      "line": 168
+    },
+    {
+      "type": "LevelInformationBox",
+      "method": "UpdateDisplay",
+      "parameterTypes": [
+        "LobbyDisplayInfo"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "levelMetadata",
+      "line": 241
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelInformationBox",
+      "name": "LevelInformationBox",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders NetTransport.LobbyDisplayInfo lobby state into multiplayer lobby text and level thumbnail widgets, updating only fields that changed since the previous display info."
+    },
+    {
+      "target": "field",
+      "type": "LevelInformationBox",
+      "name": "sbInformationStrings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared scratch buffer reused when formatting localised lobby strings to avoid per-update allocations."
+    },
+    {
+      "target": "field",
+      "type": "LevelInformationBox",
+      "name": "prevDispInfo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last rendered lobby display info; Compare against it produces the bitmask of changed fields and flags."
+    },
+    {
+      "target": "method",
+      "type": "LevelInformationBox",
+      "name": null,
+      "method": "MakeFlag",
+      "parameterTypes": [
+        "uint",
+        "uint",
+        "uint",
+        "int"
+      ],
+      "summary": "Formats the Enabled/Disabled localisation for state when feature includes mask, or returns an empty string if the feature is absent."
+    },
+    {
+      "target": "method",
+      "type": "LevelInformationBox",
+      "name": null,
+      "method": "UpdateDisplay",
+      "parameterTypes": [
+        "LobbyDisplayInfo"
+      ],
+      "summary": "Hides the box when required features are unsupported, then diffs dispInfo against prevDispInfo and refreshes only the corresponding UI fields, including level thumbnail lookup by LevelType."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "RubbleExplode",
+      "method": "Explode",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "rubbleBodies",
+      "line": 35
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RubbleExplode",
+      "name": "RubbleExplode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Releases configured rubble rigidbodies from kinematic mode and applies a small positional impulse when Explode is invoked."
+    },
+    {
+      "target": "field",
+      "type": "RubbleExplode",
+      "name": "explodeChildren",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, Awake caches all child Rigidbodies including inactive ones instead of using the explicit bodiesToExplode array."
+    },
+    {
+      "target": "method",
+      "type": "RubbleExplode",
+      "name": null,
+      "method": "Explode",
+      "parameterTypes": [],
+      "summary": "Applies the fixed (0, 0.05, -0.05) impulse at each rigidbody\u0027s own position to scatter the rubble."
+    }
+  ]
+}

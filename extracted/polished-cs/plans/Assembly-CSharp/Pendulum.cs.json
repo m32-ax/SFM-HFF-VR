@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Pendulum",
+      "name": "Pendulum",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives its Rigidbody\u0027s rotation sinusoidally around axis relative to the rotation captured in Awake, stepping the oscillation clock in FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "Pendulum",
+      "name": "timeOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Phase offset in seconds added to the elapsed time so multiple pendulums can oscillate out of sync."
+    },
+    {
+      "target": "field",
+      "type": "Pendulum",
+      "name": "period",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds per full sine oscillation in the AngleAxis rotation formula."
+    },
+    {
+      "target": "field",
+      "type": "Pendulum",
+      "name": "amplitude",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Peak angular deviation in degrees passed to Quaternion.AngleAxis around axis."
+    }
+  ]
+}

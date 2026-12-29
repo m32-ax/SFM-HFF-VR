@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChangeColor",
+      "name": "ChangeColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On Start, broadcasts a random HSV color to all clients via the Photon \u0027ChangeColour\u0027 RPC so every instance applies the same color to its Renderer\u0027s _Color property."
+    },
+    {
+      "target": "method",
+      "type": "ChangeColor",
+      "name": null,
+      "method": "ChangeColour",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Reconstructs a Color from the RGB channels carried in a Vector3 Photon RPC payload and assigns it to the attached Renderer\u0027s _Color property."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FlammableExtinguisher",
+      "name": "FlammableExtinguisher",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger-volume marker discovered by FlammableCollider and registered with Flammable via AddExtinguisher to suppress nearby heat."
+    },
+    {
+      "target": "field",
+      "type": "FlammableExtinguisher",
+      "name": "cooling",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Heat reduction contributed by this extinguisher: subtracted once on registration and again from the target heat each Flammable.Update."
+    }
+  ]
+}

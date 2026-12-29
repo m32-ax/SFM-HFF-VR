@@ -1,0 +1,175 @@
+{
+  "renames": [
+    {
+      "type": "MechScriptCatapult1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isReleaseGrabbed",
+      "line": 69
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isRatchetGrabbed",
+      "line": 70
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "isStandingOnArm",
+      "line": 77
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag4",
+      "new": "isGrabbingArm",
+      "line": 78
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "massScale",
+      "line": 132
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "armRigidbody",
+      "line": 142
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 203
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 203
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 209
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 209
+    },
+    {
+      "type": "MechScriptCatapult1",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 216
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MechScriptCatapult1",
+      "name": "MechScriptCatapult1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the ratchet-wound catapult arm\u0027s firing arc, rider release, and mass scaling, and replicates normalized ratchet phase plus firing state via INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "MechScriptCatapult1",
+      "name": "releaseArmIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining seconds after full arm extension before humans still grabbing the arm are forced to release it."
+    },
+    {
+      "target": "field",
+      "type": "MechScriptCatapult1",
+      "name": "currentAudioClipDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Release sound clip length minus 0.5s, used by Wait to time the launch signal."
+    },
+    {
+      "target": "method",
+      "type": "MechScriptCatapult1",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Skipped during replay playback and on network clients; scales base and arm masses by 2f with a rider, 1.5f while firing, or 0.2f when grabbed while idle."
+    },
+    {
+      "target": "method",
+      "type": "MechScriptCatapult1",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Packs normalized ratchet travel via NetSignal.encoder and the firing flag via NetBoolEncoder for network replication."
+    },
+    {
+      "target": "method",
+      "type": "MechScriptCatapult1",
+      "name": null,
+      "method": "Wait",
+      "parameterTypes": [],
+      "summary": "Waits currentAudioClipDuration in realtime, then sends a 1f signal through the sibling SignalScriptNode1."
+    }
+  ]
+}

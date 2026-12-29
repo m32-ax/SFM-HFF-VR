@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CoalAchievement",
+      "name": "CoalAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts distinct coal pieces entering its trigger beneath validCoalParent and unlocks Achievement.ACH_POWER_COAL_DELIVER via StatsAndAchievements once piecesToDeliver are delivered."
+    },
+    {
+      "target": "field",
+      "type": "CoalAchievement",
+      "name": "piecesToDeliver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Delivery threshold that triggers the coal achievement unlock."
+    },
+    {
+      "target": "field",
+      "type": "CoalAchievement",
+      "name": "delivered",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deduplicates counted colliders so re-entering the trigger with the same coal piece does not advance the total."
+    },
+    {
+      "target": "field",
+      "type": "CoalAchievement",
+      "name": "validCoalParent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Only colliders whose transforms are descendants of this parent qualify as deliverable coal."
+    }
+  ]
+}

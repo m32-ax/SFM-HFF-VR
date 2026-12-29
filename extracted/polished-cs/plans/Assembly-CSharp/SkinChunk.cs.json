@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinChunk",
+      "name": "SkinChunk",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulates incoming skin-texture byte chunks for one transfer in SkinTextureChunker._receiveChunks until all expected chunks arrive."
+    },
+    {
+      "target": "property",
+      "type": "SkinChunk",
+      "name": "Chunks",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Received chunks collected by SkinTextureChunker.ReceiveChunks and concatenated by StitchChunks in descending Index order."
+    },
+    {
+      "target": "property",
+      "type": "SkinChunk",
+      "name": "NumChunks",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Total chunk count reported by the sender; ReceiveChunks returns true when Chunks.Count reaches this value."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "Lever",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedSignal",
+      "line": 100
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Lever",
+      "name": "Lever",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts the angular deflection of an AngularJoint or ConfigurableJoint into a normalized -1..1 signal on output and optionally snaps the lever toward configured angles."
+    },
+    {
+      "target": "field",
+      "type": "Lever",
+      "name": "respringBlock",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppression timer in seconds that skips output updates while positive, decremented each fixed physics step."
+    },
+    {
+      "target": "field",
+      "type": "Lever",
+      "name": "invInitialLocalRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inverse of the joint\u0027s initial local rotation, used to read and apply X angles relative to that starting orientation."
+    },
+    {
+      "target": "method",
+      "type": "Lever",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Maps the current joint angle through the dead-zone thresholds into a -1..1 signal, publishing it on output and driving CheckSnap when snapTo is unconnected."
+    },
+    {
+      "target": "method",
+      "type": "Lever",
+      "name": null,
+      "method": "CheckSnap",
+      "parameterTypes": [
+        "float",
+        "bool"
+      ],
+      "summary": "Snaps the joint target at the -0.75, 0.5, and 0.75 signal thresholds; BreakableLever overrides this to break the joint instead."
+    }
+  ]
+}

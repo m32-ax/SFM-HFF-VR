@@ -1,0 +1,238 @@
+{
+  "renames": [
+    {
+      "type": "ListView",
+      "method": "Bind",
+      "parameterTypes": [
+        "IList"
+      ],
+      "kind": "parameter",
+      "old": "list",
+      "new": "items",
+      "line": 92
+    },
+    {
+      "type": "ListView",
+      "method": "Bind",
+      "parameterTypes": [
+        "IList"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sourceIndex",
+      "line": 102
+    },
+    {
+      "type": "ListView",
+      "method": "Bind",
+      "parameterTypes": [
+        "IList"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "buttonCount",
+      "line": 103
+    },
+    {
+      "type": "ListView",
+      "method": "Bind",
+      "parameterTypes": [
+        "IList"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "sourceIndices",
+      "line": 115
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "targetIndex",
+      "line": 216
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "wrapDirection",
+      "line": 219
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "carouselCycleWidth",
+      "line": 220
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "itemStart",
+      "line": 226
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "itemEnd",
+      "line": 227
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "viewportSize",
+      "line": 230
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToItem",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "currentScroll",
+      "line": 231
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToOffset",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "minOffset",
+      "line": 244
+    },
+    {
+      "type": "ListView",
+      "method": "ScrollToOffset",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxOffset",
+      "line": 245
+    },
+    {
+      "type": "ListView",
+      "method": "CalculateMaxItems",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "visibleItemCount",
+      "line": 355
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ListView",
+      "name": "ListView",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds menu buttons from an IList via ListViewItem, dispatches selection/click/submit events to owning menus, and eases the item container toward a target scroll offset."
+    },
+    {
+      "target": "field",
+      "type": "ListView",
+      "name": "isCarousel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Bind when the source exceeds maxItemsOnScreen or forceCarousel is enabled, causing source indices to wrap cyclically across buttons."
+    },
+    {
+      "target": "field",
+      "type": "ListView",
+      "name": "forceSnap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Makes Update snap immediately to toAnchor on the next frame instead of easing, then clears itself."
+    },
+    {
+      "target": "field",
+      "type": "ListView",
+      "name": "ignoreOnSelect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppresses the next OnSelect callback so programmatically restoring newSelectedObject does not re-trigger list selection."
+    },
+    {
+      "target": "method",
+      "type": "ListView",
+      "name": null,
+      "method": "Bind",
+      "parameterTypes": [
+        "IList"
+      ],
+      "summary": "Clears existing buttons and instantiates one ListViewItem per visible slot, mapping each slot to a possibly wrapped source index."
+    },
+    {
+      "target": "method",
+      "type": "ListView",
+      "name": null,
+      "method": "CalculateMaxItems",
+      "parameterTypes": [],
+      "summary": "Sets maxItemsOnScreen to the horizontal visible slot count plus one leading slot, or zero for vertical layouts."
+    },
+    {
+      "target": "method",
+      "type": "ListView",
+      "name": null,
+      "method": "ScrollToOffset",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Clamps the requested offset to the list bounds and starts the eased anchored-position transition."
+    },
+    {
+      "target": "method",
+      "type": "ListView",
+      "name": null,
+      "method": "OnDeSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "summary": "Forwards deselection only while the list is alive, onSubmit is wired, and neither the item nor onDeSelect is null."
+    },
+    {
+      "target": "method",
+      "type": "ListView",
+      "name": null,
+      "method": "OnScroll",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Turns vertical mouse-wheel scrollDelta into a scroll offset change scaled by scrollSpeed."
+    }
+  ]
+}

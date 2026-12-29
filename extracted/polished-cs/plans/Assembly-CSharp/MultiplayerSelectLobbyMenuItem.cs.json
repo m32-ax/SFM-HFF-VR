@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerSelectLobbyMenuItem",
+      "name": "MultiplayerSelectLobbyMenuItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "List row in the multiplayer lobby browser that binds a NetTransport.ILobbyEntry and displays its name, player count, and joinability."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerSelectLobbyMenuItem",
+      "name": "closedText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached localization of kClosedTextID, refreshed through LocalizationManager.OnLocalisation so displayed \u0027Closed\u0027 labels follow language changes."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerSelectLobbyMenuItem",
+      "name": "boundData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lobby entry bound to this row; MultiplayerSelectLobbyMenu reads it for level information and joins through lobbyId()."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenuItem",
+      "name": null,
+      "method": "IsActive",
+      "parameterTypes": [],
+      "summary": "Returns the MenuButton.isOn selection flag used by MultiplayerSelectLobbyMenu to track the currently selected lobby row."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenuItem",
+      "name": null,
+      "method": "SetActive",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Sets MenuButton.isOn to mark this lobby row selected or deselected in MultiplayerSelectLobbyMenu."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenuItem",
+      "name": null,
+      "method": "DataInvalid",
+      "parameterTypes": [],
+      "summary": "Displays the localized \u0027Closed\u0027 player count when MultiplayerSelectLobbyMenu reports a failed lobby data refresh or an unjoinable lobby."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenuItem",
+      "name": null,
+      "method": "DataRefreshed",
+      "parameterTypes": [
+        "object"
+      ],
+      "summary": "Shows \u0027current/max\u0027 players only when kPlayersFields (0xC0000000) are present and kCanJoin (0x20) is set; otherwise shows \u0027Closed\u0027 or an empty count."
+    }
+  ]
+}

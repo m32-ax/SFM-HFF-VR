@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelObject",
+      "name": "LevelObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base class for level-scoped components such as Checkpoint, FallTrigger, and LevelPassTrigger whose behavior is gated on the owning Level being active."
+    },
+    {
+      "target": "field",
+      "type": "LevelObject",
+      "name": "level",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached parent Level resolved via GetComponentInParent; stays null when the component is not inside a Level hierarchy."
+    },
+    {
+      "target": "property",
+      "type": "LevelObject",
+      "name": "active",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True only when this component is enabled, its GameObject is active in the hierarchy, and the parent Level was started by BeginLevel and not yet stopped by CompleteLevel."
+    },
+    {
+      "target": "method",
+      "type": "LevelObject",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Re-resolves the parent Level each time the component is enabled so re-parented or re-enabled objects bind to the current Level."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "renames": [
+    {
+      "type": "PullJoint",
+      "method": "GetValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "hookWorldPosition",
+      "line": 81
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PullJoint",
+      "name": "PullJoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implements a rope-like pull constraint between a hook on \u0060body\u0060 and \u0060anchorPoint\u0060, with \u0060GetValue\u0060/\u0060SetValue\u0060 expressing extension relative to the rest length \u0060centerValue\u0060."
+    },
+    {
+      "target": "field",
+      "type": "PullJoint",
+      "name": "connectedAxis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unit direction from \u0060anchorPoint\u0060 toward \u0060hook\u0060, stored in \u0060anchorTransform\u0060 local space when an anchor transform exists and in world space otherwise."
+    },
+    {
+      "target": "field",
+      "type": "PullJoint",
+      "name": "connectedCenter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "\u0060anchorPoint.position\u0060 stored in \u0060anchorTransform\u0060 local space when an anchor transform exists and in world space otherwise."
+    },
+    {
+      "target": "field",
+      "type": "PullJoint",
+      "name": "localPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hook position in \u0060body\u0060 local space, used as the ConfigurableJoint anchor and to reconstruct the hook\u0027s world position."
+    },
+    {
+      "target": "method",
+      "type": "PullJoint",
+      "name": null,
+      "method": "CreateMainJoint",
+      "parameterTypes": [],
+      "summary": "Records the initial hook-to-anchor distance in \u0060centerValue\u0060 and creates a ConfigurableJoint limited to that distance on non-kinematic bodies."
+    },
+    {
+      "target": "method",
+      "type": "PullJoint",
+      "name": null,
+      "method": "GetValue",
+      "parameterTypes": [],
+      "summary": "Returns the extension beyond \u0060centerValue\u0060 from the joint\u0027s linear limit, or the hook\u0027s projection along \u0060connectedAxis\u0060 when no joint exists."
+    },
+    {
+      "target": "method",
+      "type": "PullJoint",
+      "name": null,
+      "method": "SetValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies an extension by setting the joint\u0027s linear limit to \u0060centerValue \u002B pos\u0060, or by moving a kinematic body along \u0060connectedAxis\u0060 when no joint exists."
+    }
+  ]
+}

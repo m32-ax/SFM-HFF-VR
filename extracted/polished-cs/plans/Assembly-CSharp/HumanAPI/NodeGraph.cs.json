@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "NodeGraph",
+      "method": "ListNodeSockets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "sockets",
+      "line": 44
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NodeGraph",
+      "name": "NodeGraph",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Groups named NodeGraphInput and NodeGraphOutput entries into a single node whose boundary sockets forward values between the enclosing graph and the internal sockets."
+    },
+    {
+      "target": "method",
+      "type": "NodeGraph",
+      "name": null,
+      "method": "ListNodeSockets",
+      "parameterTypes": [],
+      "summary": "Returns only the outer-facing NodeInput for each graph input and NodeOutput for each graph output, unlike CollectAllSockets which also includes the paired internal sockets."
+    },
+    {
+      "target": "method",
+      "type": "NodeGraph",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Copies each graph input\u0027s inputSocket value into its NodeInput and each output\u0027s NodeOutput value into its outputSocket."
+    }
+  ]
+}

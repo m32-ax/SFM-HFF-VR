@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "SignalSetTranslation",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "signalValue",
+      "line": 66
+    },
+    {
+      "type": "SignalSetTranslation",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "translationOffset",
+      "line": 69
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSetTranslation",
+      "name": "SignalSetTranslation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Moves its GameObject or Rigidbody from the position captured on enable by a signal value scaled by multiplier along translationVector."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetTranslation",
+      "name": "initialPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captured on enable as localPosition only when transformLocal is set and no Rigidbody is present, otherwise world position."
+    },
+    {
+      "target": "field",
+      "type": "SignalSetTranslation",
+      "name": "triggerSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional SignalBase whose onValueChanged event drives translation alongside the node input, applied once on enable."
+    },
+    {
+      "target": "method",
+      "type": "SignalSetTranslation",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Applies the incoming signal value scaled by multiplier and translationVector via Rigidbody.MovePosition, localPosition, or world position."
+    }
+  ]
+}

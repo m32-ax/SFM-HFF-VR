@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CUI_MoveAlong",
+      "name": "CUI_MoveAlong",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drifts its RectTransform rightward by 1% of its anchored x per frame, wrapping back to x = 20 once it exceeds the parent RectTransform\u0027s width."
+    }
+  ]
+}

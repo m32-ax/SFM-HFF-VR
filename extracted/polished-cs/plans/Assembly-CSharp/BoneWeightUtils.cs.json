@@ -1,0 +1,172 @@
+{
+  "renames": [
+    {
+      "type": "BoneWeightUtils",
+      "method": "FindBestBones",
+      "parameterTypes": [
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "totalWeight",
+      "line": 20
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "FindBestBone",
+      "parameterTypes": [
+        "float[]"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bestWeight",
+      "line": 33
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "Lerp",
+      "parameterTypes": [
+        "BoneWeight",
+        "BoneWeight",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "a",
+      "new": "fromWeight",
+      "line": 46
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "Lerp",
+      "parameterTypes": [
+        "BoneWeight",
+        "BoneWeight",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "toWeight",
+      "line": 46
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "Lerp",
+      "parameterTypes": [
+        "BoneWeight",
+        "BoneWeight",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "fromSlot",
+      "line": 65
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "Lerp",
+      "parameterTypes": [
+        "BoneWeight",
+        "BoneWeight",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "toSlot",
+      "line": 66
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "Lerp",
+      "parameterTypes": [
+        "BoneWeight",
+        "BoneWeight",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "totalWeight",
+      "line": 115
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "GetBoneIndex",
+      "parameterTypes": [
+        "BoneWeight",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "w",
+      "new": "boneWeight",
+      "line": 126
+    },
+    {
+      "type": "BoneWeightUtils",
+      "method": "GetWeight",
+      "parameterTypes": [
+        "BoneWeight",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "w",
+      "new": "boneWeight",
+      "line": 137
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BoneWeightUtils",
+      "name": "BoneWeightUtils",
+      "summary": "Builds and blends normalized Unity BoneWeight values used by RagdollTemplate.Map and RagdollModelSkinnedMesh.Override when reskinning ragdoll meshes."
+    },
+    {
+      "target": "method",
+      "type": "BoneWeightUtils",
+      "method": "FindBestBones",
+      "parameterTypes": [
+        "float[]"
+      ],
+      "summary": "Picks the four strongest per-bone influences, zeroing consumed entries in weights and normalizing the resulting BoneWeight."
+    },
+    {
+      "target": "method",
+      "type": "BoneWeightUtils",
+      "method": "FindBestBone",
+      "parameterTypes": [
+        "float[]"
+      ],
+      "summary": "Returns the index of the largest entry in weights, or 0 when all weights are zero or negative."
+    },
+    {
+      "target": "method",
+      "type": "BoneWeightUtils",
+      "method": "Lerp",
+      "parameterTypes": [
+        "BoneWeight",
+        "BoneWeight",
+        "float"
+      ],
+      "summary": "Scales both BoneWeights by mix and 1 - mix, merges their four strongest bone slots by descending weight, and renormalizes the result."
+    },
+    {
+      "target": "method",
+      "type": "BoneWeightUtils",
+      "method": "GetBoneIndex",
+      "parameterTypes": [
+        "BoneWeight",
+        "int"
+      ],
+      "summary": "Returns the bone index at slot i of boneWeight, defaulting to slot 3 for any index outside 0..2."
+    },
+    {
+      "target": "method",
+      "type": "BoneWeightUtils",
+      "method": "GetWeight",
+      "parameterTypes": [
+        "BoneWeight",
+        "int"
+      ],
+      "summary": "Returns the influence weight at slot i of boneWeight, defaulting to slot 3 for any index outside 0..2."
+    }
+  ]
+}

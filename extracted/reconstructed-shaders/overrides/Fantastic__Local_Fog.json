@@ -1,0 +1,10 @@
+{
+  "shaderName": "Fantastic/Local Fog",
+  "slug": "Fantastic__Local_Fog",
+  "guid": "46df64c30c47d2bf05007d95e3f309a1",
+  "assetPath": "Assets/Shader/Fantastic_Local Fog.shader",
+  "sourceSha256": "ad23f945bef02af8ce6180732c860c01378afdf7bd3d2bdf6c0996fa151b2cd2",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:47:59.232Z"
+}

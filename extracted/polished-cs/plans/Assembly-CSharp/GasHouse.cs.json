@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "GasHouse",
+      "method": "PrepareForDestruction",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "pieces",
+      "line": 17
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GasHouse",
+      "name": "GasHouse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches child Rigidbodies so the non-client authority can make the gas house pieces dynamic when destruction begins."
+    },
+    {
+      "target": "method",
+      "type": "GasHouse",
+      "name": null,
+      "method": "PrepareForDestruction",
+      "parameterTypes": [],
+      "summary": "Unsets isKinematic on every piece only when NetGame.isClient is false, letting the host drive physics while clients follow replicated transforms."
+    }
+  ]
+}

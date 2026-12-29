@@ -1,0 +1,115 @@
+{
+  "renames": [
+    {
+      "type": "SampleLibrary",
+      "method": "CanPlay",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "louderThanActiveVoices",
+      "line": 81
+    },
+    {
+      "type": "SampleLibrary",
+      "method": "CanPlay",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "voiceIndex",
+      "line": 82
+    },
+    {
+      "type": "SampleLibrary",
+      "method": "PlayRMS",
+      "parameterTypes": [
+        "AudioChannel",
+        "Vector3",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "clipIndex",
+      "line": 117
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SampleLibrary",
+      "name": "SampleLibrary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays RMS-normalized impact samples from a clip bank through AudioSourcePool, with randomized volume/pitch and polyphony blocking."
+    },
+    {
+      "target": "field",
+      "type": "SampleLibrary",
+      "name": "volumeAdjust",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "OnEnable computes DBToValue(levelDB) / clipsRms[0] to scale incoming RMS requests into the bank\u0027s calibration."
+    },
+    {
+      "target": "field",
+      "type": "SampleLibrary",
+      "name": "dontBlockLouder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, CanPlay lets a request louder than every active voice bypass the blockUntil and maxVoices caps."
+    },
+    {
+      "target": "field",
+      "type": "SampleLibrary",
+      "name": "clipsRms",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-clip RMS values aligned with clips; PlayRMS divides the requested RMS by clipsRms[clipIndex] for volumeScale."
+    },
+    {
+      "target": "field",
+      "type": "SampleLibrary",
+      "name": "polyphonyBlockUntil",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Expiry timestamps of active voices, kept parallel by index with playingLoudness and pruned in CanPlay."
+    },
+    {
+      "target": "field",
+      "type": "SampleLibrary",
+      "name": "playingLoudness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RMS loudness of active voices, kept parallel by index with polyphonyBlockUntil for dontBlockLouder checks."
+    },
+    {
+      "target": "method",
+      "type": "SampleLibrary",
+      "name": null,
+      "method": "CanPlay",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Prunes expired voices and rejects requests below threshold, inside blockUntil, or over maxVoices unless dontBlockLouder permits them."
+    },
+    {
+      "target": "method",
+      "type": "SampleLibrary",
+      "name": null,
+      "method": "PlayRMS",
+      "parameterTypes": [
+        "AudioChannel",
+        "Vector3",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Chooses a random clip, normalizes its volume by clipsRms[clipIndex], routes it via AudioRouting, and registers the voice for polyphony blocking."
+    }
+  ]
+}

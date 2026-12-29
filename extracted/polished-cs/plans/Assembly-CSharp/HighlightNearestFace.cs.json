@@ -1,0 +1,110 @@
+{
+  "renames": [
+    {
+      "type": "HighlightNearestFace",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "noiseTime",
+      "line": 28
+    },
+    {
+      "type": "HighlightNearestFace",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "a",
+      "new": "localPosition",
+      "line": 35
+    },
+    {
+      "type": "HighlightNearestFace",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "faceCount",
+      "line": 40
+    },
+    {
+      "type": "HighlightNearestFace",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "nearestDistance",
+      "line": 41
+    },
+    {
+      "type": "HighlightNearestFace",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "faceDistance",
+      "line": 45
+    },
+    {
+      "type": "HighlightNearestFace",
+      "method": "FaceCenter",
+      "parameterTypes": [
+        "pb_Object",
+        "pb_Face"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "vertexIndex",
+      "line": 61
+    },
+    {
+      "type": "HighlightNearestFace",
+      "method": "FaceCenter",
+      "parameterTypes": [
+        "pb_Object",
+        "pb_Face"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "vertexCount",
+      "line": 67
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HighlightNearestFace",
+      "name": "HighlightNearestFace",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo MonoBehaviour that drives this object along a Perlin-noise path over a generated ProBuilder plane and colors the face nearest it blue."
+    },
+    {
+      "target": "field",
+      "type": "HighlightNearestFace",
+      "name": "travel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Width and depth of the plane and the scale of the noise-driven movement range."
+    },
+    {
+      "target": "field",
+      "type": "HighlightNearestFace",
+      "name": "speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rate at which the Perlin-noise sample coordinate advances with Time.time."
+    },
+    {
+      "target": "method",
+      "type": "HighlightNearestFace",
+      "name": null,
+      "method": "FaceCenter",
+      "parameterTypes": [
+        "pb_Object",
+        "pb_Face"
+      ],
+      "summary": "Averages the face\u0027s distinct vertex positions in mesh-local space to obtain its centroid."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/HoleBasedOnScreenPosition",
+  "slug": "Custom__HoleBasedOnScreenPosition_IceGlitter",
+  "guid": "062f0d70f30d213ed235450d2ad9d78d",
+  "assetPath": "Assets/Shader/Custom_HoleBasedOnScreenPosition_0.shader",
+  "sourceSha256": "463e8aaf270e7096f2bde1a4f784b33ff7b626b984ef5f5dc3ced1d1c39be6c2",
+  "model": "subagent-manual",
+  "run": "subagent-2026-12-25",
+  "verifiedAt": "2026-12-25T04:23:00.000Z"
+}

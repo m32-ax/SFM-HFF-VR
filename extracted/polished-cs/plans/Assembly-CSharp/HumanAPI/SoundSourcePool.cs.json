@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundSourcePool",
+      "name": "SoundSourcePool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour that recycles AudioSource children for Sound2 playback; SoundLibrarySample uses its presence to mark built-in samples as loaded."
+    },
+    {
+      "target": "field",
+      "type": "SoundSourcePool",
+      "name": "playingSources",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds one-shot sources deferred via ReleaseAudioSourceOnComplete until playback finishes or the source is destroyed."
+    },
+    {
+      "target": "method",
+      "type": "SoundSourcePool",
+      "name": null,
+      "method": "GetAudioSource",
+      "parameterTypes": [],
+      "summary": "Reclaims a live pooled source or a finished tracked source, otherwise creates a child GameObject with an AudioSource and AudioLowPassFilter."
+    },
+    {
+      "target": "method",
+      "type": "SoundSourcePool",
+      "name": null,
+      "method": "ReleaseAudioSource",
+      "parameterTypes": [
+        "AudioSource"
+      ],
+      "summary": "Queues the source for immediate reuse after stopping it, clearing its clip and loop settings, and reparenting it under the pool."
+    },
+    {
+      "target": "method",
+      "type": "SoundSourcePool",
+      "name": null,
+      "method": "ReleaseAudioSourceOnComplete",
+      "parameterTypes": [
+        "AudioSource"
+      ],
+      "summary": "Defers recycling a still-playing one-shot source until GetAudioSource finds it stopped or destroyed."
+    }
+  ]
+}

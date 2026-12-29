@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/Unlit Transparent Color",
+  "slug": "Oculus__Unlit_Transparent_Color",
+  "guid": "29caf5a5e748e86576efd8896ec61ef3",
+  "assetPath": "Assets/Resources/unlit transparent color.shader",
+  "sourceSha256": "108219c0974c1813e87731e6e69f7c55192c94805f7922fb27b78c585b913f1e",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:15:47.950Z"
+}

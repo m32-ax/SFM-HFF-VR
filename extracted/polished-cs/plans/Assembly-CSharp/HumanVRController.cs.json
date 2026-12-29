@@ -1,0 +1,430 @@
+{
+  "renames": [
+    {
+      "type": "HumanVRController.ControllerMovement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "modelPosition",
+      "line": 54
+    },
+    {
+      "type": "HumanVRController.ControllerMovement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isTouchingMenu",
+      "line": 55
+    },
+    {
+      "type": "HumanVRController.ControllerMovement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "closestMenuPoint",
+      "line": 76
+    },
+    {
+      "type": "HumanVRController.ControllerMovement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceToMenu",
+      "line": 77
+    },
+    {
+      "type": "HumanVRController.ControllerMovement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isBehindMenu",
+      "line": 78
+    },
+    {
+      "type": "HumanVRController.ControllerMovement",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "surfaceOffset",
+      "line": 106
+    },
+    {
+      "type": "HumanVRController.ControllerMovement",
+      "method": "ToggleReticleOnHit",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasRaycastHit",
+      "line": 136
+    },
+    {
+      "type": "HumanVRController",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "a",
+      "new": "context",
+      "line": 370
+    },
+    {
+      "type": "HumanVRController",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "rightActionController",
+      "line": 375
+    },
+    {
+      "type": "HumanVRController",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component3",
+      "new": "leftXRController",
+      "line": 388
+    },
+    {
+      "type": "HumanVRController",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component4",
+      "new": "rightXRController",
+      "line": 389
+    },
+    {
+      "type": "HumanVRController",
+      "method": "PeformMovementImmediately",
+      "parameterTypes": [
+        "CallbackContext"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "moveInput",
+      "line": 414
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "armOrigin",
+      "line": 540
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "leftShoulderPosition",
+      "line": 541
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "rightShoulderPosition",
+      "line": 542
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "rotationSensitivityScale",
+      "line": 543
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "leftHandDirection",
+      "line": 544
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "rightHandDirection",
+      "line": 545
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "leftHandDistance",
+      "line": 553
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "rightHandDistance",
+      "line": 554
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "armReachScale",
+      "line": 563
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "leftReach",
+      "line": 565
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "a2",
+      "new": "rightReach",
+      "line": 566
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustMenuXROrigin",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isLoadingLobby",
+      "line": 651
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustMenuXROrigin",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isErrorMenuActive",
+      "line": 652
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustMenuXROrigin",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "menuFallLerpSpeed",
+      "line": 655
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustMenuXROrigin",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "isInLobbyScene",
+      "line": 662
+    },
+    {
+      "type": "HumanVRController",
+      "method": "AdjustMenuXROrigin",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "transform2",
+      "new": "menuTransform",
+      "line": 663
+    },
+    {
+      "type": "HumanVRController",
+      "method": "GetLeanValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "headForward",
+      "line": 708
+    },
+    {
+      "type": "HumanVRController",
+      "method": "GetLeanValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "headOffset",
+      "line": 709
+    },
+    {
+      "type": "HumanVRController",
+      "method": "GetLeanValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "verticalLeanScale",
+      "line": 711
+    },
+    {
+      "type": "HumanVRController",
+      "method": "GetLeanValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "pitchLeanScale",
+      "line": 712
+    },
+    {
+      "type": "HumanVRController",
+      "method": "GetLeanValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "verticalLean",
+      "line": 713
+    },
+    {
+      "type": "HumanVRController",
+      "method": "GetLeanValue",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "forwardLean",
+      "line": 714
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HumanVRController",
+      "name": "HumanVRController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bridges Unity XR controller input to HumanControls by driving hand reach, lean, look, menu raycasts, and XR origin placement."
+    },
+    {
+      "target": "type",
+      "type": "HumanVRController.ControllerMovement",
+      "name": "ControllerMovement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Positions one hand model and controller pointer against the curved menu collider while managing touch, click, and reticle state."
+    },
+    {
+      "target": "field",
+      "type": "HumanVRController",
+      "name": "midPointDir",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Averaged direction of the two hands (or a default upward tilt when extended too little), whose y component feeds GetLook()."
+    },
+    {
+      "target": "method",
+      "type": "HumanVRController.ControllerMovement",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Applies curved-menu surface thresholds to snap the hand model onto the menu, trigger clicks at 0.03m, and toggle the XR reticle."
+    },
+    {
+      "target": "method",
+      "type": "HumanVRController",
+      "name": null,
+      "method": "PeformMovementImmediately",
+      "parameterTypes": [
+        "CallbackContext"
+      ],
+      "summary": "Quantizes stick input with NetFloat and forces an immediate Human/NetPlayer fixed update when the value changes."
+    },
+    {
+      "target": "method",
+      "type": "HumanVRController",
+      "name": null,
+      "method": "AdjustHands",
+      "parameterTypes": [
+        "Human",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Outputs left/right hand reach vectors from controller distance and sensitivity, clamped to the ragdoll hand length (or shortened to it while grabbing in handMode 1)."
+    },
+    {
+      "target": "method",
+      "type": "HumanVRController",
+      "name": null,
+      "method": "AdjustMenuXROrigin",
+      "parameterTypes": [],
+      "summary": "Places the XR origin for falling-to-menu, main menu, splash, or curved-UI refresh states, using the lobby scene and error-menu checks to pick the layout."
+    },
+    {
+      "target": "method",
+      "type": "HumanVRController",
+      "name": null,
+      "method": "GetLeanValue",
+      "parameterTypes": [],
+      "summary": "Averages clamped vertical head displacement and forward head pitch into a 0..1 lean value scaled by controls.leanSensitivity."
+    }
+  ]
+}

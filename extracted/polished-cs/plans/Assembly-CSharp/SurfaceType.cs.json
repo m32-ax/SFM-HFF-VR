@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SurfaceType",
+      "name": "SurfaceType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies world surface materials and ragdoll body parts; SurfaceTypes.Resolve derives these from PhysicMaterial names and CollisionAudioEngine indexes impact/slide audio configs by ordered pairs of them."
+    },
+    {
+      "target": "field",
+      "type": "SurfaceType",
+      "name": "Unknown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback returned by SurfaceTypes.Resolve when a PhysicMaterial name matches no enum value; CollisionAudioEngine omits it from the surface-pair audio map."
+    },
+    {
+      "target": "field",
+      "type": "SurfaceType",
+      "name": "RagdollBall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CollisionAudioEngine.ReportCollision discards every pair containing this surface so ball collisions produce no audio."
+    },
+    {
+      "target": "field",
+      "type": "SurfaceType",
+      "name": "RagdollBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CollisionAudioEngine.ReportCollision routes pairs containing this surface to AudioChannel.Body unless a foot or ball surface takes precedence."
+    },
+    {
+      "target": "field",
+      "type": "SurfaceType",
+      "name": "RagdollFeet",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CollisionAudioEngine.ReportCollision routes pairs containing this surface to AudioChannel.Footsteps."
+    }
+  ]
+}

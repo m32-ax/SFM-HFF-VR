@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "Respawnable",
+      "method": "Respawn",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "component2",
+      "new": "rigidbody",
+      "line": 107
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Respawnable",
+      "name": "Respawnable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks enabled instances in a throttled global coroutine and respawns objects that fall below despawnHeight unless replaying, a net client, or currently grabbed."
+    },
+    {
+      "target": "field",
+      "type": "Respawnable",
+      "name": "respawnToSpecificLocation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, Awake skips capturing the start transform and Respawn uses resetPos instead."
+    },
+    {
+      "target": "field",
+      "type": "Respawnable",
+      "name": "despawnHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World Y threshold below which UpdateInternal calls Respawn."
+    },
+    {
+      "target": "field",
+      "type": "Respawnable",
+      "name": "respawnHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical offset applied above the captured start position or passed to RestartableRigid.Reset when respawning."
+    },
+    {
+      "target": "method",
+      "type": "Respawnable",
+      "name": null,
+      "method": "ProcessUpdates",
+      "parameterTypes": [],
+      "summary": "Global Coroutines loop that yields every 50 checked instances and stops itself once every Respawnable has been disabled."
+    },
+    {
+      "target": "method",
+      "type": "Respawnable",
+      "name": null,
+      "method": "Respawn",
+      "parameterTypes": [],
+      "summary": "Resets a RestartableRigid if present, otherwise restores the start transform or resetPos, then clears any Rigidbody velocity."
+    }
+  ]
+}

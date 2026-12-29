@@ -1,0 +1,130 @@
+{
+  "renames": [
+    {
+      "type": "RagdollTexture",
+      "method": "ApplyColors",
+      "parameterTypes": [
+        "Color",
+        "Color",
+        "Color",
+        "bool",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "color1",
+      "new": "maskColor1",
+      "line": 168
+    },
+    {
+      "type": "RagdollTexture",
+      "method": "ApplyColors",
+      "parameterTypes": [
+        "Color",
+        "Color",
+        "Color",
+        "bool",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "color2",
+      "new": "maskColor2",
+      "line": 168
+    },
+    {
+      "type": "RagdollTexture",
+      "method": "ApplyColors",
+      "parameterTypes": [
+        "Color",
+        "Color",
+        "Color",
+        "bool",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "color3",
+      "new": "maskColor3",
+      "line": 168
+    },
+    {
+      "type": "RagdollTexture",
+      "method": "ApplyPresetColors",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "partTexturePath",
+      "line": 212
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollTexture",
+      "name": "RagdollTexture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns a RagdollModel part\u0027s base, mask, and baked textures, applying mask-channel colors, paint strokes with undo/redo, and preset PNG persistence."
+    },
+    {
+      "target": "field",
+      "type": "RagdollTexture",
+      "name": "savePath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preset-folder PNG path for this WorkshopItemType part, resolved in LoadFromPreset and written in SaveToPreset."
+    },
+    {
+      "target": "field",
+      "type": "RagdollTexture",
+      "name": "textureLoadSuppressed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Copied from RagdollPresetPartMetadata.suppressCustomTexture to prevent loading a custom base texture for the part."
+    },
+    {
+      "target": "field",
+      "type": "RagdollTexture",
+      "name": "appliedColor1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last mask-channel colors passed to ApplyColors, retained so EndStrokeFinalize can reapply them when the stroke render target is missing."
+    },
+    {
+      "target": "method",
+      "type": "RagdollTexture",
+      "name": null,
+      "method": "ApplyColors",
+      "parameterTypes": [
+        "Color",
+        "Color",
+        "Color",
+        "bool",
+        "bool"
+      ],
+      "summary": "Blends the three mask-channel colors onto baseTexture with Shaders.instance.applyMaskedColors, then bakes immediately or via a delayed coroutine."
+    },
+    {
+      "target": "method",
+      "type": "RagdollTexture",
+      "name": null,
+      "method": "ApplyPresetColors",
+      "parameterTypes": [
+        "RagdollPresetMetadata",
+        "bool",
+        "bool"
+      ],
+      "summary": "Reloads the preset\u0027s part texture when its path or suppressCustomTexture flag changed, then applies the three hex colors from RagdollPresetPartMetadata."
+    },
+    {
+      "target": "method",
+      "type": "RagdollTexture",
+      "name": null,
+      "method": "EndStrokeFinalizeWait",
+      "parameterTypes": [],
+      "summary": "Delays stroke finalization by (int)part frames so parts finalize in WorkshopItemType order."
+    }
+  ]
+}

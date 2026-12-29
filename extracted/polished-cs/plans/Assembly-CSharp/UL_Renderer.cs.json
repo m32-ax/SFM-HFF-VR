@@ -1,0 +1,152 @@
+{
+  "renames": [
+    {
+      "type": "UL_Renderer",
+      "method": "Add",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "offsetFromCamera",
+      "line": 76
+    },
+    {
+      "type": "UL_Renderer",
+      "method": "Add",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "forwardDistance",
+      "line": 77
+    },
+    {
+      "type": "UL_Renderer",
+      "method": "Add",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "Color"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "distanceToFovBoundary",
+      "line": 78
+    },
+    {
+      "type": "UL_Renderer",
+      "method": "SetupForCamera",
+      "parameterTypes": [
+        "Camera",
+        "MaterialPropertyBlock"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "fastLightIndex",
+      "line": 105
+    },
+    {
+      "type": "UL_Renderer",
+      "method": "SetupForCamera",
+      "parameterTypes": [
+        "Camera",
+        "MaterialPropertyBlock"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "fastGIIndex",
+      "line": 109
+    },
+    {
+      "type": "UL_Renderer",
+      "method": "SetupForCamera",
+      "parameterTypes": [
+        "Camera",
+        "MaterialPropertyBlock"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "rayTracedGIIndex",
+      "line": 113
+    },
+    {
+      "type": "UL_Renderer",
+      "method": "SetupForCamera",
+      "parameterTypes": [
+        "Camera",
+        "MaterialPropertyBlock"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "lightIndex",
+      "line": 119
+    },
+    {
+      "type": "UL_Renderer",
+      "method": "SetupForCamera",
+      "parameterTypes": [
+        "Camera",
+        "MaterialPropertyBlock"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "overflowLightIndex",
+      "line": 132
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_Renderer",
+      "name": "UL_Renderer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collects and ranks light contributions from UL_FastLight, UL_FastGI, and UL_RayTracedGI, then uploads up to 128 packed lights and inverse projection matrices to a MaterialPropertyBlock."
+    },
+    {
+      "target": "field",
+      "type": "UL_Renderer",
+      "name": "MAX_LIGHTS_COUNT",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shader light capacity shared by _lightsPositions, _lightsColors, the _Colors texture, and the _LightsCount property."
+    },
+    {
+      "target": "field",
+      "type": "UL_Renderer",
+      "name": "_cameraFOVCos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cosine of the 50-degree camera FOV angle used with _cameraFOVSin to cull lights outside the view cone in Add."
+    },
+    {
+      "target": "method",
+      "type": "UL_Renderer",
+      "name": null,
+      "method": "Add",
+      "parameterTypes": [
+        "Vector3",
+        "float",
+        "Color"
+      ],
+      "summary": "Discards lights whose range cannot reach the camera FOV cone and scores the remaining ones by squared camera distance minus the range boost from forward depth."
+    },
+    {
+      "target": "method",
+      "type": "UL_Renderer",
+      "name": null,
+      "method": "SetupForCamera",
+      "parameterTypes": [
+        "Camera",
+        "MaterialPropertyBlock"
+      ],
+      "summary": "Regenerates render data from all light sources, sorts and uploads the top 128 lights, recycles the rest into _lightsPool, and sets stereo or mono inverse projection matrices."
+    }
+  ]
+}

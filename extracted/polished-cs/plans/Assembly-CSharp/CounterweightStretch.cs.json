@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CounterweightStretch",
+      "name": "CounterweightStretch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stretches a unit-height counterweight visual along Y each frame to reach the assigned target transform\u0027s height."
+    },
+    {
+      "target": "method",
+      "type": "CounterweightStretch",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Sets localScale.y to half the signed Y distance to target because the unit mesh is centered on its transform origin."
+    }
+  ]
+}

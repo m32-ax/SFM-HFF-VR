@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ButtonActivationMode",
+      "name": "ButtonActivationMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects how HumanAPI.Button detects a press: physical joint displacement (CalculateNormalizedOffset), direct grab (CalculateGrabbed), or either."
+    }
+  ]
+}

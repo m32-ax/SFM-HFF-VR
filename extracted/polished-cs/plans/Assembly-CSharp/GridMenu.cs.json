@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GridMenu",
+      "name": "GridMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Comfort submenu reached from ComfortMenu that binds ground grid size, activation time, and height offset controls to both Options (PlayerPrefs) and VRSettingsData."
+    },
+    {
+      "target": "field",
+      "type": "GridMenu",
+      "name": "_settingsData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "VRSettingsData asset whose property setters invoke onSettingChanged so the in-game VR grid reacts immediately to menu edits."
+    },
+    {
+      "target": "method",
+      "type": "GridMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the human model and seeds the selectors from saved Options, multiplying gridHeightOffset by 50 for the slider\u0027s display scale."
+    },
+    {
+      "target": "method",
+      "type": "GridMenu",
+      "name": null,
+      "method": "GridHeightChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Divides the slider value by 50 to convert it to the world-space height offset stored in Options and VRSettingsData."
+    }
+  ]
+}

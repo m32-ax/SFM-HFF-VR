@@ -1,0 +1,87 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProgressScriptMaterialChange1",
+      "name": "ProgressScriptMaterialChange1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that eases incomingProgress into a progress bar\u0027s material texture offsets while periodically refreshing GiftService\u0027s Christmas status."
+    },
+    {
+      "target": "field",
+      "type": "ProgressScriptMaterialChange1",
+      "name": "goal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unassigned leftover alongside total and lastGoal mirroring XmasStatus gift-goal fields; the bar is driven only by incomingProgress."
+    },
+    {
+      "target": "field",
+      "type": "ProgressScriptMaterialChange1",
+      "name": "phase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "0..1 elapsed fraction of the 2-second progress transition advanced in Update at Time.deltaTime / 2."
+    },
+    {
+      "target": "field",
+      "type": "ProgressScriptMaterialChange1",
+      "name": "materials",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instanced material copy taken from progressBar.materials in Awake and reassigned to sharedMaterials so texture offset changes are private to this bar."
+    },
+    {
+      "target": "method",
+      "type": "ProgressScriptMaterialChange1",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Immediately calls GiftService.RefreshStatus, waits for GiftService.status to be populated, then re-polls every 30-90 seconds."
+    },
+    {
+      "target": "method",
+      "type": "ProgressScriptMaterialChange1",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Advances the horizontal texture scroll by Time.deltaTime / 10 per frame and drives the eased progress Sync while phase \u003C 1."
+    },
+    {
+      "target": "method",
+      "type": "ProgressScriptMaterialChange1",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Sets the transition target from incomingProgress.value and resets phase to zero without recapturing fromProgress."
+    },
+    {
+      "target": "method",
+      "type": "ProgressScriptMaterialChange1",
+      "name": null,
+      "method": "Sync",
+      "parameterTypes": [],
+      "summary": "Eases fromProgress toward toProgress via easeInOutQuad and sets materials[1].mainTextureOffset to (previous y, Lerp(0.985, 0.525, currentProgress))."
+    },
+    {
+      "target": "method",
+      "type": "ProgressScriptMaterialChange1",
+      "name": null,
+      "method": "ResetStateProgressBat",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Clears phase and all progress values when a checkpoint resets the progress bar."
+    },
+    {
+      "target": "method",
+      "type": "ProgressScriptMaterialChange1",
+      "name": null,
+      "method": "SkinUnlockChutes",
+      "parameterTypes": [],
+      "summary": "Unreferenced celebration coroutine firing 100 fireworks via Fireworks.instance at random 0.05-0.7 second intervals."
+    }
+  ]
+}

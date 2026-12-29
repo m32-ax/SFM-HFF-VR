@@ -1,0 +1,111 @@
+{
+  "renames": [
+    {
+      "type": "HoseSocket",
+      "method": "Scan",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bestWeight",
+      "line": 50
+    },
+    {
+      "type": "HoseSocket",
+      "method": "Scan",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "weight",
+      "line": 54
+    },
+    {
+      "type": "HoseSocket",
+      "method": "Align",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "falloffWeight",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HoseSocket",
+      "name": "HoseSocket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registers active plug sockets in a static list keyed by NetIdentity sceneId so HoseConnector can Scan for nearby sockets, Align to them, and restore networked connections via FindById."
+    },
+    {
+      "target": "field",
+      "type": "HoseSocket",
+      "name": "radius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Influence distance around the socket used for the linear 1 - distance / radius falloff in Scan and Align."
+    },
+    {
+      "target": "field",
+      "type": "HoseSocket",
+      "name": "power",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent applied to the distance falloff weight, shaping how sharply snap influence drops off toward the edge of radius."
+    },
+    {
+      "target": "field",
+      "type": "HoseSocket",
+      "name": "springAlign",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spring strength passed to HumanMotion2.AlignToVector to rotate the plugged body toward the socket\u0027s forward axis."
+    },
+    {
+      "target": "field",
+      "type": "HoseSocket",
+      "name": "springSnap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Spring strength pulling the plug point toward the socket while damping the body\u0027s velocity at that point."
+    },
+    {
+      "target": "field",
+      "type": "HoseSocket",
+      "name": "sceneId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity scene identifier copied on enable and used by HoseSocket.FindById to resolve sockets serialized in HoseConnector network state."
+    },
+    {
+      "target": "method",
+      "type": "HoseSocket",
+      "name": null,
+      "method": "Scan",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns the active socket with the highest power-weighted distance falloff at pos, or null if none lies within its radius."
+    },
+    {
+      "target": "method",
+      "type": "HoseSocket",
+      "name": null,
+      "method": "Align",
+      "parameterTypes": [
+        "Rigidbody",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Applies a falloff-scaled snap force at pos and rotates body toward this socket\u0027s forward axis when pos is within radius."
+    }
+  ]
+}

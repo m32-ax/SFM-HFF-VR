@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationRootMenu",
+      "method": "CompleteTransitionIn",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nextIndex",
+      "line": 84
+    },
+    {
+      "type": "CustomizationRootMenu",
+      "method": "StallFreeBack",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "nextIndex",
+      "line": 132
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationRootMenu",
+      "name": "CustomizationRootMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root customization menu that lazily loads the customization scene via App.EnterCustomization and dispatches to the edit, preset save/load, and main-menu transitions."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationRootMenu",
+      "name": "goingBack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards against duplicate BackClick invocations while the customization scene is loading or the leave transition is running."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationRootMenu",
+      "name": null,
+      "method": "SetupScene",
+      "parameterTypes": [],
+      "summary": "Requests CustomizationController via App.EnterCustomization when it is not yet loaded, otherwise shows both characters and focuses the camera."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationRootMenu",
+      "name": null,
+      "method": "CompleteTransitionIn",
+      "parameterTypes": [],
+      "summary": "Waits three frames after customization initialization, then fades from black and transitions the menu in."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationRootMenu",
+      "name": null,
+      "method": "StallFreeBack",
+      "parameterTypes": [],
+      "summary": "Fades to black, leaves customization, destroys the VR controller, restarts the local game, and transitions back to MainMenu once the scene has loaded."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "renames": [
+    {
+      "type": "Button",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "inputPressed",
+      "line": 90
+    },
+    {
+      "type": "Button",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedOffset",
+      "line": 224
+    },
+    {
+      "type": "Button",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isDepressed",
+      "line": 225
+    },
+    {
+      "type": "Button",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isReleased",
+      "line": 226
+    },
+    {
+      "type": "Button",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag3",
+      "new": "isGrabbed",
+      "line": 227
+    },
+    {
+      "type": "Button",
+      "method": "CalculateNormalizedOffset",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "jointAnchorWorld",
+      "line": 277
+    },
+    {
+      "type": "Button",
+      "method": "CalculateNormalizedOffset",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "connectedAnchorWorld",
+      "line": 278
+    },
+    {
+      "type": "Button",
+      "method": "EnforceAnchorPosition",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "positionDelta",
+      "line": 288
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Button",
+      "name": "Button",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that turns a ConfigurableJoint-based physical button, touch grab, or NodeInput signal into a pressed state and NodeOutput value according to ButtonAction and ButtonActivationMode."
+    },
+    {
+      "target": "method",
+      "type": "Button",
+      "name": null,
+      "method": "SetForce",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Derives the joint xDrive spring and damper from buttonForce, motionRange, and buttonSpeed."
+    },
+    {
+      "target": "method",
+      "type": "Button",
+      "name": null,
+      "method": "Snap",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Immediately drives the Touch-mode joint target to the pressed or released position, wakes the slide rigidbody, and sets a 0.1s bypassTimer."
+    },
+    {
+      "target": "method",
+      "type": "Button",
+      "name": null,
+      "method": "CalculateNormalizedOffset",
+      "parameterTypes": [],
+      "summary": "Projects the joint anchor\u0027s offset from the connected anchor along the joint axis and normalizes it by motionRange around 0.5, or returns -1 in Touch mode."
+    },
+    {
+      "target": "method",
+      "type": "Button",
+      "name": null,
+      "method": "EnforceAnchorPosition",
+      "parameterTypes": [],
+      "summary": "Keeps buttonBody aligned to anchorObject\u0027s position and rotation so the button stays valid when mounted on a moving object such as a rotating crane."
+    }
+  ]
+}

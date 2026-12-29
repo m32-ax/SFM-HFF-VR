@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "REGION",
+      "name": "REGION",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bitmask of storefront regions used with Enum.HasFlag against RagdollModelMetadata.allowedRegions to gate region-locked workshop parts and DLC."
+    },
+    {
+      "target": "field",
+      "type": "REGION",
+      "name": "ALL",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "All-bits-set sentinel (-1) that matches every region flag when tested with HasFlag."
+    },
+    {
+      "target": "field",
+      "type": "REGION",
+      "name": "NONE",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero mask matching no specific region flag."
+    }
+  ]
+}

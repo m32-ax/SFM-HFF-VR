@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "LightFilter",
+      "method": "Init",
+      "parameterTypes": [
+        "LightConsume"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "consumer",
+      "line": 12
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightFilter",
+      "name": "LightFilter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base MonoBehaviour attached under a LightConsume that transforms each incoming LightHitInfo and reacts when that consumer loses a light source."
+    },
+    {
+      "target": "field",
+      "type": "LightFilter",
+      "name": "consume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owning LightConsume assigned by Init and used by subclasses such as ColorFilter to inspect its state."
+    },
+    {
+      "target": "method",
+      "type": "LightFilter",
+      "name": null,
+      "method": "Init",
+      "parameterTypes": [
+        "LightConsume"
+      ],
+      "summary": "Called by LightConsume.Awake in descending priority order; stores the owner and subscribes OnLightExit to its lightRemoved event."
+    },
+    {
+      "target": "method",
+      "type": "LightFilter",
+      "name": null,
+      "method": "ApplyFilter",
+      "parameterTypes": [
+        "LightHitInfo"
+      ],
+      "summary": "Called by LightConsume.Recalculate for every active light hit, in descending priority order."
+    },
+    {
+      "target": "method",
+      "type": "LightFilter",
+      "name": null,
+      "method": "OnLightExit",
+      "parameterTypes": [
+        "LightBase"
+      ],
+      "summary": "Runs via the consume.lightRemoved event when LightConsume.RemoveLightSource drops a light source."
+    }
+  ]
+}

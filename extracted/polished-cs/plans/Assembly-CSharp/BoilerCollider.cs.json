@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "BoilerCollider",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "flame",
+      "line": 19
+    },
+    {
+      "type": "BoilerCollider",
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "flame",
+      "line": 33
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BoilerCollider",
+      "name": "BoilerCollider",
+      "summary": "Forwards Coal and Flame trigger enter/exit events to the parent Boiler so its coalList and flameList track which items are inside."
+    }
+  ]
+}

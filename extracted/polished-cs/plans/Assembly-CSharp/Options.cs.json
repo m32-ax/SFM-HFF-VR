@@ -1,0 +1,157 @@
+{
+  "renames": [
+    {
+      "type": "Options",
+      "method": "get_comfortPresetShown",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "exeCreationTime",
+      "line": 190
+    },
+    {
+      "type": "Options",
+      "method": "set_comfortPresetShown",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "value2",
+      "new": "exeCreationTime",
+      "line": 199
+    },
+    {
+      "type": "Options",
+      "method": "get_multiplayerLobbyLevelStore",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "highWord",
+      "line": 926
+    },
+    {
+      "type": "Options",
+      "method": "get_multiplayerLobbyLevelStore",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "lowWord",
+      "line": 927
+    },
+    {
+      "type": "Options",
+      "method": "LogMap",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "p",
+      "new": "curveExponent",
+      "line": 1093
+    },
+    {
+      "type": "Options",
+      "method": "LogMap",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "p",
+      "new": "sourceMidRatio",
+      "line": 1099
+    },
+    {
+      "type": "Options",
+      "method": "LogMap",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "p2",
+      "new": "curveExponent",
+      "line": 1100
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Options",
+      "name": "Options",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static PlayerPrefs-backed settings store that pushes video, audio, input, and camera preferences to the corresponding managers via Load() and its property setters."
+    },
+    {
+      "target": "method",
+      "type": "Options",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Clamps controllerLookMode, initializes default keyboard bindings, and re-applies every saved video, audio, mouse, controller, and camera setting."
+    },
+    {
+      "target": "method",
+      "type": "Options",
+      "name": null,
+      "method": "ApplyAdvancedVideo",
+      "parameterTypes": [],
+      "summary": "Applies advanced video preferences to Unity QualitySettings, CloudSystem, and MenuCameraEffects."
+    },
+    {
+      "target": "method",
+      "type": "Options",
+      "name": null,
+      "method": "LogMap",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Maps value from [sourceLow, sourceHigh] to [targetFrom, targetTo] on a logarithmic curve that sends the source midpoint to targetCenter."
+    },
+    {
+      "target": "method",
+      "type": "Options",
+      "name": null,
+      "method": "LogMap",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Maps value logarithmically to [targetFrom, targetTo] with the curve exponent derived from sourceMid so that sourceMid maps to targetCenter."
+    },
+    {
+      "target": "method",
+      "type": "Options",
+      "name": null,
+      "method": "ApplyControllerSettings",
+      "parameterTypes": [],
+      "summary": "Reinitializes HumanVRController and rebuilds controllerBindings from the stored controller preferences before refreshing PlayerManager controls."
+    }
+  ]
+}

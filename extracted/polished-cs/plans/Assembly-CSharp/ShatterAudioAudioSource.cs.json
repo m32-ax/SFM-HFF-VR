@@ -1,0 +1,100 @@
+{
+  "renames": [
+    {
+      "type": "ShatterAudioAudioSource",
+      "method": "Shatter",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "playbackVolume",
+      "line": 53
+    },
+    {
+      "type": "ShatterAudioAudioSource",
+      "method": "Crack",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "playbackVolume",
+      "line": 77
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShatterAudioAudioSource",
+      "name": "ShatterAudioAudioSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a randomly chosen shatter or crack AudioClip through the attached AudioSource at impact-scaled volume, as invoked by ShatterBase."
+    },
+    {
+      "target": "field",
+      "type": "ShatterAudioAudioSource",
+      "name": "volume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Declared maximum volume but unused: Shatter and Crack assign the compressed impact volume directly to the AudioSource."
+    },
+    {
+      "target": "field",
+      "type": "ShatterAudioAudioSource",
+      "name": "compressTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized impact-volume knee above which loudness is compressed by compressRatio to soften strong collisions."
+    },
+    {
+      "target": "field",
+      "type": "ShatterAudioAudioSource",
+      "name": "limitTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper playback volume cap applied only to shatter sounds after compression."
+    },
+    {
+      "target": "field",
+      "type": "ShatterAudioAudioSource",
+      "name": "compressRatio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Divisor compressing the impact-volume portion above compressTreshold."
+    },
+    {
+      "target": "method",
+      "type": "ShatterAudioAudioSource",
+      "name": null,
+      "method": "Shatter",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "summary": "Normalizes impact by unityImpact, applies compression plus the limitTreshold cap, then plays a random shatter clip."
+    },
+    {
+      "target": "method",
+      "type": "ShatterAudioAudioSource",
+      "name": null,
+      "method": "Crack",
+      "parameterTypes": [
+        "float",
+        "Vector3"
+      ],
+      "summary": "Normalizes impact by unityImpact and applies compression without the limitTreshold cap before playing a random crack clip."
+    },
+    {
+      "target": "method",
+      "type": "ShatterAudioAudioSource",
+      "name": null,
+      "method": "RandomArrayEntry",
+      "parameterTypes": [],
+      "summary": "Selects a clip index in [1, currentArrayLength) via Random.Range, so entry 0 is never played."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RotateTowardsTargetRotation",
+      "name": "RotateTowardsTargetRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "While the active NodeInput is 1, captures the attached Rigidbody\u0027s rotation on each Process tick and lerps it toward that sampled orientation during FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "RotateTowardsTargetRotation",
+      "name": "targetRot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Orientation sampled from the Rigidbody in Start and refreshed in Process while active is 1; FixedUpdate interpolates toward it."
+    },
+    {
+      "target": "field",
+      "type": "RotateTowardsTargetRotation",
+      "name": "rotSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lerp rate per second, scaled by Time.fixedDeltaTime to blend rb.rotation toward targetRot each physics step."
+    }
+  ]
+}

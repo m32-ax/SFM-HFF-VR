@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "DeliverCheckpoint",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "newlyDelivered",
+      "line": 20
+    },
+    {
+      "type": "DeliverCheckpoint",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "deliveredCount",
+      "line": 34
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DeliverCheckpoint",
+      "name": "DeliverCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint that calls Pass() when enough of its requiredBodies are simultaneously inside the trigger, and clears delivery tracking when loading an earlier checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "DeliverCheckpoint",
+      "name": "requiredBodies",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbodies whose presence in the trigger counts toward completing this delivery checkpoint."
+    },
+    {
+      "target": "field",
+      "type": "DeliverCheckpoint",
+      "name": "requiredCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum number of requiredBodies that must be present to pass; a value of 0 means at least one body is enough."
+    },
+    {
+      "target": "field",
+      "type": "DeliverCheckpoint",
+      "name": "delivered",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parallel to requiredBodies, tracking which bodies are currently inside the trigger until they leave or the state is reset."
+    }
+  ]
+}

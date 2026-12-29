@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "Wire",
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "inputCurrent",
+      "line": 20
+    },
+    {
+      "type": "Wire",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "inputCurrent",
+      "line": 25
+    },
+    {
+      "type": "Wire",
+      "method": "GetHandlePositions",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "handlePositions",
+      "line": 37
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Wire",
+      "name": "Wire",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A Rope acting as an ICircuitComponent whose two PowerPlug ends serve as the forward (startPlug) and reverse (endPlug) circuit connectors of an ideal zero-voltage-drop link."
+    },
+    {
+      "target": "method",
+      "type": "Wire",
+      "name": null,
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Returns zero voltage drop for any trial current, so Circuit.CalculateI detects short circuits through the current alone."
+    },
+    {
+      "target": "method",
+      "type": "Wire",
+      "name": null,
+      "method": "GetHandlePositions",
+      "parameterTypes": [],
+      "summary": "Prepends and appends two 2-unit lead-in points along each attached plug\u0027s alignmentTransform.forward around the rope handles."
+    }
+  ]
+}

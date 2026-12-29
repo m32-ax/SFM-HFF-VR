@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ZiplineAchievement",
+      "name": "ZiplineAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that unlocks Achievement.ACH_SIEGE_ZIPLINE via StatsAndAchievements when the Player rides the Siege level zipline."
+    },
+    {
+      "target": "field",
+      "type": "ZiplineAchievement",
+      "name": "achieved",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instance-level one-shot guard preventing repeated UnlockAchievement calls when the Player re-enters the zipline trigger."
+    }
+  ]
+}

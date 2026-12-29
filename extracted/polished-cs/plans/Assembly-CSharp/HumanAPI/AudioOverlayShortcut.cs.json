@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioOverlayShortcut",
+      "name": "AudioOverlayShortcut",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized hook holding the AudioOverlay debug UI whose visibility and menu input mode are switched by AudioOverlay.ToggleVisibility()."
+    }
+  ]
+}

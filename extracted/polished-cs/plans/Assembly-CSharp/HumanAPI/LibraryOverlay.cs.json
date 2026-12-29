@@ -1,0 +1,75 @@
+{
+  "renames": [
+    {
+      "type": "LibraryOverlay",
+      "method": "ShowSamples",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "sampleLabel",
+      "line": 78
+    },
+    {
+      "type": "LibraryOverlay",
+      "method": "ShowSamples",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "rect2",
+      "new": "sliderRect",
+      "line": 89
+    },
+    {
+      "type": "LibraryOverlay",
+      "method": "ShowSamples",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "baseVolume",
+      "line": 90
+    },
+    {
+      "type": "LibraryOverlay",
+      "method": "ShowSamples",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "basePitch",
+      "line": 95
+    },
+    {
+      "type": "LibraryOverlay",
+      "method": "ShowSamples",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "crossFadeMs",
+      "line": 100
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LibraryOverlay",
+      "name": "LibraryOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IMGUI editor used by AudioOverlay to browse SoundLibrary categories and edit serialized sample volume, pitch, and crossfade parameters."
+    },
+    {
+      "target": "field",
+      "type": "LibraryOverlay",
+      "name": "showMain",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects SoundLibrary.main instead of SoundLibrary.level as the library being displayed and edited."
+    },
+    {
+      "target": "method",
+      "type": "LibraryOverlay",
+      "name": null,
+      "method": "ShowSamples",
+      "parameterTypes": [],
+      "summary": "Appends S/SL/L markers for switch and loop samples, edits crossfade in milliseconds, and calls RefreshSampleParameters on both SoundManager instances when base volume or pitch changes."
+    }
+  ]
+}

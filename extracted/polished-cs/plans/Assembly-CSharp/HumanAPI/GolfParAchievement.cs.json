@@ -1,0 +1,58 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GolfParAchievement",
+      "name": "GolfParAchievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Attached to the golf ball; counts ColliderLabel-tagged club hits and unlocks Achievement.ACH_GOLF_PAR on contact with the tagged hole within maxHits and without Ragdoll contact."
+    },
+    {
+      "target": "field",
+      "type": "GolfParAchievement",
+      "name": "timeSinceHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown debounce timer that must reach zero before another club collision can increment hitCount."
+    },
+    {
+      "target": "field",
+      "type": "GolfParAchievement",
+      "name": "grabbed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Disqualification flag set when a colliding object has a Ragdoll in its parent chain, indicating a human grabbed the ball."
+    },
+    {
+      "target": "field",
+      "type": "GolfParAchievement",
+      "name": "kTimeBetweenHits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Intended one-second debounce between counted club hits; OnCollisionEnter assigns 1f directly instead of referencing this constant."
+    },
+    {
+      "target": "method",
+      "type": "GolfParAchievement",
+      "name": null,
+      "method": "OnCollisionEnter",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Counts debounced club hits, unlocks ACH_GOLF_PAR on hole contact when hitCount \u003C= maxHits and !grabbed, and marks Ragdoll contact as a grab."
+    },
+    {
+      "target": "method",
+      "type": "GolfParAchievement",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "IReset implementation that clears the hit count, hit debounce, and grab disqualification on checkpoint reset."
+    }
+  ]
+}

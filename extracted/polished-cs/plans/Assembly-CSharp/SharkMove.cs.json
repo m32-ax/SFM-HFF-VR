@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SharkMove",
+      "name": "SharkMove",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a shark forward through its Rigidbody and, on collision, reverses for timeToReverse seconds before smoothly rotating to a new random heading."
+    },
+    {
+      "target": "field",
+      "type": "SharkMove",
+      "name": "timeToReverse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the shark swims backward after a collision before it picks a new heading and begins turning."
+    },
+    {
+      "target": "field",
+      "type": "SharkMove",
+      "name": "newAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target Y rotation that FixedUpdate eases the shark toward while isTurning is active."
+    }
+  ]
+}

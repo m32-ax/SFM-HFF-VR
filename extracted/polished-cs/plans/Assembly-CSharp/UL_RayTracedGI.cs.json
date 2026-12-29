@@ -1,0 +1,215 @@
+{
+  "renames": [
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "frameDeltaTime",
+      "line": 80
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "scaledIntensity",
+      "line": 90
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "rayIndex",
+      "line": 104
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num5",
+      "new": "gridExtent",
+      "line": 117
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "gridRight",
+      "line": 118
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector2",
+      "new": "gridUp",
+      "line": 119
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector3",
+      "new": "farRayOrigin",
+      "line": 121
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num6",
+      "new": "rayIndex",
+      "line": 122
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector4",
+      "new": "gridOffset",
+      "line": 124
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num7",
+      "new": "spotConeRadius",
+      "line": 131
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num8",
+      "new": "rayIndex",
+      "line": 134
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "rayIndex",
+      "line": 142
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num9",
+      "new": "rayIndex",
+      "line": 150
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "UpdateRaysMatrix",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array2",
+      "new": "gridMatrix",
+      "line": 182
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "UpdateRaysMatrix",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "sphereMatrix",
+      "line": 192
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "CreateFastLights",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "rayIndex",
+      "line": 224
+    },
+    {
+      "type": "UL_RayTracedGI",
+      "method": "DestroyFastLights",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "childIndex",
+      "line": 238
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UL_RayTracedGI",
+      "name": "UL_RayTracedGI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Traces bounced lighting from a Unity Light into UL_Rays.Ray buffers and submits hit positions and colors to UL_Renderer, with an optional baked UL_FastLight mode."
+    },
+    {
+      "target": "field",
+      "type": "UL_RayTracedGI",
+      "name": "all",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Populated by OnEnable/OnDisable and iterated by UL_Renderer.SetupForCamera to collect ray-traced bounced lights."
+    },
+    {
+      "target": "field",
+      "type": "UL_RayTracedGI",
+      "name": "raysMatrixSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Side length in the 2-15 range selecting the NxN grid or N-squared sphere direction table in UL_RayMatrices."
+    },
+    {
+      "target": "method",
+      "type": "UL_RayTracedGI",
+      "name": null,
+      "method": "GenerateRenderData",
+      "parameterTypes": [],
+      "summary": "Called by UL_Renderer.SetupForCamera per frame; retraces rays at 5 Hz and submits temporally smoothed bounced lights with an 8-unit range to UL_Renderer.Add."
+    },
+    {
+      "target": "method",
+      "type": "UL_RayTracedGI",
+      "name": null,
+      "method": "UpdateRaysMatrix",
+      "parameterTypes": [],
+      "summary": "Selects the 2D GRID or 3D SPHERE direction table from UL_RayMatrices for the light type and reallocates the ray buffer when raysMatrixSize changes."
+    },
+    {
+      "target": "method",
+      "type": "UL_RayTracedGI",
+      "name": null,
+      "method": "CreateFastLights",
+      "parameterTypes": [],
+      "summary": "Converts hit rays into child UL_FastLight instances and disables ray tracing until DestroyFastLights removes them."
+    },
+    {
+      "target": "method",
+      "type": "UL_RayTracedGI",
+      "name": null,
+      "method": "DestroyFastLights",
+      "parameterTypes": [],
+      "summary": "Deletes child UL_FastLight instances created by CreateFastLights and re-enables ray tracing."
+    }
+  ]
+}

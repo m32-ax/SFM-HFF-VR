@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MoveSample",
+      "name": "MoveSample",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Demo MonoBehaviour whose Start kicks off an iTween.MoveBy ping-pong loop translating the GameObject 2 units on X with easeInOutExpo easing after a 0.1s delay."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "renames": [
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "selectedIndex",
+      "line": 59
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "rowCount",
+      "line": 69
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "selectedRow",
+      "line": 70
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "selectedCorners",
+      "line": 72
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "viewportCorners",
+      "line": 74
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "y2",
+      "new": "selectedTop",
+      "line": 76
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "y3",
+      "new": "selectedBottom",
+      "line": 77
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "y4",
+      "new": "viewportTop",
+      "line": 78
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "y5",
+      "new": "viewportBottom",
+      "line": 79
+    },
+    {
+      "type": "ScrollRectAutoScrollGrid",
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "viewportHeight",
+      "line": 80
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrollRectAutoScrollGrid",
+      "name": "ScrollRectAutoScrollGrid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps a GridLayoutGroup-backed ScrollRect scrolled to the EventSystem\u0027s selected Selectable when its world bounds approach the viewport edges."
+    },
+    {
+      "target": "field",
+      "type": "ScrollRectAutoScrollGrid",
+      "name": "scrollSpeed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-second lerp factor toward m_NextScrollPosition applied to the ScrollRect\u0027s normalized position in Update."
+    },
+    {
+      "target": "field",
+      "type": "ScrollRectAutoScrollGrid",
+      "name": "edgeThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fraction of the viewport height at the top and bottom margins that triggers scrolling to the selected item."
+    },
+    {
+      "target": "method",
+      "type": "ScrollRectAutoScrollGrid",
+      "name": null,
+      "method": "ScrollToSelected",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Sets m_NextScrollPosition from the selected item\u0027s grid row when it nears a viewport edge, snapping immediately if quickScroll is true."
+    }
+  ]
+}

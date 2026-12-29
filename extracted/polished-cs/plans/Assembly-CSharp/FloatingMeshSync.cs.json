@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FloatingMeshSync",
+      "name": "FloatingMeshSync",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Advances a shared physics-frame counter used by FloatingMesh and FloatingMesh1 to stagger buoyancy updates across FixedUpdate ticks."
+    },
+    {
+      "target": "field",
+      "type": "FloatingMeshSync",
+      "name": "skipFrames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interval between buoyancy updates per floating mesh, matched against each mesh\u0027s unique index and used to scale applied force and torque."
+    }
+  ]
+}

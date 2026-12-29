@@ -1,0 +1,121 @@
+{
+  "renames": [
+    {
+      "type": "Generator",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 140
+    },
+    {
+      "type": "Generator",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 140
+    },
+    {
+      "type": "Generator",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 167
+    },
+    {
+      "type": "Generator",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 167
+    },
+    {
+      "type": "Generator",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 172
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Generator",
+      "name": "Generator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starter-pull generator that powers socket.voltage and output for runTime seconds on the host while replicating its on/off state through NetBoolEncoder."
+    },
+    {
+      "target": "field",
+      "type": "Generator",
+      "name": "remainingIgnitions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starter pulls still required before ignition succeeds; restored to ignitionsToStart after shutdown or checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "Generator",
+      "name": "startTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displacement of starter from initialLocalPos that registers as a pull; returning below half this distance rearms isStarting."
+    },
+    {
+      "target": "field",
+      "type": "Generator",
+      "name": "stopIn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds remaining before the running generator cuts power and resets remainingIgnitions."
+    },
+    {
+      "target": "field",
+      "type": "Generator",
+      "name": "evtFail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event id registered in StartNetwork so failed starts broadcast the failSound and smoke burst to clients."
+    },
+    {
+      "target": "method",
+      "type": "Generator",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes whether output is powered as a single boolean encoded by NetBoolEncoder."
+    }
+  ]
+}

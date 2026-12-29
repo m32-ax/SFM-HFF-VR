@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalLatch",
+      "name": "SignalLatch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards input to output until latch rises above 0.5, then holds the captured output value until reset rises above 0.5 or a checkpoint reset clears the latch."
+    },
+    {
+      "target": "field",
+      "type": "SignalLatch",
+      "name": "ignoreCheckpointReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, checkpoint resets leave the latch engaged so PostEndResetState re-applies the captured output instead of clearing it."
+    },
+    {
+      "target": "field",
+      "type": "SignalLatch",
+      "name": "latched",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether the latch has frozen outputValueLatched; a high reset value returns the node to pass-through."
+    },
+    {
+      "target": "field",
+      "type": "SignalLatch",
+      "name": "outputValueLatched",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshot of output.value taken when latch fires and written back to output on subsequent Process calls while latched."
+    },
+    {
+      "target": "method",
+      "type": "SignalLatch",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Uses a 0.5 threshold on latch to capture the current output and on reset to release it back to input pass-through."
+    },
+    {
+      "target": "method",
+      "type": "SignalLatch",
+      "name": null,
+      "method": "PreResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Unless ignoreCheckpointReset is set, disengages the latch, zeroes latch.value, and restores output.initialValue at checkpoint reset."
+    },
+    {
+      "target": "method",
+      "type": "SignalLatch",
+      "name": null,
+      "method": "PostEndResetState",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Re-applies outputValueLatched after a checkpoint reset when ignoreCheckpointReset kept the latch intact."
+    }
+  ]
+}

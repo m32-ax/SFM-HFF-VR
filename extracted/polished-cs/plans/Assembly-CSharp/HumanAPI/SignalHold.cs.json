@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalHold",
+      "name": "SignalHold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latches output to 1 while the absolute input signal is at least 0.5, then releases it to 0 after a delay once the input falls below threshold."
+    },
+    {
+      "target": "field",
+      "type": "SignalHold",
+      "name": "delay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hold time in seconds before the output drops to 0 after the input signal is released."
+    },
+    {
+      "target": "field",
+      "type": "SignalHold",
+      "name": "timer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining release countdown in seconds; zero indicates no countdown is active."
+    },
+    {
+      "target": "method",
+      "type": "SignalHold",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Assigns NodePriority.Update so SignalManager processes this node in its Update pass alongside the frame-based countdown."
+    },
+    {
+      "target": "method",
+      "type": "SignalHold",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Invoked by SignalManager when the input changes: drives output to 1 and cancels any countdown for |input.value| \u003E= 0.5, otherwise starts the release countdown once."
+    },
+    {
+      "target": "method",
+      "type": "SignalHold",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Ticks down the release countdown by Time.deltaTime and sets output to 0 when it expires."
+    }
+  ]
+}

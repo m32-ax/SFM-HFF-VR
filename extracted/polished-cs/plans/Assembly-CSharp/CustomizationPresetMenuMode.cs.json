@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationPresetMenuMode",
+      "name": "CustomizationPresetMenuMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controls whether CustomizationPresetMenu previews presets for loading or picks a slot for saving, as set by CustomizationRootMenu before transitioning into the menu."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenuMode",
+      "name": "Load",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Browses local or subscribed Workshop presets, live-previews a selection through CustomizationController.LoadPreset, and rolls back that preview on BackClick."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationPresetMenuMode",
+      "name": "Save",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Browses local presets plus a trailing empty slot and forwards the chosen target to CustomizationPresetEditMenu on SaveClick."
+    }
+  ]
+}

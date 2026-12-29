@@ -1,0 +1,184 @@
+{
+  "renames": [
+    {
+      "type": "RigVolumeMesh",
+      "method": "Build",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "worldFaceNormal",
+      "line": 33
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "Build",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "planeOffset",
+      "line": 34
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "Build",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "faceExists",
+      "line": 35
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistInside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "minClearance",
+      "line": 57
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistInside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "signedDist",
+      "line": 61
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "mostViolatedFaceIndex",
+      "line": 76
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxSignedDist",
+      "line": 77
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "faceSignedDist",
+      "line": 81
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "projectedPoint",
+      "line": 93
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "otherFaceSignedDist",
+      "line": 99
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "orthogonalPlaneNormal",
+      "line": 102
+    },
+    {
+      "type": "RigVolumeMesh",
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "projectionScale",
+      "line": 103
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RigVolumeMesh",
+      "name": "RigVolumeMesh",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Convex half-space plane set derived from a mesh\u0027s triangle normals, used by RigVolume.PaintWeights for weight falloff and RigClipVolume.Clip for vertex culling."
+    },
+    {
+      "target": "field",
+      "type": "RigVolumeMesh.Face",
+      "name": "d",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plane offset where dot(n, pos) - d \u003C= 0 defines the interior half-space."
+    },
+    {
+      "target": "method",
+      "type": "RigVolumeMesh",
+      "name": null,
+      "method": "Build",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Rebuilds deduplicated world-space planes from the attached MeshFilter, multiplying every normal by normalSign (-1 for inner volumes, 1 for outer volumes)."
+    },
+    {
+      "target": "method",
+      "type": "RigVolumeMesh",
+      "name": null,
+      "method": "GetDistInside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns the smallest clearance to any face plane for an interior point, or 0 as soon as a point lies outside one plane."
+    },
+    {
+      "target": "method",
+      "type": "RigVolumeMesh",
+      "name": null,
+      "method": "GetDistOutside",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Estimates exterior distance by projecting onto the most violated face plane and adding corrections from the other violated planes."
+    }
+  ]
+}

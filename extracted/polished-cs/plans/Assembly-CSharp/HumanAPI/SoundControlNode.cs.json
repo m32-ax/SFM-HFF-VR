@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SoundControlNode",
+      "name": "SoundControlNode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps input.value onto volume, low-pass cutoff, and pitch of a Sound2, or of a child AudioSource when no Sound2 is present."
+    },
+    {
+      "target": "field",
+      "type": "SoundControlNode",
+      "name": "lowPassMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound of the low-pass cutoff range in Hz; 22000 Hz is Unity\u0027s maximum cutoff, leaving the filter effectively open by default."
+    },
+    {
+      "target": "method",
+      "type": "SoundControlNode",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Resolves a missing Sound2 on this GameObject, or a missing child AudioSource when a Sound2 is already assigned."
+    },
+    {
+      "target": "method",
+      "type": "SoundControlNode",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Lerps input.value between each enabled min/max range and applies the result via Sound2.SetVolume/SetLowPass/SetPitch, or directly to the child AudioSource and its AudioLowPassFilter."
+    }
+  ]
+}

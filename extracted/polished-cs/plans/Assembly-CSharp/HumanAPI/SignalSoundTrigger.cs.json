@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundTrigger",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "signalActive",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundTrigger",
+      "name": "SignalSoundTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that plays the attached Sound2 one-shot when its signal input crosses the 0.5 activation threshold on a rising edge."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundTrigger",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous thresholded input state used to detect rising edges during Process."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundTrigger",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Triggers sound2.PlayOneShot on a low-to-high input transition unless SignalManager.skipTransitions is set."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "renames": [
+    {
+      "type": "PowerScriptGenerator1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 148
+    },
+    {
+      "type": "PowerScriptGenerator1",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 148
+    },
+    {
+      "type": "PowerScriptGenerator1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 176
+    },
+    {
+      "type": "PowerScriptGenerator1",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 176
+    },
+    {
+      "type": "PowerScriptGenerator1",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 182
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PowerScriptGenerator1",
+      "name": "PowerScriptGenerator1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generator node whose starter must be pulled ignitionsToStart times to energize socket at 2V and set output to 1 for runTime seconds, with failed starts emitting smoke and broadcasting a NetIdentity event."
+    },
+    {
+      "target": "field",
+      "type": "PowerScriptGenerator1",
+      "name": "runTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the generator stays active after Circuit.Refresh accepts socket.voltage = 2 before shutting off and resetting remainingIgnitions."
+    },
+    {
+      "target": "field",
+      "type": "PowerScriptGenerator1",
+      "name": "ignitionsToStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of starter pulls needed for a successful start; restored after each shutoff or when Circuit.Refresh rejects the socket."
+    },
+    {
+      "target": "field",
+      "type": "PowerScriptGenerator1",
+      "name": "startTreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Starter displacement from initialLocalPos that counts as an ignition; the starter must return below half this distance to rearm isStarting."
+    },
+    {
+      "target": "field",
+      "type": "PowerScriptGenerator1",
+      "name": "evtFail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event ID returned by NetIdentity.RegisterEvent(OnFail) and broadcast by FailStart to replay failed ignitions on remote clients."
+    },
+    {
+      "target": "method",
+      "type": "PowerScriptGenerator1",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Delegates to NetBoolEncoder.ApplyLerpedState, which ignores mix and applies the boolean from the newer snapshot."
+    }
+  ]
+}

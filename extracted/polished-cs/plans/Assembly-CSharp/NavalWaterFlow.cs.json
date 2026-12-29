@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalWaterFlow",
+      "name": "NavalWaterFlow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that pushes FloatingMesh rigidbodies along a configurable local-space water current while they overlap the collider."
+    },
+    {
+      "target": "field",
+      "type": "NavalWaterFlow",
+      "name": "flowDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current direction in this trigger\u0027s local space; normalized and rotated into world space before being scaled by flowForce."
+    },
+    {
+      "target": "field",
+      "type": "NavalWaterFlow",
+      "name": "flowForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnitude of the force continuously applied to overlapping FloatingMesh rigidbodies during OnTriggerStay."
+    },
+    {
+      "target": "method",
+      "type": "NavalWaterFlow",
+      "name": null,
+      "method": "OnTriggerStay",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Adds a continuous directional force to the Rigidbody of any FloatingMesh intersecting this trigger, ignoring other colliders."
+    }
+  ]
+}

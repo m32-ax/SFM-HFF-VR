@@ -1,0 +1,10 @@
+{
+  "shaderName": "MeshBaker/NormalMapShader",
+  "slug": "MeshBaker__NormalMapShader",
+  "guid": "7e4939029c42d3930e76af1dfb07814f",
+  "assetPath": "Assets/Resources/shaders/normalmapshader.shader",
+  "sourceSha256": "89aefa810d82430c3d18311734ce1903a29b68b7d010a021b6a7399c9bc06a99",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:16:29.432Z"
+}

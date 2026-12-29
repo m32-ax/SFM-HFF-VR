@@ -1,0 +1,49 @@
+{
+  "renames": [
+    {
+      "type": "StartupExperienceUI",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "writtenByText",
+      "line": 85
+    },
+    {
+      "type": "StartupExperienceUI",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "usesWrittenByFont",
+      "line": 86
+    },
+    {
+      "type": "StartupExperienceUI",
+      "method": "Start",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "characterCode",
+      "line": 90
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StartupExperienceUI",
+      "name": "StartupExperienceUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the splash-screen press prompt, credit label, and logo animators driven by StartupExperienceController, and switches MenuSystem into the Splash state on Start."
+    },
+    {
+      "target": "method",
+      "type": "StartupExperienceUI",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Selects writtenByFont only when the localized credit text is printable ASCII plus character code 201, falling back to menuSDFFont for other scripts."
+    }
+  ]
+}

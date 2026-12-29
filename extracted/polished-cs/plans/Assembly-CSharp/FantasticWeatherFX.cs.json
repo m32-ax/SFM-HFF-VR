@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "FantasticWeatherFX",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "b",
+      "new": "targetEmissionRate",
+      "line": 103
+    },
+    {
+      "type": "FantasticWeatherFX",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "windForce",
+      "line": 119
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FantasticWeatherFX",
+      "name": "FantasticWeatherFX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a particle system for the local player only when Game.currentLevel.HasWeather is true, with emission, noise, and wind tuned by FantasticWeatherFXTrigger volumes."
+    },
+    {
+      "target": "field",
+      "type": "FantasticWeatherFX",
+      "name": "frameSkip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "FixedUpdate tick interval between upward ceiling raycasts that refresh the emission target."
+    },
+    {
+      "target": "field",
+      "type": "FantasticWeatherFX",
+      "name": "minEmit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Emission rate used when an upward raycast finds overhead cover, instead of the unobstructed maxEmit."
+    },
+    {
+      "target": "field",
+      "type": "FantasticWeatherFX",
+      "name": "hadWeather",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Records that the loaded level enabled weather so OnSceneUnloaded stops the particle system."
+    },
+    {
+      "target": "method",
+      "type": "FantasticWeatherFX",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Adopts emission, noise, and wind settings from an entered FantasticWeatherFXTrigger."
+    }
+  ]
+}

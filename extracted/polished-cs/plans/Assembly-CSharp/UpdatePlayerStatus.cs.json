@@ -1,0 +1,81 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UpdatePlayerStatus",
+      "name": "UpdatePlayerStatus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Represents one player slot in the multiplayer voice-chat list, binding a ChatManager user index to a gamer-tag label and chat-status icon and exposing kick, mute, and profile actions to MultiplayerMenuOptions."
+    },
+    {
+      "target": "field",
+      "type": "UpdatePlayerStatus",
+      "name": "m_iUserIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index into ChatManager.Instance.GetChatUserList() for this slot\u0027s player, or -1 when no user is bound."
+    },
+    {
+      "target": "field",
+      "type": "UpdatePlayerStatus",
+      "name": "m_DarkBackground",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Copied from PopulatePlayer to switch the unhighlighted text/icon colour from black to grey on dark list backgrounds."
+    },
+    {
+      "target": "field",
+      "type": "UpdatePlayerStatus",
+      "name": "test",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unused inspector placeholder string (\u0022DUMMY TEXT\u0022) not involved in runtime status updates."
+    },
+    {
+      "target": "method",
+      "type": "UpdatePlayerStatus",
+      "name": null,
+      "method": "SetColor",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Tints both the gamer-tag text and status icon white when highlighted, otherwise grey or black depending on m_DarkBackground."
+    },
+    {
+      "target": "method",
+      "type": "UpdatePlayerStatus",
+      "name": null,
+      "method": "UpdateIcon",
+      "parameterTypes": [
+        "bool",
+        "bool",
+        "bool"
+      ],
+      "summary": "Hides the status icon when the player has no microphone, otherwise shows MutedIcon, TalkingIcon, or IdleIcon in that priority order."
+    },
+    {
+      "target": "method",
+      "type": "UpdatePlayerStatus",
+      "name": null,
+      "method": "UpdateStatus",
+      "parameterTypes": [
+        "int",
+        "string",
+        "bool",
+        "bool",
+        "bool"
+      ],
+      "summary": "Rebinds the slot to a ChatManager user index and refreshes the gamer-tag label and chat-status icon from PopulatePlayer\u0027s ChatUser state."
+    },
+    {
+      "target": "method",
+      "type": "UpdatePlayerStatus",
+      "name": null,
+      "method": "TogglePlayerMute",
+      "parameterTypes": [],
+      "summary": "Guards the stored user index against the current ChatManager user count and sends the inverse of ChatUser.IsMuted to ToggleChatUserMuteState."
+    }
+  ]
+}

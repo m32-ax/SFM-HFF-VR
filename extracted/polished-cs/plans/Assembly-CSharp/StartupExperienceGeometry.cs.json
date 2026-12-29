@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StartupExperienceGeometry",
+      "name": "StartupExperienceGeometry",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the two halves of the startup-experience door and the sound played when StartupExperienceController releases the latch to drop the human into the menu."
+    },
+    {
+      "target": "method",
+      "type": "StartupExperienceGeometry",
+      "name": null,
+      "method": "ReleaseDoor",
+      "parameterTypes": [],
+      "summary": "Called by StartupExperienceController.ReleaseLatch upon entering MenuSystemState.FallingToMenu; makes both door halves non-kinematic and detaches doorRelease from the startup scene so the sound plays through, destroying it after 5 seconds."
+    },
+    {
+      "target": "field",
+      "type": "StartupExperienceGeometry",
+      "name": "showDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug-print toggle from the original script; read only into a discard, so it currently has no effect on ReleaseDoor."
+    }
+  ]
+}

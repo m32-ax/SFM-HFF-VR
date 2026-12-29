@@ -1,0 +1,97 @@
+{
+  "renames": [
+    {
+      "type": "SwitchAssetBundle",
+      "method": "LoadScene",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "requiredBundleCount",
+      "line": 222
+    },
+    {
+      "type": "SwitchAssetBundle",
+      "method": "LoadBundle",
+      "parameterTypes": [
+        "string",
+        "AssetBundle",
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "bundleBytes",
+      "line": 272
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SwitchAssetBundle",
+      "name": "SwitchAssetBundle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loads Switch PCBundles from StreamingAssets/PCBundles and drives synchronous scene loads or phase-based async loads through Lab42.SceneLoadHelper."
+    },
+    {
+      "target": "field",
+      "type": "SwitchAssetBundle",
+      "name": "sVariantName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Platform variant token substituted into bundle filenames via string.Format when reading PCBundles."
+    },
+    {
+      "target": "field",
+      "type": "SwitchAssetBundle",
+      "name": "mLoadedBundles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches loaded AssetBundles by variant bundle name so repeated LoadBundle calls reuse the in-memory bundle."
+    },
+    {
+      "target": "field",
+      "type": "SwitchAssetBundle",
+      "name": "sCurrentLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single active async scene-load state returned by LoadSceneAsync and polled by callers such as CurveGameCommon.AsyncSceneLoader."
+    },
+    {
+      "target": "method",
+      "type": "SwitchAssetBundle",
+      "name": null,
+      "method": "LoadBundle",
+      "parameterTypes": [
+        "string",
+        "AssetBundle",
+        "string",
+        "bool"
+      ],
+      "summary": "Reads a bundle from PCBundles, either loading it synchronously into mLoadedBundles or returning an async request whose result SetLoadedBundle caches."
+    },
+    {
+      "target": "method",
+      "type": "SwitchAssetBundle",
+      "name": null,
+      "method": "LoadSceneAsync",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Starts the phase-based async load of a scene\u0027s required bundles, scene bundle, and scene, returning null when the scene is not registered in sStandardBundles."
+    },
+    {
+      "target": "method",
+      "type": "SwitchAssetBundle",
+      "name": null,
+      "method": "FindScene",
+      "parameterTypes": [
+        "AssetBundle",
+        "string"
+      ],
+      "summary": "Resolves a scene name to the full scene path stored in the bundle so SceneLoadHelper.LoadScene can load it."
+    }
+  ]
+}

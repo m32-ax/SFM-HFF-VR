@@ -1,0 +1,88 @@
+{
+  "renames": [
+    {
+      "type": "BundleRepository",
+      "method": "Instantiate",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "kind": "local",
+      "old": "gameObject2",
+      "new": "instance",
+      "line": 62
+    },
+    {
+      "type": "BundleRepository",
+      "method": "BindHierarchy",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "dstRenderer",
+      "line": 120
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BundleRepository",
+      "name": "BundleRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loads and caches AssetBundles from disk, instantiates prefabs tagged with BundleReference, and rebinds or strips their shared materials across scene loads."
+    },
+    {
+      "target": "field",
+      "type": "BundleRepository",
+      "name": "loadedBundles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches AssetBundles by bundle file name so UnloadBundle and UnloadAll can release them without unloadAllLoadedObjects destroying live objects."
+    },
+    {
+      "target": "method",
+      "type": "BundleRepository",
+      "name": null,
+      "method": "LoadBundle",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Loads a bundle from the hard-coded C:\\Research\\DynamicLoading\\AssetBundle\\Assets\\AssetBundles directory and caches it by bundleName."
+    },
+    {
+      "target": "method",
+      "type": "BundleRepository",
+      "name": null,
+      "method": "Instantiate",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Instantiates a prefab from the named bundle and attaches BundleReference so its materials can later be rebound or stripped."
+    },
+    {
+      "target": "method",
+      "type": "BundleRepository",
+      "name": null,
+      "method": "BindHierarchy",
+      "parameterTypes": [
+        "Transform",
+        "Transform"
+      ],
+      "summary": "Recursively copies sharedMaterials from src onto matching named children of dst and refreshes any Standard shaders invalidated by bundle unloading."
+    },
+    {
+      "target": "method",
+      "type": "BundleRepository",
+      "name": null,
+      "method": "StripHierarchy",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Recursively nulls sharedMaterials on dst to drop bundle-owned material references before the AssetBundle is unloaded."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalScriptSetAngularVelocity1",
+      "name": "SignalScriptSetAngularVelocity1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI Node that drives a HingeJoint motor\u0027s target velocity from the scaled value of its input socket."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptSetAngularVelocity1",
+      "name": "maxForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned to joint.motor.force on every Process() call despite the inspector tooltip claiming it is unused."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptSetAngularVelocity1",
+      "name": "targetVelocityMultipier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gain applied to input.value before it is written to the HingeJoint motor\u0027s targetVelocity."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptSetAngularVelocity1",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Scales input.value, sets motor.force from maxForce, and writes nonzero values to motor.targetVelocity before assigning the motor back to joint; body, inverse, and showDebug are not read."
+    }
+  ]
+}

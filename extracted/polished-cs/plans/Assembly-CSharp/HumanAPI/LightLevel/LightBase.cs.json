@@ -1,0 +1,127 @@
+{
+  "renames": [
+    {
+      "type": "LightBase",
+      "method": "ClearConsumes",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "consumesSnapshot",
+      "line": 64
+    },
+    {
+      "type": "LightBase",
+      "method": "ClearConsumes",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "consume",
+      "line": 67
+    },
+    {
+      "type": "LightBase",
+      "method": "AddConsume",
+      "parameterTypes": [
+        "LightConsume"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "consume",
+      "line": 75
+    },
+    {
+      "type": "LightBase",
+      "method": "RemoveConsume",
+      "parameterTypes": [
+        "LightConsume"
+      ],
+      "kind": "parameter",
+      "old": "c",
+      "new": "consume",
+      "line": 83
+    },
+    {
+      "type": "LightBase",
+      "method": "SetSize",
+      "parameterTypes": [
+        "Bounds"
+      ],
+      "kind": "parameter",
+      "old": "b",
+      "new": "bounds",
+      "line": 113
+    },
+    {
+      "type": "LightBase",
+      "method": "UpdateLight",
+      "parameterTypes": [
+        "LightConsume"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "consume",
+      "line": 123
+    },
+    {
+      "type": "LightBase",
+      "method": "UpdateLight",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "consume",
+      "line": 138
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightBase",
+      "name": "LightBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for pooled light emitters that track illuminated LightConsume nodes and recalculate them when the emitter or a hit collider moves."
+    },
+    {
+      "target": "field",
+      "type": "LightBase",
+      "name": "maxBounces",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Default bounce budget restored to bouncesLeft by Reset; matches the initial value of 5."
+    },
+    {
+      "target": "field",
+      "type": "LightBase",
+      "name": "hitColliders",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches each hit collider transform\u0027s last known position so FixedUpdate can detect when a struck object moves."
+    },
+    {
+      "target": "field",
+      "type": "LightBase",
+      "name": "consumesHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LightConsume nodes currently lit by this emitter, kept in sync by AddConsume, RemoveConsume and ClearConsumes."
+    },
+    {
+      "target": "method",
+      "type": "LightBase",
+      "name": null,
+      "method": "ClearConsumes",
+      "parameterTypes": [],
+      "summary": "Detaches every tracked consumer via RemoveLightSource using a snapshot before clearing consumesHit."
+    },
+    {
+      "target": "method",
+      "type": "LightBase",
+      "name": null,
+      "method": "UpdateLight",
+      "parameterTypes": [
+        "LightConsume"
+      ],
+      "summary": "Recalculates all tracked consumers except the originating one to avoid redundant updates."
+    }
+  ]
+}

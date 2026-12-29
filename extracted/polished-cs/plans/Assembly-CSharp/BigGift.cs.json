@@ -1,0 +1,11 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BigGift",
+      "name": "BigGift",
+      "summary": "Marker subclass of GiftBase that makes GiftHole deliver a burst of ten fireworks instead of a single firework when the gift enters its trigger."
+    }
+  ]
+}

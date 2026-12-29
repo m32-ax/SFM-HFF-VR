@@ -1,0 +1,17 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BendableTool",
+      "name": "BendableTool",
+      "summary": "Marker on a held tool rigidbody whose collision impulses are scaled by BendableSegment before bend-threshold evaluation."
+    },
+    {
+      "target": "field",
+      "type": "BendableTool",
+      "name": "forceMultiplier",
+      "summary": "Factor applied by BendableSegment.HandleCollision to the collision impulse of a rigidbody carrying this component."
+    }
+  ]
+}

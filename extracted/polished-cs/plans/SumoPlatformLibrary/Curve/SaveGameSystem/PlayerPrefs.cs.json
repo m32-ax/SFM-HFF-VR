@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayerPrefs",
+      "name": "PlayerPrefs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static PlayerPrefs-style facade forwarding key/value reads, writes, and deletion to the active platform SaveGameManager obtained from Game.GetSaveGameManager()."
+    }
+  ]
+}

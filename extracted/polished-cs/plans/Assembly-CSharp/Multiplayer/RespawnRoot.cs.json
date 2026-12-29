@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "RespawnRoot",
+      "method": "Respawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "respawnable",
+      "line": 13
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RespawnRoot",
+      "name": "RespawnRoot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Broadcasts checkpoint resets with a position offset to all IRespawnable components beneath it, letting RespawnRigidsCheckpoint respawn grouped NetBody children together."
+    },
+    {
+      "target": "field",
+      "type": "RespawnRoot",
+      "name": "respawnableCache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reused buffer preallocated to 16 entries so GetComponentsInChildren does not allocate a list on every respawn."
+    },
+    {
+      "target": "method",
+      "type": "RespawnRoot",
+      "name": null,
+      "method": "Respawn",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Refreshes the cached child list and forwards offset to each IRespawnable; NetBody may discard it when ignoreRespawnOffset is set."
+    }
+  ]
+}

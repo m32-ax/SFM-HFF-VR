@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/UnlitTransparent",
+  "slug": "Oculus__UnlitTransparent",
+  "guid": "21318de5cc45a0881cb7913d7f56312e",
+  "assetPath": "Assets/Resources/ovrmrunlittransparent.shader",
+  "sourceSha256": "1fd4665911fd17f4e3974cea750bc8e8ab7c2424fb05b24fcd1ee2bbea98bbf2",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:54:44.785Z"
+}

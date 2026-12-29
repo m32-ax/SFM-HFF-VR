@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChangeColour",
+      "name": "ChangeColour",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves the matching MeshRenderer material instance at Start so ChangeColourMat and Reset can tint only that per-renderer instance instead of the shared material asset."
+    },
+    {
+      "target": "field",
+      "type": "ChangeColour",
+      "name": "originalColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached color of the resolved material instance that Reset restores."
+    },
+    {
+      "target": "method",
+      "type": "ChangeColour",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Locates the renderer\u0027s runtime material instance by name with Unity\u0027s \u0027 (Instance)\u0027 suffix removed and records its initial color."
+    }
+  ]
+}

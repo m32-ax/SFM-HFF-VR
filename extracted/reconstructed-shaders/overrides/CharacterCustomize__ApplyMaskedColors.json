@@ -1,0 +1,10 @@
+{
+  "shaderName": "CharacterCustomize/ApplyMaskedColors",
+  "slug": "CharacterCustomize__ApplyMaskedColors",
+  "guid": "5c4c0e86da7ad661f8333a9520c80444",
+  "assetPath": "Assets/Shader/CharacterCustomize_ApplyMaskedColors.shader",
+  "sourceSha256": "a6a80632c9e123fce3d0333e93bae8d5b66b1e5e29e61c3d0b74b54ca7c6551b",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:12:56.996Z"
+}

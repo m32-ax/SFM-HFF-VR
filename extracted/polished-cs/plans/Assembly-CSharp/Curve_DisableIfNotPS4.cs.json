@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Curve_DisableIfNotPS4",
+      "name": "Curve_DisableIfNotPS4",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deactivates its GameObject in Start so PS4-only curves are skipped on non-PS4 builds."
+    }
+  ]
+}

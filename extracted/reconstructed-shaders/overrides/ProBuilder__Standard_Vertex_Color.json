@@ -1,0 +1,10 @@
+{
+  "shaderName": "ProBuilder/Standard Vertex Color",
+  "slug": "ProBuilder__Standard_Vertex_Color",
+  "guid": "b73561eae08d51e53061f24b1e5509f9",
+  "assetPath": "Assets/Shader/ProBuilder_Standard Vertex Color.shader",
+  "sourceSha256": "c9d4ecbf77688622be1e94e33bac5f339ca45c0a1c57d271022212bf4b10a298",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:28:46.183Z"
+}

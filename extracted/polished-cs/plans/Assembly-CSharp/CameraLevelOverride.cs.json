@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraLevelOverride",
+      "name": "CameraLevelOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sets Camera.main.farClipPlane to overrideCameraClipFarPlane on Start and restores the original far clip plane on destroy."
+    }
+  ]
+}

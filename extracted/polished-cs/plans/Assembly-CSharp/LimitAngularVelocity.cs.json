@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LimitAngularVelocity",
+      "name": "LimitAngularVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On Start, applies the inspector-authored maxAngular cap to the attached Rigidbody\u0027s maxAngularVelocity."
+    }
+  ]
+}

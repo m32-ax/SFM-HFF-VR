@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ModelPartRepository",
+      "name": "ModelPartRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Specialization of WorkshopTypeRepository holding RagdollModelMetadata entries; WorkshopRepository owns one instance per model part WorkshopItemType (ModelFull, ModelHead, ModelLowerBody, ModelUpperBody) and indexes them by WorkshopItemSource."
+    }
+  ]
+}

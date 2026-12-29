@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalLog",
+      "name": "NavalLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Server-authoritative log that swaps its Rigidbody mass while overlapping a trigger carrying a NavalLogWeightModifier and restores it on exit."
+    },
+    {
+      "target": "field",
+      "type": "NavalLog",
+      "name": "originalMass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody.mass captured at Start on non-clients and restored whenever the log leaves a weight-modifier trigger."
+    },
+    {
+      "target": "method",
+      "type": "NavalLog",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "On non-clients, applies the overlapping NavalLogWeightModifier\u0027s weightTarget to the Rigidbody."
+    },
+    {
+      "target": "method",
+      "type": "NavalLog",
+      "name": null,
+      "method": "OnTriggerExit",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "On non-clients, restores originalMass once the log exits a trigger with a NavalLogWeightModifier."
+    }
+  ]
+}

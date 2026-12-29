@@ -1,0 +1,5 @@
+name: sfm-mods-lan-transport-vr
+root: /mods/mixa3607--SfmMods/src/Mods.LanTransport/Sfm.Mods.LanTransport.VR/bin/publish
+operations:
+  - mode: copy
+    path: /

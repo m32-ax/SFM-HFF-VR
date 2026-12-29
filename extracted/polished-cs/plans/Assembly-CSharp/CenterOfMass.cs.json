@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CenterOfMass",
+      "name": "CenterOfMass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On Start, overrides the assigned or nearest parent Rigidbody\u0027s centerOfMass with this transform\u0027s position in that Rigidbody\u0027s local space."
+    }
+  ]
+}

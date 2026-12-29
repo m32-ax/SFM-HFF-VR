@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "ScrollableTextArea",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "scrollDelta",
+      "line": 45
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrollableTextArea",
+      "name": "ScrollableTextArea",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertically scrolls a TextMeshProUGUI text area using mouse wheel or Options Move bindings, easing the rect transform Y offset with a quad-out tween."
+    },
+    {
+      "target": "field",
+      "type": "ScrollableTextArea",
+      "name": "tweenPhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized 0..1 tween progress, where 1 indicates no scroll tween is in flight."
+    },
+    {
+      "target": "field",
+      "type": "ScrollableTextArea",
+      "name": "tweenDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds of the scroll tween, advanced using Time.unscaledDeltaTime."
+    },
+    {
+      "target": "method",
+      "type": "ScrollableTextArea",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Refreshes preferredHeight when text changes, combines mouse wheel and Move input into a target clamped to [0, totalHeight - viewPortHeight], and applies the eased vertical offset."
+    }
+  ]
+}

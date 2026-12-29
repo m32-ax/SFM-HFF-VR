@@ -1,0 +1,248 @@
+{
+  "renames": [
+    {
+      "type": "TextureScaleWorkShop.ThreadData",
+      "method": ".ctor",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "s",
+      "new": "startRow",
+      "line": 12
+    },
+    {
+      "type": "TextureScaleWorkShop.ThreadData",
+      "method": ".ctor",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "e",
+      "new": "endRow",
+      "line": 12
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "ThreadedScale",
+      "parameterTypes": [
+        "Texture2D",
+        "int",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "threadCount",
+      "line": 61
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "ThreadedScale",
+      "parameterTypes": [
+        "Texture2D",
+        "int",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "rowsPerThread",
+      "line": 62
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "ThreadedScale",
+      "parameterTypes": [
+        "Texture2D",
+        "int",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "threadIndex",
+      "line": 70
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "ThreadedScale",
+      "parameterTypes": [
+        "Texture2D",
+        "int",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "obj",
+      "new": "threadData",
+      "line": 93
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "BilinearScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "threadState",
+      "line": 110
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "BilinearScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sourceRow",
+      "line": 115
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "BilinearScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "topRowOffset",
+      "line": 116
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "BilinearScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "bottomRowOffset",
+      "line": 117
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "BilinearScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "destRowOffset",
+      "line": 118
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "BilinearScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "sourceColumn",
+      "line": 121
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "PointScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "parameter",
+      "old": "obj",
+      "new": "threadState",
+      "line": 131
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "PointScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sourceRowOffset",
+      "line": 136
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "PointScale",
+      "parameterTypes": [
+        "object"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "destRowOffset",
+      "line": 137
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "ColorLerpUnclamped",
+      "parameterTypes": [
+        "Color",
+        "Color",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "c1",
+      "new": "fromColor",
+      "line": 148
+    },
+    {
+      "type": "TextureScaleWorkShop",
+      "method": "ColorLerpUnclamped",
+      "parameterTypes": [
+        "Color",
+        "Color",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "c2",
+      "new": "toColor",
+      "line": 148
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextureScaleWorkShop",
+      "name": "TextureScaleWorkShop",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multithreaded Texture2D resizer called by RagdollPresetMetadata.ResizePngToFitOnNetwork to downscale workshop preset PNGs over 512x512 to 512x512 before network serialization."
+    },
+    {
+      "target": "type",
+      "type": "TextureScaleWorkShop.ThreadData",
+      "name": "ThreadData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Half-open destination row range [start, end) assigned to one scaling worker thread."
+    },
+    {
+      "target": "field",
+      "type": "TextureScaleWorkShop",
+      "name": "mutex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializes worker-thread increments of finishCount so ThreadedScale can spin until every row band completes."
+    },
+    {
+      "target": "method",
+      "type": "TextureScaleWorkShop",
+      "name": null,
+      "method": "ThreadedScale",
+      "parameterTypes": [
+        "Texture2D",
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Samples into static newColors across up to processorCount threads, then reinitializes tex and copies the result back."
+    }
+  ]
+}

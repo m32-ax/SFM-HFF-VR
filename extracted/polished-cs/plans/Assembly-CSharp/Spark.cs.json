@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "Spark",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "emissionStrength",
+      "line": 36
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Spark",
+      "name": "Spark",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled spark particle whose mesh emission and point light fade with a countdown lifetime before SparkPool.Return recycles it."
+    },
+    {
+      "target": "field",
+      "type": "Spark",
+      "name": "lifetime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts down from the 0.8-1.2 seconds assigned by Ignite; at 0.2 seconds the spark deactivates and returns to SparkPool."
+    },
+    {
+      "target": "method",
+      "type": "Spark",
+      "name": null,
+      "method": "Ignite",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Called by SparkPool.Emit to activate a recycled spark with the given position and velocity plus random spin and lifetime."
+    }
+  ]
+}

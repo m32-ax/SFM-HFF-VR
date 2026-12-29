@@ -1,0 +1,3 @@
+layers:
+  - from: /original/layer.yaml
+  - from: /original/extra/steam/layer.yaml

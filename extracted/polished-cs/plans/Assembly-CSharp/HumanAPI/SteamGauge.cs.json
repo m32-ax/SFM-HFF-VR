@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamGauge",
+      "name": "SteamGauge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that displays a NodeInput signal by rotating a pin GameObject around its local X axis between angleMin and angleMax, smoothed at speed degrees per second."
+    },
+    {
+      "target": "field",
+      "type": "SteamGauge",
+      "name": "pressure",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized pressure setting constrained to the 0-100 inspector range; the runtime needle update does not read it."
+    },
+    {
+      "target": "field",
+      "type": "SteamGauge",
+      "name": "angleMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Needle local X angle corresponding to an input.value of 0 when lerped toward angleMax."
+    },
+    {
+      "target": "field",
+      "type": "SteamGauge",
+      "name": "startRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial local Euler angles of pin captured in Start; only its Y and Z components are kept while X is driven by the gauge."
+    },
+    {
+      "target": "field",
+      "type": "SteamGauge",
+      "name": "storedAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current smoothed needle angle in degrees, advanced toward the signal-derived target by speed * Time.deltaTime."
+    },
+    {
+      "target": "method",
+      "type": "SteamGauge",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Maps input.value / maxValue onto [angleMin, angleMax], moves storedAngle toward it, and applies the resulting X rotation to pin.localRotation."
+    }
+  ]
+}

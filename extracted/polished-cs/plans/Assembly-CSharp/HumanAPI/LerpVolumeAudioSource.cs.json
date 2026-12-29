@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpVolumeAudioSource",
+      "name": "LerpVolumeAudioSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies a LerpBase signal value directly to a sibling AudioSource\u0027s volume and starts playback if the clip is stopped; unlike LerpVolume, its from/to fields are unused."
+    },
+    {
+      "target": "field",
+      "type": "LerpVolumeAudioSource",
+      "name": "from",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Legacy range lower bound ignored by ApplyValue, which writes the incoming signal value directly instead of lerping DB-converted endpoints."
+    },
+    {
+      "target": "method",
+      "type": "LerpVolumeAudioSource",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Captures the sibling AudioSource\u0027s starting volume while hiding LerpBase.Awake, so applyOnAwake is not evaluated on startup."
+    },
+    {
+      "target": "method",
+      "type": "LerpVolumeAudioSource",
+      "name": null,
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Called by LerpBase.Process to start the sibling AudioSource if stopped and assign the raw signal value as its volume."
+    }
+  ]
+}

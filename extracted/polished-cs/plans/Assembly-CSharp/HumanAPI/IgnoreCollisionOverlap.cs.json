@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "IgnoreCollisionOverlap",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "overlappingColliders",
+      "line": 15
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IgnoreCollisionOverlap",
+      "name": "IgnoreCollisionOverlap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On enable, queries colliders overlapping volumeCollider and makes them ignore collisions with this object\u0027s collider(s)."
+    },
+    {
+      "target": "field",
+      "type": "IgnoreCollisionOverlap",
+      "name": "volumeCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines the overlap volume bounds and is enabled briefly to run Physics.OverlapBox before being disabled again."
+    },
+    {
+      "target": "field",
+      "type": "IgnoreCollisionOverlap",
+      "name": "recursive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects whether all child Colliders or only this GameObject\u0027s own Collider ignore the overlapping colliders."
+    }
+  ]
+}

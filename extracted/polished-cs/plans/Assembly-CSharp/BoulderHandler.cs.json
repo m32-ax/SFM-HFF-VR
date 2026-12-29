@@ -1,0 +1,17 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BoulderHandler",
+      "name": "BoulderHandler",
+      "summary": "On collision with the Player, zeroes the player Rigidbody's velocity and applies an explosion force to knock it away."
+    },
+    {
+      "target": "field",
+      "type": "BoulderHandler",
+      "name": "forceToKnockPlayer",
+      "summary": "Explosion force magnitude used with a 10-unit radius and 20-unit upward modifier when the boulder hits the player."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "shaderName": "Hidden/ProBuilder/HideVertices",
+  "slug": "Hidden__ProBuilder__HideVertices",
+  "guid": "d67370bf4be30c3b9672293b7fa491c4",
+  "assetPath": "Assets/Shader/Hidden_ProBuilder_HideVertices.shader",
+  "sourceSha256": "3452b65afd19d836702fd9a95c56a5d08c4213697d26da79a86eff47909bba29",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:50:10.674Z"
+}

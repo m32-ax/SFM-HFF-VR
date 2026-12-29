@@ -1,0 +1,23 @@
+{
+  "renames": [
+    {
+      "type": "SignalMathInRange",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isInRange",
+      "line": 23
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathInRange",
+      "name": "SignalMathInRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that emits 1 on output when input.value is inclusively between rangeLow and rangeHigh, and 1 on invertedOutput otherwise."
+    }
+  ]
+}

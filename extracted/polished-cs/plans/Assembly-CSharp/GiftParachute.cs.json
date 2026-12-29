@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GiftParachute",
+      "name": "GiftParachute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton pool of parachute GameObjects that Gift allocates on entering its Chute phase and returns via Release, playing a spatial deploy one-shot through Sound2."
+    },
+    {
+      "target": "field",
+      "type": "GiftParachute",
+      "name": "master",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prefab template cloned by Allocate and hidden in Awake so only pooled copies appear in the scene."
+    },
+    {
+      "target": "method",
+      "type": "GiftParachute",
+      "name": null,
+      "method": "Allocate",
+      "parameterTypes": [],
+      "summary": "Activates a pooled chute, but instantiates a new copy from master whenever fewer than two are queued so at least one spare always remains."
+    }
+  ]
+}

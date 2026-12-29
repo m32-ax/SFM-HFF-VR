@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalScriptSetMotorTargetVelocity1",
+      "name": "SignalScriptSetMotorTargetVelocity1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "SignalManager-driven Node that applies the scaled input signal as the targetVelocity of the HingeJoint motor on the same GameObject."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptSetMotorTargetVelocity1",
+      "name": "incomingValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scratch signal from input.value after the zero-to-minus-one substitution and multiplier scaling, assigned to localMotor.targetVelocity."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptSetMotorTargetVelocity1",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Called by SignalManager when input changes; substitutes -1 for a zero signal, multiplies by multiplier, and writes the result back to localHinge.motor."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundLoopExternal",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldPlay",
+      "line": 32
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundLoopExternal",
+      "name": "SignalSoundLoopExternal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays or stops a looping Sound2 on a separately named GameObject according to whether the absolute input signal reaches 0.1."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundLoopExternal",
+      "name": "soundGameObjectName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the external GameObject whose Sound2 component is located once in OnEnable."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundLoopExternal",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last applied play/stop state, used to issue Play or Stop only on transitions."
+    }
+  ]
+}

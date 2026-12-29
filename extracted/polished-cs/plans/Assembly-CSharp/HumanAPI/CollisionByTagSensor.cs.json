@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionByTagSensor",
+      "name": "CollisionByTagSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node that drives its NodeOutput to 1 on enter/stay and 0 on exit when colliding with a GameObject tagged TagToCheck."
+    }
+  ]
+}

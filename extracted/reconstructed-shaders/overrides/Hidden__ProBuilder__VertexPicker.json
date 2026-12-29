@@ -1,0 +1,10 @@
+{
+  "shaderName": "Hidden/ProBuilder/VertexPicker",
+  "slug": "Hidden__ProBuilder__VertexPicker",
+  "guid": "62ded63958844c7ade435d7a49f0d24d",
+  "assetPath": "Assets/Shader/Hidden_ProBuilder_VertexPicker.shader",
+  "sourceSha256": "e7ef36bae4690909aa8534fcbe8b4b8a44e6dcba6146d088c9136b25b74d7fd7",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:50:27.422Z"
+}

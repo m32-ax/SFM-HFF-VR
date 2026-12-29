@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UnlockAchievementSampleLogic",
+      "name": "UnlockAchievementSampleLogic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sample UI handler that requests unlocking achievement ID \u00221\u0022 through XboxSdk.Helpers and reports the attempt in a Unity UI Text."
+    }
+  ]
+}

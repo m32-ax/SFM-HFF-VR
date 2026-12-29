@@ -1,0 +1,155 @@
+{
+  "renames": [
+    {
+      "type": "RagdollExport.SerializedFrame",
+      "method": "Lerp",
+      "parameterTypes": [
+        "SerializedFrame",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "f2",
+      "new": "targetFrame",
+      "line": 15
+    },
+    {
+      "type": "RagdollExport.SerializedTransform",
+      "method": "Lerp",
+      "parameterTypes": [
+        "SerializedTransform",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "f2",
+      "new": "targetTransform",
+      "line": 37
+    },
+    {
+      "type": "RagdollExport.SerializedTransform",
+      "method": "Lerp",
+      "parameterTypes": [
+        "SerializedTransform",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "lerpedPosition",
+      "line": 39
+    },
+    {
+      "type": "RagdollExport",
+      "method": "SaveInitial",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "segmentTransform",
+      "line": 73
+    },
+    {
+      "type": "RagdollExport",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "blendFrameCount",
+      "line": 101
+    },
+    {
+      "type": "RagdollExport",
+      "method": "StoreTransform",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "parameter",
+      "old": "t",
+      "new": "segmentTransform",
+      "line": 128
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RagdollExport",
+      "name": "RagdollExport",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captures 12 Ragdoll segment transforms per physics step while recording (started with P) and appends them as JSON frames to a timestamped ragdoll-HHmmss.txt file."
+    },
+    {
+      "target": "field",
+      "type": "RagdollExport",
+      "name": "initialRot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches each segment\u0027s inverse startup rotation by transform name so StoreTransform can remove the bind pose; Hips uses world rotation instead of localRotation."
+    },
+    {
+      "target": "field",
+      "type": "RagdollExport",
+      "name": "filename",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timestamped output path ragdoll-HHmmss.txt chosen when the P key starts a recording."
+    },
+    {
+      "target": "field",
+      "type": "RagdollExport",
+      "name": "frames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Buffered serialized captures; after exceeding 1060 frames the tail is blended with frames 1000 steps earlier and the first 1000 are flushed to disk."
+    },
+    {
+      "target": "method",
+      "type": "RagdollExport",
+      "name": null,
+      "method": "SaveInitial",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Precomputes the inverse bind rotation for a ragdoll segment, using world rotation for Hips and localRotation for all other segments."
+    },
+    {
+      "target": "method",
+      "type": "RagdollExport",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Records one frame per physics step while writing, blending the last 60 frames toward frames 1000 earlier for a loop once the buffer passes 1060 frames."
+    },
+    {
+      "target": "method",
+      "type": "RagdollExport",
+      "name": null,
+      "method": "StoreTransform",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Serializes a ragdoll segment\u0027s name, world position, and bind-pose-corrected rotation into a JSON-friendly SerializedTransform."
+    },
+    {
+      "target": "method",
+      "type": "RagdollExport.SerializedFrame",
+      "name": null,
+      "method": "Lerp",
+      "parameterTypes": [
+        "SerializedFrame",
+        "float"
+      ],
+      "summary": "Blends every transform in this frame toward targetFrame by t in place."
+    },
+    {
+      "target": "method",
+      "type": "RagdollExport.SerializedTransform",
+      "name": null,
+      "method": "Lerp",
+      "parameterTypes": [
+        "SerializedTransform",
+        "float"
+      ],
+      "summary": "Blends this entry\u0027s serialized position and rotation toward targetTransform by t in place."
+    }
+  ]
+}

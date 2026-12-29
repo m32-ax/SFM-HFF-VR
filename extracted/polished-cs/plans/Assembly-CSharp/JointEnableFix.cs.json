@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JointEnableFix",
+      "name": "JointEnableFix",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resets a joint transform to its Awake pose while disabled and restores the pre-disable pose when re-enabled."
+    },
+    {
+      "target": "field",
+      "type": "JointEnableFix",
+      "name": "hasDisabled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether a OnDisable/OnEnable cycle has occurred so the initial OnEnable after Awake does not overwrite the saved pose."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LerpVolume",
+      "name": "LerpVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LerpBase node that maps its normalized input value to a linear gain between two decibel bounds and applies it to a sibling Sound2 or AudioSource."
+    },
+    {
+      "target": "field",
+      "type": "LerpVolume",
+      "name": "from",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower decibel bound converted to linear gain by AudioUtils.DBToValue, which yields silence at -120 dB or below."
+    },
+    {
+      "target": "field",
+      "type": "LerpVolume",
+      "name": "to",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper decibel bound converted to linear gain by AudioUtils.DBToValue."
+    },
+    {
+      "target": "field",
+      "type": "LerpVolume",
+      "name": "sound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sibling Sound2 whose runtime volume is driven via SetVolume when one is attached to this GameObject."
+    },
+    {
+      "target": "field",
+      "type": "LerpVolume",
+      "name": "unitySound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback AudioSource driven directly when no Sound2 component is present on this GameObject."
+    },
+    {
+      "target": "method",
+      "type": "LerpVolume",
+      "name": null,
+      "method": "ApplyValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Called by LerpBase.Process and Awake/ResetState to lerp DBToValue(from) to DBToValue(to) by the input value and set the active audio component\u0027s volume."
+    }
+  ]
+}

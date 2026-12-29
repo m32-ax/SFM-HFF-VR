@@ -1,0 +1,75 @@
+{
+  "renames": [
+    {
+      "type": "TutorialRepository",
+      "method": "ListShownItems",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "list",
+      "new": "shownTexts",
+      "line": 19
+    },
+    {
+      "type": "TutorialRepository",
+      "method": "ListShownItems",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "tutorialText",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TutorialRepository",
+      "name": "TutorialRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton registry of child TutorialRepositoryItem entries used by menus and TutorialBlock to retrieve localized tutorial hints."
+    },
+    {
+      "target": "field",
+      "type": "TutorialRepository",
+      "name": "items",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Populated in OnEnable via GetComponentsInChildren; entry names match TutorialBlock GameObject names for instruction lookup."
+    },
+    {
+      "target": "method",
+      "type": "TutorialRepository",
+      "name": null,
+      "method": "ListShownItems",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Returns non-empty texts of showInPause items unlocked at or before the given level and checkpoint, consumed by PauseMenu and TutorialLogMenu."
+    },
+    {
+      "target": "method",
+      "type": "TutorialRepository",
+      "name": null,
+      "method": "HasAvailableItems",
+      "parameterTypes": [],
+      "summary": "Gates the main menu Extras button via GameSave.IsLevelSelectEnabled for tutorial availability."
+    },
+    {
+      "target": "method",
+      "type": "TutorialRepository",
+      "name": null,
+      "method": "GetTutorialText",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Finds a child item by case-insensitive name and returns its localized text or null; used by TutorialBlock to show and refresh instructions."
+    }
+  ]
+}

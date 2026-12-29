@@ -1,0 +1,140 @@
+{
+  "renames": [
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "canSendInvite",
+      "line": 69
+    },
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "forceInformationBox",
+      "line": 91
+    },
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "RebindSettings",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "settingsSummary",
+      "line": 108
+    },
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "RebindLevel",
+      "parameterTypes": [],
+      "kind": "parameter",
+      "old": "l",
+      "new": "levelMetadata",
+      "line": 141
+    },
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "RebindLevel",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "levelUnavailable",
+      "line": 144
+    },
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "uvWidth",
+      "line": 180
+    },
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "uvHeight",
+      "line": 181
+    },
+    {
+      "type": "MultiplayerLobbyMenu",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "forceLobbyRefresh",
+      "line": 340
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerLobbyMenu",
+      "name": "MultiplayerLobbyMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lobby UI shown by App.EnterLobbyAsync and MultiplayerLobbyController.ShowUI that displays the current level, server settings summary, and NetTransport lobby data in a LevelInformationBox."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerLobbyMenu",
+      "name": "m_timeOpen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds elapsed since OnGotFocus, delaying visibility of the invite button until a short grace period has passed."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerLobbyMenu",
+      "name": "lobbyRefreshTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Countdown in seconds to the next throttled NetTransport.RequestLobbyDataRefresh call."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerLobbyMenu",
+      "name": null,
+      "method": "RebindSettings",
+      "parameterTypes": [],
+      "summary": "Formats the server-only settings summary from Options.lobbyMaxPlayers, lobbyInviteOnly, and lobbyJoinInProgress."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerLobbyMenu",
+      "name": null,
+      "method": "RebindLevel",
+      "parameterTypes": [],
+      "summary": "Resolves NetGame.instance.currentLevel through WorkshopRepository and resets it to a built-in level when missing or DLC-locked."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerLobbyMenu",
+      "name": null,
+      "method": "BindImage",
+      "parameterTypes": [
+        "Texture2D"
+      ],
+      "summary": "Assigns the level thumbnail texture and computes its centered UV rect to preserve aspect ratio inside levelThumbnail."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerLobbyMenu",
+      "name": null,
+      "method": "RefreshLobby",
+      "parameterTypes": [],
+      "summary": "Requests in-session lobby data at the interval throttled by NetTransport.GetLobbyDataRefreshThrottleTime."
+    }
+  ]
+}

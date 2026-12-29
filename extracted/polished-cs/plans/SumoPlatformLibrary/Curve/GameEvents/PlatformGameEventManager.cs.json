@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlatformGameEventManager",
+      "name": "PlatformGameEventManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No-op default platform event manager created by Game.Awake; platform builds override these hooks to forward achievements, stats, and session status to their SDK."
+    },
+    {
+      "target": "method",
+      "type": "PlatformGameEventManager",
+      "name": null,
+      "method": "OnSetSessionStatus",
+      "parameterTypes": [],
+      "summary": "Invoked by GameEventManager.SessionStatus when m_eCurrentSessionStatus changes outside the editor; the default switch handles no eSessionStatus values."
+    }
+  ]
+}

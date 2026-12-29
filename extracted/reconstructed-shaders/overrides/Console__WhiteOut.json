@@ -1,0 +1,10 @@
+{
+  "shaderName": "Console/WhiteOut",
+  "slug": "Console__WhiteOut",
+  "guid": "df601f3063d2f72651265dd3698765c7",
+  "assetPath": "Assets/Shader/Console_WhiteOut.shader",
+  "sourceSha256": "36db7f4be8fbfc6e4fea7ce5b1c771767e52f05d6e3ab085708e2546bdd17d57",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:38:25.669Z"
+}

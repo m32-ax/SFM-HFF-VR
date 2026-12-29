@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "SignalMathAdd",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "sum",
+      "line": 42
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalMathAdd",
+      "name": "SignalMathAdd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Signal node invoked by SignalManager when dirty that sums in1, in2, and any non-null extraInputs and publishes the total through output.SetValue."
+    },
+    {
+      "target": "field",
+      "type": "SignalMathAdd",
+      "name": "extraInputs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional additional summed inputs registered as input3..inputN in CollectAllSockets; null entries are skipped in Process."
+    }
+  ]
+}

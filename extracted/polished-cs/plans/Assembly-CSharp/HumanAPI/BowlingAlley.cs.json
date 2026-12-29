@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "BowlingAlley",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "n",
+      "new": "setupPinIndex",
+      "line": 92
+    },
+    {
+      "type": "BowlingAlley",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "l",
+      "new": "knockDownPinIndex",
+      "line": 112
+    },
+    {
+      "type": "BowlingAlley",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "m",
+      "new": "clearPinsIndex",
+      "line": 121
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BowlingAlley",
+      "name": "BowlingAlley",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the bowling lane state machine, reporting per-pin knockdowns, spare mode, and frame completion through NodeSocket outputs."
+    },
+    {
+      "target": "field",
+      "type": "BowlingAlley",
+      "name": "pinsDownOutputs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One output per bowling pin, named \u0022Pin down \u003Cindex\u003E\u0022, set to 1 when its pin leaves its upright position."
+    },
+    {
+      "target": "field",
+      "type": "BowlingAlley",
+      "name": "initialSetupDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Delay in seconds before the initial pins are shown and the lane becomes ready."
+    },
+    {
+      "target": "field",
+      "type": "BowlingAlley",
+      "name": "pinsKnockDownDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grace period in seconds after the ball enters the pins before remaining upright pins are tidied."
+    },
+    {
+      "target": "method",
+      "type": "BowlingAlley",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Clears completion and spare outputs and returns the lane to its initial setup countdown."
+    }
+  ]
+}

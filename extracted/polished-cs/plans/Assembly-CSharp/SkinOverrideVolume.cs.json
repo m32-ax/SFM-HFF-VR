@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinOverrideVolume",
+      "name": "SkinOverrideVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines a spherical or box influence volume whose transform is appended as an extra bone by RagdollModelSkinnedMesh.Override to pull skinned mesh vertices toward the volume."
+    },
+    {
+      "target": "field",
+      "type": "SkinOverrideVolume",
+      "name": "weight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Peak bone influence inside the box or within innerRadius of a sphere, blended into vertex bone weights by BoneWeightUtils.Lerp in RagdollModelSkinnedMesh.Override."
+    },
+    {
+      "target": "field",
+      "type": "SkinOverrideVolume",
+      "name": "innerRadius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Radius inside which a spherical volume applies full weight; also the size of the yellow gizmo sphere."
+    },
+    {
+      "target": "field",
+      "type": "SkinOverrideVolume",
+      "name": "outerRadius",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Radius beyond which a spherical volume contributes zero weight, forming the falloff band from innerRadius to outerRadius."
+    },
+    {
+      "target": "field",
+      "type": "SkinOverrideVolume",
+      "name": "boxScale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Full world-space size of the box volume rather than a scale multiplier, passed directly as the Bounds size and cube gizmo size."
+    },
+    {
+      "target": "field",
+      "type": "SkinOverrideVolume",
+      "name": "initedBox",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards one-time lazy caching of boxBounds on the first GetWeight call, so later transform moves do not refresh the box bounds."
+    },
+    {
+      "target": "method",
+      "type": "SkinOverrideVolume",
+      "name": null,
+      "method": "GetBindPose",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Supplies the volume\u0027s worldToLocalMatrix as the extra bone bind pose composed with targetMeshToWorld in RagdollModelSkinnedMesh.Override."
+    },
+    {
+      "target": "method",
+      "type": "SkinOverrideVolume",
+      "name": null,
+      "method": "GetWeight",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns full weight for points inside the box or smooth radial falloff for spheres; RagdollModelSkinnedMesh.Override sums per-volume weights to scale the bone-weight lerp."
+    }
+  ]
+}

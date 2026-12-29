@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Multiplayer.LobbyingBase",
+      "name": "Multiplayer.LobbyingBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transport-independent lobby API for listing, creating, resolving, joining, and publishing hosting options, implemented by LobbyingPhoton and LobbyingSimulated."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.LobbyingBase",
+      "name": null,
+      "method": "GetHostingOptionFromUIState",
+      "parameterTypes": [],
+      "summary": "Snapshots Options.lobbyMaxPlayers, lobbyJoinInProgress, lobbyLockLevel, lobbyLevel, and lobbyInviteOnly into HostingOptions for room creation and refresh."
+    },
+    {
+      "target": "field",
+      "type": "Multiplayer.LobbyingBase.HostingOptions",
+      "name": "m_gameLevelID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Level identifier from Options.lobbyLevel copied into NetTransport.LobbyDisplayInfo.LevelID for the hosted lobby."
+    },
+    {
+      "target": "field",
+      "type": "Multiplayer.LobbyingBase.HostingOptions",
+      "name": "m_lobbyIsInviteOnly",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, LobbyingPhotonGameObject hides the Photon room from public listings by setting IsVisible to false."
+    },
+    {
+      "target": "field",
+      "type": "Multiplayer.LobbyingBase.HostingOptions",
+      "name": "m_lobbyMaxPlayers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hosted lobby capacity applied to Photon RoomOptions.MaxPlayers and NetTransport.LobbyDisplayInfo.MaxPlayers."
+    },
+    {
+      "target": "field",
+      "type": "Multiplayer.LobbyingBase.LobbyCreationResult",
+      "name": "m_lobbyObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backend-specific created-lobby object or server address returned through CreateLobbyResultCallback (empty string for Photon and simulated backends)."
+    }
+  ]
+}

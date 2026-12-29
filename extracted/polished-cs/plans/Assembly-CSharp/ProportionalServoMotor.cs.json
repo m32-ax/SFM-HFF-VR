@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "ProportionalServoMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "powerRatio",
+      "line": 88
+    },
+    {
+      "type": "ProportionalServoMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "desiredVelocity",
+      "line": 100
+    },
+    {
+      "type": "ProportionalServoMotor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "previousTargetValue",
+      "line": 135
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProportionalServoMotor",
+      "name": "ProportionalServoMotor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for signal-driven servos that turns a deadzone-normalized trigger signal and a voltage-scaled power signal into a clamped targetValue passed to subclasses via TargetValueChanged, while driving servo audio."
+    },
+    {
+      "target": "field",
+      "type": "ProportionalServoMotor",
+      "name": "blockedDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sign of the velocity blocked at a travel limit; suppresses repeated stop-sound triggers until the servo moves the other way."
+    },
+    {
+      "target": "field",
+      "type": "ProportionalServoMotor",
+      "name": "resetSignalDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the servo must stay clamped at a travel limit before triggerSignal is reset and the stop sound is latched."
+    },
+    {
+      "target": "field",
+      "type": "ProportionalServoMotor",
+      "name": "timeToAccelerate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Velocity ramp time in seconds; zero snaps directly to desired velocity, otherwise velocity approaches it at maxVelocity / timeToAccelerate per second."
+    },
+    {
+      "target": "method",
+      "type": "ProportionalServoMotor",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Integrates triggerSignal and powerSignal into velocity and targetValue, adjusts servo sound playback and pitch, and dispatches TargetValueChanged while moving."
+    },
+    {
+      "target": "method",
+      "type": "ProportionalServoMotor",
+      "name": null,
+      "method": "PowerChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Called with the absolute power ratio (powerSignal.value / neededVoltage) whenever the supply ratio changes."
+    }
+  ]
+}

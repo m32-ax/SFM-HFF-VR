@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetQuaternionDelta",
+      "name": "NetQuaternionDelta",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wire representation of a change between two quantized NetQuaternion values, produced by NetQuaternion.Delta and applied by NetQuaternion.AddDelta."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternionDelta",
+      "name": "isRelative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when x/y/z are signed differences from the prior quaternion components; false when they hold absolute target components."
+    },
+    {
+      "target": "field",
+      "type": "NetQuaternionDelta",
+      "name": "sel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index (0..3) of the dropped quaternion component chosen by NetQuaternion.Quantize, serialized in 2 bits."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternionDelta",
+      "name": null,
+      "method": "Write",
+      "parameterTypes": [
+        "NetStream",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "summary": "Writes the isRelative flag, 2-bit sel, then three components using adaptive widths (bitsmall/bitlarge) for deltas or fixed bitfull for absolute values."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternionDelta",
+      "name": null,
+      "method": "Read",
+      "parameterTypes": [
+        "NetStream",
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "summary": "Decodes the exact layout written by Write, restoring adaptive signed deltas when isRelative is set and fixed-width values otherwise."
+    },
+    {
+      "target": "method",
+      "type": "NetQuaternionDelta",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [
+        "ushort",
+        "ushort",
+        "ushort"
+      ],
+      "summary": "Worst-case wire size of 3 \u002B 3 * max(bitfull, bitlarge \u002B 1) bits: header plus each component\u0027s widest encoding."
+    }
+  ]
+}

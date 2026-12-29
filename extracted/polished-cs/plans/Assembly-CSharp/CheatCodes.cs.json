@@ -1,0 +1,92 @@
+{
+  "renames": [
+    {
+      "type": "CheatCodes",
+      "method": "LevelChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "commandArgs",
+      "line": 64
+    },
+    {
+      "type": "CheatCodes",
+      "method": "LevelChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "result2",
+      "new": "checkpointNumber",
+      "line": 70
+    },
+    {
+      "type": "CheatCodes",
+      "method": "CheckpointChange",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "commandArgs",
+      "line": 115
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CheatCodes",
+      "name": "CheatCodes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registers Shell console commands for level/checkpoint loading and cheat toggles, and owns the static cheat flags read by gameplay systems."
+    },
+    {
+      "target": "field",
+      "type": "CheatCodes",
+      "name": "cheatMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latch set once by NotifyCheat that marks the current run as cheat-tainted and suppresses further cheat subtitles."
+    },
+    {
+      "target": "field",
+      "type": "CheatCodes",
+      "name": "climbCheat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Climbing cheat flag persisted in PlayerPrefs under \u0027cheatClimb\u0027 and toggled by the \u0027climbcheat\u0027 console command or DebugMenu."
+    },
+    {
+      "target": "field",
+      "type": "CheatCodes",
+      "name": "throwCheat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Throwing cheat flag persisted in PlayerPrefs under \u0027cheatThrow\u0027 and toggled by the \u0027throwcheat\u0027 console command or DebugMenu."
+    },
+    {
+      "target": "method",
+      "type": "CheatCodes",
+      "name": null,
+      "method": "LevelChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Handles the \u0027level\u0027/\u0027l\u0027 commands with zero-based level and checkpoint arguments, gated by GameSave progress and blocked for multiplayer clients or level switches on a host."
+    },
+    {
+      "target": "method",
+      "type": "CheatCodes",
+      "name": null,
+      "method": "NotifyCheat",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "On the first cheat use, shows the localized cheat subtitle and invalidates Game.instance.singleRun."
+    }
+  ]
+}

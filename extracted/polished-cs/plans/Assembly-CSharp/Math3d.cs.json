@@ -1,0 +1,1110 @@
+{
+  "renames": [
+    {
+      "type": "Math3d",
+      "method": "AddVectorLength",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "vector",
+      "new": "sourceVector",
+      "line": 6
+    },
+    {
+      "type": "Math3d",
+      "method": "AddVectorLength",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "targetLength",
+      "line": 8
+    },
+    {
+      "type": "Math3d",
+      "method": "SetVectorLength",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "vector",
+      "new": "sourceVector",
+      "line": 13
+    },
+    {
+      "type": "Math3d",
+      "method": "SubtractRotation",
+      "parameterTypes": [
+        "Quaternion",
+        "Quaternion"
+      ],
+      "kind": "parameter",
+      "old": "B",
+      "new": "targetRotation",
+      "line": 18
+    },
+    {
+      "type": "Math3d",
+      "method": "SubtractRotation",
+      "parameterTypes": [
+        "Quaternion",
+        "Quaternion"
+      ],
+      "kind": "parameter",
+      "old": "A",
+      "new": "referenceRotation",
+      "line": 18
+    },
+    {
+      "type": "Math3d",
+      "method": "PlanePlaneIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "plane2Perpendicular",
+      "line": 28
+    },
+    {
+      "type": "Math3d",
+      "method": "PlanePlaneIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "denominator",
+      "line": 29
+    },
+    {
+      "type": "Math3d",
+      "method": "PlanePlaneIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "offsetFactor",
+      "line": 33
+    },
+    {
+      "type": "Math3d",
+      "method": "LinePlaneIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "numerator",
+      "line": 43
+    },
+    {
+      "type": "Math3d",
+      "method": "LinePlaneIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "denominator",
+      "line": 44
+    },
+    {
+      "type": "Math3d",
+      "method": "LinePlaneIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "lineOffset",
+      "line": 48
+    },
+    {
+      "type": "Math3d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "coplanarityDot",
+      "line": 61
+    },
+    {
+      "type": "Math3d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "tOnLine1",
+      "line": 66
+    },
+    {
+      "type": "Math3d",
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "coplanarityDot",
+      "line": 83
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "line1DirSq",
+      "line": 97
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "lineDirsDot",
+      "line": 98
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "line2DirSq",
+      "line": 99
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "denominator",
+      "line": 100
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "line1OffsetDot",
+      "line": 104
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "line2OffsetDot",
+      "line": 105
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "tLine1",
+      "line": 106
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "tLine2",
+      "line": 107
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "line1DirSq",
+      "line": 118
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "lineDirsDot",
+      "line": 119
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "line2DirSq",
+      "line": 120
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "denominator",
+      "line": 121
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "line1OffsetDot",
+      "line": 125
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnTwoLines",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "line2OffsetDot",
+      "line": 126
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "segmentVec",
+      "line": 136
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lineDirSq",
+      "line": 141
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "lineSegmentDirDot",
+      "line": 142
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "segmentDirSq",
+      "line": 143
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "denominator",
+      "line": 144
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "lineOffsetDot",
+      "line": 148
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "segmentOffsetDot",
+      "line": 149
+    },
+    {
+      "type": "Math3d",
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "rawLineT",
+      "line": 150
+    },
+    {
+      "type": "Math3d",
+      "method": "ProjectPointOnLine",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "distanceAlongLine",
+      "line": 163
+    },
+    {
+      "type": "Math3d",
+      "method": "ProjectPointOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "projectedPoint",
+      "line": 176
+    },
+    {
+      "type": "Math3d",
+      "method": "ProjectPointOnPlane",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "offsetDistance",
+      "line": 188
+    },
+    {
+      "type": "Math3d",
+      "method": "ProjectPointOnPlane",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "normalOffset",
+      "line": 190
+    },
+    {
+      "type": "Math3d",
+      "method": "ProjectVectorOnPlane",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "vector",
+      "new": "vectorToProject",
+      "line": 194
+    },
+    {
+      "type": "Math3d",
+      "method": "AngleVectorPlane",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "vector",
+      "new": "direction",
+      "line": 215
+    },
+    {
+      "type": "Math3d",
+      "method": "AngleVectorPlane",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "angleToNormal",
+      "line": 217
+    },
+    {
+      "type": "Math3d",
+      "method": "DotProductAngle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "vec1",
+      "new": "vectorA",
+      "line": 221
+    },
+    {
+      "type": "Math3d",
+      "method": "DotProductAngle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "parameter",
+      "old": "vec2",
+      "new": "vectorB",
+      "line": 221
+    },
+    {
+      "type": "Math3d",
+      "method": "DotProductAngle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "clampedDot",
+      "line": 223
+    },
+    {
+      "type": "Math3d",
+      "method": "PlaneFrom3Points",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "edgeAB",
+      "line": 239
+    },
+    {
+      "type": "Math3d",
+      "method": "PlaneFrom3Points",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "edgeAC",
+      "line": 240
+    },
+    {
+      "type": "Math3d",
+      "method": "PlaneFrom3Points",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "midpointAB",
+      "line": 242
+    },
+    {
+      "type": "Math3d",
+      "method": "PlaneFrom3Points",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "midpointAC",
+      "line": 243
+    },
+    {
+      "type": "Math3d",
+      "method": "PreciseAlign",
+      "parameterTypes": [
+        "GameObject",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "transformedTrianglePosition",
+      "line": 285
+    },
+    {
+      "type": "Math3d",
+      "method": "MouseDistanceToLine",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "closestScreenPoint",
+      "line": 317
+    },
+    {
+      "type": "Math3d",
+      "method": "MouseDistanceToCircle",
+      "parameterTypes": [
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "screenPoint",
+      "line": 326
+    },
+    {
+      "type": "Math3d",
+      "method": "IsLineInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isLinePoint2InRect",
+      "line": 333
+    },
+    {
+      "type": "Math3d",
+      "method": "IsLineInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isLinePoint1InRect",
+      "line": 334
+    },
+    {
+      "type": "Math3d",
+      "method": "IsLineInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag3",
+      "new": "crossesRectEdgeAB",
+      "line": 341
+    },
+    {
+      "type": "Math3d",
+      "method": "IsLineInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag4",
+      "new": "crossesRectEdgeBC",
+      "line": 342
+    },
+    {
+      "type": "Math3d",
+      "method": "IsLineInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag5",
+      "new": "crossesRectEdgeCD",
+      "line": 343
+    },
+    {
+      "type": "Math3d",
+      "method": "IsLineInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "flag6",
+      "new": "crossesRectEdgeDA",
+      "line": 344
+    },
+    {
+      "type": "Math3d",
+      "method": "IsPointInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "halfDiagonalAC",
+      "line": 356
+    },
+    {
+      "type": "Math3d",
+      "method": "IsPointInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "edgeAB",
+      "line": 360
+    },
+    {
+      "type": "Math3d",
+      "method": "IsPointInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "halfExtentAB",
+      "line": 361
+    },
+    {
+      "type": "Math3d",
+      "method": "IsPointInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "edgeAD",
+      "line": 362
+    },
+    {
+      "type": "Math3d",
+      "method": "IsPointInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "halfExtentAD",
+      "line": 363
+    },
+    {
+      "type": "Math3d",
+      "method": "AreLineSegmentsCrossing",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "segmentA",
+      "line": 374
+    },
+    {
+      "type": "Math3d",
+      "method": "AreLineSegmentsCrossing",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "segmentB",
+      "line": 375
+    },
+    {
+      "type": "Math3d",
+      "method": "AreLineSegmentsCrossing",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "closestPointSideA",
+      "line": 378
+    },
+    {
+      "type": "Math3d",
+      "method": "AreLineSegmentsCrossing",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "closestPointSideB",
+      "line": 379
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Math3d",
+      "name": "Math3d",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static 3D geometry helpers for line/plane intersections, projections, closest-point queries, object alignment, and screen-space mouse distance tests."
+    },
+    {
+      "target": "method",
+      "type": "Math3d",
+      "name": null,
+      "method": "PlanePlaneIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Returns false when the planes are nearly parallel, using a 0.006f threshold on the denominator so no unstable intersection line is produced."
+    },
+    {
+      "target": "method",
+      "type": "Math3d",
+      "name": null,
+      "method": "LineLineIntersection",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Treats lineVec1 as a unit segment and only reports an intersection when its parameter is within [0,1] and the direction cross product exceeds 1E-05f."
+    },
+    {
+      "target": "method",
+      "type": "Math3d",
+      "name": null,
+      "method": "ClosestPointsOnLineSegment",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "float",
+        "float",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Leaves the infinite line\u0027s parameter unconstrained while clamping segmentT to [0,1] at the nearest point on the segment."
+    },
+    {
+      "target": "method",
+      "type": "Math3d",
+      "name": null,
+      "method": "IsLineInRectangle",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Tests containment of either line endpoint or a crossing of any of the four edges, expecting rectA/rectB/rectC/rectD in perimeter order with rectA and rectC opposite."
+    },
+    {
+      "target": "method",
+      "type": "Math3d",
+      "name": null,
+      "method": "PreciseAlign",
+      "parameterTypes": [
+        "GameObject",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Rotates the GameObject via LookRotationExtended and then translates it in world space so its triangle position matches alignWithPosition."
+    }
+  ]
+}

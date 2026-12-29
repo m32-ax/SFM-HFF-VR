@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AlchemyReactor",
+      "name": "AlchemyReactor",
+      "summary": "Integrates the connected input into a clamped 0-1 reactor pressure, vents it to zero while the linked ReactorDoor is open, and publishes a scaled reading on output."
+    },
+    {
+      "target": "field",
+      "type": "AlchemyReactor",
+      "name": "door",
+      "summary": "Optional ReactorDoor whose open state (IsClosed false) immediately empties the accumulated pressure."
+    },
+    {
+      "target": "field",
+      "type": "AlchemyReactor",
+      "name": "outputPressureScale",
+      "summary": "Multiplier applied to the clamped 0-1 pressure before publishing on output, allowing the output value to exceed 1."
+    },
+    {
+      "target": "field",
+      "type": "AlchemyReactor",
+      "name": "pressureDropPerSecond",
+      "summary": "Per-second bleed rate subtracted from accumulated pressure on every Update."
+    },
+    {
+      "target": "field",
+      "type": "AlchemyReactor",
+      "name": "pressure",
+      "summary": "Accumulated reactor pressure held in the 0-1 range; cleared whenever the linked door is open."
+    },
+    {
+      "target": "method",
+      "type": "AlchemyReactor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Adds the connected input socket value to the accumulated pressure."
+    },
+    {
+      "target": "method",
+      "type": "AlchemyReactor",
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Vents pressure when the door is open, applies the per-second drop, clamps to 0-1, and pushes pressure * outputPressureScale to output."
+    }
+  ]
+}

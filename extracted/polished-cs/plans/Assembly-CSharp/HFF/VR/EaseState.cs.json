@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EaseState",
+      "name": "EaseState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "State of the VRVignette aperture easing state machine stored in VRVignette.ProviderRecord.easeState and used by Update to drive dynamicApertureSize."
+    },
+    {
+      "target": "field",
+      "type": "EaseState",
+      "name": "EasingInHoldBeforeEasingOut",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Completes the ease-in before starting ease-out when VignetteParameters.easeInTimeLock keeps the vignette active after activation conditions end."
+    },
+    {
+      "target": "field",
+      "type": "EaseState",
+      "name": "EasingOutDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds the vignette at its ease-in aperture until VignetteParameters.easeOutDelayTime has elapsed."
+    }
+  ]
+}

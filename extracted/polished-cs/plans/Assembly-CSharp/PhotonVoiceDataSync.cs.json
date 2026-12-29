@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PhotonVoiceDataSync",
+      "name": "PhotonVoiceDataSync",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PUN-serialized voice metadata on each Lab42SpeakerMan that carries the owner\u0027s PS5 account ID and blocked-player list for LobbyingPhotonGameObject\u0027s voice muting checks."
+    },
+    {
+      "target": "field",
+      "type": "PhotonVoiceDataSync",
+      "name": "id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owner\u0027s PS5 account ID parsed from the second \u0027/\u0027-separated segment of the Photon NickName in LobbyingPhotonGameObject.NetworkCreatedGO."
+    },
+    {
+      "target": "field",
+      "type": "PhotonVoiceDataSync",
+      "name": "arrayOfBlockedPlayers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Account IDs blocked by the local player; LobbyingPhotonGameObject compares these against Lab42SpeakerMan.PS5ID before unmuting a speaker."
+    },
+    {
+      "target": "property",
+      "type": "PhotonVoiceDataSync",
+      "name": "CommunicationsRestricted",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true on an incoming player, LobbyingPhotonGameObject disables that speaker\u0027s Recorder transmission and forces the speaker muted."
+    },
+    {
+      "target": "method",
+      "type": "PhotonVoiceDataSync",
+      "name": null,
+      "method": "OnPhotonSerializeView",
+      "parameterTypes": [
+        "PhotonStream",
+        "PhotonMessageInfo"
+      ],
+      "summary": "Replicates the owner\u0027s account ID and blocked-player array between clients over the Photon stream."
+    }
+  ]
+}

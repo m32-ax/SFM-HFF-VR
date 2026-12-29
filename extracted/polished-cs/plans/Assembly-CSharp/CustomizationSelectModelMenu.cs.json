@@ -1,0 +1,133 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationSelectModelMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "modelIndex",
+      "line": 66
+    },
+    {
+      "type": "CustomizationSelectModelMenu",
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "selectedIndex",
+      "line": 81
+    },
+    {
+      "type": "CustomizationSelectModelMenu",
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "ListViewItem",
+        "int",
+        "InputButton"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "clickedItem",
+      "line": 105
+    },
+    {
+      "type": "CustomizationSelectModelMenu",
+      "method": "OnSubmit",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "submittedItem",
+      "line": 113
+    },
+    {
+      "type": "CustomizationSelectModelMenu",
+      "method": "OnSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "listViewItem",
+      "line": 119
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationSelectModelMenu",
+      "name": "CustomizationSelectModelMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lets the player choose a Workshop ragdoll model for the part selected in CustomizationEditMenu, staging changes through CustomizationController until committed or rolled back."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationSelectModelMenu",
+      "name": "part",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "WorkshopItemType assigned by CustomizationEditMenu before transitioning in, determining which part repository and camera focus this menu uses."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationSelectModelMenu",
+      "name": "partBackup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preset part equipped when the menu gains focus, used to preselect the matching model in the list."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationSelectModelMenu",
+      "name": "region",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local region used to filter out region-locked models when populating the list."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationSelectModelMenu",
+      "name": "selectedItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Currently selected model metadata; an empty folder identifies the default (no custom model) entry."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSelectModelMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Filters the part repository by region, preselects the equipped model or the default empty entry, and focuses its row in the list."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSelectModelMenu",
+      "name": null,
+      "method": "OnSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "summary": "Highlights the chosen row and stages its model through CustomizationController.SetPart, passing null for the default empty model."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSelectModelMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Rolls back staged part changes via CustomizationController and returns to CustomizationEditMenu."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSelectModelMenu",
+      "name": null,
+      "method": "ApplyClick",
+      "parameterTypes": [],
+      "summary": "Returns to CustomizationEditMenu and commits staged part changes via CustomizationController.CommitParts."
+    }
+  ]
+}

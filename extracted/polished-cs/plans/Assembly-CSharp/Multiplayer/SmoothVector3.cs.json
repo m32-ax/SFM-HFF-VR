@@ -1,0 +1,43 @@
+{
+  "renames": [
+    {
+      "type": "SmoothVector3",
+      "method": "Next",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "sampleOffset",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SmoothVector3",
+      "name": "SmoothVector3",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ring buffer of recent target positions used by NetBody.ApplyPositionState to smooth networked position updates and drop history across teleports."
+    },
+    {
+      "target": "field",
+      "type": "SmoothVector3",
+      "name": "tolerance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance threshold (0.01f units, squared as 0.0001f) above which a new target is treated as a discontinuity that invalidates older samples."
+    },
+    {
+      "target": "method",
+      "type": "SmoothVector3",
+      "name": null,
+      "method": "Next",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Appends target to the buffer after discarding samples before any discontinuity, then returns the progressively weighted lerp of the remaining samples."
+    }
+  ]
+}

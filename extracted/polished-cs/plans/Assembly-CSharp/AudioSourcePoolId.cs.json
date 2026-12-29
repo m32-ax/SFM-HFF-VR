@@ -1,0 +1,11 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioSourcePoolId",
+      "name": "AudioSourcePoolId",
+      "summary": "Keys the static AudioSourcePool.pools dictionary so AudioSourcePool.Allocate and SampleLibrary.PlayRMS can draw reusable AudioSources from the pool registered for that sound category."
+    }
+  ]
+}

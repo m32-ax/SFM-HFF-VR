@@ -1,0 +1,121 @@
+{
+  "renames": [
+    {
+      "type": "TutorialRemote",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 85
+    },
+    {
+      "type": "TutorialRemote",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 85
+    },
+    {
+      "type": "TutorialRemote",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 91
+    },
+    {
+      "type": "TutorialRemote",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 91
+    },
+    {
+      "type": "TutorialRemote",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 97
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TutorialRemote",
+      "name": "TutorialRemote",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grabbable tutorial-video remote whose remote-body visibility and screen visibility are replicated as two NetBoolEncoder bits by NetIdentity."
+    },
+    {
+      "target": "field",
+      "type": "TutorialRemote",
+      "name": "sameTutorials",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duplicate tutorial remotes hidden on the host when this remote is grabbed, so only one tutorial screen plays at a time."
+    },
+    {
+      "target": "method",
+      "type": "TutorialRemote",
+      "name": null,
+      "method": "CollectState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "Writes netBody.isVisible followed by screen.isVisible as two single-bit booleans; ApplyState and delta methods rely on this order."
+    },
+    {
+      "target": "method",
+      "type": "TutorialRemote",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Ignores mix because the boolean state is discrete, so NetBoolEncoder always takes the current snapshot\u0027s bits."
+    },
+    {
+      "target": "method",
+      "type": "TutorialRemote",
+      "name": null,
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "summary": "Reconstructs the two visibility bits by XORing each delta bit with the corresponding bit of the previous state."
+    }
+  ]
+}

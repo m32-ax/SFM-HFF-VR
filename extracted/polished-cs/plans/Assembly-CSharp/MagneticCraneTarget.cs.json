@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MagneticCraneTarget",
+      "name": "MagneticCraneTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker on magnetizable rigidbodies that MagneticCrane.OnCollisionEnter checks before attaching a FixedJoint while the magnet is active."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "shaderName": "Sumo/PCLinearMovieFixGame",
+  "slug": "Sumo__PCLinearMovieFixGame",
+  "guid": "fd6e732858be9046ac650958e4494c74",
+  "assetPath": "Assets/Shader/Sumo_PCLinearMovieFixGame.shader",
+  "sourceSha256": "6ba676afc9398bc7631ffecaaedd9658972dc5cd08c3516a00032371ab810be4",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:55:37.465Z"
+}

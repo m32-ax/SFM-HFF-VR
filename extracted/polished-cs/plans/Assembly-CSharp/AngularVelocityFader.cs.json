@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AngularVelocityFader",
+      "name": "AngularVelocityFader",
+      "summary": "Drives a looping AudioSource from a Rigidbody's angular velocity and plays a one-shot tail clip when the spin stops."
+    },
+    {
+      "target": "field",
+      "type": "AngularVelocityFader",
+      "name": "magnitudeThresholdForTail",
+      "summary": "Previous-frame angular speed required before dropping below the 0.01 stop threshold can fire the tail sound."
+    },
+    {
+      "target": "field",
+      "type": "AngularVelocityFader",
+      "name": "enableDelay",
+      "summary": "Seconds after Start before velocity-driven audio activates, preventing sound from the object's initial state."
+    },
+    {
+      "target": "field",
+      "type": "AngularVelocityFader",
+      "name": "angularVelocityMagnitude",
+      "summary": "Angular velocity magnitude recorded on the previous Update frame, used to detect the transition to a stop."
+    },
+    {
+      "target": "field",
+      "type": "AngularVelocityFader",
+      "name": "soundEnabled",
+      "summary": "Set by EnableVelocityBasedSound after enableDelay and gates all loop volume and tail-sound updates."
+    },
+    {
+      "target": "method",
+      "type": "AngularVelocityFader",
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Sets loop volume to clamped angular speed (0..1) times volumeMultiplier and triggers the tail sound on the frame speed falls from above magnitudeThresholdForTail to below 0.01."
+    },
+    {
+      "target": "method",
+      "type": "AngularVelocityFader",
+      "method": "TriggerTailSound",
+      "parameterTypes": [],
+      "summary": "Plays the one-shot tail AudioSource only when one has been assigned in the inspector."
+    }
+  ]
+}

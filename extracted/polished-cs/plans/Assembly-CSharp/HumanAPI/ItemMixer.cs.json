@@ -1,0 +1,90 @@
+{
+  "renames": [
+    {
+      "type": "ItemMixer",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "matchedRecipeItem",
+      "line": 100
+    },
+    {
+      "type": "ItemMixer",
+      "method": "DoDestroyIngredient",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "ingredientRoot",
+      "line": 207
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ItemMixer",
+      "name": "ItemMixer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks configured ingredients entering its trigger and broadcasts allItemsAdded once every recipe item is present and mixing is active."
+    },
+    {
+      "target": "field",
+      "type": "ItemMixer.MixEffect",
+      "name": "Destroy",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Removes the entering ingredient each time it is added."
+    },
+    {
+      "target": "field",
+      "type": "ItemMixer.MixEffect",
+      "name": "DestroyFirst",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Removes the ingredient only on its first entry, while its itemAdded count is still zero."
+    },
+    {
+      "target": "field",
+      "type": "ItemMixer.MixEffect",
+      "name": "Retain",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps the ingredient in the scene after it is added."
+    },
+    {
+      "target": "method",
+      "type": "ItemMixer",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Matches the collider against recipe items by transform hierarchy, applies each item\u0027s MixEffect, and invokes badItemAdded if no recipe item matches."
+    },
+    {
+      "target": "method",
+      "type": "ItemMixer",
+      "name": null,
+      "method": "DoDestroyIngredient",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Hides the targeted ingredient child (or its root when childIndex is negative) via NetBody.SetVisible when networked, otherwise via SetActive(false)."
+    },
+    {
+      "target": "field",
+      "type": "ItemMixer",
+      "name": "evtDestroyIngredient",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event ID used to replicate itemIndex and childIndex for ingredient destruction."
+    }
+  ]
+}

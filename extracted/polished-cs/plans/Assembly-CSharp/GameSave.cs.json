@@ -1,0 +1,98 @@
+{
+  "renames": [
+    {
+      "type": "GameSave",
+      "method": "ReadSteam",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "progressBytes",
+      "line": 90
+    },
+    {
+      "type": "GameSave",
+      "method": "ReadSteam",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "progressJson",
+      "line": 92
+    },
+    {
+      "type": "GameSave",
+      "method": "WriteSteam",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "progressJson",
+      "line": 119
+    },
+    {
+      "type": "GameSave",
+      "method": "WriteSteam",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "progressBytes",
+      "line": 120
+    },
+    {
+      "type": "GameSave",
+      "method": "LoadList",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "joinedValues",
+      "line": 137
+    },
+    {
+      "type": "GameSave",
+      "method": "LoadPlayerTexture",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "pngBytes",
+      "line": 298
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameSave",
+      "name": "GameSave",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persists campaign and checkpoint progress to Steam Cloud as JSON in \u0027progress.txt\u0027, plus comma-separated lists in PlayerPrefs and per-slot PNG player textures in persistentDataPath."
+    },
+    {
+      "target": "field",
+      "type": "GameSave",
+      "name": "progressFileName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Steam Remote Storage file containing the UTF-8 JSON serialization of GameSaveState."
+    },
+    {
+      "target": "method",
+      "type": "GameSave",
+      "name": null,
+      "method": "ReadSteam",
+      "parameterTypes": [],
+      "summary": "Loads savedState from Steam Cloud when initialized, creating an empty cloud save if none exists and swallowing any read or parse errors."
+    },
+    {
+      "target": "method",
+      "type": "GameSave",
+      "name": null,
+      "method": "LoadList",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Splits a comma-separated PlayerPrefs string into a list, returning an empty list when the key is missing or blank."
+    }
+  ]
+}

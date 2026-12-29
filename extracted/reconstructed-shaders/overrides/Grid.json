@@ -1,0 +1,10 @@
+{
+  "shaderName": "Grid",
+  "slug": "Grid",
+  "guid": "17cf824fe7d903e0a89a426ae2dd7073",
+  "assetPath": "Assets/Shader/Grid.shader",
+  "sourceSha256": "5114ae9f481fb8d2bebb966606fcbed33f364b075a838a1a75a5b3e7bd27706d",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T19-12-17-987Z-21caede9",
+  "verifiedAt": "2026-12-25T19:14:13.716Z"
+}

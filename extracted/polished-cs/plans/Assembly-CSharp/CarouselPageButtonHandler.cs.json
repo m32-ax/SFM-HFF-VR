@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CarouselPageButtonHandler",
+      "name": "CarouselPageButtonHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps keyboard Q/E and active InControl device bumper presses to clicks on the left/right carousel page buttons."
+    },
+    {
+      "target": "method",
+      "type": "CarouselPageButtonHandler",
+      "name": null,
+      "method": "Left",
+      "parameterTypes": [],
+      "summary": "Triggers on a Q key-down frame or when the active device\u0027s left bumper changes state while pressed."
+    },
+    {
+      "target": "method",
+      "type": "CarouselPageButtonHandler",
+      "name": null,
+      "method": "Right",
+      "parameterTypes": [],
+      "summary": "Triggers on an E key-down frame or when the active device\u0027s right bumper changes state while pressed."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioSliderType",
+      "name": "AudioSliderType",
+      "summary": "Selects the value-to-fader transform used by AudioUI.DrawHorizontalSlider to display and edit audio parameters."
+    },
+    {
+      "target": "field",
+      "type": "AudioSliderType",
+      "name": "Volume",
+      "summary": "Maps amplitude through AudioUtils.ValueToDB and a -48 to 0 dB fader curve, converting edits back with FaderToDB and AudioUtils.DBToValue."
+    },
+    {
+      "target": "field",
+      "type": "AudioSliderType",
+      "name": "Pitch",
+      "summary": "Displays pitch ratios as cents via AudioUtils.RatioToCents and converts edited cents back with AudioUtils.CentsToRatio."
+    },
+    {
+      "target": "field",
+      "type": "AudioSliderType",
+      "name": "Log2",
+      "summary": "Log2-scales the slider bounds and value and raises edited fader positions back to powers of two."
+    },
+    {
+      "target": "field",
+      "type": "AudioSliderType",
+      "name": "Log10",
+      "summary": "Log10-scales the slider bounds and value and raises edited fader positions back to powers of ten."
+    }
+  ]
+}

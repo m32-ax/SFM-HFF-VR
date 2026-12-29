@@ -1,0 +1,71 @@
+{
+  "renames": [
+    {
+      "type": "RestartableRigid",
+      "method": "GetGameObjectPath",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "hierarchyPath",
+      "line": 152
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RestartableRigid",
+      "name": "RestartableRigid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IReset implementation for rigid bodies that restores recorded transforms from LevelPhysicsInfo and responds to respawn/checkpoint resets."
+    },
+    {
+      "target": "type",
+      "type": "RestartableRigid.RigidState",
+      "name": "RigidState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captures a Rigidbody\u0027s initial transform plus an optional saved transform applied via SetRecordedInfo."
+    },
+    {
+      "target": "type",
+      "type": "RestartableRigid.JointState",
+      "name": "JointState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshot of a HingeJoint or FixedJoint used to re-attach a joint after its rigid body is reset."
+    },
+    {
+      "target": "field",
+      "type": "RestartableRigid.RigidState",
+      "name": "recorded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks this entry as having a transform override from saved level physics data."
+    },
+    {
+      "target": "method",
+      "type": "RestartableRigid",
+      "name": null,
+      "method": "GetGameObjectPath",
+      "parameterTypes": [
+        "Transform"
+      ],
+      "summary": "Builds the slash-separated hierarchy path matched against rigidBodyName keys from LevelPhysicsInfo."
+    },
+    {
+      "target": "method",
+      "type": "RestartableRigid",
+      "name": null,
+      "method": "SetRecordedInfo",
+      "parameterTypes": [
+        "string",
+        "Vector3",
+        "Quaternion"
+      ],
+      "summary": "Applies a saved transform from LevelPhysicsInfo to the rigid body whose hierarchy path equals rigidBodyName, then clears its linear and angular velocity and puts it to sleep."
+    }
+  ]
+}

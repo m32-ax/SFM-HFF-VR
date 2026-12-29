@@ -1,0 +1,16 @@
+[submodule "vendor/asset-ripper/sources"]
+	path = vendor/asset-ripper/sources
+	url = https://github.com/AssetRipper/AssetRipper.git
+	branch = master
+[submodule "vendor/cpp2il/sources"]
+	path = vendor/cpp2il/sources
+	url = https://github.com/mixa3607/Cpp2IL.git
+	branch = development
+[submodule "mods/BepInEx--BepInEx/sources"]
+	path = mods/BepInEx--BepInEx/sources
+	url = https://github.com/BepInEx/BepInEx.git
+	branch = master
+[submodule "vendor/kuna/sources"]
+	path = vendor/kuna/sources
+	url = https://github.com/mixa3607/kuna-il2cpp.git
+	branch = main

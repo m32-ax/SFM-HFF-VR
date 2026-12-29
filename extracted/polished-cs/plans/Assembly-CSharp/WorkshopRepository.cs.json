@@ -1,0 +1,202 @@
+{
+  "renames": [
+    {
+      "type": "WorkshopRepository",
+      "method": "GetLevelMetaDataFromID",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "metadataJson",
+      "line": 66
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "ReloadLocalModels",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "modelFolders",
+      "line": 122
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "ReloadLocalLevels",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "levelFolders",
+      "line": 132
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "CheckValidLevel",
+      "parameterTypes": [
+        "PublishedFileId_t[]",
+        "ulong",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "builtinIdLimit",
+      "line": 141
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "CheckValidLevel",
+      "parameterTypes": [
+        "PublishedFileId_t[]",
+        "ulong",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "subscriptionIds",
+      "line": 146
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "ReloadSubscriptions",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "installedSubscriptions",
+      "line": 190
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "ReloadSubscriptions",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "installedCount",
+      "line": 192
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "ReloadSubscriptions",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array2",
+      "new": "subscribedItems",
+      "line": 193
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "ReloadLocalPresets",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "presetFolders",
+      "line": 221
+    },
+    {
+      "type": "WorkshopRepository",
+      "method": "SetLobbyTitle",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "lobbyMetadata",
+      "line": 357
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WorkshopRepository",
+      "name": "WorkshopRepository",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the catalogs of built-in, editor-pick, local, and Steam Workshop levels, models, and presets consumed by the level-select and customization menus."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopRepository",
+      "name": "kLobbyTitleMagic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prefix marking multiplayer lobby titles that encode a built-in lobby ID as a single trailing character."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopRepository",
+      "name": "kLobbyTitleIDBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ASCII \u00270\u0027 offset added to a built-in lobby ID when encoding it into a lobby title character."
+    },
+    {
+      "target": "field",
+      "type": "WorkshopRepository",
+      "name": "multiplayerLobbyNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered built-in multiplayer lobby names indexed by lobby ID and localized under the \u0027LOBBY/\u0027 key prefix."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopRepository",
+      "name": null,
+      "method": "GetLevelMetaDataFromID",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "summary": "Loads cached metadata.json for a Workshop level or lobby from its \u0027ws:\u003Cid\u003E\u0027 folder, returning null when uncached."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopRepository",
+      "name": null,
+      "method": "CheckValidLevel",
+      "parameterTypes": [
+        "PublishedFileId_t[]",
+        "ulong",
+        "bool"
+      ],
+      "summary": "Accepts built-in IDs below the level/lobby cutoff or any ID still present in the supplied Steam subscription list."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopRepository",
+      "name": null,
+      "method": "ReloadSubscriptions",
+      "parameterTypes": [
+        "bool",
+        "bool"
+      ],
+      "summary": "Rebuilds the subscription repositories from Steam UGC items and returns false if any subscribed item is not installed."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopRepository",
+      "name": null,
+      "method": "SetLobbyTitle",
+      "parameterTypes": [
+        "ulong"
+      ],
+      "summary": "Resolves a lobby ID via subscribed lobby metadata, cached metadata, or an encoded built-in ID and forwards the title to Multiplayer.App."
+    },
+    {
+      "target": "method",
+      "type": "WorkshopRepository",
+      "name": null,
+      "method": "GetLobbyTitle",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Decodes the single-character built-in lobby marker back into the localized lobby name."
+    }
+  ]
+}

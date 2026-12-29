@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Multiplayer.MultiplayerSelectRegionMenu",
+      "name": "MultiplayerSelectRegionMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lets the player pick a Photon cloud region via LobbyingPhotonGameObject.ChangePhotonRegion and returns to MultiplayerSelectLobbyMenu once reconnected."
+    },
+    {
+      "target": "type",
+      "type": "Multiplayer.MultiplayerSelectRegionMenu.PhotonRegion",
+      "name": "PhotonRegion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu-side region choices mapped to short Photon cloud codes that MultiplayerSelectLobbyMenu.UpdateCurrentRegion translates into localized display names."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.MultiplayerSelectRegionMenu",
+      "name": null,
+      "method": "OnRegionChanged",
+      "parameterTypes": [
+        "PhotonRegion"
+      ],
+      "summary": "Translates the selected region into its short Photon cloud code (such as eu, us, or ussc), passes it to LobbyingPhotonGameObject.ChangePhotonRegion, and transitions back to the lobby menu on completion."
+    },
+    {
+      "target": "method",
+      "type": "Multiplayer.MultiplayerSelectRegionMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Uppercases the cached child TMP_Text button labels when the region menu gains focus."
+    }
+  ]
+}

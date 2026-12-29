@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LatencyCounter",
+      "name": "LatencyCounter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the peak latency reported per fixed update and publishes a rolling average for NetGame\u0027s clientLatency and clientBuffer counters."
+    },
+    {
+      "target": "field",
+      "type": "LatencyCounter",
+      "name": "queue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Retains the last 16 per-frame peak latencies so FrameComplete can subtract expired samples from _secLatency."
+    },
+    {
+      "target": "field",
+      "type": "LatencyCounter",
+      "name": "_secLatency",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Running sum of the queued frame peaks, divided by 15f to produce the published latency average."
+    },
+    {
+      "target": "method",
+      "type": "LatencyCounter",
+      "name": null,
+      "method": "ReportLatency",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Keeps the highest latency reported during the current frame so FrameComplete records only one peak per frame."
+    },
+    {
+      "target": "method",
+      "type": "LatencyCounter",
+      "name": null,
+      "method": "FrameComplete",
+      "parameterTypes": [],
+      "summary": "Commits the frame\u0027s peak latency to the sliding window, expires samples beyond 15 entries, resets _latency, and refreshes latency."
+    }
+  ]
+}

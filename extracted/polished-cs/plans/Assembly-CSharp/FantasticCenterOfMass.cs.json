@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FantasticCenterOfMass",
+      "name": "FantasticCenterOfMass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overrides the attached Rigidbody\u0027s center of mass on Start using the local position of a configured transform."
+    },
+    {
+      "target": "field",
+      "type": "FantasticCenterOfMass",
+      "name": "COMObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference transform whose localPosition is assigned to Rigidbody.centerOfMass in local space."
+    }
+  ]
+}

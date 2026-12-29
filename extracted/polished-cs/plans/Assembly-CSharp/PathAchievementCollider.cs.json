@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PathAchievementCollider",
+      "name": "PathAchievementCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards Player-tagged trigger events to the parent PathAchievementBase, which identifies the collider as its entry, zone, or pass trigger."
+    }
+  ]
+}

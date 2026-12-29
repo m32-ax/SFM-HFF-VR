@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ImpactVolumeMix",
+      "name": "ImpactVolumeMix",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects how SampleLibrary combines the impact- and velocity-derived volume levels from AudioUtils into the RMS passed to PlayRMS."
+    },
+    {
+      "target": "field",
+      "type": "ImpactVolumeMix",
+      "name": "Max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Uses the louder of the impact- and velocity-derived volume levels."
+    },
+    {
+      "target": "field",
+      "type": "ImpactVolumeMix",
+      "name": "Min",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Uses the quieter of the impact- and velocity-derived volume levels."
+    },
+    {
+      "target": "field",
+      "type": "ImpactVolumeMix",
+      "name": "Multiply",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Multiplies the impact-derived volume level by the velocity-derived volume level."
+    },
+    {
+      "target": "field",
+      "type": "ImpactVolumeMix",
+      "name": "Lerp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Blends the two volume levels using SampleLibrary.lerpImpactWeight; the default mix on SampleLibrary.volumeMix."
+    }
+  ]
+}

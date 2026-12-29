@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VerticalLookMode",
+      "name": "VerticalLookMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the vertical look behavior; cast from the \u0060controllerLookMode\u0060 PlayerPrefs option and assigned to \u0060HumanControls.verticalLookMode\u0060 whenever input devices are configured."
+    },
+    {
+      "target": "field",
+      "type": "VerticalLookMode",
+      "name": "FollowStick",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value 0, the default used when \u0060Options.controllerLookMode\u0060 is unset or reset by \u0060Options.Load\u0060 for out-of-range values."
+    },
+    {
+      "target": "field",
+      "type": "VerticalLookMode",
+      "name": "Relative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value 1, the alternate option allowed by the 0..1 clamp on \u0060Options.controllerLookMode\u0060."
+    }
+  ]
+}

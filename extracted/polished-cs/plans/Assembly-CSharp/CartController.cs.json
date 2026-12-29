@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CartController",
+      "name": "CartController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shuttles a minecart between the start and end triggers with timed pauses until RockSensor calls StopMoving() after the grates are filled."
+    },
+    {
+      "target": "field",
+      "type": "CartController",
+      "name": "waitTimeUnderGate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration the cart waits at the start trigger beneath the gate before heading toward the end trigger."
+    },
+    {
+      "target": "field",
+      "type": "CartController",
+      "name": "waitTimeOutsideHole",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration the cart waits at the end trigger outside the hole before returning toward the start trigger."
+    },
+    {
+      "target": "method",
+      "type": "CartController",
+      "name": null,
+      "method": "StopMoving",
+      "parameterTypes": [],
+      "summary": "Permanently halts the shuttle loop when RockSensor detects that the rock quota for the grates has been reached; only Reset() resumes it."
+    },
+    {
+      "target": "method",
+      "type": "CartController",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Maps the start trigger to the under-gate wait and the end trigger to the outside-hole wait, switching the state machine accordingly."
+    }
+  ]
+}

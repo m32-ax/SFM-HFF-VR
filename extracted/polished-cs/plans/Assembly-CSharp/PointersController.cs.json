@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PointersController",
+      "name": "PointersController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Requires a PhotonVoiceView and mirrors its IsSpeaking and IsRecording states onto two serialized pointer GameObjects."
+    },
+    {
+      "target": "method",
+      "type": "PointersController",
+      "name": null,
+      "method": "SetActiveSafe",
+      "parameterTypes": [
+        "GameObject",
+        "bool"
+      ],
+      "summary": "Ignores null targets and skips SetActive when the GameObject is already in the requested state."
+    }
+  ]
+}

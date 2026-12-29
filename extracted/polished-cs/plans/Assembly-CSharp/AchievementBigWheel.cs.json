@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "AchievementBigWheel",
+      "method": "FindGrabbingHumans",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "grabbingHuman",
+      "line": 15
+    },
+    {
+      "type": "AchievementBigWheel",
+      "method": "OnGrab",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "item",
+      "new": "grabbingHuman",
+      "line": 32
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AchievementBigWheel",
+      "name": "AchievementBigWheel",
+      "summary": "Tracks Humans grabbing the big wheel through IGrabbable callbacks and AchievementBigWheelVolume trigger passes to unlock ACH_STEAM_GET_DIZZY while toggling StatsAndAchievements.BlockClimb."
+    },
+    {
+      "target": "field",
+      "type": "AchievementBigWheel",
+      "name": "spinsRequired",
+      "summary": "Number of trigger-volume passes by one grabbing Human needed to unlock ACH_STEAM_GET_DIZZY."
+    },
+    {
+      "target": "method",
+      "type": "AchievementBigWheel",
+      "method": "FindGrabbingHumans",
+      "parameterTypes": [],
+      "summary": "Scans Human.all grabManager.grabbedObjects to find every Human currently holding this wheel."
+    },
+    {
+      "target": "method",
+      "type": "AchievementBigWheel",
+      "method": "TriggerVolumeEntered",
+      "parameterTypes": [
+        "Human"
+      ],
+      "summary": "Called by AchievementBigWheelVolume when a Human passes a wheel trigger; unlocks ACH_STEAM_GET_DIZZY on the spin that reaches spinsRequired."
+    },
+    {
+      "target": "method",
+      "type": "AchievementBigWheel",
+      "method": "BlockClimbAchievement",
+      "parameterTypes": [],
+      "summary": "Sets StatsAndAchievements.BlockClimb according to whether any Human is still holding the wheel."
+    }
+  ]
+}

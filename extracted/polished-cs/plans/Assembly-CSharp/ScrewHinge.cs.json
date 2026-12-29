@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrewHinge",
+      "name": "ScrewHinge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Couples hinge rotation to the vertical rigidbody\u0027s height like a screw, switching which side drives the other based on deadAngle."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHinge",
+      "name": "vrb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody of the vertically sliding part, toggled kinematic when hinge rotation takes over as the driver."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHinge",
+      "name": "deadAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Angular dead-zone threshold: above it rotation drives vertical motion, otherwise vertical motion drives rotation."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHinge",
+      "name": "screwRatio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Degrees of hinge rotation per unit of vertical displacement used in both drive directions."
+    }
+  ]
+}

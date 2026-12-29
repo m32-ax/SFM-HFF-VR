@@ -1,0 +1,12 @@
+diff --git a/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs b/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs
+--- a/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs
++++ b/Runtime/Interaction/Interactors/Visual/XRInteractorReticleVisual.cs
+@@ -141,6 +141,8 @@ namespace UnityEngine.XR.Interaction.Toolkit
+             }
+         }
+ 
++        public GameObject reticleInstance => m_ReticleInstance;
++
+         /// <summary>
+         /// Cached reference to an <see cref="XROrigin"/> found with <see cref="Object.FindObjectOfType{Type}()"/>.
+         /// </summary>

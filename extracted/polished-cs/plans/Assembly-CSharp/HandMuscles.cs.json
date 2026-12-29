@@ -1,0 +1,823 @@
+{
+  "renames": [
+    {
+      "type": "HandMuscles",
+      "method": "ProcessVRHands",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "leftArmPos",
+      "line": 148
+    },
+    {
+      "type": "HandMuscles",
+      "method": "ProcessVRHands",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "rightArmPos",
+      "line": 149
+    },
+    {
+      "type": "HandMuscles",
+      "method": "ProcessVRHands",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "v",
+      "new": "leftArmVelocity",
+      "line": 152
+    },
+    {
+      "type": "HandMuscles",
+      "method": "ProcessVRHands",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "v2",
+      "new": "rightArmVelocity",
+      "line": 155
+    },
+    {
+      "type": "HandMuscles",
+      "method": "ProcessVRHands",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "pitchHeightOffset",
+      "line": 167
+    },
+    {
+      "type": "HandMuscles",
+      "method": "StabilizeTarget",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "velocity",
+      "line": 185
+    },
+    {
+      "type": "HandMuscles",
+      "method": "StabilizeTarget",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "minDecayRate",
+      "line": 187
+    },
+    {
+      "type": "HandMuscles",
+      "method": "StabilizeTarget",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "decayFactor",
+      "line": 189
+    },
+    {
+      "type": "HandMuscles",
+      "method": "StabilizeTarget",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "positionDelta",
+      "line": 198
+    },
+    {
+      "type": "HandMuscles",
+      "method": "StabilizeTarget",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "decayRate",
+      "line": 201
+    },
+    {
+      "type": "HandMuscles",
+      "method": "StabilizeTarget",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "velocityOffset",
+      "line": 203
+    },
+    {
+      "type": "HandMuscles",
+      "method": "ProcessHand",
+      "parameterTypes": [
+        "ScanMem",
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "float",
+        "bool",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "grabDelay",
+      "line": 211
+    },
+    {
+      "type": "HandMuscles",
+      "method": "ProcessHand",
+      "parameterTypes": [
+        "ScanMem",
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "float",
+        "bool",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "grabHoldTime",
+      "line": 212
+    },
+    {
+      "type": "HandMuscles",
+      "method": "AnimateHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "forwardDir",
+      "line": 280
+    },
+    {
+      "type": "HandMuscles",
+      "method": "AnimateHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "float",
+        "float",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "sideDir",
+      "line": 281
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "effectiveMass",
+      "line": 309
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "effectiveMaxForce",
+      "line": 310
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "acceleration",
+      "line": 325
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "maxBodyForce",
+      "line": 326
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "handForce",
+      "line": 327
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "backwardForce",
+      "line": 340
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "forwardForce",
+      "line": 341
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "verticalForce",
+      "line": 342
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "b",
+      "new": "chestHighForce",
+      "line": 343
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "b2",
+      "new": "ballHighForce",
+      "line": 344
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "chestLowForce",
+      "line": 345
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "a2",
+      "new": "ballLowForce",
+      "line": 346
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "climbForceScale",
+      "line": 356
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "chestForce",
+      "line": 357
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector7",
+      "new": "ballForce",
+      "line": 358
+    },
+    {
+      "type": "HandMuscles",
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "totalVerticalForce",
+      "line": 359
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "massScale",
+      "line": 376
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "liftForce",
+      "line": 377
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "forceMultiplier",
+      "line": 379
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "halfDistance",
+      "line": 380
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "dampingMultiplier",
+      "line": 381
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "distanceFalloff",
+      "line": 393
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "aimDirection",
+      "line": 405
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "aimAxis",
+      "line": 411
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "aimTorque",
+      "line": 413
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num7",
+      "new": "aimAlignment",
+      "line": 416
+    },
+    {
+      "type": "HandMuscles",
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "kind": "local",
+      "old": "num8",
+      "new": "forwardAlignment",
+      "line": 426
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "shoulderToTarget",
+      "line": 440
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "colliderCount",
+      "line": 442
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "helperOffset",
+      "line": 449
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "clampedHandPos",
+      "line": 463
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "scanDelta",
+      "line": 465
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "ray2",
+      "new": "scanRay",
+      "line": 466
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "bestScore",
+      "line": 467
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector5",
+      "new": "bestHitPoint",
+      "line": 468
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "castRadius",
+      "line": 469
+    },
+    {
+      "type": "HandMuscles",
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "vector6",
+      "new": "hitOffset",
+      "line": 503
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HandMuscles",
+      "name": "HandMuscles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable tuning and runtime state constructed by HumanMotion2 to drive VR hand targets, grabbing, climbing forces, and carried-body lifting."
+    },
+    {
+      "target": "field",
+      "type": "HandMuscles",
+      "name": "colliders",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reusable 20-slot buffer for Physics.OverlapCapsuleNonAlloc during target snapping in FindTarget."
+    },
+    {
+      "target": "method",
+      "type": "HandMuscles",
+      "name": null,
+      "method": "StabilizeTarget",
+      "parameterTypes": [
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "float"
+      ],
+      "summary": "Smooths a raw arm position with velocity-compensated exponential decay, clamped to 0.7 m from the previous target."
+    },
+    {
+      "target": "method",
+      "type": "HandMuscles",
+      "name": null,
+      "method": "ProcessHand",
+      "parameterTypes": [
+        "ScanMem",
+        "HumanSegment",
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "float",
+        "bool",
+        "float",
+        "bool"
+      ],
+      "summary": "Updates one hand\u0027s pitch-dependent grab hold timers, then snaps and places the hand or animates it while walking."
+    },
+    {
+      "target": "method",
+      "type": "HandMuscles",
+      "name": null,
+      "method": "PlaceHand",
+      "parameterTypes": [
+        "HumanSegment",
+        "HumanSegment",
+        "Vector3",
+        "bool",
+        "bool",
+        "Rigidbody"
+      ],
+      "summary": "Drives the hand toward worldPos with ConstantAccelerationControl.Solve, distributing counter-forces across chest and pelvis while grabbing (doubled when grabbed by a climbing human)."
+    },
+    {
+      "target": "method",
+      "type": "HandMuscles",
+      "name": null,
+      "method": "LiftBody",
+      "parameterTypes": [
+        "HumanSegment",
+        "Rigidbody"
+      ],
+      "summary": "Applies mass-scaled lift force and angular damping to a grabbed body, then orients Carryables with aiming enabled via HumanMotion2.AlignToVector."
+    },
+    {
+      "target": "method",
+      "type": "HandMuscles",
+      "name": null,
+      "method": "FindTarget",
+      "parameterTypes": [
+        "ScanMem",
+        "Vector3",
+        "Collider"
+      ],
+      "summary": "Snaps a desired hand target to nearby HumanAPI.TargetHelper markers or sphere-cast surfaces on HumanMotion2.grabLayers, returning the matched collider."
+    }
+  ]
+}

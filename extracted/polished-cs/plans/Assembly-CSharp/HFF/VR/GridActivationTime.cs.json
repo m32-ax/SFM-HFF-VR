@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GridActivationTime",
+      "name": "GridActivationTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects when VRGroundGrid shows the ground grid, stored in VRSettingsData.GridActivationTime from Options.gridActivationTime and applied by comfort presets."
+    },
+    {
+      "target": "field",
+      "type": "GridActivationTime",
+      "name": "Falling",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fade the ground grid in only during Fall, FreeFall, or Spawning human states, fading it out otherwise."
+    },
+    {
+      "target": "field",
+      "type": "GridActivationTime",
+      "name": "Always",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keep the ground grid visible whenever GroundGridSize is not None, regardless of the human\u0027s state."
+    }
+  ]
+}

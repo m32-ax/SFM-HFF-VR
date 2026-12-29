@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalChangeLayer",
+      "name": "SignalChangeLayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that switches objectToChange to changeToLayer on a rising edge of input and can revert to the layer captured at Awake."
+    },
+    {
+      "target": "field",
+      "type": "SignalChangeLayer",
+      "name": "initialLayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Layer recorded in Awake and restored by the timed revert or by ResetState on checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "SignalChangeLayer",
+      "name": "prevInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input value from the previous Process call, used to detect the rising edge across the 0.5 threshold."
+    },
+    {
+      "target": "method",
+      "type": "SignalChangeLayer",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Applies changeToLayer only when input rises from below 0.5 to at least 0.5, restarting timeSinceChange."
+    },
+    {
+      "target": "method",
+      "type": "SignalChangeLayer",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Counts up to timeUntilRevert after a change and then restores initialLayer, provided revertAfterTime is set."
+    },
+    {
+      "target": "method",
+      "type": "SignalChangeLayer",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Restores initialLayer on checkpoint reset; checkpoint and subObject are unused."
+    }
+  ]
+}

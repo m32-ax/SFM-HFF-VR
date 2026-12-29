@@ -1,0 +1,85 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Carryable",
+      "name": "Carryable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-object tuning parameters applied by HandMuscles when lifting and aiming a grabbed body, plus grab ownership reported through IGrabbableWithInfo."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "liftForceMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the base lift force HandMuscles.LiftBody applies when this body is grabbed and off the ground."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "forceHalfDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Half-distance at which lift force falls to half strength (force * halfDistance / (halfDistance \u002B handDistance)); must be greater than zero or HandMuscles.LiftBody throws."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "aiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the axis HandMuscles.LiftBody aligns to the lift direction: ForwardAxis uses transform.forward, DirectionToCenter uses the vector from the hand to the center of mass, None disables aiming."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "aimTorque",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on aiming torque passed to HumanMotion2.AlignToVector; PositiveInfinity falls back to aimSpring."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "alwaysForward",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, aiming scales torque by (1 \u002B dot) / 2 instead of flipping the target direction on a negative dot product."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "aimDistPower",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent on hand-to-center-of-mass distance scaling the aiming torque; zero disables distance scaling."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "limitAlignToHorizontal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flattens the desired aiming direction onto the horizontal plane before aligning the body."
+    },
+    {
+      "target": "field",
+      "type": "Carryable",
+      "name": "handForceMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the reaction forces HandMuscles.PlaceHand applies to the chest and pelvis while this body is held."
+    },
+    {
+      "target": "property",
+      "type": "Carryable",
+      "name": "CurrentlyCarriedBy",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GrabManager recorded by the first OnGrab and cleared on final OnRelease; SafetyFirstAchievement compares it across zipline hooks to detect two hooks held by the same grabber."
+    }
+  ]
+}

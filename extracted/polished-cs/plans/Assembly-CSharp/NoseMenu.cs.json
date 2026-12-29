@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "NoseMenu",
+      "method": "SetNoseColor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "normalizedU",
+      "line": 103
+    },
+    {
+      "type": "NoseMenu",
+      "method": "SetNoseColor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalizedV",
+      "line": 104
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoseMenu",
+      "name": "NoseMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Comfort submenu entered from ComfortMenu that syncs virtual nose size, XYZ offset, and color between Options PlayerPrefs and VRSettingsData."
+    },
+    {
+      "target": "method",
+      "type": "NoseMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Hides the human model and initializes the nose selector and offset sliders, which scale Options.noseX/Y/Z by 10000."
+    },
+    {
+      "target": "method",
+      "type": "NoseMenu",
+      "name": null,
+      "method": "SetNoseColor",
+      "parameterTypes": [],
+      "summary": "While a VR controller is grabbed, samples the skin gradient texture at the pointed local position and writes the picked color to Options.noseColor, VRSettingsData.NoseColor, and the indicator."
+    }
+  ]
+}

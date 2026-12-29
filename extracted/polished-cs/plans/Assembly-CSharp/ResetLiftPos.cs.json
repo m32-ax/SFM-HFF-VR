@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetLiftPos",
+      "name": "ResetLiftPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves the top, entrance, gate, and lift level objects by scene name and restores their stored initial local positions."
+    },
+    {
+      "target": "method",
+      "type": "ResetLiftPos",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Finds the top level globally by name, then locates the entrance, gate, and lift levels via child transforms before applying ResetStartPos."
+    }
+  ]
+}

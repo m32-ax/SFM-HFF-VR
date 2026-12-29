@@ -1,0 +1,80 @@
+{
+  "renames": [
+    {
+      "type": "PowerOutlet",
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "amperes",
+      "line": 54
+    },
+    {
+      "type": "PowerOutlet",
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "I",
+      "new": "amperes",
+      "line": 68
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PowerOutlet",
+      "name": "PowerOutlet",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Voltage-source ICircuitComponent with plus/minus PowerSockets whose solved circuit current is dispatched by Circuit.CalculateU and Circuit.RunCurrent."
+    },
+    {
+      "target": "field",
+      "type": "PowerOutlet",
+      "name": "reverseR",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Effective resistance applied to negative (reverse) current in CalculateVoltage."
+    },
+    {
+      "target": "field",
+      "type": "PowerOutlet",
+      "name": "maxI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forward current limit above which the outlet\u0027s voltage contribution is reduced proportionally."
+    },
+    {
+      "target": "property",
+      "type": "PowerOutlet",
+      "name": "isOpen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Always false: outlets never break the circuit loop checked by Circuit.IsCircuitClosed."
+    },
+    {
+      "target": "method",
+      "type": "PowerOutlet",
+      "name": null,
+      "method": "CalculateVoltage",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Returns the outlet\u0027s voltage contribution for the given amperes, drooping above maxI and using reverseR for reverse current."
+    },
+    {
+      "target": "method",
+      "type": "PowerOutlet",
+      "name": null,
+      "method": "RunCurrent",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Records the current solved by Circuit.CalculateI; Charger overrides this to drive its ampers, charging, and charged NodeOutputs."
+    }
+  ]
+}

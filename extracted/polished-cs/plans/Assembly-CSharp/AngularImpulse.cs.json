@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AngularImpulse",
+      "name": "AngularImpulse",
+      "summary": "Freezes the serialized Rigidbody by setting isKinematic once its angular speed exceeds angularVelocityThreshold, stopping residual spin."
+    },
+    {
+      "target": "field",
+      "type": "AngularImpulse",
+      "name": "angularVelocityThreshold",
+      "summary": "Angular speed magnitude (rad/s) above which Update makes the rigidbody kinematic."
+    },
+    {
+      "target": "field",
+      "type": "AngularImpulse",
+      "name": "constantForceVector",
+      "summary": "Serialized force vector that is not read by any method in this class."
+    },
+    {
+      "target": "field",
+      "type": "AngularImpulse",
+      "name": "targetLocalPosition",
+      "summary": "Serialized local-space target position that is not read by any method in this class."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EnableTimedTrigger",
+      "name": "EnableTimedTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Temporarily activates a target GameObject for a timed window when the player enters this trigger, and deactivates it on checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "EnableTimedTrigger",
+      "name": "enableTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds the controlled GameObject remains active after the player enters the trigger."
+    },
+    {
+      "target": "field",
+      "type": "EnableTimedTrigger",
+      "name": "enableCountdown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining seconds before the controlled GameObject is switched off; non-positive means the timer is inactive."
+    },
+    {
+      "target": "method",
+      "type": "EnableTimedTrigger",
+      "name": null,
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Activates triggerToControl and starts the countdown only when the colliding object is tagged Player."
+    },
+    {
+      "target": "method",
+      "type": "EnableTimedTrigger",
+      "name": null,
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Deactivates triggerToControl for the IReset checkpoint contract without clearing enableCountdown."
+    }
+  ]
+}

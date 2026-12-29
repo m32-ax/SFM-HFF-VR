@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ForceArea",
+      "name": "ForceArea",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger volume that applies a scaled directional force to non-kinematic Rigidbodies inside it, either additively or by overwriting velocity."
+    },
+    {
+      "target": "field",
+      "type": "ForceArea",
+      "name": "ignoreParents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent transforms whose child Colliders are excluded from colliding with this volume\u0027s Collider on enable."
+    }
+  ]
+}

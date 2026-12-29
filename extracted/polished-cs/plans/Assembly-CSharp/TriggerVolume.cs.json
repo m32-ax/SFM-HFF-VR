@@ -1,0 +1,171 @@
+{
+  "renames": [
+    {
+      "type": "TriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isMatchingCollider",
+      "line": 179
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "human",
+      "line": 192
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "IsCorrectCollider",
+      "parameterTypes": [
+        "Collider",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "additionalColliderRoots",
+      "line": 209
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "SetEnterObjectState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "objectsToActivate",
+      "line": 235
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "SetExitObjectState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "objectsToDeactivate",
+      "line": 256
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "earlierState",
+      "line": 288
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "laterState",
+      "line": 288
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 293
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "currentState",
+      "line": 293
+    },
+    {
+      "type": "TriggerVolume",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "baseState",
+      "line": 298
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TriggerVolume",
+      "name": "TriggerVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI.Node that emits outputValueInside/outputValueOutside and toggles activateOnEnter/deactivateOnExit objects when a matching collider enters or exits, replicating its active flag through INetBehavior and NetBoolEncoder."
+    },
+    {
+      "target": "field",
+      "type": "TriggerVolume",
+      "name": "output",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Graph socket set to outputValueOutside on start/reset and outputValueInside while the volume is entered."
+    },
+    {
+      "target": "field",
+      "type": "TriggerVolume",
+      "name": "colliderCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks overlapping colliders so trackColliders can defer exit logic until the last one leaves."
+    },
+    {
+      "target": "field",
+      "type": "TriggerVolume",
+      "name": "previousKinematicState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rigidbody.isKinematic sampled in LateUpdate to ignore trigger callbacks on frames when the body changes kinematic mode."
+    },
+    {
+      "target": "method",
+      "type": "TriggerVolume",
+      "name": null,
+      "method": "ApplyState",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Applies the replicated active flag; both the activate and deactivate branches currently call SetEnterObjectState."
+    }
+  ]
+}

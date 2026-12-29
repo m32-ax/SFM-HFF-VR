@@ -1,0 +1,76 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PathAchievementBase",
+      "name": "PathAchievementBase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base for path-running achievements: child PathAchievementCollider triggers forward Player events here to track a run from entryCollider through zoneCollider to passCollider."
+    },
+    {
+      "target": "field",
+      "type": "PathAchievementBase",
+      "name": "trackedPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The single player whose run is active; cleared on zone exit or IsValid failure so a different player cannot inherit progress."
+    },
+    {
+      "target": "field",
+      "type": "PathAchievementBase",
+      "name": "entryCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger whose Player entry starts a run by calling OnEntry and recording trackedPlayer."
+    },
+    {
+      "target": "field",
+      "type": "PathAchievementBase",
+      "name": "zoneCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger delimiting the valid path; leaving it or failing IsValid inside it aborts the tracked run."
+    },
+    {
+      "target": "field",
+      "type": "PathAchievementBase",
+      "name": "passCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Goal trigger that calls UnlockAchievement when the same trackedPlayer reaches it."
+    },
+    {
+      "target": "method",
+      "type": "PathAchievementBase",
+      "name": null,
+      "method": "PlayerStay",
+      "parameterTypes": [
+        "PathAchievementCollider",
+        "Collider"
+      ],
+      "summary": "Polls IsValid every physics frame while the tracked player is in zoneCollider and aborts the run on failure (e.g. AssassinAchievement time limit, EasterMaze lantern cooldown)."
+    },
+    {
+      "target": "method",
+      "type": "PathAchievementBase",
+      "name": null,
+      "method": "OnEntry",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Entry hook for subclasses to initialize run state, such as AssassinAchievement recording startTime."
+    },
+    {
+      "target": "method",
+      "type": "PathAchievementBase",
+      "name": null,
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Per-frame run validity check overridden by subclasses; defaults to true for paths with no extra constraints."
+    }
+  ]
+}

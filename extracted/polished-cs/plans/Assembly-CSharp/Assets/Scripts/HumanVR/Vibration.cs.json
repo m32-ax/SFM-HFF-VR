@@ -1,0 +1,17 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Assets.Scripts.HumanVR.Vibration",
+      "name": "Vibration",
+      "summary": "Keyed by VibrationType in VibrationManager, which sums active entries' left/right strengths and sends them as XR haptic impulses."
+    },
+    {
+      "target": "field",
+      "type": "Assets.Scripts.HumanVR.Vibration",
+      "name": "endTime",
+      "summary": "Expiration timestamp on the Time.unscaledTime clock; VibrationManager removes entries once this time has passed."
+    }
+  ]
+}

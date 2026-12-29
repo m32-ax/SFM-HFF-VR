@@ -1,0 +1,92 @@
+{
+  "renames": [
+    {
+      "type": "RuntimeParams",
+      "method": "GetInt",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "rawValue",
+      "line": 52
+    },
+    {
+      "type": "RuntimeParams",
+      "method": "GetUInt",
+      "parameterTypes": [
+        "string",
+        "uint"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "rawValue",
+      "line": 66
+    },
+    {
+      "type": "RuntimeParams",
+      "method": "Load",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "decodedBytes",
+      "line": 93
+    },
+    {
+      "type": "RuntimeParams",
+      "method": "Load",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "decodedLength",
+      "line": 95
+    },
+    {
+      "type": "RuntimeParams",
+      "method": "Load",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "entryCount",
+      "line": 101
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RuntimeParams",
+      "name": "RuntimeParams",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazily loads key/value runtime configuration from the obfuscated Curve/AssetHashes Resources blob and exposes typed lookups with fallbacks."
+    },
+    {
+      "target": "field",
+      "type": "RuntimeParams",
+      "name": "ResourceName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resources path of the XOR-obfuscated binary blob containing count-prefixed string key/value pairs."
+    },
+    {
+      "target": "method",
+      "type": "RuntimeParams",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Decrypts the AssetHashes bytes with the per-index keystream (205 \u002B i * 47), fills m_Params from the count-prefixed pairs, and swallows all load errors."
+    },
+    {
+      "target": "method",
+      "type": "RuntimeParams",
+      "name": null,
+      "method": "GetBool",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "summary": "Reads the key as an integer flag, treating any nonzero value as true."
+    }
+  ]
+}

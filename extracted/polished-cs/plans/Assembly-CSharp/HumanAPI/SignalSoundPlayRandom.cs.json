@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "SignalSoundPlayRandom",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isInputActive",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSoundPlayRandom",
+      "name": "SignalSoundPlayRandom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a randomly selected AudioClip on rising edges of its input signal unless SignalManager.skipTransitions suppresses transitions."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundPlayRandom",
+      "name": "knownState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous threshold state of input.value used to detect 0.5 rising edges between Process calls."
+    },
+    {
+      "target": "field",
+      "type": "SignalSoundPlayRandom",
+      "name": "randomSounds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clip pool sampled uniformly with Random.Range when the input activates."
+    },
+    {
+      "target": "method",
+      "type": "SignalSoundPlayRandom",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "On a 0.5 rising edge, plays a random clip if SignalManager.skipTransitions is false and the target AudioSource is not already playing."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Packet_Incoming",
+      "name": "Packet_Incoming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wraps a copied raw incoming network packet queued by CompressedPacketBuffer and decoded once by Decompress()."
+    },
+    {
+      "target": "field",
+      "type": "Packet_Incoming",
+      "name": "m_processed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Decompress() so CompressedPacketBuffer.ProcessAllIncomming() submits each cached packet only once."
+    },
+    {
+      "target": "method",
+      "type": "Packet_Incoming",
+      "name": null,
+      "method": "Decompress",
+      "parameterTypes": [],
+      "summary": "Consumes the leading header byte from Packet_Outgoing: 11 copies the uncompressed payload after the header, 99 signals a compressed payload that is accepted without decoding, and any other byte or too-short source fails."
+    }
+  ]
+}

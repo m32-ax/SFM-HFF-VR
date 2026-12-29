@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "FoldableSolarPanel",
+      "method": "CheckOutput",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "unfoldedFraction",
+      "line": 15
+    },
+    {
+      "type": "FoldableSolarPanel",
+      "method": "CheckOutput",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "outputIntensity",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FoldableSolarPanel",
+      "name": "FoldableSolarPanel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LightConsume whose Intensity output is the average LitColor brightness scaled by the fraction of unfolded panels."
+    },
+    {
+      "target": "field",
+      "type": "FoldableSolarPanel",
+      "name": "dotThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum dot product between a panel\u0027s forward vector and the root transform\u0027s forward vector for that panel to count as unfolded."
+    },
+    {
+      "target": "method",
+      "type": "FoldableSolarPanel",
+      "name": null,
+      "method": "CheckOutput",
+      "parameterTypes": [],
+      "summary": "Counts each unfolded half-panel as 0.5 and publishes the weighted average LitColor brightness on Intensity."
+    }
+  ]
+}

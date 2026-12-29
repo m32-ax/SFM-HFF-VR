@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizeNoDeviceMenuReason",
+      "name": "CustomizeNoDeviceMenuReason",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigned to CustomizeNoDeviceMenu.reason when CustomizationWebcamMenu.StartWebCam cannot open a camera, selecting the UI panel shown by CustomizeNoDeviceMenu.OnGotFocus."
+    },
+    {
+      "target": "field",
+      "type": "CustomizeNoDeviceMenuReason",
+      "name": "NoWebcam",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No WebCamTexture device is available or playable, so CustomizeNoDeviceMenu activates its webcamUI panel."
+    }
+  ]
+}

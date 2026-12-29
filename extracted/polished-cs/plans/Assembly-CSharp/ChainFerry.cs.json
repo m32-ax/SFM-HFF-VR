@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChainFerry",
+      "name": "ChainFerry",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clamps a rigidbody ferry\u0027s forward Z displacement between its starting position and a configured maximum via MovePosition."
+    },
+    {
+      "target": "field",
+      "type": "ChainFerry",
+      "name": "maxDisp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum forward Z distance the boat may travel from startPos before being snapped back."
+    }
+  ]
+}

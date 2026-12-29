@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "PaintPicker",
+      "method": "PickColor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "sampleWidth",
+      "line": 42
+    },
+    {
+      "type": "PaintPicker",
+      "method": "PickColor",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "sampleHeight",
+      "line": 43
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PaintPicker",
+      "name": "PaintPicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Samples the 1x1 screen pixel under the mouse cursor while picking a paint color and dispatches it through onColorPick."
+    },
+    {
+      "target": "field",
+      "type": "PaintPicker",
+      "name": "readPixTex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reused 1x1 RGB24 readback texture used by PickColor to sample the framebuffer at the cursor."
+    },
+    {
+      "target": "field",
+      "type": "PaintPicker",
+      "name": "allowPicking",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether Process should capture a screen pixel and keep post-processing suspended for unlit color sampling."
+    },
+    {
+      "target": "method",
+      "type": "PaintPicker",
+      "name": null,
+      "method": "PickColor",
+      "parameterTypes": [],
+      "summary": "Waits for end of frame so the unlit replacement shader is active, then reads the cursor pixel and invokes onColorPick."
+    }
+  ]
+}

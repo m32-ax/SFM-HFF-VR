@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "ScrewHinge1",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hitHeightLimit",
+      "line": 47
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrewHinge1",
+      "name": "ScrewHinge1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts hinge rotation into vertical screw travel via screwRatio, reverting to the previous rotation when the target height would pass heightMin or heightMax."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHinge1",
+      "name": "deadAngle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum rotation angle in degrees before the screw starts translating rotation into vertical movement."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHinge1",
+      "name": "screwRatio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical displacement applied per degree of hinge rotation."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHinge1",
+      "name": "heightMax",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper vertical travel limit; rotating past it upward snaps the hinge back to preAngle instead of moving the Rigidbody."
+    },
+    {
+      "target": "field",
+      "type": "ScrewHinge1",
+      "name": "heightMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower vertical travel limit; rotating past it downward snaps the hinge back to preAngle instead of moving the Rigidbody."
+    }
+  ]
+}

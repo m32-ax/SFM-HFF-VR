@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "PaintTool",
+      "method": "SetMask",
+      "parameterTypes": [
+        "WorkshopItemType",
+        "int",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "channelBit",
+      "line": 95
+    },
+    {
+      "type": "PaintTool",
+      "method": "GetMask",
+      "parameterTypes": [
+        "WorkshopItemType",
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "channelBit",
+      "line": 111
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PaintTool",
+      "name": "PaintTool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives unprojection painting for CustomizationPaintMenu, tracking per-part color-channel masks and dispatching paint steps to each RagdollModel\u0027s texture and padded mesh."
+    },
+    {
+      "target": "field",
+      "type": "PaintTool",
+      "name": "mask",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-part enabled color-channel bits (1, 2, 4 for channels 1-3), initialized to 7 so all three channels are paintable."
+    },
+    {
+      "target": "method",
+      "type": "PaintTool",
+      "name": null,
+      "method": "SetMask",
+      "parameterTypes": [
+        "WorkshopItemType",
+        "int",
+        "bool"
+      ],
+      "summary": "Sets or clears the bit for a 1-based color channel and forwards the resulting mask to RagdollModel.SetMask."
+    },
+    {
+      "target": "method",
+      "type": "PaintTool",
+      "name": null,
+      "method": "GetMask",
+      "parameterTypes": [
+        "WorkshopItemType",
+        "int"
+      ],
+      "summary": "Reports whether the given 1-based color channel bit is enabled for a body part."
+    }
+  ]
+}

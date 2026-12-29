@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Achievement",
+      "name": "Achievement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Immutable achievement descriptor registered via GameEventManager.RegisterAchievements and passed to OnUnlockAchievement when unlocked."
+    },
+    {
+      "target": "field",
+      "type": "Achievement",
+      "name": "m_sEventName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Platform event identifier associated with the achievement; defaults to \u0022Achievement{id:D3}\u0022 for the two-argument constructor."
+    },
+    {
+      "target": "field",
+      "type": "Achievement",
+      "name": "m_bIncremental",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Indicates cumulative-progress achievements rather than single-shot unlocks; false for the two-argument constructor."
+    }
+  ]
+}

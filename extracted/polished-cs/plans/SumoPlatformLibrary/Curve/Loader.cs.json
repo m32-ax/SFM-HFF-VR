@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Loader",
+      "name": "Loader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour on SumoPlatformLib that wraps SceneManager.LoadSceneAsync for Curve.Application and tracks the active scene load."
+    },
+    {
+      "target": "field",
+      "type": "Loader",
+      "name": "m_sCurrentLoadingLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene name passed to the in-flight LoadSceneAsync call, which differs from m_sLevel while an additive scene is being loaded."
+    },
+    {
+      "target": "field",
+      "type": "Loader",
+      "name": "m_bDisableSystemMenus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "disableSystemMenus flag recorded by LoadLevel but never consumed by the loading coroutine."
+    },
+    {
+      "target": "property",
+      "type": "Loader",
+      "name": "GetLoadedLevel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the last non-additively loaded scene, or string.Empty when no Loader component exists."
+    },
+    {
+      "target": "method",
+      "type": "Loader",
+      "name": null,
+      "method": "LoadLevel",
+      "parameterTypes": [
+        "string",
+        "bool",
+        "bool"
+      ],
+      "summary": "Configures additive versus single LoadSceneAsync mode and starts the Load coroutine; only non-additive loads update GetLoadedLevel."
+    }
+  ]
+}

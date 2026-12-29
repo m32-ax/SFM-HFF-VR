@@ -1,0 +1,138 @@
+{
+  "renames": [
+    {
+      "type": "CollisionSensor",
+      "method": "GroundCheck",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "impulseAngle",
+      "line": 177
+    },
+    {
+      "type": "CollisionSensor",
+      "method": "GroundCheck",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "minSurfaceAngle",
+      "line": 182
+    },
+    {
+      "type": "CollisionSensor",
+      "method": "GrabCheck",
+      "parameterTypes": [
+        "ContactPoint",
+        "Transform",
+        "Rigidbody",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isHumanCollider",
+      "line": 218
+    },
+    {
+      "type": "CollisionSensor",
+      "method": "GrabCheck",
+      "parameterTypes": [
+        "ContactPoint",
+        "Transform",
+        "Rigidbody",
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag2",
+      "new": "hasRigidbody",
+      "line": 221
+    },
+    {
+      "type": "CollisionSensor",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "vector",
+      "new": "toGrabPosition",
+      "line": 327
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollisionSensor",
+      "name": "CollisionSensor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-body-part sensor that reports foot ground contact to GroundManager and creates/releases locked grab joints tracked by GrabManager."
+    },
+    {
+      "target": "field",
+      "type": "CollisionSensor",
+      "name": "JOINT_BREAK_FORCE",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Break force and torque of created grab joints; OnJointBreak releases the grab once the break force reaches this value."
+    },
+    {
+      "target": "field",
+      "type": "CollisionSensor",
+      "name": "handToHandClimb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum height advantage over the opposite hand required for a hand-to-hand climb grab, bypassed when CheatCodes.climbCheat is set."
+    },
+    {
+      "target": "field",
+      "type": "CollisionSensor",
+      "name": "blockGrab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining seconds during which ReleaseGrab prevents this sensor from attaching a new grab joint."
+    },
+    {
+      "target": "field",
+      "type": "CollisionSensor",
+      "name": "blockGrabTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active ReleaseGrabTrigger volume that keeps grabbing blocked until UnblockBlockGrab clears it."
+    },
+    {
+      "target": "method",
+      "type": "CollisionSensor",
+      "name": null,
+      "method": "GroundCheck",
+      "parameterTypes": [
+        "Collision"
+      ],
+      "summary": "Treats contacts under 60 degrees as ground, reporting the smallest qualifying surface angle to GroundManager and registering the ground object."
+    },
+    {
+      "target": "method",
+      "type": "CollisionSensor",
+      "name": null,
+      "method": "GrabCheck",
+      "parameterTypes": [
+        "ContactPoint",
+        "Transform",
+        "Rigidbody",
+        "Collider"
+      ],
+      "summary": "Attaches a fully locked ConfigurableJoint when grab filters, contact-normal alignment thresholds, and hand-to-hand climb rules allow grabbing."
+    },
+    {
+      "target": "method",
+      "type": "CollisionSensor",
+      "name": null,
+      "method": "ReleaseGrab",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Destroys the active grab joint, notifies GrabManager and OnRelease, and optionally blocks re-grabbing for blockTime seconds."
+    }
+  ]
+}

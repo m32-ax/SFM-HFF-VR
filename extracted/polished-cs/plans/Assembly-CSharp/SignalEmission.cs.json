@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalEmission",
+      "name": "SignalEmission",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ties a MeshRenderer\u0027s emissive appearance to a SignalTweenBase signal, updating both the _EmissionColor material property and DynamicGI."
+    },
+    {
+      "target": "field",
+      "type": "SignalEmission",
+      "name": "emission",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Intensity multiplier applied to emissionColor before the signal\u0027s tweened value scales the emissive result."
+    },
+    {
+      "target": "method",
+      "type": "SignalEmission",
+      "name": null,
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Lerps unclamped from black to emissionColor * emission by the tweened signal value, then forwards the color to the material and DynamicGI.SetEmissive."
+    }
+  ]
+}

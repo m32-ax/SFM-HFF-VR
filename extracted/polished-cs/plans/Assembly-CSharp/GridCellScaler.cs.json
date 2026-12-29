@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GridCellScaler",
+      "name": "GridCellScaler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps a GridLayoutGroup\u0027s cells fitted to its RectTransform for a Rows x Columns grid; PopulatePlayer uses this component\u0027s presence to enable fixed-items-per-group navigation."
+    },
+    {
+      "target": "field",
+      "type": "GridCellScaler",
+      "name": "Rows",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized row count used to divide the rect height minus vertical spacing when computing cell height."
+    },
+    {
+      "target": "field",
+      "type": "GridCellScaler",
+      "name": "Columns",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized column count used to divide the rect width minus horizontal spacing when computing cell width."
+    },
+    {
+      "target": "method",
+      "type": "GridCellScaler",
+      "name": null,
+      "method": "UpdateCellDimensions",
+      "parameterTypes": [],
+      "summary": "Recalculates GridLayoutGroup.cellSize from the current RectTransform size, spacing, Rows, and Columns on enable and on rect resize."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "renames": [
+    {
+      "type": "NavalDispenser",
+      "method": "SpawnDebris",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "spawnIndex",
+      "line": 50
+    },
+    {
+      "type": "NavalDispenser",
+      "method": "SetupInstance",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "kind": "local",
+      "old": "component2",
+      "new": "waterSensor",
+      "line": 72
+    },
+    {
+      "type": "NavalDispenser",
+      "method": "DestroyOldestDebris",
+      "parameterTypes": [
+        "Action"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "debrisIndex",
+      "line": 135
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalDispenser",
+      "name": "NavalDispenser",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dispenses pooled floating debris when the child SignalBroadcastAngle lever reaches 1, with a cooldown and recycling of in-water debris when the pool is exhausted."
+    },
+    {
+      "target": "field",
+      "type": "NavalDispenser",
+      "name": "debrisPool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent Transform whose non-pool child GameObjects form the fixed set of dispensable debris instances."
+    },
+    {
+      "target": "field",
+      "type": "NavalDispenser",
+      "name": "cooldownInterval",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds after each spawn during which ReadyToDispense is suspended while CoolingDown counts down."
+    },
+    {
+      "target": "method",
+      "type": "NavalDispenser",
+      "name": null,
+      "method": "SetupInstance",
+      "parameterTypes": [
+        "GameObject"
+      ],
+      "summary": "Activates a pooled debris object, enables its FloatingMesh, forces its WaterSensor out of the water collider, and starts the cooldown."
+    },
+    {
+      "target": "method",
+      "type": "NavalDispenser",
+      "name": null,
+      "method": "OnLeverValueChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Triggers leverAudioSource and spawns amountPerSpawn debris once the child lever signal reaches 1."
+    },
+    {
+      "target": "method",
+      "type": "NavalDispenser",
+      "name": null,
+      "method": "DestroyOldestDebris",
+      "parameterTypes": [
+        "Action"
+      ],
+      "summary": "Finds the earliest active debris with a non-null WaterSensor.waterBody, removes it from the active list, and starts UnsetupInstance with onFinished."
+    }
+  ]
+}

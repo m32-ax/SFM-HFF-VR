@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationSavedMenu",
+      "method": "WorkshopUploadClick",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "text",
+      "new": "thumbnailPath",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationSavedMenu",
+      "name": "CustomizationSavedMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Post-save confirmation menu that publishes the selected ragdoll preset to Steam Workshop and handles the upload result."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationSavedMenu",
+      "name": "preset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ragdoll preset assigned by CustomizationPresetEditMenu.SaveClick and published by WorkshopUpload.Upload."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationSavedMenu",
+      "name": "tempFolder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scratch directory holding the exported preset and thumbnail until OnPublishOver deletes it."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationSavedMenu",
+      "name": null,
+      "method": "WorkshopUploadClick",
+      "parameterTypes": [],
+      "summary": "Exports the preset and thumbnail.png into a temporary folder and starts the Steam Workshop upload while showing the progress overlay."
+    }
+  ]
+}

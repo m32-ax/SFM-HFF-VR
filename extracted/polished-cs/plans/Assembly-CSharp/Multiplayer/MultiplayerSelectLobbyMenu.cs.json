@@ -1,0 +1,121 @@
+{
+  "renames": [
+    {
+      "type": "MultiplayerSelectLobbyMenu",
+      "method": "UpdateCurrentRegion",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "regionCode",
+      "line": 174
+    },
+    {
+      "type": "MultiplayerSelectLobbyMenu",
+      "method": "OnSubmit",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "lobbyItem",
+      "line": 338
+    },
+    {
+      "type": "MultiplayerSelectLobbyMenu",
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "ListViewItem",
+        "int",
+        "InputButton"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "lobbyItem",
+      "line": 345
+    },
+    {
+      "type": "MultiplayerSelectLobbyMenu",
+      "method": "OnSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "lobbyItem",
+      "line": 358
+    },
+    {
+      "type": "MultiplayerSelectLobbyMenu",
+      "method": "OnDeSelect",
+      "parameterTypes": [
+        "ListViewItem"
+      ],
+      "kind": "parameter",
+      "old": "item",
+      "new": "lobbyItem",
+      "line": 383
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MultiplayerSelectLobbyMenu",
+      "name": "MultiplayerSelectLobbyMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lists available multiplayer lobbies from NetGame\u0027s transport, displays region and friend filters through LobbySelectMenuOptions, and delegates hosting or joining to App."
+    },
+    {
+      "target": "field",
+      "type": "MultiplayerSelectLobbyMenu",
+      "name": "sLobbyUpdateTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Throttles RequestLobbyDataRefresh calls for the currently selected lobby entry."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenu",
+      "name": null,
+      "method": "UpdateCurrentRegion",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Maps the Photon region code selected in MultiplayerSelectRegionMenu to its localized label and refreshes the lobby list."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenu",
+      "name": null,
+      "method": "DelayedOnlineScreen",
+      "parameterTypes": [],
+      "summary": "Waits kOnlineDelay seconds before requesting the lobby list via NetTransport.ListLobbies with OnLobbiesListed as the callback."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenu",
+      "name": null,
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "ListViewItem",
+        "int",
+        "InputButton"
+      ],
+      "summary": "ListView pointer-click callback that joins the lobby when clickCount exceeds one (double-click)."
+    },
+    {
+      "target": "method",
+      "type": "MultiplayerSelectLobbyMenu",
+      "name": null,
+      "method": "OnLobbyDataUpdate",
+      "parameterTypes": [
+        "object",
+        "LobbyDisplayInfo",
+        "bool"
+      ],
+      "summary": "NetTransport.RegisterForLobbyData callback that updates the matching lobby entry and refreshes or clears the selected entry\u0027s LevelInformationBox."
+    }
+  ]
+}

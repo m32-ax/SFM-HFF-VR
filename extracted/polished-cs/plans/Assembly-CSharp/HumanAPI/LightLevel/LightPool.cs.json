@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "LightPool",
+      "method": "Inner_Create",
+      "parameterTypes": [
+        "Ray",
+        "Transform"
+      ],
+      "kind": "local",
+      "old": "val",
+      "new": "light",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightPool",
+      "name": "LightPool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lazy singleton MonoBehaviour that recycles LightBase beams created by LightSource, LaserEmitter, and reflection components."
+    },
+    {
+      "target": "field",
+      "type": "LightPool",
+      "name": "prefabs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps each concrete LightBase type to its Resources-loaded prefab, used only when the corresponding stack is empty."
+    },
+    {
+      "target": "field",
+      "type": "LightPool",
+      "name": "pool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-type stacks of reset LightBase instances parked under the singleton and awaiting reuse."
+    },
+    {
+      "target": "method",
+      "type": "LightPool",
+      "name": null,
+      "method": "DestroyLight",
+      "parameterTypes": [
+        "T"
+      ],
+      "summary": "Resets a light, reparents it under the singleton, and pushes it onto its type stack instead of destroying it."
+    },
+    {
+      "target": "method",
+      "type": "LightPool",
+      "name": null,
+      "method": "Inner_Create",
+      "parameterTypes": [
+        "Ray",
+        "Transform"
+      ],
+      "summary": "Pops a matching pooled light and moves it to the ray origin, or instantiates its prefab, then applies ray.direction and enables it."
+    }
+  ]
+}

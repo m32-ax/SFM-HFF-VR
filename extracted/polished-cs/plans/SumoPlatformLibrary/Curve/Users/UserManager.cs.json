@@ -1,0 +1,111 @@
+{
+  "renames": [
+    {
+      "type": "UserManager",
+      "method": "FindUser",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "parameter",
+      "old": "u",
+      "new": "user",
+      "line": 99
+    },
+    {
+      "type": "UserManager",
+      "method": "GetUserFromController",
+      "parameterTypes": [
+        "Controller"
+      ],
+      "kind": "parameter",
+      "old": "u",
+      "new": "user",
+      "line": 104
+    },
+    {
+      "type": "UserManager",
+      "method": "EnableUserSignedOutPopups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "enable",
+      "line": 187
+    },
+    {
+      "type": "UserManager",
+      "method": "EnableUserControllerDisconnectedPopups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "v",
+      "new": "enable",
+      "line": 191
+    },
+    {
+      "type": "UserManager",
+      "method": "ClearActiveUsers",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "list",
+      "new": "activeUsersSnapshot",
+      "line": 234
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UserManager",
+      "name": "UserManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for platform-specific user management, tracking m_users, m_activeUsers, and m_primaryUser for Game.GetUserManager() consumers."
+    },
+    {
+      "target": "field",
+      "type": "UserManager",
+      "name": "m_editorUniqueId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Monotonic counter backing EditorGetRandomName and EditorGetRandomUniqueID for distinct editor-only user identifiers."
+    },
+    {
+      "target": "field",
+      "type": "UserManager",
+      "name": "removeUser",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flag polled by Game.Update; when set, Game returns to the main menu and clears it."
+    },
+    {
+      "target": "method",
+      "type": "UserManager",
+      "name": null,
+      "method": "EnableUserSignedOutPopups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "No-op override hook for platforms to toggle the user-signed-out popup."
+    },
+    {
+      "target": "method",
+      "type": "UserManager",
+      "name": null,
+      "method": "EnableUserControllerDisconnectedPopups",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "No-op override hook for platforms to toggle the controller-disconnected popup."
+    },
+    {
+      "target": "method",
+      "type": "UserManager",
+      "name": null,
+      "method": "ClearActiveUsers",
+      "parameterTypes": [],
+      "summary": "Snapshots m_activeUsers before deactivating each user because SetUserInactive removes entries from that list."
+    }
+  ]
+}

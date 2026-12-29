@@ -1,0 +1,228 @@
+{
+  "renames": [
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "falloffStartRatio",
+      "line": 49
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "gainScale",
+      "line": 50
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "f",
+      "new": "focusBase",
+      "line": 61
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "falloffStartRatio",
+      "line": 62
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "firstKeyTime",
+      "line": 63
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "timeStep",
+      "line": 64
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "gainScale",
+      "line": 65
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloff",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "octave",
+      "line": 88
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "VolumeFalloff",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalizedDistance",
+      "line": 90
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "LowPassFalloff",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "octave",
+      "line": 120
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "LowPassFalloff",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalizedDistance",
+      "line": 122
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "Spread",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "octave",
+      "line": 146
+    },
+    {
+      "type": "CalculateAttenuation",
+      "method": "Spread",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "normalizedDistance",
+      "line": 148
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CalculateAttenuation",
+      "name": "CalculateAttenuation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds the custom Unity AudioSource rolloff, spread, spatial-blend and low-pass cutoff curves consumed by Sound2.ApplyAttenuation."
+    },
+    {
+      "target": "method",
+      "type": "CalculateAttenuation",
+      "name": null,
+      "method": "Generate",
+      "parameterTypes": [],
+      "summary": "Normalizes falloffStart and lpStart by AudioSource.maxDistance before assigning custom curves to every AudioSource and the AudioLowPassFilter on this object."
+    },
+    {
+      "target": "method",
+      "type": "CalculateAttenuation",
+      "name": null,
+      "method": "VolumeFalloffFromTo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Generates a 16-key linear curve from near to far; Sound2 passes AudioSource.maxDistance as falloff48db and its falloffPower as falloffFocus, where 1 halves gain per step."
+    },
+    {
+      "target": "method",
+      "type": "CalculateAttenuation",
+      "name": null,
+      "method": "LowPassFalloff",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Builds the normalized low-pass cutoff curve, leaving it flat at full bandwidth when falloffPoint exceeds 29.9 and falloffPower exceeds 0.99."
+    }
+  ]
+}

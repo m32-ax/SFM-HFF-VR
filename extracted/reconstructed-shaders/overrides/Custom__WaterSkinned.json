@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/WaterSkinned",
+  "slug": "Custom__WaterSkinned",
+  "guid": "348d9aa6e16544c3048df450e4310ffe",
+  "assetPath": "Assets/Shader/Custom_WaterSkinned.shader",
+  "sourceSha256": "5979eb4227095a5300d9a98705634e9cb9ec1c8bc4d4a83708f549d6294a268f",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:47:12.580Z"
+}

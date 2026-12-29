@@ -1,0 +1,49 @@
+{
+  "renames": [
+    {
+      "type": "EasterTriggerStay",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "hasHumanInside",
+      "line": 69
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterTriggerStay",
+      "name": "EasterTriggerStay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays an Easter egg audio cue after a Human stays inside the trigger long enough, broadcasting it over NetIdentity and enforcing a 60-second cooldown."
+    },
+    {
+      "target": "field",
+      "type": "EasterTriggerStay",
+      "name": "time",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds a Human must remain inside the trigger before the Easter egg audio fires."
+    },
+    {
+      "target": "field",
+      "type": "EasterTriggerStay",
+      "name": "timeToCool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining cooldown in seconds after firing, reset to 60f to prevent immediate retriggering."
+    },
+    {
+      "target": "method",
+      "type": "EasterTriggerStay",
+      "name": "OnPlayEasterEggAudio",
+      "method": null,
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "summary": "NetIdentity event handler that plays the local AudioSource when the Easter egg trigger is broadcast to clients."
+    }
+  ]
+}

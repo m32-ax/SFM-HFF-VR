@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HintTriggerOn",
+      "name": "HintTriggerOn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity trigger bridge that calls Hint.TriggerHint() when a collider enters, optionally gated by a specific accepted collider."
+    },
+    {
+      "target": "field",
+      "type": "HintTriggerOn",
+      "name": "acceptedCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When null, any entering collider activates the hint; otherwise only this collider is accepted (e.g. the player\u0027s body)."
+    }
+  ]
+}

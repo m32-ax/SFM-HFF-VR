@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "User",
+      "name": "User",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Player identity owned by UserManager that pairs local and platform-unique IDs with sign-in/active state and a bound Controller."
+    },
+    {
+      "target": "field",
+      "type": "User",
+      "name": "m_uniqueId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Platform-unique profile identifier assigned by UserManager, distinct from the local numeric m_userID used for lookups."
+    },
+    {
+      "target": "field",
+      "type": "User",
+      "name": "m_bIsActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Determines whether the bound Controller accepts input; changes are propagated to it via SetActive and SetController."
+    },
+    {
+      "target": "method",
+      "type": "User",
+      "name": null,
+      "method": "SetActive",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Updates the user\u0027s active flag and forwards it to the bound Controller so input is enabled or disabled together with the player."
+    },
+    {
+      "target": "method",
+      "type": "User",
+      "name": null,
+      "method": "SetController",
+      "parameterTypes": [
+        "Controller"
+      ],
+      "summary": "Deactivates any previously bound Controller before rebinding and applies the current active state to the new one."
+    }
+  ]
+}

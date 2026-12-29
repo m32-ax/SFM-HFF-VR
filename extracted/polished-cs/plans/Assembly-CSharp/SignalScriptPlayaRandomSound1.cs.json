@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": "SignalScriptPlayaRandomSound1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that plays audioClips in round-robin order when beginPlaying is signaled and holds soundPlaying high for each clip\u0027s duration."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": "setVolume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Volume input from the connected signal; a zero value falls back to full volume (1f)."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": "arrayEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached audioClips length used for round-robin wraparound; Start disables the node when there are no clips."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": "alwaysPlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, queues another clip as soon as the current one finishes while beginPlaying stays active."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": "onlyPlayWhenInputChanged",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Restricts arming to changes in beginPlaying rather than a sustained high signal."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": "beginChecking",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Armed by Process on a valid beginPlaying trigger and cleared when WaitforEnd completes."
+    },
+    {
+      "target": "field",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": "currentAudioClipDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Length of the active AudioSource clip, used as the realtime wait before clearing soundPlaying."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": null,
+      "method": "PlaySomething",
+      "parameterTypes": [],
+      "summary": "Advances the round-robin clip index, applies setVolume (zero means 1f), plays the clip, pulses soundPlaying, and starts WaitforEnd."
+    },
+    {
+      "target": "method",
+      "type": "SignalScriptPlayaRandomSound1",
+      "name": null,
+      "method": "WaitforEnd",
+      "parameterTypes": [],
+      "summary": "Waits for the clip\u0027s realtime duration, then clears soundPlaying and resets the playback state so another clip can trigger."
+    }
+  ]
+}

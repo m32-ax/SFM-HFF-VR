@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "NewLevelStar",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "pulseWave",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NewLevelStar",
+      "name": "NewLevelStar",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pulses outlineGlow\u0027s alpha to mark an unviewed latest level, hiding itself on enable when GameSave.HasSeenLatestLevel() is already true."
+    },
+    {
+      "target": "field",
+      "type": "NewLevelStar",
+      "name": "autoHide",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, OnEnable deactivates this object if GameSave reports the player has already seen the latest level."
+    }
+  ]
+}

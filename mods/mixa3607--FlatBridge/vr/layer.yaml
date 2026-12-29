@@ -1,0 +1,5 @@
+name: sfm-flat-bridge-vr
+root: /mods/mixa3607--FlatBridge/src/FlatBridge.VR/bin/publish
+operations:
+  - mode: copy
+    path: /

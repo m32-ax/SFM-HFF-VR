@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Stat",
+      "name": "Stat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Immutable stat descriptor registered with GameEventManager.RegisterStats; Name is logged on registration and ID/Name identify the stat for UpdateStat calls."
+    }
+  ]
+}

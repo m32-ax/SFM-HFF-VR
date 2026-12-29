@@ -1,0 +1,67 @@
+{
+  "renames": [
+    {
+      "type": "VRBreakReminder",
+      "method": "UpdateAmount",
+      "parameterTypes": [
+        "BreakReminderLength"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "intervalSeconds",
+      "line": 50
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VRBreakReminder",
+      "name": "VRBreakReminder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts unscaled VR session time and triggers a break reminder subtitle via SubtitleManager.SetBreak at the interval configured by VRSettingsData.SessionBreakReminder."
+    },
+    {
+      "target": "field",
+      "type": "VRBreakReminder",
+      "name": "_timeAmount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Break interval in seconds: 0 disables reminders, while Short/Medium/Long map to 900/1800/3600 seconds."
+    },
+    {
+      "target": "field",
+      "type": "VRBreakReminder",
+      "name": "_timer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static elapsed unscaled seconds since the last reminder, shared across instances and reset whenever the configured interval changes."
+    },
+    {
+      "target": "method",
+      "type": "VRBreakReminder",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Accumulates Time.unscaledDeltaTime and shows the break reminder for 5 seconds through SubtitleManager.SetBreak once the interval elapses."
+    },
+    {
+      "target": "method",
+      "type": "VRBreakReminder",
+      "name": null,
+      "method": "UpdateAmount",
+      "parameterTypes": [
+        "BreakReminderLength"
+      ],
+      "summary": "Maps BreakReminderLength to seconds and restarts the elapsed timer when VRSettingsData.SessionBreakReminder changes."
+    },
+    {
+      "target": "method",
+      "type": "VRBreakReminder",
+      "name": null,
+      "method": "OnSettingsChanged",
+      "parameterTypes": [],
+      "summary": "Subscribed to VRSettingsData.onSettingChanged in Setup and unsubscribed in OnDisable so SessionBreakReminder edits take effect immediately."
+    }
+  ]
+}

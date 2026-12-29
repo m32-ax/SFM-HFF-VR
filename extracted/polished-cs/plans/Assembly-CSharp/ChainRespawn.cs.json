@@ -1,0 +1,31 @@
+{
+  "renames": [
+    {
+      "type": "ChainRespawn",
+      "method": "OnChainRespawn",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "bodies",
+      "line": 23
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChainRespawn",
+      "name": "ChainRespawn",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rate-limits chain respawn callbacks and resets every child NetBody to its start position with zero offset."
+    },
+    {
+      "target": "method",
+      "type": "ChainRespawn",
+      "name": null,
+      "method": "OnChainRespawn",
+      "parameterTypes": [],
+      "summary": "Throttles repeated triggers to once per 2 seconds of unscaled time before calling NetBody.Respawn on all child bodies."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "SteamSystem",
+      "method": "Recalculate",
+      "parameterTypes": [
+        "SteamNode"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isOpenSystem",
+      "line": 15
+    },
+    {
+      "type": "SteamSystem",
+      "method": "Recalculate",
+      "parameterTypes": [
+        "SteamNode"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "boundaryPressure",
+      "line": 16
+    },
+    {
+      "type": "SteamSystem",
+      "method": "Recalculate",
+      "parameterTypes": [
+        "SteamNode"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "portIndex",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamSystem",
+      "name": "SteamSystem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flood-fills the connected SteamNode graph from a start node and broadcasts the boundary port open state and summed pressure to every port via ApplySystemState."
+    },
+    {
+      "target": "field",
+      "type": "SteamSystem",
+      "name": "nodes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reused buffer holding the SteamNode component reachable from the start node through connected SteamPort pairs."
+    },
+    {
+      "target": "field",
+      "type": "SteamSystem",
+      "name": "boundary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unconnected SteamPorts whose isOpen flags and ownPressure values define the system-wide state applied to all ports."
+    }
+  ]
+}

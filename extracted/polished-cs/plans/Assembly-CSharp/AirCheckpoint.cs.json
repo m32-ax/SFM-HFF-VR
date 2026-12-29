@@ -1,0 +1,43 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AirCheckpoint",
+      "name": "AirCheckpoint",
+      "summary": "Checkpoint gated on stoked boilers that reignites them and restores their coal when loaded, and implements IReset to hide the coal on reset."
+    },
+    {
+      "target": "field",
+      "type": "AirCheckpoint",
+      "name": "boilerCoalContainer",
+      "summary": "Parent whose NetSetActive children represent the networked coal pieces shown on LoadHere and hidden on ResetState."
+    },
+    {
+      "target": "method",
+      "type": "AirCheckpoint",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Activates the checkpoint only when boiler outputs reach 1f (full coal capacity); this condition checks boiler2 twice instead of boiler3."
+    },
+    {
+      "target": "method",
+      "type": "AirCheckpoint",
+      "method": "LoadHere",
+      "parameterTypes": [],
+      "summary": "Ignites all three boilers and reveals every networked coal child so the respawned checkpoint starts fully stoked."
+    },
+    {
+      "target": "method",
+      "type": "AirCheckpoint",
+      "method": "ResetState",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Hides the networked coal children on reset; boiler heat itself is restored separately through Boiler.PostResetState."
+    }
+  ]
+}

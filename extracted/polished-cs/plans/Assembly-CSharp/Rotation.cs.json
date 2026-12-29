@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Rotation",
+      "name": "Rotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Continuously rotates the attached transform around its local Y axis at the serialized degrees-per-second rate."
+    },
+    {
+      "target": "field",
+      "type": "Rotation",
+      "name": "speed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Degrees per second applied to the Y-axis yaw in Update via Time.deltaTime."
+    }
+  ]
+}

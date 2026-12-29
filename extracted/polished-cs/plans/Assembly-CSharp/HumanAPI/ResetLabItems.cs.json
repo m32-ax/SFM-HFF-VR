@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ResetLabItems",
+      "name": "ResetLabItems",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Delays a checkpoint-scoped reset of all lab items by two seconds after ResetLab(), then dispatches IPreReset, IReset, and IPostReset across Game.currentLevel."
+    },
+    {
+      "target": "field",
+      "type": "ResetLabItems",
+      "name": "startTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time captured when ResetLab() arms the pending reset; the three-phase reset fires once Time.time exceeds startTime \u002B 2f."
+    },
+    {
+      "target": "field",
+      "type": "ResetLabItems",
+      "name": "isReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while a delayed lab reset is pending, so repeated ResetLab() calls do not restart the two-second countdown."
+    },
+    {
+      "target": "method",
+      "type": "ResetLabItems",
+      "name": null,
+      "method": "ResetLab",
+      "parameterTypes": [],
+      "summary": "Arms the two-second delayed lab reset, recording Time.time only if no reset is already pending."
+    },
+    {
+      "target": "method",
+      "type": "ResetLabItems",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "After the two-second delay, invokes PreResetState, ResetState, and PostResetState on inactive-inclusive components of Game.currentLevel using Game.instance\u0027s active checkpoint and sub-objectives, then disarms."
+    }
+  ]
+}

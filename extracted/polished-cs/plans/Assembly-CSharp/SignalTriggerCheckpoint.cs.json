@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalTriggerCheckpoint",
+      "name": "SignalTriggerCheckpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI signal node that forwards a checkpoint activation to IGame.EnterCheckpoint, which updates Game.currentCheckpointNumber and saves progress."
+    },
+    {
+      "target": "field",
+      "type": "SignalTriggerCheckpoint",
+      "name": "checkpointSubObjective",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One-based sub-objective index that Game.EnterCheckpoint encodes as bit 1 \u003C\u003C (index - 1) in currentCheckpointSubObjectives; zero means no sub-objective bit is set."
+    },
+    {
+      "target": "method",
+      "type": "SignalTriggerCheckpoint",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Called by SignalManager when a connected input changes; enters the configured checkpoint only when triggerCheckpoint.value exceeds 0.5."
+    },
+    {
+      "target": "field",
+      "type": "SignalTriggerCheckpoint",
+      "name": "debugLog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector debug toggle that Process never reads, so this node emits no checkpoint log output."
+    }
+  ]
+}

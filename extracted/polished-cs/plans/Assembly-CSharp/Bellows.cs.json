@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Bellows",
+      "name": "Bellows",
+      "summary": "Publishes the top bellow's positive X angular velocity, scaled by velocityOutputScale, to a HumanAPI NodeOutput during FixedUpdate."
+    },
+    {
+      "target": "field",
+      "type": "Bellows",
+      "name": "velocityOutputScale",
+      "summary": "Multiplier converting topBellow.angularVelocity.x into the output value before clamping negative results to zero."
+    },
+    {
+      "target": "method",
+      "type": "Bellows",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Clamps the scaled X angular velocity to a non-negative value and pushes it through output.SetValue."
+    }
+  ]
+}

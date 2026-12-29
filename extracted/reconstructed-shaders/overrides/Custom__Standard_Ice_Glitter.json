@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/Standard Ice Glitter",
+  "slug": "Custom__Standard_Ice_Glitter",
+  "guid": "bb438bd01c4818ccc16b785264b840d3",
+  "assetPath": "Assets/Shader/Custom_Standard Ice Glitter.shader",
+  "sourceSha256": "ddbfb7ff3d3d17f1bbce3934a7cde61be09ca8f0a2bf1e30afce520b77a9bd93",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:51:33.234Z"
+}

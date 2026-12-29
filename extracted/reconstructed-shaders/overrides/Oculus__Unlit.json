@@ -1,0 +1,10 @@
+{
+  "shaderName": "Oculus/Unlit",
+  "slug": "Oculus__Unlit",
+  "guid": "7f1a1a096ce3003da39bcde80fbc4460",
+  "assetPath": "Assets/Resources/ovrmrunlit.shader",
+  "sourceSha256": "d48143bf4d9d9f586ddf8dc7c76c12215e57e0f8cfed3ea3de80c97bced89068",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:54:32.322Z"
+}

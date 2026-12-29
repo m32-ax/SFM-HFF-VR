@@ -1,0 +1,207 @@
+{
+  "renames": [
+    {
+      "type": "NetVector3Encoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 50
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 50
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "previousPosition",
+      "line": 52
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "targetPosition",
+      "line": 53
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 61
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 61
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "CalculateWorstCaseDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 81
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "CalculateWorstCaseDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 81
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 93
+    },
+    {
+      "type": "NetVector3Encoder",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "kind": "local",
+      "old": "delta2",
+      "new": "vectorDelta",
+      "line": 101
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetVector3Encoder",
+      "name": "NetVector3Encoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes Vector3 state snapshots into NetVector3 components and encodes their relative or absolute deltas to and from NetStream for INetBehavior implementations."
+    },
+    {
+      "target": "field",
+      "type": "NetVector3Encoder",
+      "name": "startPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback position quantized as the previous state when a delta or delta application receives a null baseline NetStream."
+    },
+    {
+      "target": "field",
+      "type": "NetVector3Encoder",
+      "name": "range",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Symmetric world-space quantization range passed to NetFloat, mapping [-range, range) onto the fullBits integer interval."
+    },
+    {
+      "target": "field",
+      "type": "NetVector3Encoder",
+      "name": "deltaSmall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum bit width used by NetStream when writing a small relative per-axis delta."
+    },
+    {
+      "target": "field",
+      "type": "NetVector3Encoder",
+      "name": "deltaLarge",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum bit width for a relative per-axis delta; components outside \u002B/-2^(deltaLarge-1) fall back to absolute fullBits values."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3Encoder",
+      "name": null,
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "summary": "Snaps to targetState when the squared distance between snapshots exceeds 15f to avoid lerping across teleports, then interpolates by mix."
+    },
+    {
+      "target": "method",
+      "type": "NetVector3Encoder",
+      "name": null,
+      "method": "CalculateWorstCaseDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream",
+        "bool"
+      ],
+      "summary": "Always emits a changed flag and an absolute NetVector3Delta so the written size matches CalculateMaxDeltaSizeInBits regardless of state similarity."
+    }
+  ]
+}

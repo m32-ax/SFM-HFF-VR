@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetTransportSendBuffer",
+      "name": "NetTransportSendBuffer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Thread-safe pool of reusable send slots that stages unreliable NetHost payloads and dispatches them through NetTransport.SendUnreliable with cacheSends disabled on Flush."
+    },
+    {
+      "target": "method",
+      "type": "NetTransportSendBuffer",
+      "name": null,
+      "method": "SendUnreliableBuffered",
+      "parameterTypes": [
+        "NetHost",
+        "byte[]",
+        "int"
+      ],
+      "summary": "Copies len bytes into the next pooled slot under m_lock, allocating more slots or growing the slot\u0027s buffer when the payload exceeds 1024 bytes."
+    },
+    {
+      "target": "method",
+      "type": "NetTransportSendBuffer",
+      "name": null,
+      "method": "Flush",
+      "parameterTypes": [],
+      "summary": "Dispatches every staged payload to its recorded NetHost via m_transport.SendUnreliable(..., cacheSends: false), then resets the write cursor."
+    },
+    {
+      "target": "method",
+      "type": "NetTransportSendBuffer",
+      "name": null,
+      "method": "Clear",
+      "parameterTypes": [],
+      "summary": "Resets only the staged write cursor to zero, leaving pooled slot buffers and their contents reusable."
+    }
+  ]
+}

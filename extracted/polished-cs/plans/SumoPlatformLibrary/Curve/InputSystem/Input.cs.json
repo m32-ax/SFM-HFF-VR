@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Input",
+      "name": "Input",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static facade over Game.GetInputManager() that reports whether any controller registered a raw button press in the current frame, using Controller.s_invalidInputID as the no-press sentinel."
+    }
+  ]
+}

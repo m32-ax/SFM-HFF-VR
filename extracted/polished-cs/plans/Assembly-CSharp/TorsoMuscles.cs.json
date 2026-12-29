@@ -1,0 +1,245 @@
+{
+  "renames": [
+    {
+      "type": "TorsoMuscles",
+      "method": "ClimbAnimation",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "bothHandsGrabbing",
+      "line": 133
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "FreeFallAnimation",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "torsoSway",
+      "line": 153
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "liftForceScale",
+      "line": 166
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "effectivePitchAngle",
+      "line": 167
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "leanFactor",
+      "line": 192
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "headLiftForce",
+      "line": 217
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "chestLiftForce",
+      "line": 218
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector3",
+      "new": "waistLiftForce",
+      "line": 219
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector4",
+      "new": "hipsLiftForce",
+      "line": 220
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "UnblockArmBehindTheBack",
+      "parameterTypes": [
+        "HumanSegment",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "handOffsetFromHead",
+      "line": 242
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "UnblockArmBehindTheBack",
+      "parameterTypes": [
+        "HumanSegment",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "pushStrength",
+      "line": 243
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "StabilizeHorizontal",
+      "parameterTypes": [
+        "Rigidbody",
+        "Rigidbody",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "topPredictionSteps",
+      "line": 253
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "StabilizeHorizontal",
+      "parameterTypes": [
+        "Rigidbody",
+        "Rigidbody",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector",
+      "new": "horizontalError",
+      "line": 254
+    },
+    {
+      "type": "TorsoMuscles",
+      "method": "StabilizeHorizontal",
+      "parameterTypes": [
+        "Rigidbody",
+        "Rigidbody",
+        "float"
+      ],
+      "kind": "local",
+      "old": "vector2",
+      "new": "stabilizingForce",
+      "line": 256
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TorsoMuscles",
+      "name": "TorsoMuscles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives head, chest, waist and hips pose forces for the current HumanState and returns the reaction lift force for LegMuscles through HumanMotion2."
+    },
+    {
+      "target": "field",
+      "type": "TorsoMuscles",
+      "name": "feedbackForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Negated sum of the torso lift forces, passed by HumanMotion2.OnFixedUpdate to LegMuscles.OnFixedUpdate as torsoFeedback."
+    },
+    {
+      "target": "field",
+      "type": "TorsoMuscles",
+      "name": "idleAnimationDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds per cycle of the sinusoidal idle torso-bend oscillation."
+    },
+    {
+      "target": "method",
+      "type": "TorsoMuscles",
+      "name": null,
+      "method": "ApplyTorsoPose",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Aligns head and torso rotations to the player\u0027s look angles, applies upward support forces, unblocks grabbed arms and horizontally stabilizes against the ball."
+    },
+    {
+      "target": "method",
+      "type": "TorsoMuscles",
+      "name": null,
+      "method": "UnblockArmBehindTheBack",
+      "parameterTypes": [
+        "HumanSegment",
+        "float"
+      ],
+      "summary": "Pushes the head and a grabbing hand apart along chest-right when the hand is tucked behind the back so grabs cannot lock up."
+    },
+    {
+      "target": "method",
+      "type": "TorsoMuscles",
+      "name": null,
+      "method": "StabilizeHorizontal",
+      "parameterTypes": [
+        "Rigidbody",
+        "Rigidbody",
+        "float"
+      ],
+      "summary": "Applies equal and opposite horizontal forces between a torso part and the ball using predicted velocities to keep the body balanced."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MB_ExampleSkinnedMeshDescription",
+      "name": "MB_ExampleSkinnedMeshDescription",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "OnGUI example helper that explains baking MeshRenderer objects into a skinned mesh with source objects kept as disabled bones, warning about SkinnedMeshRenderer Bounds and Animation Culling settings."
+    }
+  ]
+}

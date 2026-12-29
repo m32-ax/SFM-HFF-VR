@@ -1,0 +1,310 @@
+{
+  "renames": [
+    {
+      "type": "GiftProgress",
+      "method": "SetValue",
+      "parameterTypes": [
+        "uint",
+        "uint",
+        "uint",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "digitDivisor",
+      "line": 139
+    },
+    {
+      "type": "GiftProgress",
+      "method": "SetValue",
+      "parameterTypes": [
+        "uint",
+        "uint",
+        "uint",
+        "string"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "targetProgress",
+      "line": 147
+    },
+    {
+      "type": "GiftProgress",
+      "method": "SetValue",
+      "parameterTypes": [
+        "uint",
+        "uint",
+        "uint",
+        "string"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isLocked",
+      "line": 150
+    },
+    {
+      "type": "GiftProgress",
+      "method": "Sync",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "digitAngleDegrees",
+      "line": 184
+    },
+    {
+      "type": "GiftProgress",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 208
+    },
+    {
+      "type": "GiftProgress",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "latestState",
+      "line": 208
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 229
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "latestState",
+      "line": 229
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "previousTotal",
+      "line": 231
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "previousGoal",
+      "line": 232
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "previousLastGoal",
+      "line": 233
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "a",
+      "new": "previousPrize",
+      "line": 234
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num4",
+      "new": "latestTotal",
+      "line": 235
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num5",
+      "new": "latestGoal",
+      "line": 236
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num6",
+      "new": "latestLastGoal",
+      "line": 237
+    },
+    {
+      "type": "GiftProgress",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "latestPrize",
+      "line": 238
+    },
+    {
+      "type": "GiftProgress",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 251
+    },
+    {
+      "type": "GiftProgress",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "x2",
+      "new": "resultGoal",
+      "line": 254
+    },
+    {
+      "type": "GiftProgress",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "x3",
+      "new": "resultLastGoal",
+      "line": 255
+    },
+    {
+      "type": "GiftProgress",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "resultPrize",
+      "line": 256
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GiftProgress",
+      "name": "GiftProgress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displays the Christmas gift total from GiftService.statusUpdated, drives the doll skin/unlock visuals, and replicates that status over the network via INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "GiftProgress",
+      "name": "lastGoal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower threshold of the current gift tier, used as the inverse-lerp start for the progress bar."
+    },
+    {
+      "target": "field",
+      "type": "GiftProgress",
+      "name": "lockedPrize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prize captured while total is below goal and compared on unlock to trigger SkinUnlockChutes fireworks."
+    },
+    {
+      "target": "method",
+      "type": "GiftProgress",
+      "name": null,
+      "method": "SetValue",
+      "parameterTypes": [
+        "uint",
+        "uint",
+        "uint",
+        "string"
+      ],
+      "summary": "Applies GiftService or network status updates to the digit animation, progress bar, doll nailing, and Guns prize state."
+    },
+    {
+      "target": "method",
+      "type": "GiftProgress",
+      "name": null,
+      "method": "SkinUnlockChutes",
+      "parameterTypes": [],
+      "summary": "Fires 100 randomly spaced fireworks through Fireworks.instance when a previously locked prize is reached."
+    }
+  ]
+}

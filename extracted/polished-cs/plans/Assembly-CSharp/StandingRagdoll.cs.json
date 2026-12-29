@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StandingRagdoll",
+      "name": "StandingRagdoll",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds a Ragdoll upright with opposing head and foot forces while it is grabbed or standing idle, then fades support once the carrier walks."
+    },
+    {
+      "target": "field",
+      "type": "StandingRagdoll",
+      "name": "standForce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnitude of the upright support force, starting at 1000 and decaying at 300 per second while Human.instance.controls.walkSpeed is positive; cleared to zero after release once reduced."
+    },
+    {
+      "target": "method",
+      "type": "StandingRagdoll",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Applies upward force to partHead and downward force split across both feet, plus a small partRightHand nudge when the player is within 3 units."
+    }
+  ]
+}

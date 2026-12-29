@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "Packet_Outgoing",
+      "method": "StoreWithCompression",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "compressedPayloadLength",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Packet_Outgoing",
+      "name": "Packet_Outgoing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Outgoing packet queued by CompressedPacketBuffer whose wire buffer starts with a header byte of 11 (raw) or 99 (deflate) as expected by Packet_Incoming.Decompress."
+    },
+    {
+      "target": "field",
+      "type": "Packet_Outgoing",
+      "name": "m_processed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Compress() so CompressedPacketBuffer.ProcessAllOutgoing skips this packet on later updates."
+    },
+    {
+      "target": "field",
+      "type": "Packet_Outgoing",
+      "name": "m_buffer_compressed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wire buffer with a leading 11 (raw) or 99 (deflate) marker byte followed by the payload."
+    },
+    {
+      "target": "method",
+      "type": "Packet_Outgoing",
+      "name": null,
+      "method": "Compress",
+      "parameterTypes": [],
+      "summary": "Marks the packet processed and emits the uncompressed form with header byte 11 rather than invoking StoreWithCompression."
+    },
+    {
+      "target": "method",
+      "type": "Packet_Outgoing",
+      "name": null,
+      "method": "StoreWithNoCompression",
+      "parameterTypes": [],
+      "summary": "Copies the source payload behind marker 11 into m_buffer_compressed without updating m_len_compressed."
+    },
+    {
+      "target": "method",
+      "type": "Packet_Outgoing",
+      "name": null,
+      "method": "StoreWithCompression",
+      "parameterTypes": [],
+      "summary": "Deflate-compresses the source payload, prepends marker 99, and stores the header-inclusive length in m_len_compressed."
+    }
+  ]
+}

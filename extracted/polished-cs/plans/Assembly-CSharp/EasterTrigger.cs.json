@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "EasterTrigger",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isAcceptedHit",
+      "line": 40
+    },
+    {
+      "type": "EasterTrigger",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "item",
+      "new": "human",
+      "line": 43
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterTrigger",
+      "name": "EasterTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays an easter-egg sound when an accepted collider enters, replicating playback through NetIdentity and enforcing a 60-second cooldown outside replays and clients."
+    },
+    {
+      "target": "field",
+      "type": "EasterTrigger",
+      "name": "acceptedCollider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When null, any Human\u0027s collider activates the trigger; otherwise only this specific collider is accepted."
+    },
+    {
+      "target": "field",
+      "type": "EasterTrigger",
+      "name": "evtCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NetIdentity event id registered for OnPlayEasterEggAudio so local playback is broadcast to other clients."
+    },
+    {
+      "target": "field",
+      "type": "EasterTrigger",
+      "name": "timeToCool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining seconds until the trigger can fire again, reset to 60 after each activation."
+    }
+  ]
+}

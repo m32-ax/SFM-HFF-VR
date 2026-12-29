@@ -1,0 +1,68 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ActionMapping",
+      "name": "ActionMapping",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds an IInputDevice button or axis ID to a logical action evaluated by Controller.GetAxis and Controller.GetButton."
+    },
+    {
+      "target": "type",
+      "type": "ActionMapping",
+      "name": "eActionType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects whether Controller reads InputId from its button state dictionary or its analog axis state dictionary."
+    },
+    {
+      "target": "property",
+      "type": "ActionMapping",
+      "name": "InputId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Integer value of the device button or axis identifier returned by IInputDevice.GetButtonIds or GetAxisIDs."
+    },
+    {
+      "target": "property",
+      "type": "ActionMapping",
+      "name": "AxisDir",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "For button mappings, the signed contribution to an action axis (\u002B1/-1/0 in Controller.ButtonToAxis); for axis mappings, the signed direction tested by Controller.AxisToButton."
+    },
+    {
+      "target": "property",
+      "type": "ActionMapping",
+      "name": "AxisButtonTol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Magnitude threshold above which Controller.AxisToButton treats an analog axis value as a pressed button."
+    },
+    {
+      "target": "method",
+      "type": "ActionMapping",
+      "name": null,
+      "method": "ButtonMapping",
+      "parameterTypes": [
+        "Int32",
+        "eAxisDirection"
+      ],
+      "summary": "Defaults buttonDir to Positive so a pressed button contributes \u002B1 to GetAxis."
+    },
+    {
+      "target": "method",
+      "type": "ActionMapping",
+      "name": null,
+      "method": "AxisMapping",
+      "parameterTypes": [
+        "Int32",
+        "eAxisDirection",
+        "Single"
+      ],
+      "summary": "Defaults axisTolerance to 0.5f, the analog magnitude Controller.AxisToButton requires to report a press."
+    }
+  ]
+}

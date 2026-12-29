@@ -1,0 +1,127 @@
+{
+  "renames": [
+    {
+      "type": "NetHost",
+      "method": "CalcMaxPossibleSizeForContainerContents",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "containerSizeBytes",
+      "line": 97
+    },
+    {
+      "type": "NetHost",
+      "method": "CalcMaxPossibleSizeForContainerContents",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "maxContentsBytes",
+      "line": 98
+    },
+    {
+      "type": "NetHost",
+      "method": "CalcMaxPossibleSizeForContainerContents",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "estimatedContainerBytes",
+      "line": 99
+    },
+    {
+      "type": "NetHost",
+      "method": "CalcMaxEstimate",
+      "parameterTypes": [
+        "int"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "estimatedBits",
+      "line": 126
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetHost",
+      "name": "NetHost",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Represents a networked peer (local host or remote client) with its player list, notification queue, and buffered unreliable container stream."
+    },
+    {
+      "target": "field",
+      "type": "NetHost",
+      "name": "currentBufferTag",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Level instance ID stamped into unreliableStream so buffered data is discarded when NetGame.currentLevelInstanceID changes."
+    },
+    {
+      "target": "field",
+      "type": "NetHost",
+      "name": "cachedContainerLimitTier0",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Memoizes the tier-0 result of CalcMaxPossibleSizeForContainerContents used by CanBuffer."
+    },
+    {
+      "target": "method",
+      "type": "NetHost",
+      "name": null,
+      "method": "CanBuffer",
+      "parameterTypes": [
+        "NetStream",
+        "int"
+      ],
+      "summary": "Allows appending to unreliableStream only within a tier-0 buffer for the current level instance and matching write frame."
+    },
+    {
+      "target": "method",
+      "type": "NetHost",
+      "name": null,
+      "method": "CalcMaxPossibleSizeForContainerContents",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Finds the largest sub-stream payload whose worst-case container encoding fits the given buffer tier, capped at NetStream.SubStream_MaxLen."
+    },
+    {
+      "target": "method",
+      "type": "NetHost",
+      "name": null,
+      "method": "CalcMaxEstimate",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Predicts the serialized container size in bytes for a streamSizeBytes sub-stream, including header bits and byte rounding."
+    },
+    {
+      "target": "method",
+      "type": "NetHost",
+      "name": null,
+      "method": "FlushBuffer",
+      "parameterTypes": [
+        "NetTransport",
+        "bool",
+        "bool"
+      ],
+      "summary": "Closes the buffered container, sends it via SendUnreliable, reports written bits to NetGame.sendBps, and rewinds unreliableStream."
+    },
+    {
+      "target": "method",
+      "type": "NetHost",
+      "name": null,
+      "method": "GetWriteFrameId",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Starts a new container frame only when unreliableStream is empty, keeping all buffered sub-streams tagged with one writeFrameId."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "renames": [
+    {
+      "type": "LightFlicker",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "sine1",
+      "line": 36
+    },
+    {
+      "type": "LightFlicker",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "sine2",
+      "line": 37
+    },
+    {
+      "type": "LightFlicker",
+      "method": "Update",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "sine3",
+      "line": 38
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LightFlicker",
+      "name": "LightFlicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the attached Light\u0027s intensity each frame from the average of three sine waves at serialized speeds, lerped between minIntesity and maxIntesity."
+    },
+    {
+      "target": "field",
+      "type": "LightFlicker",
+      "name": "minRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized range bound that is not applied by Update; only light intensity is animated."
+    }
+  ]
+}

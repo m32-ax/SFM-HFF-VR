@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterMaze",
+      "name": "EasterMaze",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path achievement that only awards completion while the lantern stays outside the zone collider, with a 60-second cooldown after unlocking."
+    },
+    {
+      "target": "field",
+      "type": "EasterMaze",
+      "name": "lantern",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform checked against zoneCollider\u0027s BoxCollider bounds by IsValid; bringing it into the zone invalidates the tracked player run."
+    },
+    {
+      "target": "field",
+      "type": "EasterMaze",
+      "name": "timeToCool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining cooldown seconds during which IsValid rejects runs and UnlockAchievement will not replay; reset to 60 on unlock."
+    },
+    {
+      "target": "method",
+      "type": "EasterMaze",
+      "name": null,
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Reports whether the tracked player\u0027s run remains valid, causing PlayerStay to drop tracking if the cooldown is active or the lantern is inside zoneCollider\u0027s bounds."
+    },
+    {
+      "target": "method",
+      "type": "EasterMaze",
+      "name": null,
+      "method": "UnlockAchievement",
+      "parameterTypes": [],
+      "summary": "Plays the attached AudioSource and starts the 60-second cooldown when no cooldown is active."
+    }
+  ]
+}

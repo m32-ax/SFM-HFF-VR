@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MoveOverTime",
+      "name": "MoveOverTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Moves the transform along directionToMove at speed for moveDuration seconds via a coroutine, and restores the position captured in Awake on ResetPosition."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SleepingBodyParameterOverride",
+      "name": "SleepingBodyParameterOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-Rigidbody MonoBehaviour whose friction and sleep-threshold fields are read by SleepingBody.Start via GetComponent to override the group defaults for that body."
+    }
+  ]
+}

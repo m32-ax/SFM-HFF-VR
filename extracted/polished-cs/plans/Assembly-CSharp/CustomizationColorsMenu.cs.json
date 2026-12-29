@@ -1,0 +1,123 @@
+{
+  "renames": [
+    {
+      "type": "CustomizationColorsMenu",
+      "method": "AddColorButtons",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "paletteColors",
+      "line": 121
+    },
+    {
+      "type": "CustomizationColorsMenu",
+      "method": "AddColorButtons",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "baseColorIndex",
+      "line": 122
+    },
+    {
+      "type": "CustomizationColorsMenu",
+      "method": "SelectChannel",
+      "parameterTypes": [
+        "CustomizationColorsMenuChannel"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "closestColorIndex",
+      "line": 204
+    },
+    {
+      "type": "CustomizationColorsMenu",
+      "method": "SelectChannel",
+      "parameterTypes": [
+        "CustomizationColorsMenuChannel"
+      ],
+      "kind": "local",
+      "old": "num2",
+      "new": "bestDistanceSqr",
+      "line": 205
+    },
+    {
+      "type": "CustomizationColorsMenu",
+      "method": "SelectChannel",
+      "parameterTypes": [
+        "CustomizationColorsMenuChannel"
+      ],
+      "kind": "local",
+      "old": "num3",
+      "new": "candidateDistanceSqr",
+      "line": 208
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CustomizationColorsMenu",
+      "name": "CustomizationColorsMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color-picker submenu opened from CustomizationEditMenu that edits per-part color channels through CustomizationController.SetColor."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationColorsMenu",
+      "name": "baseColors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source swatches from which AddColorButtons derives five brightness/desaturation shades each."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationColorsMenu",
+      "name": "colorBackup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selected channel\u0027s original color from CustomizationController.GetColor, used to undo uncommitted previews."
+    },
+    {
+      "target": "field",
+      "type": "CustomizationColorsMenu",
+      "name": "colorApplied",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether a previewed color must be rolled back to colorBackup when leaving the palette without applying."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationColorsMenu",
+      "name": null,
+      "method": "AddColorButtons",
+      "parameterTypes": [],
+      "summary": "Builds the baseColors.Length * 5 palette of shaded swatches and instantiates a button for each."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationColorsMenu",
+      "name": null,
+      "method": "SelectChannel",
+      "parameterTypes": [
+        "CustomizationColorsMenuChannel"
+      ],
+      "summary": "Rolls back any pending preview, focuses the part\u0027s camera, and highlights the swatch nearest the channel\u0027s current color or the transparent swatch."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationColorsMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Closes the palette with a color rollback, or returns to CustomizationEditMenu and rolls back all skin edits."
+    },
+    {
+      "target": "method",
+      "type": "CustomizationColorsMenu",
+      "name": null,
+      "method": "ApplyClick",
+      "parameterTypes": [],
+      "summary": "Returns to CustomizationEditMenu and persists the edited skin via CustomizationController.CommitParts."
+    }
+  ]
+}

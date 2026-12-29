@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/HoleBasedOnScreenPositionWithBackfaces",
+  "slug": "Custom__HoleBasedOnScreenPositionWithBackfaces",
+  "guid": "37af7662514123ed2903df2b8422924a",
+  "assetPath": "Assets/Shader/Custom_HoleBasedOnScreenPositionWithBackfaces.shader",
+  "sourceSha256": "fa5410a27a12cbaa7acf8bc3acf046f811dd74e492d10025583a55103720794d",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-24T22-37-29-841Z-d4e515b9",
+  "verifiedAt": "2026-12-24T22:42:24.417Z"
+}

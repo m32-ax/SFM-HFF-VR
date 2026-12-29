@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ObjectColorDictionary",
+      "name": "ObjectColorDictionary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity-serializable mapping from UnityEngine.Object keys to Color values, used by SerializableDictionaryExample as an inspector-editable color lookup keyed by a GameObject and its component."
+    }
+  ]
+}

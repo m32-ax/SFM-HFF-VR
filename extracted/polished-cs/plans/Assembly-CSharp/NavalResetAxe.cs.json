@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavalResetAxe",
+      "name": "NavalResetAxe",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Synchronizes the naval axe rigidbody\u0027s kinematic state with the door and with its optional NetBody during level resets."
+    },
+    {
+      "target": "field",
+      "type": "NavalResetAxe",
+      "name": "netBody",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional multiplayer body whose isKinematic flag must mirror axeRB so networked clients agree on whether the axe can move."
+    },
+    {
+      "target": "method",
+      "type": "NavalResetAxe",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Matches the axe\u0027s kinematic state to doorRB.isKinematic and propagates it to netBody."
+    },
+    {
+      "target": "method",
+      "type": "NavalResetAxe",
+      "name": null,
+      "method": "Restart",
+      "parameterTypes": [],
+      "summary": "Always freezes the axe by making axeRB kinematic and propagates that state to netBody."
+    }
+  ]
+}

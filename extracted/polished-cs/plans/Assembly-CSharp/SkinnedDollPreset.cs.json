@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinnedDollPreset",
+      "name": "SkinnedDollPreset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in skin definition attached to a child of SkinnedDoll.skins; SkinnedDoll.ApplySkin converts these model names into a RagdollPresetMetadata with \u0022builtin:\u0022 paths."
+    },
+    {
+      "target": "field",
+      "type": "SkinnedDollPreset",
+      "name": "full",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in full-body model name used by SkinnedDoll.ApplySkin, which falls back to HumanDefaultBody when empty."
+    },
+    {
+      "target": "field",
+      "type": "SkinnedDollPreset",
+      "name": "head",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in head model name that defaults to HumanHardHat, but is cleared when full is set and head is empty."
+    },
+    {
+      "target": "field",
+      "type": "SkinnedDollPreset",
+      "name": "upper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional built-in upper-body model name; when empty SkinnedDoll leaves the preset\u0027s upperBody part null."
+    },
+    {
+      "target": "field",
+      "type": "SkinnedDollPreset",
+      "name": "lower",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional built-in lower-body model name; when empty SkinnedDoll leaves the preset\u0027s lowerBody part null."
+    }
+  ]
+}

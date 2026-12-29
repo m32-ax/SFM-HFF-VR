@@ -1,0 +1,95 @@
+{
+  "renames": [
+    {
+      "type": "NetSignal",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 43
+    },
+    {
+      "type": "NetSignal",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 43
+    },
+    {
+      "type": "NetSignal",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 48
+    },
+    {
+      "type": "NetSignal",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "targetState",
+      "line": 48
+    },
+    {
+      "type": "NetSignal",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 53
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NetSignal",
+      "name": "NetSignal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Networked logic node that publishes a float signal on the authority side and reproduces it on clients through INetBehavior state/delta methods."
+    },
+    {
+      "target": "field",
+      "type": "NetSignal",
+      "name": "encoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes the signal to 9 bits over [-2, 2) and encodes deltas with 3-bit small/large widths, shared by all NetSignal instances."
+    },
+    {
+      "target": "method",
+      "type": "NetSignal",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Forwards input.value to output only on the authority side (not during replay or on clients), where clients instead receive output via ApplyState/ApplyLerpedState."
+    }
+  ]
+}

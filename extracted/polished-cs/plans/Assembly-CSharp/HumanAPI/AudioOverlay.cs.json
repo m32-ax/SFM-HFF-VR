@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "AudioOverlay",
+      "method": "OnGUI",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "rect2",
+      "new": "tabRect",
+      "line": 61
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioOverlay",
+      "name": "AudioOverlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IMGUI audio-tuning window that dispatches to per-feature panels via a tab bar and always renders a shared SamplePicker below them."
+    },
+    {
+      "target": "field",
+      "type": "AudioOverlay",
+      "name": "mainlibrary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LibraryOverlay configured with showMain to edit the global main sample library rather than the level-specific one."
+    },
+    {
+      "target": "method",
+      "type": "AudioOverlay",
+      "name": null,
+      "method": "ToggleVisibility",
+      "parameterTypes": [],
+      "summary": "Toggles the overlay while freezing the mouse and switching MenuSystem between menu and gameplay input modes."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+classPolish:
+  model: opencode-go/hy4-flash#high
+  assembly: SumoPlatformLibrary
+  concurrency: 12
+  verifyConcurrency: 4
+  all: true

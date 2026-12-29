@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "SteamValve",
+      "method": "Process",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "shouldBeOn",
+      "line": 36
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamValve",
+      "name": "SteamValve",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI.Node that triggers a steam whistle, looping hiss, and timed particle burst when |input.value| crosses threshold."
+    },
+    {
+      "target": "field",
+      "type": "SteamValve",
+      "name": "threshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input magnitude required to turn the valve on; OnEnable uses 0.5f for the initial state instead."
+    },
+    {
+      "target": "field",
+      "type": "SteamValve",
+      "name": "burstDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds of particle emission triggered each time the valve switches on."
+    },
+    {
+      "target": "field",
+      "type": "SteamValve",
+      "name": "rate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Particles emitted per second during a burst, giving an emission interval of 1f / rate."
+    },
+    {
+      "target": "method",
+      "type": "SteamValve",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [],
+      "summary": "Applies threshold crossings to toggle valve state, firing whistleSound once and starting or stopping the looping hissSound."
+    }
+  ]
+}

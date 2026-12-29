@@ -1,0 +1,49 @@
+{
+  "renames": [
+    {
+      "type": "TriggerEnterSound",
+      "method": "OnTriggerEnter",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "kind": "local",
+      "old": "flag",
+      "new": "isAcceptedCollider",
+      "line": 18
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TriggerEnterSound",
+      "name": "TriggerEnterSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays the attached HumanAPI.Sound2 one-shot when an accepted collider enters the trigger, subject to a minimum replay delay."
+    },
+    {
+      "target": "field",
+      "type": "TriggerEnterSound",
+      "name": "acceptedColliders",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional collider whitelist; an empty array lets any entering collider trigger the sound."
+    },
+    {
+      "target": "field",
+      "type": "TriggerEnterSound",
+      "name": "minDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum seconds between consecutive one-shot playbacks, enforced against lastSoundTime using Time.time."
+    },
+    {
+      "target": "field",
+      "type": "TriggerEnterSound",
+      "name": "lastSoundTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time value recorded at the last PlayOneShot call to throttle retriggering."
+    }
+  ]
+}

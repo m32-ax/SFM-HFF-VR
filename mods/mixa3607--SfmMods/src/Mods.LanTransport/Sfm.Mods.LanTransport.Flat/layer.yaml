@@ -1,0 +1,5 @@
+name: sfm-mods-lan-transport-flat
+root: /mods/mixa3607--SfmMods/src/Mods.LanTransport/Sfm.Mods.LanTransport.Flat/bin/publish
+operations:
+  - mode: copy
+    path: /

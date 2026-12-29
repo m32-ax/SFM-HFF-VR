@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "SignalSound",
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "val",
+      "new": "signalValue",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalSound",
+      "name": "SignalSound",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Plays a one-shot sound when triggerSignal\u0027s boolean state flips, rate-limited by minDelay and using Sound2 or an AudioClip fallback."
+    },
+    {
+      "target": "field",
+      "type": "SignalSound",
+      "name": "minDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum seconds between consecutive triggered one-shots, enforced against lastSoundTime using Time.time."
+    },
+    {
+      "target": "field",
+      "type": "SignalSound",
+      "name": "playOnOff",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When false, only the rising (on) transition plays a sound and the falling transition is ignored."
+    },
+    {
+      "target": "method",
+      "type": "SignalSound",
+      "name": null,
+      "method": "SignalChanged",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Callback for SignalBase.onValueChanged that ignores the float value in favor of triggerSignal.boolValue and prefers Sound2 over AudioClip on the attached AudioSource."
+    }
+  ]
+}

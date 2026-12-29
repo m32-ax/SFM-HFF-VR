@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShardPool",
+      "name": "ShardPool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton MonoBehaviour that pre-instantiates Shard objects and supplies them to VoronoiShatter through GetShard."
+    },
+    {
+      "target": "field",
+      "type": "ShardPool",
+      "name": "poolMaxSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound of 128 cached Shard instances at which PoolRoutine stops prewarming."
+    },
+    {
+      "target": "field",
+      "type": "ShardPool",
+      "name": "poolTimer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "0.25s delay between incremental prewarm additions in PoolRoutine."
+    },
+    {
+      "target": "method",
+      "type": "ShardPool",
+      "name": null,
+      "method": "GetShard",
+      "parameterTypes": [],
+      "summary": "Dequeues a pooled Shard, instantiating one on demand when empty; the caller reparents it and assigns mesh, mass and network identity."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "VideoRepositoryItem",
+      "method": "IsVisible",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "anyControllerPlayer",
+      "line": 18
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VideoRepositoryItem",
+      "name": "VideoRepositoryItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Describes a video-log entry tied to a level and checkpoint, filtered by saved progress in VideoRepository.ListAvailableItems and by player input mode in IsVisible."
+    },
+    {
+      "target": "field",
+      "type": "VideoRepositoryItem",
+      "name": "checkpoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Checkpoint within level that must be at or before the player\u0027s GameSave.GetProgress checkpoint for this entry to be listed."
+    },
+    {
+      "target": "field",
+      "type": "VideoRepositoryItem",
+      "name": "showMouse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Allows this entry to appear while a player in NetGame.instance.players has HumanControls.mouseControl enabled."
+    },
+    {
+      "target": "field",
+      "type": "VideoRepositoryItem",
+      "name": "showController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Allows this entry to appear while a player in NetGame.instance.players has HumanControls.mouseControl disabled (controller input)."
+    },
+    {
+      "target": "method",
+      "type": "VideoRepositoryItem",
+      "name": "IsVisible",
+      "method": "IsVisible",
+      "parameterTypes": [],
+      "summary": "Matches showMouse or showController against the input mode of any connected player in NetGame.instance.players."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "FriendItem",
+      "method": "OnFriendStatusUpdate",
+      "parameterTypes": [
+        "int",
+        "bool",
+        "object"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "healthText",
+      "line": 44
+    },
+    {
+      "type": "FriendItem",
+      "method": "OnFriendStatusUpdate",
+      "parameterTypes": [
+        "int",
+        "bool",
+        "object"
+      ],
+      "kind": "local",
+      "old": "array",
+      "new": "statusMessage",
+      "line": 45
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FriendItem",
+      "name": "FriendItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI row for one friend in ChatGui\u0027s friend list, displaying the friend\u0027s ID, Photon Chat presence status, and health percentage; ChatGui.OnStatusUpdate forwards status changes here."
+    },
+    {
+      "target": "field",
+      "type": "FriendItem",
+      "name": "Health",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displays the health percentage supplied as the second element of the friend\u0027s Photon Chat status message array."
+    },
+    {
+      "target": "method",
+      "type": "FriendItem",
+      "name": null,
+      "method": "OnFriendStatusUpdate",
+      "parameterTypes": [
+        "int",
+        "bool",
+        "object"
+      ],
+      "summary": "Maps Photon Chat status codes 1-6 to presence labels and, when gotMessage is true, reads statusMessage[1] as a health percentage."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "renames": [
+    {
+      "type": "Gift",
+      "method": "HandleChute",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "chuteStrength",
+      "line": 66
+    },
+    {
+      "type": "Gift",
+      "method": "HandleChute",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "heightAboveTarget",
+      "line": 67
+    },
+    {
+      "type": "Gift",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 120
+    },
+    {
+      "type": "Gift",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "nextState",
+      "line": 120
+    },
+    {
+      "type": "Gift",
+      "method": "ApplyLerpedState",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "float"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "lerpedChutePhase",
+      "line": 122
+    },
+    {
+      "type": "Gift",
+      "method": "ApplyState",
+      "parameterTypes": [
+        "NetStream"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "chutePhaseValue",
+      "line": 128
+    },
+    {
+      "type": "Gift",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 132
+    },
+    {
+      "type": "Gift",
+      "method": "CalculateDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state1",
+      "new": "nextState",
+      "line": 132
+    },
+    {
+      "type": "Gift",
+      "method": "AddDelta",
+      "parameterTypes": [
+        "NetStream",
+        "NetStream",
+        "NetStream"
+      ],
+      "kind": "parameter",
+      "old": "state0",
+      "new": "previousState",
+      "line": 137
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Gift",
+      "name": "Gift",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Networked gift that respawns above a randomly chosen GiftSpawn and deploys a parachute while descending toward it."
+    },
+    {
+      "target": "field",
+      "type": "Gift",
+      "name": "encoder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quantizes chutePhase for INetBehavior state sync (range 1, 12-bit full state, 4/8-bit delta)."
+    },
+    {
+      "target": "field",
+      "type": "Gift",
+      "name": "targetHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Y coordinate of the chosen respawn point that the parachute descent targets."
+    },
+    {
+      "target": "field",
+      "type": "Gift",
+      "name": "chutePhase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero means no parachute; positive values drive braking force, chute scale, and the networked state."
+    },
+    {
+      "target": "method",
+      "type": "Gift",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Advances fall and respawn logic only on the authoritative host, never during replay playback."
+    },
+    {
+      "target": "method",
+      "type": "Gift",
+      "name": null,
+      "method": "HandleChute",
+      "parameterTypes": [],
+      "summary": "Derives braking strength from altitude above targetHeight and returns to Normal once within 2 units."
+    },
+    {
+      "target": "method",
+      "type": "Gift",
+      "name": null,
+      "method": "ApplyChutePhase",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Allocates or releases a pooled GiftParachute based on phase and scales it to the braking amount."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FireworksWeapon",
+      "name": "FireworksWeapon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-human firework launcher spawned and positioned by Fireworks.SyncWeapons, firing pooled FireworksProjectile instances from the right hand."
+    },
+    {
+      "target": "field",
+      "type": "FireworksWeapon",
+      "name": "cooldown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute Time.time threshold before another shot is allowed; Shoot pushes it 1 second into the future."
+    },
+    {
+      "target": "method",
+      "type": "FireworksWeapon",
+      "name": null,
+      "method": "Place",
+      "parameterTypes": [
+        "Vector3",
+        "Quaternion"
+      ],
+      "summary": "Positions the launcher at the owning Human\u0027s right hand and orients it along Human.targetDirection."
+    },
+    {
+      "target": "method",
+      "type": "FireworksWeapon",
+      "name": null,
+      "method": "Shoot",
+      "parameterTypes": [],
+      "summary": "Borrows a projectile from Fireworks.GetProjectile, launches it from muzzle via FireworksProjectile.Shoot(Transform), and starts the 1-second cooldown."
+    }
+  ]
+}

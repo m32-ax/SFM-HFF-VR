@@ -1,0 +1,106 @@
+{
+  "renames": [
+    {
+      "type": "SharkBehaviour",
+      "method": "SwimState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "torqueMagnitude",
+      "line": 104
+    },
+    {
+      "type": "SharkBehaviour",
+      "method": "FlopState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "flopTorqueMagnitude",
+      "line": 138
+    },
+    {
+      "type": "SharkBehaviour",
+      "method": "FlopState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "bodies",
+      "line": 142
+    },
+    {
+      "type": "SharkBehaviour",
+      "method": "FlopState",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "array",
+      "new": "bodies",
+      "line": 157
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SharkBehaviour",
+      "name": "SharkBehaviour",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HumanAPI node that switches between swimming and ground-flopping rigidbody torque coroutines according to WaterSensor.waterBody and the enraged input."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour",
+      "name": "enraged",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "NodeInput value that scales tail torque while swimming and triggers forward impulses on front[0] when greater than zero."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour",
+      "name": "flopStrength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base torque magnitude scaled by the enraged value in SwimState and given a random sign in FlopState."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour",
+      "name": "flopCooldownMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound of the randomized seconds between consecutive ground flops."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour",
+      "name": "flopCooldownMax",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound of the randomized seconds between ground flops and the initial grounded delay."
+    },
+    {
+      "target": "field",
+      "type": "SharkBehaviour",
+      "name": "startingDir",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial forward direction of the last tail segment, used to measure the shark\u0027s heading relative to its starting orientation."
+    },
+    {
+      "target": "method",
+      "type": "SharkBehaviour",
+      "name": null,
+      "method": "SwimState",
+      "parameterTypes": [],
+      "summary": "Applies alternating tail-segment torque every 100 fixed updates, reversing direction and boosting front-segment impulse while enraged."
+    },
+    {
+      "target": "method",
+      "type": "SharkBehaviour",
+      "name": null,
+      "method": "FlopState",
+      "parameterTypes": [],
+      "summary": "Waits out flopCooldown, then drives two 20-frame counter-rotating torque bursts on front and tail segments before restarting the cooldown."
+    }
+  ]
+}

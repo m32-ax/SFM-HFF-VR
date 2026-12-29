@@ -1,0 +1,10 @@
+{
+  "shaderName": "Custom/Human",
+  "slug": "Custom__Human",
+  "guid": "63a0fe8fc28ed453a28ef93b9d15f31f",
+  "assetPath": "Assets/Shader/Custom_Human.shader",
+  "sourceSha256": "9df4ef9ebea46cbbb498b2b9337c65724c5abfa8927093e2360f033732b34be9",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "run": "2026-12-25T18-20-59-590Z-4444ba08",
+  "verifiedAt": "2026-12-25T18:28:13.112Z"
+}

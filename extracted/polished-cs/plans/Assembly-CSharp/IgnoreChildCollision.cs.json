@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IgnoreChildCollision",
+      "name": "IgnoreChildCollision",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On Awake, disables physics collisions between every pair of Collider components found in this transform\u0027s hierarchy (including self-pairs)."
+    }
+  ]
+}

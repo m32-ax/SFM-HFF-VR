@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "IntroDrones",
+      "method": "get_dronesTime",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "playbackTime",
+      "line": 18
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IntroDrones",
+      "name": "IntroDrones",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persists the startup drone audio across scene loads and exposes its elapsed playback time as the timeline clock used by StartupExperienceController and MusicManager."
+    },
+    {
+      "target": "field",
+      "type": "IntroDrones",
+      "name": "dronesStartTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback level-load timestamp used by dronesTime when the active AudioSource reports zero playback time."
+    },
+    {
+      "target": "method",
+      "type": "IntroDrones",
+      "name": null,
+      "method": "DestroyWhenDone",
+      "parameterTypes": [],
+      "summary": "Clears IntroDrones.instance and destroys the persistent object once dronesTime reaches the first clip\u0027s length."
+    }
+  ]
+}

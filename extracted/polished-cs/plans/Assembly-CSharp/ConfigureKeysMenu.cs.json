@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConfigureKeysMenu",
+      "name": "ConfigureKeysMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keyboard rebinding menu, reachable from ControllerMenu and KeyboardMouseMenu, that wires child KeyBindingButton widgets to Options.keyboardBindings and can restore their defaults."
+    },
+    {
+      "target": "field",
+      "type": "ConfigureKeysMenu",
+      "name": "keyButtons",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Child buttons in positional order: LeftHand, RightHand, Forward, Back, Left, Right, Jump, Unconscious, ViewPlayerNames."
+    },
+    {
+      "target": "method",
+      "type": "ConfigureKeysMenu",
+      "name": null,
+      "method": "OnGotFocus",
+      "parameterTypes": [],
+      "summary": "Binds each child button to its corresponding Options.keyboardBindings action by index and assigns this menu as the button\u0027s parent."
+    },
+    {
+      "target": "method",
+      "type": "ConfigureKeysMenu",
+      "name": null,
+      "method": "ResetClick",
+      "parameterTypes": [],
+      "summary": "Restores default keyboard bindings, persists them under the PlayerPrefs \u0022Bindings\u0022 key via Options.SaveKeyboardBindings, then calls RebindKeys."
+    },
+    {
+      "target": "method",
+      "type": "ConfigureKeysMenu",
+      "name": null,
+      "method": "BackClick",
+      "parameterTypes": [],
+      "summary": "Transitions back to ControllerMenu when MenuSystem.CanInvoke allows menu input."
+    }
+  ]
+}

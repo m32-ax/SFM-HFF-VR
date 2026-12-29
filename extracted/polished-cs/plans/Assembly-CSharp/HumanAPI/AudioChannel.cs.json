@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioChannel",
+      "name": "AudioChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifies the audio mixer bus for a sound; AudioRouting.GetChannel maps these spaced numeric values (0x character, 10x speech, 20x music, 30x world/effects) to AudioMixerGroups used by Sound2 and collision audio."
+    }
+  ]
+}

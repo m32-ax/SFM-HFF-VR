@@ -1,0 +1,54 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AssassinAchievement",
+      "name": "AssassinAchievement",
+      "summary": "Grants ACH_SIEGE_ASSASIN when the player tracked by PathAchievementBase reaches passCollider within maxTime seconds of entryCollider."
+    },
+    {
+      "target": "field",
+      "type": "AssassinAchievement",
+      "name": "maxTime",
+      "summary": "Deadline in seconds for the timed path; exceeding it makes IsValid return false so PlayerStay stops tracking the player."
+    },
+    {
+      "target": "field",
+      "type": "AssassinAchievement",
+      "name": "startTime",
+      "summary": "Unity Time.time captured on entryCollider entry as the start of the timed run."
+    },
+    {
+      "target": "field",
+      "type": "AssassinAchievement",
+      "name": "currentTime",
+      "summary": "Elapsed seconds since entryCollider entry, refreshed by IsValid on each PlayerStay tick."
+    },
+    {
+      "target": "method",
+      "type": "AssassinAchievement",
+      "method": "IsValid",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Keeps the player tracked only while elapsed run time is below maxTime, otherwise PlayerStay clears tracking."
+    },
+    {
+      "target": "method",
+      "type": "AssassinAchievement",
+      "method": "OnEntry",
+      "parameterTypes": [
+        "Collider"
+      ],
+      "summary": "Starts the countdown when PathAchievementBase.PlayerEnter matches entryCollider."
+    },
+    {
+      "target": "method",
+      "type": "AssassinAchievement",
+      "method": "UnlockAchievement",
+      "parameterTypes": [],
+      "summary": "Awards Achievement.ACH_SIEGE_ASSASIN through StatsAndAchievements when PathAchievementBase.PlayerEnter matches passCollider."
+    }
+  ]
+}

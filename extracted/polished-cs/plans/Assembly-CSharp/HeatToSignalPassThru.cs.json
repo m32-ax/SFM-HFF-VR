@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HeatToSignalPassThru",
+      "name": "HeatToSignalPassThru",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards trigger enter/exit collisions to a HeatToSignal node only outside network clients so the server/host owns heat accumulation."
+    }
+  ]
+}

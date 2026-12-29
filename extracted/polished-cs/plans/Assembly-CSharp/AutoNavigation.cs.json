@@ -1,0 +1,133 @@
+{
+  "renames": [
+    {
+      "type": "AutoNavigation",
+      "method": "GetSelectableItem",
+      "parameterTypes": [
+        "NavigationItemDirection"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "currentIndex",
+      "line": 34
+    },
+    {
+      "type": "AutoNavigation",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "groupStart",
+      "line": 89
+    },
+    {
+      "type": "AutoNavigation",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num2",
+      "new": "groupEnd",
+      "line": 90
+    },
+    {
+      "type": "AutoNavigation",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num3",
+      "new": "groupStart",
+      "line": 102
+    },
+    {
+      "type": "AutoNavigation",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num4",
+      "new": "itemIndex",
+      "line": 103
+    },
+    {
+      "type": "AutoNavigation",
+      "method": "Bind",
+      "parameterTypes": [
+        "NavigationItemDirection",
+        "Selectable"
+      ],
+      "kind": "local",
+      "old": "l",
+      "new": "groupIndex",
+      "line": 270
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AutoNavigation",
+      "name": "AutoNavigation",
+      "summary": "Builds explicit Unity UI navigation links between active child Selectables, arranged into groupCount groups of itemsPerGroup along direction and linked across groups on the perpendicular axis."
+    },
+    {
+      "target": "field",
+      "type": "AutoNavigation",
+      "name": "groupCount",
+      "summary": "Number of sequential strips of navigation items linked along direction."
+    },
+    {
+      "target": "field",
+      "type": "AutoNavigation",
+      "name": "itemsPerGroup",
+      "summary": "Group width, derived from the collected item count and groupCount unless fixedItemsPerGroup is set."
+    },
+    {
+      "target": "field",
+      "type": "AutoNavigation",
+      "name": "fixedItemsPerGroup",
+      "summary": "Keeps the authored itemsPerGroup instead of recomputing it from the current child count."
+    },
+    {
+      "target": "field",
+      "type": "AutoNavigation",
+      "name": "selectLastFocused",
+      "summary": "Lets LateUpdate track EventSystem.current's selection so the focused item is preserved across rebuilds."
+    },
+    {
+      "target": "field",
+      "type": "AutoNavigation",
+      "name": "invalid",
+      "summary": "Defers Rebuild to LateUpdate when set by OnTransformChildrenChanged, Invalidate, or OnEnable."
+    },
+    {
+      "target": "field",
+      "type": "AutoNavigation",
+      "name": "currentChild",
+      "summary": "Nested AutoNavigation that currently holds focus, used by GetSelectableItem to resolve navigation through sub-navigation items."
+    },
+    {
+      "target": "method",
+      "type": "AutoNavigation",
+      "method": "GetSelectableItem",
+      "parameterTypes": [
+        "NavigationItemDirection"
+      ],
+      "summary": "Resolves the destination Selectable from the focused item's group and position, delegating to subNavigation for nested menus."
+    },
+    {
+      "target": "method",
+      "type": "AutoNavigation",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "summary": "Recollects active child Selectables into navigation groups, links each group along direction and connects groups perpendicularly, then rebuilds the parent AutoNavigation."
+    },
+    {
+      "target": "method",
+      "type": "AutoNavigation",
+      "method": "Bind",
+      "parameterTypes": [
+        "NavigationItemDirection",
+        "Selectable"
+      ],
+      "summary": "Applies an external navigation link to the edge items of every group for the given direction."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FindDot",
+      "name": "FindDot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the UI Image that DLCMenu.SetupAcquiredDots enables or disables to show whether each built-in level\u0027s DLC bundle is active."
+    },
+    {
+      "target": "field",
+      "type": "FindDot",
+      "name": "dot",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Acquisition indicator image on a DLC menu entry, resolved from this GameObject in Awake and toggled by DLCMenu."
+    }
+  ]
+}

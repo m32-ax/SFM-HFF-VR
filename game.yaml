@@ -1,0 +1,43 @@
+game:
+  name: HumanFallFlatVR
+  version: "experimental_branch-16568189"
+  exeName: HumanFallFlatVR
+  dataDir: HumanFallFlatVR_Data
+  unityVersion: "2022.3.26f1"
+  langVersion: "9.0"
+  scriptingBackend: mono
+  architecture: x64
+
+kuna:
+  binary: vendor/kuna/install/kuna
+  il2cppDir: null
+  ssa: true
+  lang: c
+
+datasets:
+  gameAssembly: null
+  managedDir: original/files/HumanFallFlatVR_Data/Managed
+  il2cppDatabase: null
+  cpp2ilOutput: null
+  unityDatabase: extracted/unity-assets/output/unity-assets.sqlite
+  exportedProjectDir: extracted/unity-assets/output/unity-project/ExportedProject
+  guidBaselineDir: null
+  decompiledRoot: extracted/decompiled-cs/output/cs-code
+  reconstructedRoot: extracted/reconstructed-cs/output
+  polishedRoot: extracted/polished-cs/output
+  reconstructedShadersRoot: extracted/reconstructed-shaders/overrides
+
+opencode:
+  binary: vendor/opencode/install/opencode
+  tempRoot: /tmp/opencode
+  env: {}
+  providers: {}
+
+unityProject:
+  repo: git@gitea-ssh.arkprojects.space:ArkProjects/SFM-HFF-VR.git
+  branch: unity-project
+  localDir: null
+  unityExe: null
+
+profiles:
+  localDir: null

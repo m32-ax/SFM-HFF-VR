@@ -1,0 +1,104 @@
+# Stage 3a Runbook — Unity Project Recovery & Bug Hunting
+
+Turn the shader-complete handoff baseline from Hard-Lock #2 into a visually faithful, launchable Windows Standalone (`StandaloneWindows64` for `x64`, or `StandaloneWindows` with `BUILD_ARCH=x86` for `x86`) rebuild.
+
+All project edits happen directly inside `unityProject.localDir` on Windows NTFS and are committed via `./tools/win-exe.sh -t 300 git.exe -C "<WIN_UNITY_DIR>"` (see [WSL ↔ Windows Interop](wsl-windows-interop.md)). Unity commands live in `Tools/unity.sh` (requiring `Tools/.env` with `UNITY_EXE`, see [`unity-project/README.md`](../../unity-project/README.md)); CLI helpers live in [`tools/dotnet/Sfm.Tools/docs/unity.md`](../../tools/dotnet/Sfm.Tools/docs/unity.md).
+
+For interactive scene/material inspection in the GUI, launch Unity Editor with `./Tools/unity.sh open`. Batchmode commands (`compile`, `verify-shaders`, `audit`, `build`) require the GUI Editor to be stopped first (`./Tools/unity.sh status` / `./Tools/unity.sh stop`). **Never invoke `Unity.exe` inside parallel subagents** — Unity locks the project folder; run verification once in the coordinator.
+
+## 1. Repair dynamic `TMP_FontAsset` atlases & presets (if needed)
+
+`Sfm.AssetRipper`'s `TmpDynamicFontModifier` populates cleared 0x0 dynamic TMP font atlases during Stage 1 export. If `Logs/audit-project.log` still reports font atlas `MissingReferenceException`s (for example on older exports or edge-case presets), run from `unityProject.localDir`:
+
+```bash
+./Tools/unity.sh fix-dynamic-fonts
+./Tools/unity.sh audit
+```
+
+## 2. Decode Addressables & Localization (if present)
+
+When the game uses `com.unity.addressables` (`original/files/<DataDir>/StreamingAssets/aa/catalog.json`):
+1. Decode the catalog into the manifest path expected by `SfmAddressablesSetup.ApplyManifest` (matched against `<unityProject.localDir>/Assets` by `.meta` GUIDs preserved during Stage 1 export):
+   ```bash
+   ./tools/sfm-tools.sh unity decode-addressables \
+     --catalog "original/files/<DataDir>/StreamingAssets/aa/catalog.json" \
+     --project "<unityProject.localDir>" \
+     --out-manifest "<unityProject.localDir>/Logs/sfm-addressables-manifest.json"
+   ```
+2. Apply the manifest via **SFM → Apply Addressables Manifest** in Unity Editor (or headless batchmode `-executeMethod SfmAddressablesSetup.ApplyManifest`) so Addressables groups and Localization tables build cleanly.
+
+## 3. Handle any residual shader or ComputeShader edge cases
+
+Dummy shader and compute cleanup plus custom shader reconstruction run during **Hard-Lock #2c** ([`unity-handoff.md`](unity-handoff.md#2c-reconstruct-remaining-custom-shaders--verify)) so recovered shaders live on `sfm/upstream` and participate in 3-way merges during game updates. If any shaders were deferred or need targeted manual fixes in Stage 3a (or leftover `Assets/ComputeShader/` stubs need remapping via `sfm-tools unity rebind --dummy-compute-dir`):
+
+1. Re-run `tools/deno/shader-reconstruct/` on specific shaders (`--set 'shaderReconstruct.shaders=["..."]' --set 'shaderReconstruct.writeToProject=true'`) or extract DXBC manually for hand/subagent inspection:
+   ```bash
+   ./tools/sfm-tools.sh unity extract-shaders \
+     --unity-db extracted/unity-assets/output/unity-assets.sqlite \
+     --primary-root extracted/unity-assets/output \
+     --out-dir "<scratch-dir>/extracted-shaders" \
+     --shader "<Shader/Name>"
+   ```
+   Overwrite **only** the existing `.shader` file in-place (`Assets/Shader/` or `Assets/Resources/`) — **never** modify or delete `.shader.meta` files.
+2. Verify in `unityProject.localDir`:
+   ```bash
+   grep -rl 'DummyShader' Assets/ | wc -l   # expect 0
+   ./Tools/unity.sh verify-shaders          # expect errorShaders=0, totalErrors=0
+   ```
+
+## 4. Build & smoke-test Windows Standalone (`StandaloneWindows64` / `StandaloneWindows`)
+
+1. Commit shader and asset recovery cleanly in the NTFS Unity repo.
+2. Build the player (and run `./Tools/unity.sh smoke-test` if a PlayMode test is configured):
+   ```bash
+   ./Tools/unity.sh build
+   ```
+   Confirm `[SfmBuild]` reports `Result=Succeeded` and `Errors=0`.
+3. Launch the built executable briefly (~10–15s) via `./tools/win-ps.sh` with `-logFile <winBuildDir>\player-smoke.log`, confirm the process stays alive with a window title, stop cleanly, and inspect `player-smoke.log`:
+   - Confirm shader warmup completes with `0` shader/material errors.
+   - Fix any startup exceptions directly in the Unity repo, commit, rebuild, and confirm `0` startup exceptions.
+
+## 5. Two-phase bug hunting pass
+
+Before declaring Stage 3a complete, run a two-phase bug hunting pass. Confirm with the operator before fanning out Phase A if the project is large enough to burn substantial subagent quota, and **always obtain separate confirmation before Phase B** because it launches live game executables on the desktop.
+
+### Phase A — Static & Unity Editor audit (parallel read-only subagents)
+
+Delegate three disjoint read-only audit domains to subagents so the coordinator's context stays clean:
+
+1. **C#, OSS plugins & scene wiring**:
+   - Inspect Stage 2 surgical fixes (`audit-verified/surgical-fix` in `extracted/reconstructed-cs/overrides/`), `notes.jsonl` workarounds, and the recurring Stage 2 blind spots + Unity/AssetRipper pitfalls in [`docs/tested-stack.md`](../tested-stack.md#recurring-stage-2-reconstruction-blind-spots).
+   - Compare UPM and vendored third-party plugins against `extracted/decompiled-cs/output/cs-code/` for game-specific forks, schema drift, and `PackageCache` resource shadowing.
+   - Audit `Awake`/`Start`/`OnEnable`/`OnDisable`/`OnDestroy` lifecycles for fresh-install `PlayerPrefs` nulls, destroyed Unity object checks through interfaces, and event subscription leaks (`+=` in `OnDestroy`).
+2. **Shaders, materials, fonts & rendering**:
+   - Check every `.mat` shader/texture GUID (including secondary TMP presets).
+   - Cross-check all `Shader.Find` / `Shader.PropertyToID` calls against `GraphicsSettings.asset` and reconstructed `.shader` files (including instancing stripping per `tested-stack.md`).
+   - Verify TMP settings, fallback font chains, sprite assets, and PostProcessing/URP profiles.
+3. **`ProjectSettings`, `StreamingAssets`, `Resources` & asset importers**:
+   - Verify SHA-256 parity of `Assets/StreamingAssets/` vs `original/files/<DataDir>/StreamingAssets/` (excluding `aa/` when Addressables are enabled).
+   - Audit `ProjectSettings/*.asset`, `TagManager` sorting layers, `Resources.Load` targets (including any case-collision renames inside `Assets/Resources/` logged in `extracted/unity-assets/output/asset-ripper.log`), and dangling GUIDs in active scenes/prefabs.
+   - Check AssetRipper `.png.meta` `platformSettings` for lossy compression on cursors, LUTs, blue noise, and static `Alpha8` TMP SDF atlases (see [`docs/tested-stack.md`](../tested-stack.md#recurring-unity--assetripper-pitfalls)).
+   - Copy native `x64` / `x86` plugins / XR `UnitySubsystems/*/UnitySubsystemsManifest.json` + XR `boot.config` keys when present in `original/files/`.
+
+Triage findings, apply confirmed fixes in the NTFS Unity repo, re-run `compile`, `verify-shaders`, and `build`, and commit.
+
+### Phase B — Live visual & behavioral parity (separate operator approval)
+
+Run Original (via [`profiles/vanilla/profile.yaml`](../../profiles/vanilla/profile.yaml) on NTFS — never from `original/files/`) and Rebuilt **sequentially** (never simultaneously) at identical windowed resolution:
+
+```bash
+./tools/sfm-tools.sh profile run profiles/vanilla -- -screen-width 1280 -screen-height 720 -screen-fullscreen 0 -logFile player-orig.log
+```
+
+(Pass the same Unity flags when launching the rebuilt player, or wire a `profiles/rebuilt/profile.yaml` pointing at `$unityProject/Builds/<target>`.)
+
+1. Capture client-area PNG screenshots of the main screens and key modals on both builds (back up/restore shared `PlayerPrefs` layout keys if needed; confirm `0` leftover processes).
+2. Compare screenshots visually and compute per-pixel diff heatmaps + MAE (see [`docs/tested-stack.md`](../tested-stack.md) for recurring AssetRipper UI sprite/rendering pitfalls).
+3. Compare player logs for shader warmup parity and `0` runtime/shutdown exceptions.
+4. Check `AudioMixer` exposed parameters: exposed entries on missing native DSP plugins shift subsequent parameter indices in player builds (verify `./Tools/unity.sh audit`, run `./Tools/unity.sh repair-audio-mixers` to strip missing-plugin entries when applicable, and check `AudioMixer.GetFloat` against all C#-referenced parameter names).
+5. Fix confirmed discrepancies, rebuild, re-verify visual and log parity, and commit.
+
+## 6. Optional project organization & Stage 3a exit check
+
+- Optionally organize flat AssetRipper folders by feature/domain following the hard invariants in [`unity-project/README.md`](../../unity-project/README.md#organizing-the-unity-project-post-bootstrap-guide).
+- Advance the pinned submodule commit in `unity-project/sources` (if using Option A topology) and check off **Stage 3a** in [`STATUS.md`](../../STATUS.md).

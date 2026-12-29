@@ -1,0 +1,99 @@
+{
+  "renames": [
+    {
+      "type": "ScriptCrumblingFloorWS1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag",
+      "new": "isGrabbed",
+      "line": 101
+    },
+    {
+      "type": "ScriptCrumblingFloorWS1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "flag2",
+      "new": "isStoodOn",
+      "line": 102
+    },
+    {
+      "type": "ScriptCrumblingFloorWS1",
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "ballHeightOffset",
+      "line": 113
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": "ScriptCrumblingFloorWS1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A crumbling floor/ledge node held by two breakable ConfigurableJoints whose stand and hang health decay under players, emitting leftJointBroken/rightJointBroken and replicating joint presence over the network via INetBehavior."
+    },
+    {
+      "target": "field",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": "axis",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Longest BoxCollider extent, scaled by its length, along which the two supporting joints are placed at -axis/3 and \u002Baxis/3."
+    },
+    {
+      "target": "field",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": "standHealth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Normalized standing durability that drains while players stand on the floor and recovers otherwise; reaching 0.5 loosens one joint and 0 destroys both."
+    },
+    {
+      "target": "field",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": "moved",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks whether the first half-health threshold has already loosened one joint so the second threshold can destroy both."
+    },
+    {
+      "target": "field",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": "brokenCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Counts OnJointBreak callbacks to distinguish the first joint failure (random side) from the second (destroy both remaining joints and signal both outputs)."
+    },
+    {
+      "target": "method",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Drains stand and hang health from every Human grabbing or standing on this floor, skipping drain when a ragdoll\u0027s partBall sits within -0.3 to 0.2 m of floor height, then loosens or destroys the joints at the health thresholds."
+    },
+    {
+      "target": "method",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": null,
+      "method": "OnJointBreak",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "On the first break randomly chooses a side, destroys that joint and fires its NodeOutput; on the second break destroys both sides and fires both outputs."
+    },
+    {
+      "target": "method",
+      "type": "ScriptCrumblingFloorWS1",
+      "name": null,
+      "method": "CalculateMaxDeltaSizeInBits",
+      "parameterTypes": [],
+      "summary": "Network delta size is two bits because NetBoolEncoder encodes each joint\u0027s presence as one boolean."
+    }
+  ]
+}

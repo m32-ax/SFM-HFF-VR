@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "AmbienceManager",
+      "method": "CalculateActiveZone",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "highestPriority",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AmbienceManager",
+      "name": "AmbienceManager",
+      "summary": "Singleton that resolves overlapping AmbienceZoneTrigger registrations to the highest-priority mix and crossfades its AmbienceSource volumes."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceManager",
+      "name": "activeZones",
+      "summary": "Zones currently overlapped by the player, maintained by EnterZone and LeaveZone from AmbienceZoneTrigger."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceManager",
+      "name": "playingMix",
+      "summary": "Mix selected by the last transition, checked to avoid restarting the same mix when zone priorities change."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceManager",
+      "name": "sources",
+      "summary": "Sources belonging to the outgoing mix, faded to zero volume on the next TransitionToMix."
+    },
+    {
+      "target": "field",
+      "type": "AmbienceManager",
+      "name": "transitionToSources",
+      "summary": "Sources registered by AmbienceMix.TransitionTo for the incoming mix until TransitionToMix promotes them into sources."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceManager",
+      "method": "TransitionToMix",
+      "parameterTypes": [
+        "AmbienceMix",
+        "float"
+      ],
+      "summary": "Starts the new mix fade-in, fades out the previously playing sources over duration, then swaps the active and pending source lists."
+    },
+    {
+      "target": "method",
+      "type": "AmbienceManager",
+      "method": "CalculateActiveZone",
+      "parameterTypes": [],
+      "summary": "Chooses the active zone with the greatest priority and calls TransitionToMix only if its mix differs from playingMix."
+    }
+  ]
+}

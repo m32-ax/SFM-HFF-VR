@@ -1,0 +1,53 @@
+{
+  "renames": [
+    {
+      "type": "Languages",
+      "method": "GetLanguage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "normalizedCode",
+      "line": 73
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Languages",
+      "name": "Languages",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts between eLanguage and the language-code strings used by the allowed-languages list and XML string tables."
+    },
+    {
+      "target": "method",
+      "type": "Languages",
+      "name": null,
+      "method": "GetLanguageCode",
+      "parameterTypes": [
+        "eLanguage"
+      ],
+      "summary": "Returns the XML attribute language code for an eLanguage, falling back to English for unmapped values."
+    },
+    {
+      "target": "method",
+      "type": "Languages",
+      "name": null,
+      "method": "GetLanguage",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Matches a language code case-insensitively, returning eLanguage.Unknown when no code matches."
+    },
+    {
+      "target": "method",
+      "type": "Languages",
+      "name": null,
+      "method": "GetUnityEngineLanguage",
+      "parameterTypes": [],
+      "summary": "Maps Application.systemLanguage to eLanguage for PlatformLocaliser, defaulting to eLanguage.Unknown."
+    }
+  ]
+}

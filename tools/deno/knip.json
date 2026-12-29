@@ -1,0 +1,24 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "mcp-reconstruct/cli.ts!",
+    "class-reconstruct/cli.ts!",
+    "class-polish/cli.ts!",
+    "shader-reconstruct/cli.ts!",
+    "docs-check/cli.ts!",
+    "public-export/cli.ts!"
+  ],
+  "project": [
+    "{lib,mcp-reconstruct,class-reconstruct,class-polish,shader-reconstruct,docs-check,public-export}/**/*.ts!",
+    "!**/test/**"
+  ],
+  "ignoreExportsUsedInFile": true,
+  "exclude": [
+    "dependencies",
+    "devDependencies",
+    "optionalPeerDependencies",
+    "unlisted",
+    "unresolved",
+    "binaries"
+  ]
+}

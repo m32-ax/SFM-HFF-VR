@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsMenu",
+      "name": "CreditsMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause menu shown by MenuSystem.ShowPauseMenu after the final level, whose Resume and Exit actions either return to gameplay or leave via App.PauseLeave."
+    },
+    {
+      "target": "method",
+      "type": "CreditsMenu",
+      "name": null,
+      "method": "ApplyMenuEffects",
+      "parameterTypes": [],
+      "summary": "Calls MenuCameraEffects.FadeInPauseMenu with zoomCamera: false so the credits skybox tint and post-process volume blend in without the pause-menu camera zoom."
+    },
+    {
+      "target": "method",
+      "type": "CreditsMenu",
+      "name": null,
+      "method": "Resume",
+      "parameterTypes": [],
+      "summary": "Resumes the paused game, keeps the credits camera treatment active through FadeInCredits, exits MenuSystem menus, and fades this menu back."
+    },
+    {
+      "target": "method",
+      "type": "CreditsMenu",
+      "name": null,
+      "method": "ExitClick",
+      "parameterTypes": [],
+      "summary": "Leaves the final level through App.PauseLeave instead of resuming, gated by MenuSystem.CanInvoke to debounce menu input."
+    },
+    {
+      "target": "method",
+      "type": "CreditsMenu",
+      "name": null,
+      "method": "OnBack",
+      "parameterTypes": [],
+      "summary": "Routes Escape or controller Back from MenuSystem.Update to ResumeClick so backing out returns to gameplay rather than leaving the level."
+    }
+  ]
+}

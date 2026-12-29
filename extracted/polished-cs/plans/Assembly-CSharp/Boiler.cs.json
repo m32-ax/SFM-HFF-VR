@@ -1,0 +1,59 @@
+{
+  "renames": [
+    {
+      "type": "Boiler",
+      "method": "SyncAudio",
+      "parameterTypes": [],
+      "kind": "local",
+      "old": "num",
+      "new": "audioLevel",
+      "line": 160
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Boiler",
+      "name": "Boiler",
+      "summary": "Tracks coal and flames delivered by BoilerCollider, drives a NodeOutput read by AirCheckpoint, and plays a tiered fire loop."
+    },
+    {
+      "target": "field",
+      "type": "Boiler",
+      "name": "capacity",
+      "summary": "Coal count at which the normalized NodeOutput reaches 1f, the value AirCheckpoint requires."
+    },
+    {
+      "target": "field",
+      "type": "Boiler",
+      "name": "infiniteFlames",
+      "summary": "When true, keeps the boiler hot after its last coal and flame are removed."
+    },
+    {
+      "target": "field",
+      "type": "Boiler",
+      "name": "initialHot",
+      "summary": "Ignition state captured in OnEnable and restored by PostResetState on checkpoint reset."
+    },
+    {
+      "target": "field",
+      "type": "Boiler",
+      "name": "currentAudio",
+      "summary": "Last selected fire audio tier, used by SyncAudio to skip redundant Sound2 updates."
+    },
+    {
+      "target": "method",
+      "type": "Boiler",
+      "method": "UpdateValue",
+      "parameterTypes": [],
+      "summary": "Publishes the normalized coal count to output (0f when cold) and refreshes the fire audio."
+    },
+    {
+      "target": "method",
+      "type": "Boiler",
+      "method": "SyncAudio",
+      "parameterTypes": [],
+      "summary": "Maps clamped coal count 0-5 to fire clips A-E with pitch 0.9-1.4, stopping Sound2 when the level is 0."
+    }
+  ]
+}

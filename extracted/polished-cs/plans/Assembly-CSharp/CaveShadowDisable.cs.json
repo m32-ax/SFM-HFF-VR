@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CaveShadowDisable",
+      "name": "CaveShadowDisable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Batch-toggles shadowCastingMode on MeshRenderers in this hierarchy for cave shadow control; CaveLighting gathers these components from its children."
+    },
+    {
+      "target": "field",
+      "type": "CaveShadowDisable",
+      "name": "shadowsEnabled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards DisableShadow and EnableShadow so the renderer loop runs only when the shadow state actually changes; defaults to on."
+    },
+    {
+      "target": "field",
+      "type": "CaveShadowDisable",
+      "name": "renderers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Populated in OnEnable by GetComponentsInChildren\u003CMeshRenderer\u003E, covering this GameObject and all descendants."
+    }
+  ]
+}

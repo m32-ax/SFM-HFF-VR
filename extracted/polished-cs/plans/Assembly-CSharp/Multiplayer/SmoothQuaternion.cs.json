@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "SmoothQuaternion",
+      "method": "Next",
+      "parameterTypes": [
+        "Quaternion"
+      ],
+      "kind": "local",
+      "old": "num",
+      "new": "bufferedIndex",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SmoothQuaternion",
+      "name": "SmoothQuaternion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Averages recent networked rotations with Slerp for NetBody.ApplyQuaternionState, dropping stale history when the target rotates beyond tolerance."
+    },
+    {
+      "target": "field",
+      "type": "SmoothQuaternion",
+      "name": "buffer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Circular buffer of up to 10 recent target rotations, indexed relative to smoothingStart."
+    },
+    {
+      "target": "field",
+      "type": "SmoothQuaternion",
+      "name": "tolerance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum angular difference in degrees between the new target and a buffered rotation before older samples are discarded."
+    },
+    {
+      "target": "method",
+      "type": "SmoothQuaternion",
+      "name": null,
+      "method": "Next",
+      "parameterTypes": [
+        "Quaternion"
+      ],
+      "summary": "Appends target to the ring buffer, invalidates buffered rotations beyond tolerance, and returns the weighted Slerp average of the retained samples."
+    }
+  ]
+}

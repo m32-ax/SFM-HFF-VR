@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SteamNode",
+      "name": "SteamNode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A connected segment of the steam network whose ports are gathered on enable and traversed by SteamSystem.Recalculate to propagate open state and pressure."
+    },
+    {
+      "target": "field",
+      "type": "SteamNode",
+      "name": "ports",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-serialized runtime list of this node\u0027s SteamPorts, populated by OnEnable, SteamPort.OnEnable, and PipeValve.Awake and walked by SteamSystem.Recalculate."
+    },
+    {
+      "target": "method",
+      "type": "SteamNode",
+      "name": null,
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "summary": "Assigns this node to every unregistered child SteamPort and recalculates the connected steam system\u0027s pressure and open state."
+    }
+  ]
+}

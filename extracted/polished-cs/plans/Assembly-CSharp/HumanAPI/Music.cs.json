@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Music",
+      "name": "Music",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scripted soundtrack trigger used by MusicPlayer, MusicPlayerWheel, and MusicPlayerOnBreak to play a named song through MusicManager during level play."
+    },
+    {
+      "target": "field",
+      "type": "Music",
+      "name": "mainPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When assigned, derived triggers forward Trigger calls to this shared Music component instead of using their own cooldown."
+    },
+    {
+      "target": "field",
+      "type": "Music",
+      "name": "restartInMinutes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown in minutes (scaled by 60 against Time.time) before Trigger or Update may restart the song."
+    },
+    {
+      "target": "field",
+      "type": "Music",
+      "name": "lastPlayTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time of the last triggered playback, reset to float.MinValue by derived resets so checkpoint 0 can play immediately."
+    },
+    {
+      "target": "field",
+      "type": "Music",
+      "name": "currentMusic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static record of the last Music instance that started playback; Update only repeats the song while this still refers to the same instance."
+    },
+    {
+      "target": "field",
+      "type": "Music",
+      "name": "overrideShuffle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Allows this trigger to start its song even when MusicManager.shuffle is enabled."
+    },
+    {
+      "target": "method",
+      "type": "Music",
+      "name": null,
+      "method": "Trigger",
+      "parameterTypes": [],
+      "summary": "Plays song only in level play states and only when restartInMinutes has elapsed since lastPlayTime."
+    },
+    {
+      "target": "method",
+      "type": "Music",
+      "name": null,
+      "method": "PlayMusic",
+      "parameterTypes": [],
+      "summary": "Sets currentMusic and calls MusicManager.PlayTriggeredMusic, suppressing playback during shuffle unless overrideShuffle is set and this is not already currentMusic."
+    },
+    {
+      "target": "method",
+      "type": "Music",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Re-triggers the song after the cooldown in level play states when shuffle is off and this instance is still currentMusic."
+    }
+  ]
+}

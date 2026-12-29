@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Presets",
+      "name": "Presets",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable VR comfort preset selector consumed by PresetSelectionMenu to apply the Immersive, Moderate, or Comfortable VRSettingsData and Options bundle."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NormalizedAngularVelocity",
+      "name": "NormalizedAngularVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Publishes the attached Rigidbody\u0027s angular speed as a 0..1 value on the \u0027value\u0027 NodeOutput for HumanAPI signal graphs."
+    },
+    {
+      "target": "field",
+      "type": "NormalizedAngularVelocity",
+      "name": "maxVelocity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Angular speed in rad/s that saturates the normalized output at 1."
+    },
+    {
+      "target": "method",
+      "type": "NormalizedAngularVelocity",
+      "name": null,
+      "method": "FixedUpdate",
+      "parameterTypes": [],
+      "summary": "Clamps angular velocity magnitude by maxVelocity and only calls value.SetValue when it differs from the last emitted value by at least 0.05."
+    }
+  ]
+}

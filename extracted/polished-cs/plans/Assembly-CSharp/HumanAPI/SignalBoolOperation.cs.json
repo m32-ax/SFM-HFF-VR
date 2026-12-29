@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalBoolOperation",
+      "name": "SignalBoolOperation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects how HumanAPI.SignalCombine and legacy SignalCombine fold multiple signal inputs into one output; And/Or/Xor treat |value| \u003E= 0.5f as true while Sum, Mul, Max and Min aggregate raw float values."
+    }
+  ]
+}

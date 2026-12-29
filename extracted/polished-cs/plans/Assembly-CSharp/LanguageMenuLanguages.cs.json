@@ -1,0 +1,61 @@
+{
+  "renames": [
+    {
+      "type": "LanguageMenuLanguages",
+      "method": "IsSupportedLanguage",
+      "parameterTypes": [
+        "string"
+      ],
+      "kind": "local",
+      "old": "text",
+      "new": "supportedLanguageName",
+      "line": 33
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LanguageMenuLanguages",
+      "name": "LanguageMenuLanguages",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defines language names and localization codes used to validate the saved language and build the in-game language menu."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuLanguages",
+      "name": "LanguageAndCode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps display language names to I2 Localization codes, including codes beyond the nine selectable menu languages."
+    },
+    {
+      "target": "field",
+      "type": "LanguageMenuLanguages",
+      "name": "Languages",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The nine languages enumerated by LanguageMenuAutoLayout for menu buttons and allowed by LocalizationManager.StartupLanguage, which falls back to English otherwise."
+    },
+    {
+      "target": "method",
+      "type": "LanguageMenuLanguages",
+      "name": null,
+      "method": "IsSupportedLanguage",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Case-insensitively checks a saved language name against the nine menu-selectable languages."
+    },
+    {
+      "target": "method",
+      "type": "LanguageMenuLanguages",
+      "name": null,
+      "method": "IsSupportedLanguageCode",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a localization code through LanguageAndCode and checks whether its language is menu-selectable."
+    }
+  ]
+}

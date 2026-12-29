@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FlatBridge.Preloader/Sfm.FlatBridge.Preloader.csproj" />
+  <Project Path="FlatBridge.VR/Sfm.FlatBridge.VR.csproj" />
+  <Project Path="FlatBridge.Flat/Sfm.FlatBridge.Flat.csproj" />
+  <Project Path="FlatBridge.Repacker/Sfm.FlatBridge.Repacker.csproj" />
+</Solution>

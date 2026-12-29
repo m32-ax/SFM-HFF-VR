@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SplitScreenNotification",
+      "name": "SplitScreenNotification",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Menu notification banner controlled by ButtonLegendBar that mirrors PlayerManager\u0027s second-player join/leave status and button glyph alongside split-refresh and DLC-available prompts."
+    },
+    {
+      "target": "field",
+      "type": "SplitScreenNotification",
+      "name": "currentSecondPlayerStatus",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last observed PlayerManager.SecondPlayerStatus, used in Update to detect status transitions before rewriting the text fields."
+    },
+    {
+      "target": "field",
+      "type": "SplitScreenNotification",
+      "name": "kYButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rich-text Y button glyph shared by the split-refresh and DLC-available prompt labels."
+    },
+    {
+      "target": "method",
+      "type": "SplitScreenNotification",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Copies PlayerManager.buttonGlyphText_output and secondPlayerStatus_output into the UI only when SecondPlayerStatus changes."
+    },
+    {
+      "target": "method",
+      "type": "SplitScreenNotification",
+      "name": null,
+      "method": "DLCAvailableEnable",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Called by ButtonLegendBar.Update from MainMenu and DLC support state; in VR the DLC prompt\u0027s parent GameObject is always deactivated."
+    }
+  ]
+}

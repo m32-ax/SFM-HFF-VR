@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SignalButton",
+      "name": "SignalButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IGrabbable signal source that drives a SignalBase value of 0 or 1 from grab and release events."
+    },
+    {
+      "target": "field",
+      "type": "SignalButton",
+      "name": "toggle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, triggering flips value between 0 and 1 instead of driving a fixed level."
+    },
+    {
+      "target": "field",
+      "type": "SignalButton",
+      "name": "inverse",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Swaps the 0/1 levels driven on grab and release in non-toggle mode."
+    },
+    {
+      "target": "field",
+      "type": "SignalButton",
+      "name": "toggleOnRelease",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defers the state change until OnRelease so a toggle button acts when the player lets go."
+    },
+    {
+      "target": "method",
+      "type": "SignalButton",
+      "name": null,
+      "method": "OnGrab",
+      "parameterTypes": [],
+      "summary": "Flips value in toggle mode, otherwise drives it to 1 (or 0 when inverse is set)."
+    },
+    {
+      "target": "method",
+      "type": "SignalButton",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [],
+      "summary": "When toggleOnRelease is set, flips value in toggle mode or drives the opposite level of OnGrab in non-toggle mode."
+    }
+  ]
+}
