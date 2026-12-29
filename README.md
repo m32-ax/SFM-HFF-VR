@@ -2,6 +2,8 @@
 
 Mods for **Human Fall Flat VR** (plus an optional companion mod for flat **Human Fall Flat** hosts) adding VR ↔ Flat crossplay, Steam Workshop & Steam Online matchmaking, official flat levels in VR, and utility plugins.
 
+<img src="./screenshot.png" width="500rem">
+
 ## Mods
 
 ### Included in End-User Releases (`*-User-All-In-One-*.zip`)
